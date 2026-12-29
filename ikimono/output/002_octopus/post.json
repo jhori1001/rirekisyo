@@ -1,16 +1,14 @@
 {
  "pid": "002_octopus",
- "ready": false,
- "blockers": [
-  "チャンネル主の承認がまだ"
- ],
- "approved_at": null,
+ "ready": true,
+ "blockers": [],
+ "approved_at": "2026-12-29 05:57",
  "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
  "videos": [
   {
    "id": "002_octopus-main",
    "type": "regularVideo",
-   "title": "タコの脱走計画が雑すぎる",
+   "title": "タコの脱走が雑すぎる",
    "video": {
     "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/002_octopus/main.mp4",
     "bytes": 37174169,
