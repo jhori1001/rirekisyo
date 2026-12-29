@@ -1,10 +1,8 @@
 {
  "pid": "003_sloth",
- "ready": false,
- "blockers": [
-  "チャンネル主の承認がまだ"
- ],
- "approved_at": null,
+ "ready": true,
+ "blockers": [],
+ "approved_at": "2026-12-29 07:26",
  "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
  "videos": [
   {
@@ -18,8 +16,8 @@
    },
    "thumbnail": {
     "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/thumbnail_01.png",
-    "bytes": 1667990,
-    "sha256": "1c10a486b0f038e963a8d32a800827772255dee4a9dc8dd51652400eaec7693f"
+    "bytes": 1884447,
+    "sha256": "7b3af90ade4204dc7d43ecb6aebe4adfbaa2a0454f7e311db3cb5b0e87ef5dac"
    },
    "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/description.txt",
    "description": "週に1回、トイレのためだけに木から下りてくるナマケモノ。\nそして、そのトイレで命を落とすこともあります。\n無駄に高性能な体を持つナマケモノの、残念な生き方を解説しました。\n\n※主役はミユビナマケモノの仲間です。死亡例の割合はコスタリカでの1つの調査、握る力は5匹での測定によるものです。地面で排便する理由には諸説あり、毛にすむ蛾や藻が栄養面で役立っているという仮説もあります。排便の量は多い時の値です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ナマケモノ #動物 #生き物 #雑学 #進化ミスってる\n",
@@ -59,6 +57,42 @@
    "made_for_kids": false,
    "language": "ja",
    "privacy": "private"
+  },
+  {
+   "id": "003_sloth-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/shorts_original_bgm.mp4",
+    "bytes": 14819346,
+    "sha256": "20f61a3b4cfb72f594f23548543eff3b35c6ec86796cca61158fe50be2c82b7a"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/cover_shorts.png",
+    "bytes": 2339475,
+    "sha256": "249af895d639e95cb31baf91d5123be509b5b3e8e3b20b0417fdae051d691ea3"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/caption_sns.txt",
+   "caption": "ナマケモノの消化が遅すぎる\n\n葉っぱ1枚の消化に、30日かかることも。\n食べているのに餓死することもある、ナマケモノのお話です。\n\n※消化にかかる日数は、資料によって幅があります。餓死は、体が冷えて腸内の細菌が◯んだ場合に起こるとされるものです。\n\nVOICEVOX:青山龍星\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ナマケモノ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "note": "必ずこの動画ファイルを使う。YouTube用の shorts.mp4 は曲の利用条件がYouTube向けなので使わない"
+  },
+  {
+   "id": "003_sloth-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/shorts_original_bgm.mp4",
+    "bytes": 14819346,
+    "sha256": "20f61a3b4cfb72f594f23548543eff3b35c6ec86796cca61158fe50be2c82b7a"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/cover_shorts.png",
+    "bytes": 2339475,
+    "sha256": "249af895d639e95cb31baf91d5123be509b5b3e8e3b20b0417fdae051d691ea3"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/caption_sns.txt",
+   "caption": "ナマケモノの消化が遅すぎる\n\n葉っぱ1枚の消化に、30日かかることも。\n食べているのに餓死することもある、ナマケモノのお話です。\n\n※消化にかかる日数は、資料によって幅があります。餓死は、体が冷えて腸内の細菌が◯んだ場合に起こるとされるものです。\n\nVOICEVOX:青山龍星\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ナマケモノ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "note": "必ずこの動画ファイルを使う。YouTube用の shorts.mp4 は曲の利用条件がYouTube向けなので使わない"
   }
  ]
 }

@@ -20,5 +20,10 @@ def make(t,dst):
         la=la.rotate(9,expand=True,resample=Image.BICUBIC); im.alpha_composite(la,(int(t["stamp"]["x"]*W-la.width/2),int(t["stamp"]["y"]*H-la.height/2)))
     for i,c in enumerate(("#D7261E","#FFD91A")): d.rectangle((i*9,i*9,W-1-i*9,H-1-i*9),outline=c,width=9)
     im.convert("RGB").save(dst)
+def title_frame(pid,kind,dst,size):
+    """冒頭のタイトル画面(写真+赤黒のデカ文字)をそのまま切り出す"""
+    s=load(out(pid)/"scenes.json")[kind]["scenes"][0]; sh("ffmpeg","-y","-loglevel","error","-ss",f'{(s["start"]+s["end"])/2:.2f}',"-i",out(pid)/f"{kind}.mp4","-frames:v","1","-vf",f"scale={size}:flags=lanczos",dst)
 def run(pid):
     for i,t in enumerate(cens(load(proj(pid)/"meta.json")["thumbnails"]),1): make(t,out(pid)/f"thumbnail_{i:02}.png")
+    # 使うサムネは冒頭のタイトル画面(チャンネル主の指定)。02・03は予備
+    title_frame(pid,"main",out(pid)/"thumbnail_01.png","1280:720"); title_frame(pid,"shorts",out(pid)/"cover_shorts.png","1080:1920")

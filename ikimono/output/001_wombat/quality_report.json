@@ -1,5 +1,5 @@
 {
- "verdict": "人の判断待ち(AI評価67点は基準の90点未満。80点台は改善、79点以下は再制作が目安)",
+ "verdict": "完成(人が承認)",
  "hard_checks_passed": true,
  "ai_self_score": 67,
  "ai_self_score_note": "AIの自己採点。完成の根拠にはしない。最終判断は人の視聴による",
@@ -235,12 +235,22 @@
    "detail": ""
   },
   {
+   "check": "SNS用の縦動画: 解像度・尺・音量",
+   "ok": true,
+   "detail": "(39.049, -14.5, -1.2)"
+  },
+  {
+   "check": "「死ぬ」は伏せ字(◯ぬ)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
    "check": "AI審査の修正必須項目がゼロ",
    "ok": true,
    "detail": "[]"
   }
  ],
- "human_approval": null,
+ "human_approval": "2026-12-29 07:26",
  "sfx_placeholder": [],
  "pending": []
 }

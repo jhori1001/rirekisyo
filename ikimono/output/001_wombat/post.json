@@ -1,10 +1,8 @@
 {
  "pid": "001_wombat",
- "ready": false,
- "blockers": [
-  "チャンネル主の承認がまだ"
- ],
- "approved_at": null,
+ "ready": true,
+ "blockers": [],
+ "approved_at": "2026-12-29 07:26",
  "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
  "videos": [
   {
@@ -18,8 +16,8 @@
    },
    "thumbnail": {
     "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/thumbnail_01.png",
-    "bytes": 1113049,
-    "sha256": "d98458e8c66ae663e30d65be0a985b5f077d2ce1286e25e7397e7ce68eac0fba"
+    "bytes": 1530626,
+    "sha256": "21319370444381bd749bf06fd2ea4c80be2b9c293e6f3c6146abafdf785672d5"
    },
    "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/description.txt",
    "description": "時速40キロで走り、装甲みたいなケツで巣穴をふさぎ、四角いフンを多い日は一晩に100個。\nケツに才能を全振りした動物、ウォンバットを解説しました。\n\n※主役はヒメウォンバット(Vombatus ursinus)です。ケツを噛む習性は近縁のミナミケバナウォンバットの研究で、一部の巣穴・後ろ姿にも近縁種の写真を使っています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウォンバット #動物 #生き物 #雑学 #進化ミスってる\n",
@@ -59,6 +57,42 @@
    "made_for_kids": false,
    "language": "ja",
    "privacy": "private"
+  },
+  {
+   "id": "001_wombat-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/shorts_original_bgm.mp4",
+    "bytes": 18929463,
+    "sha256": "e28ebeecbdd0da5d1807492a3574720a80626032792d63c3d491b31ad0bb4ebc"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/cover_shorts.png",
+    "bytes": 3918218,
+    "sha256": "90aa6a96f07cad0ab8b3826f4f614fe65a394ad59dd9be8e38f684b331e395a5"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/caption_sns.txt",
+   "caption": "ウォンバットのフンが四角すぎる\n\n多い日は一晩に100個。\nサイコロみたいに四角いフンを出す動物、ウォンバットのお話です。\n\nVOICEVOX:青山龍星\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウォンバット #動物 #生き物 #雑学 #進化ミスってる\n",
+   "note": "必ずこの動画ファイルを使う。YouTube用の shorts.mp4 は曲の利用条件がYouTube向けなので使わない"
+  },
+  {
+   "id": "001_wombat-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/shorts_original_bgm.mp4",
+    "bytes": 18929463,
+    "sha256": "e28ebeecbdd0da5d1807492a3574720a80626032792d63c3d491b31ad0bb4ebc"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/cover_shorts.png",
+    "bytes": 3918218,
+    "sha256": "90aa6a96f07cad0ab8b3826f4f614fe65a394ad59dd9be8e38f684b331e395a5"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/caption_sns.txt",
+   "caption": "ウォンバットのフンが四角すぎる\n\n多い日は一晩に100個。\nサイコロみたいに四角いフンを出す動物、ウォンバットのお話です。\n\nVOICEVOX:青山龍星\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウォンバット #動物 #生き物 #雑学 #進化ミスってる\n",
+   "note": "必ずこの動画ファイルを使う。YouTube用の shorts.mp4 は曲の利用条件がYouTube向けなので使わない"
   }
  ]
 }
