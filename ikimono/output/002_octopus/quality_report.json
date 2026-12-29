@@ -58,27 +58,27 @@
   {
    "check": "main: 解像度とfps",
    "ok": true,
-   "detail": "{'dur': 110.808, 'w': 1920, 'h': 1080, 'fps': '30/1', 'vd': 110.8, 'ad': 110.808, 'size': 34784565}"
+   "detail": "{'dur': 110.033333, 'w': 1920, 'h': 1080, 'fps': '30/1', 'vd': 110.033333, 'ad': 110.03, 'size': 34293289}"
   },
   {
    "check": "main: 尺 60〜240秒",
    "ok": true,
-   "detail": "110.81"
+   "detail": "110.03"
   },
   {
    "check": "main: 映像と音声の長さが一致",
    "ok": true,
-   "detail": "(110.8, 110.808)"
+   "detail": "(110.033333, 110.03)"
   },
   {
    "check": "main: 音量 -14±1 LUFS",
    "ok": true,
-   "detail": "-14.4"
+   "detail": "-14.3"
   },
   {
    "check": "main: ピーク -0.8dB以下",
    "ok": true,
-   "detail": "-1.2"
+   "detail": "-1.3"
   },
   {
    "check": "main: 黒画面なし",
@@ -123,22 +123,22 @@
   {
    "check": "shorts: 解像度とfps",
    "ok": true,
-   "detail": "{'dur': 36.133333, 'w': 1080, 'h': 1920, 'fps': '30/1', 'vd': 36.133333, 'ad': 36.124, 'size': 8963390}"
+   "detail": "{'dur': 35.9, 'w': 1080, 'h': 1920, 'fps': '30/1', 'vd': 35.9, 'ad': 35.889, 'size': 8893257}"
   },
   {
    "check": "shorts: 尺 15〜40秒",
    "ok": true,
-   "detail": "36.13"
+   "detail": "35.9"
   },
   {
    "check": "shorts: 映像と音声の長さが一致",
    "ok": true,
-   "detail": "(36.133333, 36.124)"
+   "detail": "(35.9, 35.889)"
   },
   {
    "check": "shorts: 音量 -14±1 LUFS",
    "ok": true,
-   "detail": "-14.3"
+   "detail": "-14.4"
   },
   {
    "check": "shorts: ピーク -0.8dB以下",

@@ -2,7 +2,7 @@
 def L(id, text, read=None, pause=.18, speed=None, into=None, purpose="", refs=(), **k):
     return dict(id=id, text=text, read=read, pause=pause, speed=speed, into=into, purpose=purpose, refs=list(refs), **k)
 MAIN = [
- L("m01","タコは、/脱走の計画が*雑すぎます*。",pause=.35,speed=1.16,purpose="フック",bgm="A",sfx=[("don",.6)]),
+ L("m01","タコの脱走が/*雑すぎる*。","タコの脱走が、雑すぎる。",pause=.35,speed=1.16,purpose="フック",bgm="A",sfx=[("don",.6)]),
  L("m02","抜け出す腕は、本物です。/ただし、*出たあと*に/問題があります。","抜け出すうでは、本物です。ただし、出たあとに、問題があります。",pause=.3,purpose="結末の予告",sfx=[("pop",.6)]),
  L("m03","マダコに、骨はありません。/実験では、両目の間隔より/*5ミリ狭い穴*も通り抜けました。","マダコに、骨はありません。実験では、両目の間隔より、五ミリ狭い穴も、通り抜けました。",refs=["squeeze_release","beak_limit_myth"],purpose="能力",sfx=[("whoosh",.7)]),
  L("m04","*採寸*の意味が、ない。",pause=.4,speed=1.12,purpose="短文オチ",sfx=[("ding",.0)]),
@@ -29,7 +29,7 @@ MAIN = [
  L("m26","タコ。/抜け出すのは、得意。/計画が、!抜けている!。","タコ。抜け出すのは、得意。計画が、抜けている。",pause=1.3,speed=1.05,purpose="オチ・冒頭の回収",sfx=[("stamp",1.04)]),
 ]
 SHORT = [
- L("s01","タコは、仕事を/*腕*に任せすぎています。","タコは、仕事を、うでに任せすぎています。",pause=.25,bgm="A",purpose="フック",sfx=[("don",.6)]),
+ L("s01","タコ、仕事を/*腕*に任せすぎている。","タコ、仕事を、うでに任せすぎている。",pause=.25,bgm="A",purpose="フック",sfx=[("don",.6)]),
  L("s02","神経細胞は、5億個超。/その*3分の2以上*が、/腕と体にあるとされます。","神経細胞は、五億個を超え、その、さんぶんのにいじょうが、うでと体にあるとされます。",refs=["neurons_oist"],purpose="意外な事実"),
  L("s03","本社より、*支店*が大きい。","本社より、してんが大きい。",pause=.4,speed=1.12,purpose="人間への置換",sfx=[("ding",.6)]),
  L("s04","ただし、腕は完全には独立せず、/中枢の神経と、/*情報*をやり取りしています。","ただし、腕は、完全には独立せず、中枢の神経と、情報をやり取りしています。",refs=["neurons_oist"],purpose="正確な補足"),
