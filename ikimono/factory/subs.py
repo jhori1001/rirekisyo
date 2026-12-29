@@ -19,12 +19,12 @@ def wrap(s,maxc):
         if ch not in "*!": n+=1
     # 強調の途中で折る場合もタグは行をまたいで有効
     return [s[:k],s[k:]]
-def color(s):
+def color(s,k=112):
     o="";on=None
     for ch in s:
         if ch in "*!":
             if on: o+=r"{\c&HFFFFFF&\fscx100\fscy100}";on=None
-            else: on=ch;o+=r"{\c%s\fscx112\fscy112}"%ass(C["yellow" if ch=="*" else "red"])
+            else: on=ch;o+=r"{\c%s\fscx%d\fscy%d}"%(ass(C["yellow" if ch=="*" else "red"]),k,k)
         else:o+=ch
     return o
 def tc(t,srt=False):
@@ -38,7 +38,7 @@ def chunks(lines):
             o.append((bool(l.get("hide_sub")), l["start"]+l["chunk_starts"][i], l["start"]+l["chunk_starts"][i+1] if i+1<len(cs) else min(l["end"]+.25,l["next"]), clean(c)))
     return o
 def write(lines,W,H,assp,srtp):
-    v=H>W; size,maxc,mv=(88,11,500) if v else (92,19,58)
+    v=H>W; size,maxc,mv=(78,10,500) if v else (92,19,58)
     h=f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -56,6 +56,6 @@ Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
     srt=[]
     for i,(hide,a,b,s) in enumerate(chunks(lines),1):
         w=wrap(s,maxc)
-        if not hide: h+=f"Dialogue: 0,{tc(a)},{tc(b)},D,,0,0,0,,{color(chr(10).join(w)).replace(chr(10),chr(92)+'N')}\n"  # 特大テロップの行は焼き込まずSRTにだけ残す
+        if not hide: h+=f"Dialogue: 0,{tc(a)},{tc(b)},D,,0,0,0,,{color(chr(10).join(w),106 if v else 112).replace(chr(10),chr(92)+'N')}\n"  # 特大テロップの行は焼き込まずSRTにだけ残す
         srt.append(f"{i}\n{tc(a,1)} --> {tc(b,1)}\n"+"\n".join(strip(x) for x in w)+"\n")
     assp.write_text(h); srtp.write_text("\n".join(srt))

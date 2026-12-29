@@ -33,9 +33,13 @@ def shots(pid,kind,L,total):
         if b<=a: raise ValueError(f"ショット長が不正: {s}")
         s.update(f0=a,n=b-a,start=a/FPS,end=b/FPS)
     return S
+SAFE=(108,972)  # 縦動画で文字を置く範囲。縦長のスマホのTikTokは左右を約9%ずつ切って表示する
 def ov_img(o,W,H):
     """overlay: stamp(査定印) / tag(札) / big(大文字ツッコミ)"""
     k=o["type"]; tx=o["text"]
+    if H>W and k!="tag":  # 安全範囲に入る大きさまで縮める
+        z=o.get("size",{"stamp":150}.get(k,190)); F=D if k!="impact" else G; lim=SAFE[1]-SAFE[0]-z*(1.1 if k=="stamp" else .25)
+        w=ImageFont.truetype(F,z).getlength(tx); o={**o,"size":int(z*min(1,lim/w))}
     if k=="impact":  # 特大テロップ: 縦グラデーション+白フチ+発光
         z=o.get("size",190); f=ImageFont.truetype(G,z); bb=f.getbbox(tx); p=int(z*.55); w,h=bb[2]-bb[0]+2*p,bb[3]-bb[1]+2*p; pos=(p-bb[0],p-bb[1])
         def mask(sw): m=Image.new("L",(w,h)); ImageDraw.Draw(m).text(pos,tx,font=f,fill=255,stroke_width=sw); return m
@@ -88,11 +92,13 @@ def render_shot(a):
             fr=(fr*vg).astype(np.uint8)
         if s.get("dark"): fr=(fr*s["dark"]).astype(np.uint8)
         fr=np.ascontiguousarray(fr)
-        if cr is not None: paste(fr,cr,W-cr.shape[1]/2-14,(26 if H<W else 250),1)
+        if cr is not None: paste(fr,cr,(W if H<W else SAFE[1])-cr.shape[1]/2-14,(26 if H<W else 250),1)
         for o,im in ovs:
             a0=o.get("at",0)
             if t<a0 or t>o.get("until",1e9): continue
-            e=min(1,(t-a0)/.13); paste(fr,im,W*o.get("x",.5),H*o.get("y",.4),1+(1-e)*{"stamp":1.3,"impact":.9}.get(o["type"],-.45))
+            e=min(1,(t-a0)/.13); X=W*o.get("x",.5)
+            if H>W and o["type"]!="impact": hw=im.shape[1]/2; X=min(max(X,SAFE[0]+hw),SAFE[1]-hw) if hw*2<SAFE[1]-SAFE[0] else W/2
+            paste(fr,im,X,H*o.get("y",.4),1+(1-e)*{"stamp":1.3,"impact":.9}.get(o["type"],-.45))
         ff.stdin.write(fr.tobytes())
     ff.stdin.close()
     if ff.wait(): raise RuntimeError("encode失敗")

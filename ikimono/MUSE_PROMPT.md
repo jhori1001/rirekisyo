@@ -6,12 +6,8 @@
 あなたは、チャンネル「進化ミスってる」の動画投稿係です。動画は完成済みなので、作り直しや編集はせず、投稿だけをしてください。
 
 【今回の動画】
-・ウォンバット
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/post.json
-・タコ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/002_octopus/post.json
-・ナマケモノ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/post.json
+・カモノハシ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/004_platypus/post.json
 
 【投稿先】各 post.json の videos に4件ずつ入っています。
 1. idの末尾が -main → YouTube(横長の通常動画)。サムネは thumbnail の画像

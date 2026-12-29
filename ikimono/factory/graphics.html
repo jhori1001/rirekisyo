@@ -84,7 +84,7 @@ door(t,d){RR(-430,-300,860,640,14,'#D9C28E',N,8);x.beginPath();x.moveTo(-210,340
 view(t,d){x.fillStyle='#A9D3E8';x.fillRect(-1200,-900,2400,1050);x.fillStyle='#8FAF5A';x.fillRect(-1200,130,2400,1200);EL(330,-240,60,60,Y);const g=B2;x.fillStyle=B;x.beginPath();x.rect(-1200,-900,2400,1900);x.moveTo(430,60);x.ellipse(0,60,430,300,0,0,2*Math.PI,true);x.closePath();x.fill('evenodd');x.strokeStyle=N;x.lineWidth=12;x.beginPath();x.ellipse(0,60,430,300,0,0,7);x.stroke();RR(-330,-330,150,560,60,g,N,10);RR(180,-330,150,560,60,g,N,10);OT('赤ちゃん視点(イメージ)',0,-285,34,'#fff')},
 }
 let o={};window.draw=(n,t,d,W,H,opt)=>{o=opt||{};if(C.width!=W){C.width=W;C.height=H}x.setTransform(1,0,0,1,0,0);x.fillStyle=P;x.fillRect(0,0,W,H);x.strokeStyle='#E4D6BC';x.lineWidth=2;for(let i=0;i<W;i+=60){x.beginPath();x.moveTo(i,0);x.lineTo(i,H);x.stroke()}for(let i=0;i<H;i+=60){x.beginPath();x.moveTo(0,i);x.lineTo(W,i);x.stroke()}
-const v=H>W,s=v?W/1010:1.16;x.translate(W/2,v?H*.42:H*.415);x.scale(s,s);x.lineCap='round';x.lineJoin='round';S[n](t,d);
-x.setTransform(1,0,0,1,0,0);const k=v?0:0;if(!['burrow','view','crawl'].includes(n)){x.fillStyle=N;x.fillRect(0,v?250:26,v?330:300,56);T(o.head||'査定資料',(v?165:150),(v?280:55),32,'#fff')}};
+const v=H>W,s=v?864/1010:1.16;x.translate(W/2,v?H*.42:H*.415);x.scale(s,s);x.lineCap='round';x.lineJoin='round';S[n](t,d);
+x.setTransform(1,0,0,1,0,0);const k=v?0:0;if(!['burrow','view','crawl'].includes(n)){x.fillStyle=N;x.fillRect(0,v?250:26,v?438:300,56);T(o.head||'査定資料',(v?273:150),(v?280:55),32,'#fff')}};
 window.names=()=>Object.keys(S);window.ready=async g=>{GEO=g;await document.fonts.load('20px G','字');await document.fonts.load('20px D','字')};
 </script>
