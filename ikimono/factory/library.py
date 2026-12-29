@@ -11,6 +11,16 @@ def get(a):
     if a not in d: raise KeyError(f"素材 {a} が library/assets.json にない")
     return d[a]
 def short_credit(a): return None if re.match(r"(cc0|public|original)",a["license"].lower()) else f'{a["author"][:34]} / {a["license"].upper()}'
+def bgm(pid):
+    """meta.json の bgm、なければ config.json の bgm。出典と規約の記録がない音源は使わせない。"""
+    m=proj(pid)/"meta.json"; b=(load(m).get("bgm") if m.exists() else None) or CFG.get("bgm")
+    if not b: return None
+    miss=[k for k in("file","title","author","source_url","terms_url") if not b.get(k)]
+    if miss: raise RuntimeError(f"BGMの情報が不足: {miss}")
+    p=ROOT/"library/bgm"/pathlib.Path(b["file"]).name
+    if not p.exists(): raise RuntimeError(f"BGMファイルがない: {p}")
+    return p
+def bgm_info(pid): return (load(proj(pid)/"meta.json").get("bgm") or CFG.get("bgm")) if bgm(pid) else None
 def dl(u,p):
     p.parent.mkdir(parents=True,exist_ok=True); t=p.with_name(p.name+".tmp")
     with urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=90) as r, open(t,"wb") as f: shutil.copyfileobj(r,f)

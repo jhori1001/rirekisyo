@@ -19,7 +19,7 @@ def build_audio(pid,kind,L,total):
         i=int(l["start"]*audio.SR); a=l["_a"][:len(n)-i]; n[i:i+len(a)]+=a
         if l.get("bgm"): cues.append((l["start"] if l["bgm"]!="stop" else l["end"]-.05,l["bgm"]))
         for name,fr in l.get("sfx",[]): fx.append((l["start"]+(l["end"]-l["start"])*fr,name))
-    audio.mix(n,cues,fx,d); return d/"work/mix.wav",cues,fx
+    audio.mix(n,cues,fx,d,library.bgm(pid)); return d/"work/mix.wav",cues,fx
 def shots(pid,kind,L,total):
     spec=load(proj(pid)/"shots.json")[kind]; S=[]
     for l in L:
