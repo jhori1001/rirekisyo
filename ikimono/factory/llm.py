@@ -30,12 +30,16 @@ def review(pid):
 JSONのみ: {{"reviews":{{"役割":{{"good":"","problems":["修正必須の問題だけ"]}}}},"fatal":["科学的誤りなど点数に関係なく直すもの"],"scores":{{"タイトルの魅力":0,"冒頭のインパクト":0,"言葉選び":0,"毒舌とユーモアの自然さ":0,"話の展開":0,"オチの面白さ":0,"科学的な正確性":0,"ナレーションの品質":0,"映像と字幕の品質":0,"オリジナリティ":0}}}} 各10点満点。''')
     save(d/"review.json",o); return o
 def write_and_review(pid,maxn=3):
-    fix=None
+    """最大3稿。基準に届かなければ、修正必須が少なく点が高い稿を残して人に渡す"""
+    fix=best=None; d=proj(pid); F=("script.json","meta.json","review.json")
     for i in range(maxn):
         script(pid,fix); r=review(pid); t=sum(r["scores"].values()); db.log(pid,"script","info",f"第{i+1}稿 {t}点 fatal={r['fatal']}")
         if t>=90 and not r["fatal"]: return
+        k=(-len(r["fatal"]),t)
+        if best is None or k>best[0]: best=(k,i+1,{f:(d/f).read_text() for f in F})
         fix=r
-    raise RuntimeError(f"{maxn}稿書いても合格しない({t}点)。review.json を見て人が直すか、企画を変える")
+    for f,x in best[2].items(): (d/f).write_text(x)
+    raise RuntimeError(f"{maxn}稿とも90点未満。最良の第{best[1]}稿({best[0][1]}点・修正必須{-best[0][0]}件)を残した。台本を直すか、納得なら再実行して先へ進める")
 def shots(pid):
     d=proj(pid); A=load(d/"candidates.json"); gfx=re.search(r"const S=|S=\{",(ROOT/"factory/graphics.html").read_text())
     save(d/"shots.json",ask(f'''台本に映像を割り当てる。形式の見本: {(PROJECTS/"001_wombat/shots.json").read_text()}
