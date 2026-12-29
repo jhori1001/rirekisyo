@@ -1,6 +1,7 @@
 """BGM・効果音をすべて数式から合成(外部音源なし=権利は制作者)。ナレーションに合わせてダッキング。"""
 import numpy as np, wave, subprocess
 from scipy.signal import butter, sosfilt
+from .common import CFG, ROOT
 SR=48000; rng=np.random.default_rng(7)
 f=lambda m:440*2**((m-69)/12)
 def env(n,a,d): t=np.arange(n)/SR; return np.minimum(t/a,1)*np.exp(-t/d)
@@ -57,6 +58,10 @@ def bgm_file(path,total,cues,start=0):
         if s=="tense": m[a:b]=1
     w=np.ones(int(.1*SR))/int(.1*SR); g=np.convolve(g,w,"same"); m=np.convolve(m,w,"same"); return (y*(1-m)+low*m*.8)*g
 def sfx(name):
+    if name in CFG.get("sfx",{}):  # 持ち込み効果音。最大音量をそろえて使う
+        c=CFG["sfx"][name]; p=ROOT/"library/sfx"/c["file"]
+        if not p.exists(): raise RuntimeError(f"効果音ファイルがない: {p}")
+        x=np.frombuffer(subprocess.run(["ffmpeg","-loglevel","error","-i",str(p),"-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout,np.float32).astype(float); return x/np.abs(x).max()*c.get("gain",1)
     t=np.arange(int(SR*1.2))/SR
     if name=="don": return (np.sin(2*np.pi*(62*t+22*(1-np.exp(-t*22))/22*4))*np.exp(-t/.2)+np.pad(noise(.1,.02,900,"low"),(0,len(t)-int(SR*.1)))*.6)*.9
     if name=="stamp": return sfx("don")*1.1+np.pad(noise(.12,.018,1200,"high"),(0,len(t)-int(SR*.12)))*.5

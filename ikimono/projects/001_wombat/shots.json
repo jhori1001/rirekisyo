@@ -359,15 +359,24 @@
     "kind": "photo",
     "asset": "wombat_face_front",
     "zoom": [
-     1.15,
-     1.2
+     1.5,
+     1.62
     ],
     "focus": [
-     0.5,
-     0.42
+     0.49,
+     0.52
     ],
-    "punch": 0.98,
-    "punch_z": 1.55
+    "vignette": 1.5,
+    "shake": 1,
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "ケツの研究者がいる",
+      "x": 0.5,
+      "y": 0.68,
+      "size": 186
+     }
+    ]
    }
   ],
   "m16": [

@@ -26,5 +26,15 @@
   "terms_url": "https://studio.youtube.com/",
   "license": "YouTube オーディオ ライブラリのライセンス(帰属表示不要・収益化動画を含むあらゆる動画で使用可。曲ファイル単体の配布は禁止)",
   "checked": "ライセンス画面のスクリーンショットをユーザーが確認"
+ },
+ "sfx": {
+  "impact": {
+   "file": "impact.mp3",
+   "gain": 2.2,
+   "title": "衝撃音(ユーザー提供)",
+   "author": "",
+   "source_url": "",
+   "license": ""
+  }
  }
 }

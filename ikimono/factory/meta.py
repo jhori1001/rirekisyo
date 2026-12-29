@@ -6,7 +6,7 @@ def used(pid):
 def run(pid):
     o,m,sc=out(pid),load(proj(pid)/"meta.json"),load(proj(pid)/"script.json"); refs=load(proj(pid)/"references.json"); u=used(pid); A={a:library.get(a) for a in u}
     save(o/"references.json",refs)
-    save(o/"asset_licenses.json",{"footage":A,"audio":{"narration":{"credit":CFG["voice"]["credit"],"terms":"https://www.virvoxproject.com/voicevoxの利用規約","note":"個人利用はクレジット表記で商用可。企業が関わる場合は「ななはぴ」への事前確認が必要"},"bgm":library.bgm_info(pid) or "factory/audio.py による自作合成音","sfx":"factory/audio.py による自作合成音"},"graphics":"factory/graphics.html による自作図解。国境線は Natural Earth(パブリックドメイン)","fonts":"Noto Sans JP / Dela Gothic One (SIL OFL 1.1)"})
+    save(o/"asset_licenses.json",{"footage":A,"audio":{"narration":{"credit":CFG["voice"]["credit"],"terms":"https://www.virvoxproject.com/voicevoxの利用規約","note":"個人利用はクレジット表記で商用可。企業が関わる場合は「ななはぴ」への事前確認が必要"},"bgm":library.bgm_info(pid) or "factory/audio.py による自作合成音","sfx":{"synth":"factory/audio.py による自作合成音","provided":CFG.get("sfx",{})}},"graphics":"factory/graphics.html による自作図解。国境線は Natural Earth(パブリックドメイン)","fonts":"Noto Sans JP / Dela Gothic One (SIL OFL 1.1)"})
     tidy=lambda l:"".join(l["text"].replace("/","").replace("|","").replace("*","").replace("!",""))
     (o/"title.txt").write_text(m["title"]+"\n"); (o/"hashtags.txt").write_text(" ".join(m["hashtags"])+"\n")
     (o/"script.txt").write_text("【本編】\n"+"\n".join(map(tidy,sc["main"]))+"\n\n【ショート】\n"+"\n".join(map(tidy,sc["shorts"]))+"\n")

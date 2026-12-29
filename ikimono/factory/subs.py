@@ -35,7 +35,7 @@ def chunks(lines):
     for l in lines:
         cs=l["text"].split("/")
         for i,c in enumerate(cs):
-            o.append((l["start"]+l["chunk_starts"][i], l["start"]+l["chunk_starts"][i+1] if i+1<len(cs) else min(l["end"]+.25,l["next"]), clean(c)))
+            o.append((bool(l.get("hide_sub")), l["start"]+l["chunk_starts"][i], l["start"]+l["chunk_starts"][i+1] if i+1<len(cs) else min(l["end"]+.25,l["next"]), clean(c)))
     return o
 def write(lines,W,H,assp,srtp):
     v=H>W; size,maxc,mv=(88,11,500) if v else (92,19,58)
@@ -54,7 +54,8 @@ Style: D,IkimonoGothic,{size*1.4:.0f},&H00FFFFFF,&H00FFFFFF,&H00100C0A,&H8000000
 Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
 """
     srt=[]
-    for i,(a,b,s) in enumerate(chunks(lines),1):
-        w=wrap(s,maxc); h+=f"Dialogue: 0,{tc(a)},{tc(b)},D,,0,0,0,,{color(chr(10).join(w)).replace(chr(10),chr(92)+'N')}\n"
+    for i,(hide,a,b,s) in enumerate(chunks(lines),1):
+        w=wrap(s,maxc)
+        if not hide: h+=f"Dialogue: 0,{tc(a)},{tc(b)},D,,0,0,0,,{color(chr(10).join(w)).replace(chr(10),chr(92)+'N')}\n"  # 特大テロップの行は焼き込まずSRTにだけ残す
         srt.append(f"{i}\n{tc(a,1)} --> {tc(b,1)}\n"+"\n".join(strip(x) for x in w)+"\n")
     assp.write_text(h); srtp.write_text("\n".join(srt))

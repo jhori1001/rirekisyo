@@ -60,17 +60,17 @@
   {
    "check": "main: 解像度とfps",
    "ok": true,
-   "detail": "{'dur': 106.866667, 'w': 1920, 'h': 1080, 'fps': '30/1', 'vd': 106.866667, 'ad': 106.86, 'size': 47310824}"
+   "detail": "{'dur': 107.5, 'w': 1920, 'h': 1080, 'fps': '30/1', 'vd': 107.5, 'ad': 107.492, 'size': 46481284}"
   },
   {
    "check": "main: 尺 60〜240秒",
    "ok": true,
-   "detail": "106.87"
+   "detail": "107.5"
   },
   {
    "check": "main: 映像と音声の長さが一致",
    "ok": true,
-   "detail": "(106.866667, 106.86)"
+   "detail": "(107.5, 107.492)"
   },
   {
    "check": "main: 音量 -14±1 LUFS",
@@ -80,7 +80,7 @@
   {
    "check": "main: ピーク -0.8dB以下",
    "ok": true,
-   "detail": "-1.3"
+   "detail": "-0.8"
   },
   {
    "check": "main: 黒画面なし",
@@ -213,5 +213,8 @@
    "detail": "[]"
   }
  ],
- "human_approval": null
+ "human_approval": null,
+ "pending": [
+  "効果音「衝撃音(ユーザー提供)」の入手元と利用条件が未記入(config.json の sfx)"
+ ]
 }

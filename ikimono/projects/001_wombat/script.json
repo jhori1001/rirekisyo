@@ -208,7 +208,7 @@
    "id": "m14",
    "text": "ケツの研究者は、/これを疑問視しています。",
    "read": "ケツの研究者は、これを疑問視しています。",
-   "pause": 0.3,
+   "pause": 0.5,
    "speed": null,
    "into": null,
    "purpose": "事実の留保",
@@ -220,15 +220,17 @@
    "id": "m15",
    "text": "*ケツの研究者*が、いる。",
    "read": null,
-   "pause": 0.55,
-   "speed": 1.08,
+   "pause": 0.95,
+   "speed": 1.05,
    "into": null,
-   "purpose": "ズラし",
+   "purpose": "ズラし・特大テロップ",
    "refs": [],
+   "bgm": "stop",
+   "hide_sub": true,
    "sfx": [
     [
-     "ding",
-     0.0
+     "impact",
+     -0.1
     ]
    ]
   },

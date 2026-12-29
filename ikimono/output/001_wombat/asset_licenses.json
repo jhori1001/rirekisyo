@@ -389,7 +389,19 @@
    "license": "YouTube オーディオ ライブラリのライセンス(帰属表示不要・収益化動画を含むあらゆる動画で使用可。曲ファイル単体の配布は禁止)",
    "checked": "ライセンス画面のスクリーンショットをユーザーが確認"
   },
-  "sfx": "factory/audio.py による自作合成音"
+  "sfx": {
+   "synth": "factory/audio.py による自作合成音",
+   "provided": {
+    "impact": {
+     "file": "impact.mp3",
+     "gain": 2.2,
+     "title": "衝撃音(ユーザー提供)",
+     "author": "",
+     "source_url": "",
+     "license": ""
+    }
+   }
+  }
  },
  "graphics": "factory/graphics.html による自作図解。国境線は Natural Earth(パブリックドメイン)",
  "fonts": "Noto Sans JP / Dela Gothic One (SIL OFL 1.1)"

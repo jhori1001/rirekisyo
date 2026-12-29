@@ -2,7 +2,7 @@
 import json, inspect, hashlib, subprocess, shutil, os
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np, cv2
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from . import voice, audio, subs, library
 from .common import *
 D=str(FONTS/"DelaGothicOne-Regular.ttf"); G=str(FONTS/"IkimonoGothic-Black.ttf")
@@ -34,7 +34,14 @@ def shots(pid,kind,L,total):
     return S
 def ov_img(o,W,H):
     """overlay: stamp(査定印) / tag(札) / big(大文字ツッコミ)"""
-    k=o["type"]; tx=o["text"]; z=o.get("size",{"stamp":150,"tag":46,"big":190}[k]); f=ImageFont.truetype(G if k=="tag" else D,z); bb=f.getbbox(tx); w,h=bb[2]-bb[0],bb[3]-bb[1]
+    k=o["type"]; tx=o["text"]
+    if k=="impact":  # 特大テロップ: 縦グラデーション+白フチ+発光
+        z=o.get("size",190); f=ImageFont.truetype(G,z); bb=f.getbbox(tx); p=int(z*.55); w,h=bb[2]-bb[0]+2*p,bb[3]-bb[1]+2*p; pos=(p-bb[0],p-bb[1])
+        def mask(sw): m=Image.new("L",(w,h)); ImageDraw.Draw(m).text(pos,tx,font=f,fill=255,stroke_width=sw); return m
+        c=[np.array([int(v[i:i+2],16) for i in(1,3,5)],float) for v in o.get("grad",["#FFE600","#FF8A00","#F01000"])]; y=np.clip((np.arange(h)-p)/(h-2*p),0,1)*(len(c)-1); i=np.minimum(y.astype(int),len(c)-2); g=np.array([c[a]*(1-(t-a))+c[a+1]*(t-a) for t,a in zip(y,i)]).astype(np.uint8)
+        im=Image.new("RGBA",(w,h)); im.paste(Image.new("RGBA",(w,h),o.get("glow","#B4001E")),(0,0),mask(z//8).filter(ImageFilter.GaussianBlur(z//7)).point(lambda v:min(255,int(v*1.7))))
+        im.alpha_composite(Image.composite(Image.new("RGBA",(w,h),"white"),Image.new("RGBA",(w,h)),mask(z//15))); im.paste(Image.fromarray(np.repeat(g[:,None],w,1)).convert("RGBA"),(0,0),mask(0)); return np.array(im).astype(np.float32)
+    z=o.get("size",{"stamp":150,"tag":46,"big":190}[k]); f=ImageFont.truetype(G if k=="tag" else D,z); bb=f.getbbox(tx); w,h=bb[2]-bb[0],bb[3]-bb[1]
     p=int(z*.45); im=Image.new("RGBA",(w+p*2,h+p*2)); d=ImageDraw.Draw(im); pos=(p-bb[0],p-bb[1])
     if k=="stamp": d.rounded_rectangle((4,4,w+2*p-5,h+2*p-5),z//6,fill=(255,250,240,225),outline=CFG["colors"]["stamp"],width=max(6,z//11)); d.text(pos,tx,font=f,fill=CFG["colors"]["stamp"]); im=im.rotate(o.get("rot",9),expand=True,resample=Image.BICUBIC)
     elif k=="tag": d.rectangle((0,0,w+2*p,h+2*p),fill=(20,33,61,235)); d.rectangle((0,0,12,h+2*p),fill=CFG["colors"]["yellow"]); d.text(pos,tx,font=f,fill="white")
@@ -75,13 +82,16 @@ def render_shot(a):
         else:
             q=max(W/w,H/h)*z; tx=min(0,max(W-w*q,W/2-w*q*u)); ty=min(0,max(H-h*q,H/2-h*q*v+by)); fr=cv2.warpAffine(img,np.float32([[q,0,tx],[0,q,ty]]),(W,H),flags=cv2.INTER_AREA if q<.6 else cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
         if s.get("shake") and t<.35: k=int(14*(1-t/.35)*(-1)**i); fr=np.roll(fr,k,0)
+        if s.get("vignette"):
+            if i==0: yy,xx=np.mgrid[0:H,0:W]; vg=np.clip(1.25-s["vignette"]*np.hypot((xx-W/2)/W,(yy-H*.42)/H*.8)*2,0,1)[...,None].astype(np.float32)
+            fr=(fr*vg).astype(np.uint8)
         if s.get("dark"): fr=(fr*s["dark"]).astype(np.uint8)
         fr=np.ascontiguousarray(fr)
         if cr is not None: paste(fr,cr,W-cr.shape[1]/2-14,(26 if H<W else 250),1)
         for o,im in ovs:
             a0=o.get("at",0)
             if t<a0 or t>o.get("until",1e9): continue
-            e=min(1,(t-a0)/.13); paste(fr,im,W*o.get("x",.5),H*o.get("y",.4),1+(1-e)*(1.3 if o["type"]=="stamp" else -.45))
+            e=min(1,(t-a0)/.13); paste(fr,im,W*o.get("x",.5),H*o.get("y",.4),1+(1-e)*{"stamp":1.3,"impact":.9}.get(o["type"],-.45))
         ff.stdin.write(fr.tobytes())
     ff.stdin.close()
     if ff.wait(): raise RuntimeError("encode失敗")
