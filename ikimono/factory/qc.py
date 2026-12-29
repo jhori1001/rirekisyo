@@ -21,6 +21,8 @@ def run(pid):
         ck(f"{k}: 字幕表示0.55秒以上・毎秒13字以下",min(du)>=.55 and max(cps)<=13,f"最短{min(du):.2f}s 最大{max(cps):.1f}字/s")
         ck(f"{k}: 出典IDがすべて実在",all(r in refs for l in sc[k] for r in l["refs"])); L=[x["end"]-x["start"] for s in scenes[k]["scenes"] for x in s["shots"]]; ck(f"{k}: カット平均1.5〜5秒",1.5<=sum(L)/len(L)<=5,f"平均{sum(L)/len(L):.1f}s 最長{max(L):.1f}s / {len(L)}カット")
         cnt=Counter(x["asset"] for v in spec[k].values() for x in v if "asset" in x); ck(f"{k}: 同じ素材は3回まで",not cnt or max(cnt.values())<=3,cnt.most_common(3))
+    if pid[:3]>="013":  # 文字だけの図解は禁止(2026-12-30 チャンネル主の指定)。それより前の作品は対象外
+        cd=[x["name"] for k in spec for v in spec[k].values() for x in v if x.get("kind")=="gfx" and x.get("name") in("num","flow","pie","hbar","vs")]; ck("文字だけの図解なし(動物が動く専用アニメ)",not cd,cd)
     tx=json.dumps([sc,spec,mt],ensure_ascii=False); ng=[w for w in CFG.get("ng_words",[]) if w in tx]; ck("使わない言葉が入っていない",not ng,ng)
     if mt.get("strict_words",True):
         for k in("main","shorts"):

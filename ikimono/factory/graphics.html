@@ -133,4 +133,4 @@ let o={};window.draw=(n,t,d,W,H,opt)=>{o=opt||{};if(C.width!=W){C.width=W;C.heig
 const v=H>W,s=v?864/1010:1.16;x.translate(W/2,v?H*.42:H*.415);{const m=s*(1+.022*Math.sin(t*1.9));x.translate(9*Math.sin(t*1.3),0);x.scale(m,m)}x.lineCap='round';x.lineJoin='round';S[n](t,d);
 x.setTransform(1,0,0,1,0,0);const k=v?0:0;if(!['burrow','view','crawl','flush'].includes(n)){x.fillStyle=N;x.fillRect(0,v?250:26,v?438:300,56);T(o.head||'査定資料',(v?273:150),(v?280:55),32,'#fff')}};
 window.names=()=>Object.keys(S);window.ready=async g=>{GEO=g;await document.fonts.load('20px G','字');await document.fonts.load('20px D','字')};
-</script>
+</script><script src="scenes.js"></script>

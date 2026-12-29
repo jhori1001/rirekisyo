@@ -106,7 +106,7 @@ def render_shot(a):
 def render(pid,kind):
     W,H=(1920,1080) if kind=="main" else (1080,1920); o=out(pid); wk=o/"work"; seg=wk/"seg"; seg.mkdir(exist_ok=True)
     L,total=timeline(pid,kind); mixp,cues,fx=build_audio(pid,kind,L,total); S=shots(pid,kind,L,total); jobs=[];gj=[];paths=[]
-    gsrc=hashlib.sha1((ROOT/"factory/graphics.html").read_bytes()).hexdigest()
+    gsrc=hashlib.sha1((ROOT/"factory/graphics.html").read_bytes()+(ROOT/"factory/scenes.js").read_bytes()).hexdigest()
     hd=load(proj(pid)/"meta.json").get("gfx_head")  # 図解の見出し
     for s in S:
         spec={k:v for k,v in s.items() if k not in("f0","start","end","t0","line","at")}; cred=None
