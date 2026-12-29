@@ -221,14 +221,14 @@
    },
    {
     "kind": "photo",
-    "asset": "wombat_stare_grey",
+    "asset": "wombat_front_walk",
     "zoom": [
-     1.25,
-     1.35
+     1,
+     1.1
     ],
     "focus": [
-     0.45,
-     0.42
+     0.5,
+     0.5
     ],
     "at": 2
    },
@@ -244,7 +244,17 @@
      0.42
     ],
     "at": 3,
-    "shake": 1
+    "shake": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "残念",
+      "at": 0.3,
+      "x": 0.25,
+      "y": 0.25,
+      "size": 170
+     }
+    ]
    }
   ],
   "m09": [
@@ -305,11 +315,11 @@
     "overlay": [
      {
       "type": "stamp",
-      "text": "アホ",
-      "at": 0.9,
+      "text": "配分ミス",
+      "at": 1.6,
       "x": 0.75,
       "y": 0.25,
-      "size": 170
+      "size": 140
      }
     ]
    }
@@ -374,11 +384,11 @@
     "overlay": [
      {
       "type": "stamp",
-      "text": "気色悪い",
+      "text": "バチクソ臭い",
       "at": 0.3,
-      "x": 0.75,
+      "x": 0.7,
       "y": 0.25,
-      "size": 140
+      "size": 110
      }
     ]
    }
@@ -535,10 +545,10 @@
     "overlay": [
      {
       "type": "impact",
-      "text": "子供がかわいそう",
+      "text": "袋の向きが逆",
       "x": 0.5,
       "y": 0.66,
-      "size": 190
+      "size": 205
      }
     ]
    }
@@ -571,7 +581,7 @@
     "overlay": [
      {
       "type": "stamp",
-      "text": "ケツとフン",
+      "text": "ケツだけ",
       "at": 0.5,
       "x": 0.25,
       "y": 0.25,
@@ -633,27 +643,9 @@
     ]
    },
    {
-    "kind": "photo",
-    "asset": "wombat_face_front",
-    "zoom": [
-     1.2,
-     1.35
-    ],
-    "focus": [
-     0.5,
-     0.42
-    ],
-    "at": 1,
-    "overlay": [
-     {
-      "type": "stamp",
-      "text": "空っぽ",
-      "at": 0.6,
-      "x": 0.25,
-      "y": 0.25,
-      "size": 160
-     }
-    ]
+    "kind": "gfx",
+    "name": "burrow",
+    "at": 1
    }
   ],
   "m21": [
@@ -708,16 +700,25 @@
    },
    {
     "kind": "photo",
-    "asset": "wombat_mum_butt",
+    "asset": "wombat_hairy_butt",
     "zoom": [
-     1.3,
-     1.6
+     1.6,
+     2.0
     ],
     "focus": [
-     0.57,
-     0.55
+     0.52,
+     0.5
     ],
-    "at": 1
+    "at": 1,
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "※写真は近縁種",
+      "x": 0.12,
+      "y": 0.07,
+      "size": 32
+     }
+    ]
    }
   ],
   "m23": [
@@ -748,24 +749,24 @@
   "m08b": [
    {
     "kind": "photo",
-    "asset": "wombat_stare_grey",
+    "asset": "wombat_mum_butt",
     "zoom": [
-     1.05,
-     1.18
+     1.2,
+     1.35
     ],
     "focus": [
-     0.45,
-     0.42
+     0.57,
+     0.5
     ],
     "vignette": 1.4,
     "shake": 1,
     "overlay": [
      {
       "type": "impact",
-      "text": "ケツ以外ポンコツ",
+      "text": "ケツに頼りすぎ",
       "x": 0.5,
       "y": 0.66,
-      "size": 190
+      "size": 200
      }
     ]
    }
@@ -953,8 +954,8 @@
     "overlay": [
      {
       "type": "stamp",
-      "text": "アホ",
-      "at": 0.7,
+      "text": "迷子",
+      "at": 0.6,
       "x": 0.5,
       "y": 0.26,
       "size": 190
@@ -1003,11 +1004,11 @@
     "overlay": [
      {
       "type": "stamp",
-      "text": "気色悪い",
+      "text": "趣味が悪い",
       "at": 0.3,
       "x": 0.5,
       "y": 0.26,
-      "size": 160
+      "size": 140
      }
     ]
    }

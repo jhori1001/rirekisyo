@@ -22,6 +22,9 @@ def run(pid):
         ck(f"{k}: 出典IDがすべて実在",all(r in refs for l in sc[k] for r in l["refs"])); L=[x["end"]-x["start"] for s in scenes[k]["scenes"] for x in s["shots"]]; ck(f"{k}: カット平均1.5〜5秒",1.5<=sum(L)/len(L)<=5,f"平均{sum(L)/len(L):.1f}s 最長{max(L):.1f}s / {len(L)}カット")
         cnt=Counter(x["asset"] for v in spec[k].values() for x in v if "asset" in x); ck(f"{k}: 同じ素材は3回まで",not cnt or max(cnt.values())<=3,cnt.most_common(3))
     tx=json.dumps([sc,spec,mt],ensure_ascii=False); ng=[w for w in CFG.get("ng_words",[]) if w in tx]; ck("使わない言葉が入っていない",not ng,ng)
+    if mt.get("strict_words",True):
+        for k in("main","shorts"):
+            tt=re.sub(r"[*!/|]","","".join(l["text"] for l in sc[k])); rp={w:tt.count(w) for w in CFG.get("insults_once",[]) if tt.count(w)>1}; rp.update({"くせに":tt.count("くせに")} if tt.count("くせに")>2 else {}); ck(f"{k}: 悪口の使い回しなし",not rp,rp)
     kn=[s["id"] for k in("main","shorts") for s in scenes[k]["scenes"] if any(w in re.sub(r"['/_、]","",s["kana"]) for w in CFG.get("ng_kana",[]))]; ck("既知の誤読なし",not kn,kn)
     A=[library.get(a) for a in meta.used(pid)]; ck("素材の許諾(商用可・改変可・出典あり)",all(library.ok(a["license"]) and a["source_url"] and a["author"] for a in A),f"{len(A)}点")
     de=(o/"description.txt").read_text(); ck("概要欄に音声・BGM・写真のクレジット",CFG["voice"]["credit"] in de and (not library.bgm_info(pid) or library.bgm_info(pid)["title"] in de) and (not any(library.short_credit(x) for x in A) or "作者名は画面右上に表示" in de))

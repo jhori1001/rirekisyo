@@ -144,6 +144,18 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/553492681/original.jpg",
    "sha1": "00e58c496f17fa0085d0dd6045b65decb429cf46"
   },
+  "sl_green3": {
+   "file": "sl_green3.jpeg",
+   "kind": "photo",
+   "author": "Kai Squires",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/103394175",
+   "title": "iNaturalist Bradypus variegatus obs 103394175",
+   "species": "Bradypus variegatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173033353/original.jpeg",
+   "sha1": "41effc9651ab831c18eb20964f78f5d05a7b5b2c"
+  },
   "sl_ground": {
    "file": "sl_ground.jpg",
    "kind": "photo",
@@ -275,18 +287,6 @@
    "species": "Bradypus variegatus",
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252429806/original.jpeg",
    "sha1": "ebd12ea2cef9af6509c7ad358bd4b67c22061de1"
-  },
-  "sl_sky": {
-   "file": "sl_sky.jpg",
-   "kind": "photo",
-   "author": "cactusauria",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/347712804",
-   "title": "iNaturalist Bradypus variegatus infuscatus obs 347712804",
-   "species": "Bradypus variegatus",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634032171/original.jpg",
-   "sha1": "c608a793005b0388b288f81400b2b599a571fe32"
   },
   "sl_sleep": {
    "file": "sl_sleep.jpg",
