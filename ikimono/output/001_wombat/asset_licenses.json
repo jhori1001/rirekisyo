@@ -395,10 +395,12 @@
     "impact": {
      "file": "impact.mp3",
      "gain": 2.2,
-     "title": "衝撃音(ユーザー提供)",
-     "author": "",
-     "source_url": "",
-     "license": ""
+     "title": "衝撃音",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。条件は公式FAQの検索抜粋と解説記事で確認(規約本文は未読)"
     }
    }
   }

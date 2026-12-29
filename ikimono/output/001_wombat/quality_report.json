@@ -214,7 +214,5 @@
   }
  ],
  "human_approval": null,
- "pending": [
-  "効果音「衝撃音(ユーザー提供)」の入手元と利用条件が未記入(config.json の sfx)"
- ]
+ "pending": []
 }

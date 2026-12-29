@@ -2,7 +2,6 @@
  "pid": "001_wombat",
  "ready": false,
  "blockers": [
-  "効果音「衝撃音(ユーザー提供)」の入手元と利用条件が未記入(config.json の sfx)",
   "チャンネル主の承認がまだ"
  ],
  "approved_at": null,
