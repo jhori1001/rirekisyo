@@ -1,6 +1,6 @@
 # Museに貼り付けるプロンプト
 
-次の動画からは、「今回の動画」と「予約の日時」だけ書き換えて使う。1日3本(12:00 / 18:00 / 21:00)。
+次の動画からは、「今回の動画」と「予約の日時」だけ書き換えて使う。1日4本(ショート 12:00・19:00 / 本編 17:00・21:00)。
 
 ```
 あなたは、チャンネル「進化ミスってる」の動画投稿係です。動画は完成・承認済みです。作り直しや編集はせず、下の日時どおりに予約投稿してください。
@@ -17,17 +17,17 @@ https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqny
 ・カッコウ
 https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/012_cuckoo/post.json
 
-【予約の日時】日本時間。1日3本
+【予約の日時】日本時間。1日4本(本編2本・ショート2本)
 12/30(水) 12:00 キリンのショート(008_giraffe-shorts)
-12/30(水) 18:00 キリンの本編(008_giraffe-main)
-12/30(水) 21:00 カバのショート(009_hippo-shorts)
-12/31(木) 12:00 カバの本編(009_hippo-main)
-12/31(木) 18:00 ペンギンのショート(010_penguin-shorts)
-12/31(木) 21:00 ペンギンの本編(010_penguin-main)
-1/1(金) 12:00 フラミンゴのショート(011_flamingo-shorts)
-1/1(金) 18:00 フラミンゴの本編(011_flamingo-main)
-1/1(金) 21:00 カッコウのショート(012_cuckoo-shorts)
-1/2(土) 12:00 カッコウの本編(012_cuckoo-main)
+12/30(水) 17:00 キリンの本編(008_giraffe-main)
+12/30(水) 19:00 カバのショート(009_hippo-shorts)
+12/30(水) 21:00 カバの本編(009_hippo-main)
+12/31(木) 12:00 ペンギンのショート(010_penguin-shorts)
+12/31(木) 17:00 ペンギンの本編(010_penguin-main)
+12/31(木) 19:00 フラミンゴのショート(011_flamingo-shorts)
+12/31(木) 21:00 フラミンゴの本編(011_flamingo-main)
+1/1(金) 12:00 カッコウのショート(012_cuckoo-shorts)
+1/1(金) 17:00 カッコウの本編(012_cuckoo-main)
 
 【投稿先】各 post.json の videos に4件ずつ入っています。
 ・idの末尾が -main → YouTube(横長)。サムネは thumbnail の画像
@@ -44,7 +44,7 @@ https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqny
 5. video.url の動画をダウンロードする。ファイルサイズが bytes と違えば、その動画は中止する。
 6. YouTubeは title と description をそのまま使い、「子ども向けではない」にする。post.json の privacy が private なのは予約用なので、公開日時(publishAt)に上の日時を入れる。
 7. InstagramとTikTokは caption をそのまま使って予約する。
-8. 予約の時刻を過ぎていたら、次の空いている 12:00 / 18:00 / 21:00 にずらす(1日3本まで)。
+8. 予約の時刻を過ぎていたら、次の空いている枠にずらす(ショートは 12:00 か 19:00、本編は 17:00 か 21:00。1日に本編2本・ショート2本まで)。
 9. 最後に「動画・投稿先・予約日時・予約できたか」を表で見せる。予約画面で日時を確かめてから「できた」と書く。
 
 【予約できない時】
