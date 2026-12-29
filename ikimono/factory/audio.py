@@ -44,10 +44,10 @@ def bgm(total,cues):
     stop=[c for c,s in cues if s=="stop"]
     if stop: i=int(stop[0]*SR); r=int(.12*SR); b[i:i+r]*=np.linspace(1,0,r); b[i+r:]=0
     return b[:int(total*SR)]
-def bgm_file(path,total,cues):
+def bgm_file(path,total,cues,start=0):
     """配布元から入手したBGMをループ再生。tense=こもらせて小さく、stop=無音。"""
     raw=subprocess.run(["ffmpeg","-loglevel","error","-i",str(path),"-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout
-    x=np.frombuffer(raw,np.float32).astype(float); n=int(total*SR)
+    x=np.frombuffer(raw,np.float32).astype(float); n=int(total*SR); loud=np.flatnonzero(np.abs(x)>.01); x=x[int(start*SR):loud[-1]+1 if len(loud) else 0]  # 曲頭の指定と末尾の無音除去
     if len(x)<SR*5: raise ValueError("BGMが短すぎる(5秒未満)")
     k=SR//2; r=np.linspace(0,1,k); body=x[:-k].copy(); body[:k]=body[:k]*r+x[-k:]*(1-r)  # 継ぎ目をなめらかに
     y=np.concatenate([x[:k],np.tile(body,n//len(body)+2)[k:]])[:n]; low=flt(y,500,"low"); g=np.ones(n); m=np.zeros(n)
@@ -76,9 +76,9 @@ def sfx(name):
 def write(p,x):
     x=np.clip(x,-1,1)
     with wave.open(str(p),"wb") as w: w.setnchannels(1 if x.ndim==1 else x.shape[1]); w.setsampwidth(2); w.setframerate(SR); w.writeframes((x*32767).astype(np.int16).tobytes())
-def mix(narr,cues,fx,d,track=None):
+def mix(narr,cues,fx,d,track=None,start=0):
     total=len(narr)/SR; r=np.sqrt(np.mean(narr[np.abs(narr)>.01]**2)); narr=narr*(.12/r)
-    b=bgm_file(track,total,cues) if track else bgm(total,cues); b*=.045/(np.sqrt(np.mean(b[np.abs(b)>1e-4]**2))+1e-9)
+    b=bgm_file(track,total,cues,start) if track else bgm(total,cues); b*=.045/(np.sqrt(np.mean(b[np.abs(b)>1e-4]**2))+1e-9)
     k=int(.12*SR); lev=np.convolve(np.abs(narr),np.ones(k)/k,"same"); duck=1-.5*np.clip(lev/.05,0,1)
     s=np.zeros(len(narr)+2*SR)
     for t,n in fx: add(s,sfx(n),t,.34)

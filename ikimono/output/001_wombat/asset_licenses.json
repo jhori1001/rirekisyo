@@ -379,7 +379,16 @@
    "terms": "https://www.virvoxproject.com/voicevoxの利用規約",
    "note": "個人利用はクレジット表記で商用可。企業が関わる場合は「ななはぴ」への事前確認が必要"
   },
-  "bgm": "factory/audio.py による自作合成音",
+  "bgm": {
+   "file": "Shake.mp3",
+   "title": "Shake",
+   "author": "Anno Domini Beats",
+   "start": 18.93,
+   "source_url": "https://www.youtube.com/watch?v=y-kREhscl-I",
+   "terms_url": "https://studio.youtube.com/",
+   "license": "YouTube オーディオ ライブラリのライセンス(帰属表示不要・収益化動画を含むあらゆる動画で使用可。曲ファイル単体の配布は禁止)",
+   "checked": "ライセンス画面のスクリーンショットをユーザーが確認"
+  },
   "sfx": "factory/audio.py による自作合成音"
  },
  "graphics": "factory/graphics.html による自作図解。国境線は Natural Earth(パブリックドメイン)",

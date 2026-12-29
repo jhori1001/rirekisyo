@@ -1,3 +1,30 @@
-{"channel":"生きもの査定課","concept":"生き物の意味不明な生態を、無駄に真面目に解説する",
- "voice":{"url":"http://127.0.0.1:50021","speaker":13,"name":"青山龍星","credit":"VOICEVOX:青山龍星","speed":1.24,"intonation":0.95,"pitch":0.0},
- "colors":{"yellow":"#FFD91A","red":"#FF3B30","navy":"#14213D","paper":"#F4EBD9","stamp":"#D7261E"}}
+{
+ "channel": "生きもの査定課",
+ "concept": "生き物の意味不明な生態を、無駄に真面目に解説する",
+ "voice": {
+  "url": "http://127.0.0.1:50021",
+  "speaker": 13,
+  "name": "青山龍星",
+  "credit": "VOICEVOX:青山龍星",
+  "speed": 1.24,
+  "intonation": 0.95,
+  "pitch": 0.0
+ },
+ "colors": {
+  "yellow": "#FFD91A",
+  "red": "#FF3B30",
+  "navy": "#14213D",
+  "paper": "#F4EBD9",
+  "stamp": "#D7261E"
+ },
+ "bgm": {
+  "file": "Shake.mp3",
+  "title": "Shake",
+  "author": "Anno Domini Beats",
+  "start": 18.93,
+  "source_url": "https://www.youtube.com/watch?v=y-kREhscl-I",
+  "terms_url": "https://studio.youtube.com/",
+  "license": "YouTube オーディオ ライブラリのライセンス(帰属表示不要・収益化動画を含むあらゆる動画で使用可。曲ファイル単体の配布は禁止)",
+  "checked": "ライセンス画面のスクリーンショットをユーザーが確認"
+ }
+}

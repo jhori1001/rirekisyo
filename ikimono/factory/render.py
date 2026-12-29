@@ -12,14 +12,14 @@ def timeline(pid,kind):
         d=len(v["audio"])/v["sr"]; L.append({**l,"start":round(t,3),"end":round(t+d,3),"chunk_starts":[round(s,3) for s in v["starts"]],"kana":v["kana"],"_a":v["audio"]}); t+=d+l["pause"]
     for a,b in zip(L,L[1:]+[{"start":t}]): a["next"]=round(b["start"],3)
     return L,t
-def build_audio(pid,kind,L,total):
-    d=out(pid) if kind=="main" else out(pid)/"work/shorts_audio"; (d/"work").mkdir(parents=True,exist_ok=True)
+def build_audio(pid,kind,L,total,synth=False):
+    d=out(pid)/"work/alt_audio" if synth else out(pid) if kind=="main" else out(pid)/"work/shorts_audio"; (d/"work").mkdir(parents=True,exist_ok=True)
     n=np.zeros(int(total*audio.SR),np.float32); cues=[];fx=[]
     for l in L:
         i=int(l["start"]*audio.SR); a=l["_a"][:len(n)-i]; n[i:i+len(a)]+=a
         if l.get("bgm"): cues.append((l["start"] if l["bgm"]!="stop" else l["end"]-.05,l["bgm"]))
         for name,fr in l.get("sfx",[]): fx.append((l["start"]+(l["end"]-l["start"])*fr,name))
-    audio.mix(n,cues,fx,d,library.bgm(pid)); return d/"work/mix.wav",cues,fx
+    b=None if synth else library.bgm_info(pid); audio.mix(n,cues,fx,d,library.bgm(pid) if b else None,(b or {}).get("start",0)); return d/"work/mix.wav",cues,fx
 def shots(pid,kind,L,total):
     spec=load(proj(pid)/"shots.json")[kind]; S=[]
     for l in L:
@@ -105,6 +105,8 @@ def render(pid,kind):
     lst=wk/f"{name}.txt"; lst.write_text("".join(f"file '{p}'\n" for p in paths))
     sh("ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",lst,"-i",mixp,"-vf",f"ass={assp}:fontsdir={FONTS}","-c:v","libx264","-preset","medium","-crf","22","-maxrate","8M","-bufsize","16M","-pix_fmt","yuv420p","-r",FPS,"-c:a","aac","-b:a","192k","-t",f"{total:.3f}","-movflags","+faststart",wk/f"{name}.part.mp4")
     os.replace(wk/f"{name}.part.mp4",o/f"{name}.mp4")
+    if kind!="main" and library.bgm(pid):  # 外部BGMが使えない投稿先向けに、自作BGM版も書き出す
+        alt=build_audio(pid,kind,L,total,True)[0]; sh("ffmpeg","-y","-loglevel","error","-i",o/f"{name}.mp4","-i",alt,"-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-t",f"{total:.3f}","-movflags","+faststart",o/"shorts_original_bgm.mp4")
     scenes=[]
     for l in L:
         ss=[s for s in S if s["line"]==l["id"]]

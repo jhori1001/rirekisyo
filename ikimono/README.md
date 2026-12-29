@@ -43,6 +43,7 @@ python dashboard.py                  # 管理画面 http://127.0.0.1:8080
 ## 好きなBGMを使う
 配布サイトから正規に入手した曲を `library/bgm/` に置き、`config.json`（全動画）か各 `meta.json`（1本だけ）に書きます。出典と規約の記載がない曲では止まります。
 ```json
-"bgm": {"file":"曲.mp3","title":"曲名","author":"作者","source_url":"配布ページ","terms_url":"利用規約"}
+"bgm": {"file":"曲.mp3","title":"曲名","author":"作者","source_url":"配布ページ","terms_url":"利用規約","start":0}
 ```
+曲ファイルは単体配布が禁止のものが多いためGitには入りません（別の環境では置き直してください）。`start` は使い始める秒数。外部BGMを使うと、ショートは自作BGM版 `shorts_original_bgm.mp4` も書き出します。
 ループ、緊張場面でこもらせる処理、オチ前の無音、声との音量調整は自動です。他人の動画から抜き出した音は使わないでください。
