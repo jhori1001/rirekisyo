@@ -1,0 +1,119 @@
+{
+ "born": {
+  "title": "18 fascinating African elephant facts",
+  "url": "https://www.bornfree.org.uk/news/18-fascinating-african-elephant-facts/",
+  "publisher": "Born Free",
+  "facts": [
+   "オスのアフリカゾウは6000kgを超えることもある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "san": {
+  "title": "African elephant biology",
+  "url": "https://www.sanparks.org/conservation/parks/kruger/letaba-elephant-hall/about-elephants/african-elephant-biology",
+  "publisher": "SANParks",
+  "facts": [
+   "鼻は250kgを超える物を持ち上げられる",
+   "脳は4〜6kgで、陸上の動物で最大"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "smell": {
+  "title": "Elephant facts",
+  "url": "https://www.factretriever.com/elephant-facts",
+  "publisher": "Fact Retriever",
+  "facts": [
+   "嗅覚の遺伝子は約2000個。人間は約400個"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "musth": {
+  "title": "Musth",
+  "url": "https://en.wikipedia.org/wiki/Musth",
+  "publisher": "Wikipedia",
+  "facts": [
+   "マストの時期のオスは男性ホルモンが平均60倍、個体によっては140倍になる",
+   "攻撃的になる",
+   "時期はオスごとに違う"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "temporal": {
+  "title": "Musth temporal gland secretion",
+  "url": "https://www.elephantvoices.org/the-elephant-ethogram/musth-temporal-gland-secretion",
+  "publisher": "ElephantVoices",
+  "facts": [
+   "目と耳の間の側頭腺から、匂いの強い分泌液が顔をつたって流れる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "wild": {
+  "title": "What is musth?",
+  "url": "https://www.discoverwildlife.com/mammals/bull-elephant-in-musth",
+  "publisher": "BBC Wildlife",
+  "facts": [
+   "マストのオスは匂いの強い尿を頻繁に垂らす",
+   "側頭腺から分泌液が出る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "poole": {
+  "title": "Musth in the African elephant",
+  "url": "https://www.nature.com/articles/292830a0",
+  "publisher": "Nature (1981) Poole & Moss",
+  "facts": [
+   "マストのオスは尿を連続して垂らし、攻撃的になる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "rhino": {
+  "title": "Really big guys restrain youth violence",
+  "url": "https://www.sciencenews.org/article/really-big-guys-restrain-youth-violence",
+  "publisher": "Science News",
+  "facts": [
+   "ピラネスバーグ国立公園で1992年からの5年間に、若いオスのゾウが白サイを40頭以上死なせた",
+   "年上のオスを入れると収まった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "early": {
+  "title": "Older bull elephants / young male elephants in Pilanesberg",
+  "url": "https://koedoe.co.za/index.php/koedoe/article/view/188",
+  "publisher": "Koedoe (2001) Slotow & van Dyk",
+  "facts": [
+   "サイを襲った若いオスは、普通より約10年早くマストに入っていた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "calfw": {
+  "title": "Elephant births",
+  "url": "https://www.sandiegozoo.org/",
+  "publisher": "San Diego Zoo",
+  "facts": [
+   "生まれた時の体重は200〜268ポンド(約91〜122kg)"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "calf": {
+  "title": "Reid Park Zoo elephant calf",
+  "url": "https://tucson.com/news/local/article_58dcc904-29b0-11ef-94b3-9fd821e016d8.html",
+  "publisher": "Arizona Daily Star",
+  "facts": [
+   "鼻には約4万の筋肉がある",
+   "赤ちゃんは鼻の使い方を覚える必要がある",
+   "鼻がふにゃふにゃで、食べ物に顔から突っ込んだ"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

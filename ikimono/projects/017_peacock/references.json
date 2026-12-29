@@ -1,0 +1,94 @@
+{
+ "pbs": {
+  "title": "Peacock Fact Sheet",
+  "url": "https://www.pbs.org/wnet/nature/blog/peacock-fact-sheet/",
+  "publisher": "PBS Nature",
+  "facts": [
+   "オスの飾り羽は約140〜160cm"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "azk": {
+  "title": "Peacock",
+  "url": "https://a-z-animals.com/animals/Peacock/",
+  "publisher": "A-Z Animals",
+  "facts": [
+   "飾り羽は200本以上とされる(150本ほどとする資料もある)"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "molt": {
+  "title": "Indian peafowl",
+  "url": "https://en.wikipedia.org/wiki/Indian_peafowl",
+  "publisher": "Wikipedia",
+  "facts": [
+   "飾り羽は毎年生え替わる"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "eye": {
+  "title": "My eyespots are up here",
+  "url": "https://www.purdue.edu/newsroom/releases/2014/Q1/my-eyespots-are-up-here-expert-says-peacocks-legs,-lower-feathers-and-dance-attract-most-attention-during-courtship.html",
+  "publisher": "Purdue University",
+  "facts": [
+   "メスの目線を機械で調べると、近くでは主に羽の下のほうを見て、頭や上のほうはほとんど見ていなかった",
+   "羽を震わせて求愛する。羽の上のほうは遠くからの目印に役立つ"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "fake": {
+  "title": "Deceptive copulation calls attract female visitors to peacock leks",
+  "url": "https://www.journals.uchicago.edu/doi/reader/10.1086/675393",
+  "publisher": "The American Naturalist (2014)",
+  "facts": [
+   "記録された交尾の時の声の約3分の1は、メスがいない場所で出した嘘の声"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "fakenews": {
+  "title": "Peacocks sometimes fake mating hoots",
+  "url": "https://www.sciencenews.org/article/peacocks-sometimes-fake-mating-hoots",
+  "publisher": "Science News",
+  "facts": [
+   "オスが交尾の時の大声(相手がいない時の嘘の声を含む)を出した後は、出す前よりメスが来る確率が約14%高い",
+   "嘘の声の録音を流すとメスが来やすくなった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "car": {
+  "title": "Feral peacocks are attacking luxury cars after seeing their own reflections",
+  "url": "https://www.cbsnews.com/amp/news/feral-peacocks-are-attacking-luxury-cars-after-seeing-their-own-reflections",
+  "publisher": "CBS News",
+  "facts": [
+   "カナダのサリーで、車に映った姿をライバルと思い込み、くちばしと爪で襲う"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "terr": {
+  "title": "Feral peacocks attacking vehicles in Surrey, B.C.",
+  "url": "https://ctvnews.ca/canada/feral-peacocks-attacking-vehicles-in-surrey-b-c-residents-say-1.3957446",
+  "publisher": "CTV News",
+  "facts": [
+   "恋の季節のオスはナワバリ意識が強く、ライバルのオスに攻撃的になる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nz": {
+  "title": "Far-out Friday: angry bird causes thousands of dollars in damage",
+  "url": "https://insurancebusinessmag.com/nz/news/breaking-news/far-out-friday-angry-bird-causes-thousands-of-dollars-in-damage-51762.aspx",
+  "publisher": "Insurance Business",
+  "facts": [
+   "1羽のクジャクが車に映った自分を攻撃し、BMW1台に3000ポンド(6398ドル)の被害"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}
