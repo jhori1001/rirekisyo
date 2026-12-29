@@ -1,7 +1,9 @@
 {
  "pid": "002_octopus",
- "ready": true,
- "blockers": [],
+ "ready": false,
+ "blockers": [
+  "ショートを作り直し中"
+ ],
  "approved_at": "2026-12-29 05:57",
  "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
  "videos": [
