@@ -1,0 +1,99 @@
+{
+ "natgeo": {
+  "title": "Seahorses, facts and photos",
+  "url": "https://www.nationalgeographic.com/animals/fish/facts/seahorses",
+  "publisher": "National Geographic",
+  "facts": [
+   "魚の仲間。泳ぎが下手で、背びれを1秒に最大70回動かして進む",
+   "疲れやすく、強い流れに流されたり、嵐で荒れた海で死んだりするものが多い",
+   "両目は別々に動く",
+   "オスがお腹の袋で卵を育てて産む。産む数は種類により数十〜1000匹以上"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "strike": {
+  "title": "Morphology of seahorse head hydrodynamically aids in capture of evasive prey",
+  "url": "https://www.nature.com/articles/ncomms3840",
+  "publisher": "Nature Communications (2013)",
+  "facts": [
+   "頭の形のおかげで水をほとんど乱さず、カイアシ類(小さな甲殻類)に気づかれずに近づける",
+   "約1mmの射程に入ると94%の成功率で捕まえる。近づく段階も含めると79%"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "eyes": {
+  "title": "Seahorses: lifeform of the week",
+  "url": "https://earthsky.org/earth/seahorses-lifeform-of-the-week/",
+  "publisher": "EarthSky",
+  "facts": [
+   "カメレオンのように左右の目が別々に動き、前と後ろを同時に見られる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "color": {
+  "title": "How seahorses change colour, one habitat at a time",
+  "url": "https://communities.springernature.com/posts/how-seahorses-change-colour-one-habitat-at-a-time",
+  "publisher": "Springer Nature Research Communities",
+  "facts": [
+   "ラインドシーホースは、周りの環境に合わせて数日かけて体の色を変えた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "slow": {
+  "title": "Slowest fish",
+  "url": "https://guinnessworldrecords.com/world-records/70705-slowest-fish",
+  "publisher": "Guinness World Records",
+  "facts": [
+   "最も遅い魚はドワーフシーホース(小型のタツノオトシゴの仲間)。最高でも時速約1.5m(時速0.001マイル)"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "dwarf": {
+  "title": "Dwarf seahorse",
+  "url": "https://en.wikipedia.org/wiki/Dwarf_seahorse",
+  "publisher": "Wikipedia",
+  "facts": [
+   "流れに逆らって泳げず、流されないよう尾でサンゴや海藻につかまる",
+   "硬い体のため泳ぐ力が非常に弱い"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ifaw": {
+  "title": "Seahorses",
+  "url": "https://www.ifaw.org/animals/seahorses",
+  "publisher": "IFAW",
+  "facts": [
+   "背びれを1秒に30〜70回動かす",
+   "物をつかめる尾で海草などにつかまる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "conv": {
+  "title": "Nine things you don't know about seahorses",
+  "url": "https://theconversation.com/nine-things-you-dont-know-about-seahorses-165650",
+  "publisher": "The Conversation",
+  "facts": [
+   "泳ぎが下手なことで知られ、荒れた海では疲れ果てて死ぬことがある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "birth": {
+  "title": "Seahorse Fathers Take Reins in Childbirth",
+  "url": "https://www.nationalgeographic.com/news/2002/6/seahorse-fathers-take-reins-in-childbirth/",
+  "publisher": "National Geographic",
+  "facts": [
+   "生まれた後、親は子の世話も保護も一切しない",
+   "大人になれるのは1000匹のうち5匹未満"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

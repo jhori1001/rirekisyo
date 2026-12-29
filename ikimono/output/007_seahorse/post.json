@@ -1,0 +1,98 @@
+{
+ "pid": "007_seahorse",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "007_seahorse-main",
+   "type": "regularVideo",
+   "title": "タツノオトシゴの泳ぎが下手すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/007_seahorse/main.mp4",
+    "bytes": 38520087,
+    "sha256": "ef832d473cfd175d9d5402d12328747c1854268f435683489c97388708a5d8b6"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/007_seahorse/thumbnail_01.png",
+    "bytes": 1616806,
+    "sha256": "41ecf1f68a1081b2096db7b1eb3968ac43b24354ad1ce0a13ba40a9a29db4dc3"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/007_seahorse/description.txt",
+   "description": "射程に入った獲物は9割以上仕留め、左右の目は別々に動く。\nそんな優秀なタツノオトシゴは、魚なのに泳ぎが下手すぎます。\n荒れた海では泳ぎ疲れて◯ぬこともある、残念な魚を解説しました。\n\n※いちばん遅いのは、ドワーフシーホースという小型の種類です。狩りの成功率も、この種類が射程に入った時の数字です。体の色の話は、ラインドシーホースという種類の観察です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#タツノオトシゴ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "タツノオトシゴ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "007_seahorse-shorts",
+   "type": "short",
+   "title": "タツノオトシゴの子育てが雑すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/007_seahorse/shorts.mp4",
+    "bytes": 14059796,
+    "sha256": "d0d6f9d55eae093d91a359c9407dd2dd25a23982f1b3c9252e22f9bb1ad35fc4"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/007_seahorse/description_shorts.txt",
+   "description": "オスが妊娠して子供を産む、タツノオトシゴ。\nただし、産んだ後は一切面倒を見ません。\n\n※産む数は種類によって違い、数十匹から1000匹以上まで幅があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#タツノオトシゴ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "タツノオトシゴ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "007_seahorse-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/007_seahorse/shorts.mp4",
+    "bytes": 14059796,
+    "sha256": "d0d6f9d55eae093d91a359c9407dd2dd25a23982f1b3c9252e22f9bb1ad35fc4"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/007_seahorse/cover_shorts.png",
+    "bytes": 3466954,
+    "sha256": "80cc18c107d8576acf28e3a9576f1d91377f34c1221415e6b48a8cef485edb30"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/007_seahorse/caption_sns.txt",
+   "caption": "タツノオトシゴの子育てが雑すぎる\n\nオスが妊娠して子供を産む、タツノオトシゴ。\nただし、産んだ後は一切面倒を見ません。\n\n※産む数は種類によって違い、数十匹から1000匹以上まで幅があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#タツノオトシゴ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "007_seahorse-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/007_seahorse/shorts.mp4",
+    "bytes": 14059796,
+    "sha256": "d0d6f9d55eae093d91a359c9407dd2dd25a23982f1b3c9252e22f9bb1ad35fc4"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/007_seahorse/cover_shorts.png",
+    "bytes": 3466954,
+    "sha256": "80cc18c107d8576acf28e3a9576f1d91377f34c1221415e6b48a8cef485edb30"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/007_seahorse/caption_sns.txt",
+   "caption": "タツノオトシゴの子育てが雑すぎる\n\nオスが妊娠して子供を産む、タツノオトシゴ。\nただし、産んだ後は一切面倒を見ません。\n\n※産む数は種類によって違い、数十匹から1000匹以上まで幅があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#タツノオトシゴ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

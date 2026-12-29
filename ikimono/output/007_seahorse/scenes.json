@@ -1,0 +1,1576 @@
+{
+ "main": {
+  "duration": 95.24,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.296,
+    "narration": "タツノオトシゴの泳ぎが、下手すぎる。",
+    "subtitle": "タツノオトシゴの泳ぎが下手すぎる。",
+    "kana": "タツノオトシ'ゴノ/オヨギ'ガ、ヘタ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_108",
+      "zoom": [
+       1,
+       1.06
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "タツノオトシゴの",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 140,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "泳ぎが下手すぎる",
+        "x": 0.5,
+        "y": 0.8,
+        "size": 175,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.3,
+      "source": "https://www.inaturalist.org/observations/75281078"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.296,
+    "end": 9.867,
+    "narration": "この、間抜けな顔の生き物は、タツノオトシゴと言い、物をつかめる、しっぽを持ち、背びれで泳ぐ、魚です。",
+    "subtitle": "この間抜けな顔の生き物はタツノオトシゴと言い、物をつかめるしっぽを持ち、背びれで泳ぐ魚です。",
+    "kana": "コノ'、マヌケナ'/カオノ'/イキ'モノワ、タツノオトシ'ゴト/イイ'、モノ'オ/_ツカメ'ル、シッポ'オ/モチ'、セビレデ'/オヨ'グ、サカナデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "natgeo",
+     "ifaw"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_107",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.65,
+       0.55
+      ],
+      "start": 3.3,
+      "end": 5.2,
+      "source": "https://www.inaturalist.org/observations/393719677"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_2",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：タツノオトシゴ",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 5.2,
+      "end": 6.333333333333333,
+      "source": "https://www.inaturalist.org/observations/206238641"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_131",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 2,
+      "start": 6.333333333333333,
+      "end": 8.166666666666666,
+      "source": "https://www.inaturalist.org/observations/71519407"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_55",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3,
+      "start": 8.166666666666666,
+      "end": 10.033333333333333,
+      "source": "https://www.inaturalist.org/observations/254707693"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 10.047,
+    "end": 17.055,
+    "narration": "狩りの腕は一流で、エビに似た、小さな獲物に、気づかれずに近づき、射程に入れば、9割以上、仕留めます。",
+    "subtitle": "狩りの腕は一流で、エビに似た小さな獲物に気づかれずに近づき、射程に入れば9割以上仕留めます。",
+    "kana": "カ'リノ/ウデ'ワ/イチリュウデ'、エビニ'/ニタ'、チ'イサナ/エモノニ'、キズカレズニ'/_チカズ'キ、シャテエニ'/ハ'イレバ、キュウ'ワリ/イ'ジョオ、_シトメマ'_ス",
+    "purpose": "長所1",
+    "references": [
+     "strike"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_132",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 10.033333333333333,
+      "end": 11.4,
+      "source": "https://www.inaturalist.org/observations/71519407"
+     },
+     {
+      "kind": "gfx",
+      "name": "strike",
+      "at": 1,
+      "start": 11.4,
+      "end": 17.233333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 17.235,
+    "end": 21.203,
+    "narration": "目は、左右バラバラに動くので、前と後ろを、同時に見られます。",
+    "subtitle": "目は左右バラバラに動くので、前と後ろを同時に見られます。",
+    "kana": "メ'ワ、サユウバラバ'ラニ/ウゴ'クノデ、マ'エト/ウシロオ'、ドオジニ'/ミラレマ'_ス",
+    "purpose": "長所2",
+    "references": [
+     "eyes",
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_51",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "start": 17.233333333333334,
+      "end": 19.333333333333332,
+      "source": "https://www.inaturalist.org/observations/254707692"
+     },
+     {
+      "kind": "gfx",
+      "name": "eyes",
+      "at": 1,
+      "start": 19.333333333333332,
+      "end": 21.366666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 21.383,
+    "end": 25.34,
+    "narration": "数日かけて、体の色を変え、周りに溶け込む種類まで、います。",
+    "subtitle": "数日かけて体の色を変え、周りに溶け込む種類までいます。",
+    "kana": "スウ'ニ_チ/カケ'テ、カラダノ'/イロ'オ/カエ'、マワリニ'/トケコ'ム/シュ'ルイマデ、イマ'_ス",
+    "purpose": "長所3",
+    "references": [
+     "color"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_64",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.7,
+       0.55
+      ],
+      "start": 21.366666666666667,
+      "end": 23.466666666666665,
+      "source": "https://www.inaturalist.org/observations/164755832"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_97",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 1,
+      "start": 23.466666666666665,
+      "end": 25.633333333333333,
+      "source": "https://www.inaturalist.org/observations/285896271"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 25.64,
+    "end": 31.08,
+    "narration": "そんな、優秀な狩人の、タツノオトシゴですが、魚なのに、泳ぎが、壊滅的です。",
+    "subtitle": "そんな優秀な狩人のタツノオトシゴですが、魚なのに、泳ぎが壊滅的です。",
+    "kana": "ソンナ'、ユウシュウナ'/カリュ'ウドノ、タツノオトシ'ゴデ_スガ、サカナナ'ノニ、オヨギ'ガ、カイメツ'テキデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_126",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "start": 25.633333333333333,
+      "end": 27.466666666666665,
+      "source": "https://www.inaturalist.org/observations/62669890"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_7",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1,
+      "start": 27.466666666666665,
+      "end": 28.666666666666668,
+      "source": "https://www.inaturalist.org/observations/11317444"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_47",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2,
+      "start": 28.666666666666668,
+      "end": 31.466666666666665,
+      "source": "https://www.inaturalist.org/observations/78494085"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 31.48,
+    "end": 33.901,
+    "narration": "世界一、遅い、魚。",
+    "subtitle": "世界一遅い魚。",
+    "kana": "セカ'イイチ、オソイ'、サカナ'",
+    "purpose": "特大テロップ1",
+    "references": [
+     "slow"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_92",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "世界一遅い魚",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 225
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 31.466666666666665,
+      "end": 34.666666666666664,
+      "source": "https://www.inaturalist.org/observations/323736560"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 34.651,
+    "end": 39.995,
+    "narration": "一番遅い種類は、全速力でも、1時間に、1.5メートルほどしか、進めません。",
+    "subtitle": "一番遅い種類は、全速力でも、1時間に1.5メートルほどしか進めません。",
+    "kana": "イチ'バン/オソイ'/シュ'ルイワ、ゼンソク'リョクデモ、イチジ'カンニ、イ'ッテン/ゴメエトルホド_シカ'、ススメマセ'ン",
+    "purpose": "短所1",
+    "references": [
+     "slow"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_47",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "start": 34.666666666666664,
+      "end": 36.0,
+      "source": "https://www.inaturalist.org/observations/78494085"
+     },
+     {
+      "kind": "gfx",
+      "name": "slow",
+      "at": 1,
+      "start": 36.0,
+      "end": 40.166666666666664,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 40.175,
+    "end": 43.898,
+    "narration": "1時間かけて、大人の2歩分とは、致命的に、下手くそです。",
+    "subtitle": "1時間かけて大人の2歩分とは、致命的に下手くそです。",
+    "kana": "イチジ'カン/カケ'テ、オトナノ'/ニホ'ブントワ、チメエ'テキニ、ヘタ_クソ'デ_ス",
+    "purpose": "短所1への悪口",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_19",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "start": 40.166666666666664,
+      "end": 42.4,
+      "source": "https://www.inaturalist.org/observations/45182622"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_19",
+      "zoom": [
+       1.6,
+       1.75
+      ],
+      "focus": [
+       0.45,
+       0.6
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "下手くそ",
+        "at": 0.4,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 42.4,
+      "end": 44.233333333333334,
+      "source": "https://www.inaturalist.org/observations/45182622"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 44.248,
+    "end": 51.48,
+    "narration": "別に、サボっているわけではなく、背中の小さなヒレを、1秒に、30回から、70回も、必死に動かしています。",
+    "subtitle": "別にサボっているわけではなく、背中の小さなヒレを1秒に30回から70回も必死に動かしています。",
+    "kana": "ベツニ'、サボ'ッテ/イル'/ワ'ケデワナク、セナカノ'/チ'イサナ/ヒレオ'、イチ'ビョオニ、サンジュッ'カイカラ、ナナジュッ'カイモ、ヒッシニ'/ウゴカ'_シテ/イマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "natgeo",
+     "ifaw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_110",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "start": 44.233333333333334,
+      "end": 46.266666666666666,
+      "source": "https://www.inaturalist.org/observations/75281078"
+     },
+     {
+      "kind": "gfx",
+      "name": "fin",
+      "at": 1,
+      "start": 46.266666666666666,
+      "end": 51.666666666666664,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 51.66,
+    "end": 55.148,
+    "narration": "それだけ動かして進まないのは、努力の方向が、おかしいです。",
+    "subtitle": "それだけ動かして進まないのは、努力の方向がおかしいです。",
+    "kana": "ソレダケ'/ウゴカ'_シテ/ススマナイ'/ノワ'、ド'リョクノ/ホオコオガ'、オカシ'イデ_ス",
+    "purpose": "短所2への悪口",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_20",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 51.666666666666664,
+      "end": 53.36666666666667,
+      "source": "https://www.inaturalist.org/observations/358793027"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_20",
+      "zoom": [
+       1.6,
+       1.75
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "空回り",
+        "at": 0.4,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 160
+       }
+      ],
+      "start": 53.36666666666667,
+      "end": 55.5,
+      "source": "https://www.inaturalist.org/observations/358793027"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 55.498,
+    "end": 61.461,
+    "narration": "強い流れには逆らえないので、普段は、しっぽで海藻をつかみ、流されないように、しがみついています。",
+    "subtitle": "強い流れには逆らえないので、普段はしっぽで海藻をつかみ、流されないようにしがみついています。",
+    "kana": "ツヨ'イ/ナガレ'ニワ/サカラエ'ナイノデ、フ'ダンワ、シッポ'デ/カイソオオ'/_ツカ'ミ、ナガサレ'ナイ/ヨ'オニ、シガ'ミツイテ/イマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "natgeo",
+     "ifaw",
+     "dwarf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_106",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 55.5,
+      "end": 57.2,
+      "source": "https://www.inaturalist.org/observations/393719677"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_106",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.55,
+       0.8
+      ],
+      "at": 1,
+      "start": 57.2,
+      "end": 59.333333333333336,
+      "source": "https://www.inaturalist.org/observations/393719677"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_111",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.6
+      ],
+      "at": 2,
+      "start": 59.333333333333336,
+      "end": 61.63333333333333,
+      "source": "https://www.inaturalist.org/observations/75281078"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 61.641,
+    "end": 65.129,
+    "narration": "海に住んでいるのに、海の流れに勝てない、情けない生き物です。",
+    "subtitle": "海に住んでいるのに海の流れに勝てない、情けない生き物です。",
+    "kana": "ウ'ミニ/ス'ンデ/イル'ノニ、ウ'ミノ/ナガレ'ニ/カテ'ナイ、ナサケナ'イ/イキ'モノデ_ス",
+    "purpose": "短所3への悪口",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_73",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 61.63333333333333,
+      "end": 62.8,
+      "source": "https://www.inaturalist.org/observations/382120725"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_75",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "情けない",
+        "at": 0.5,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 62.8,
+      "end": 65.46666666666667,
+      "source": "https://www.inaturalist.org/observations/382120725"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 65.479,
+    "end": 70.844,
+    "narration": "泳ぎが下手なうえに、疲れやすいので、海が荒れた日には、こんなさいごを、迎えることもあります。",
+    "subtitle": "泳ぎが下手なうえに疲れやすいので、海が荒れた日には、こんな最期を迎えることもあります。",
+    "kana": "オヨギ'ガ/ヘタ'ナ/ウエニ'、_ツカレヤス'イノデ、ウ'ミガ/アレタ'/ヒニワ'、コンナ'/サ'イゴオ、ムカエル'/コト'モ/アリマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "conv",
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "flush",
+      "start": 65.46666666666667,
+      "end": 68.83333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_113",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2,
+      "start": 68.83333333333333,
+      "end": 71.23333333333333,
+      "source": "https://www.inaturalist.org/observations/120751280"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 71.244,
+    "end": 72.951,
+    "narration": "泳ぎ疲れて、しぬ。",
+    "subtitle": "泳ぎ疲れて◯ぬ。",
+    "kana": "オヨギ_ツカレ'テ、シヌ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "conv"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_113",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.35,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "泳ぎ疲れて◯ぬ",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 205
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 71.23333333333333,
+      "end": 73.7,
+      "source": "https://www.inaturalist.org/observations/120751280"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 73.701,
+    "end": 76.634,
+    "narration": "狩りの腕は一流なのに、移動だけで、日が暮れます。",
+    "subtitle": "狩りの腕は一流なのに、移動だけで日が暮れます。",
+    "kana": "カ'リノ/ウデ'ワ/イチリュウナ'ノニ、イドオダケデ'、ヒガ'/クレマ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "strike",
+     "slow"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_131",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.65,
+       0.45
+      ],
+      "start": 73.7,
+      "end": 75.16666666666667,
+      "source": "https://www.inaturalist.org/observations/71519407"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_133",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.3,
+       0.4
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "日が暮れる",
+        "at": 0.4,
+        "x": 0.78,
+        "y": 0.25,
+        "size": 130
+       }
+      ],
+      "start": 75.16666666666667,
+      "end": 76.83333333333333,
+      "source": "https://www.inaturalist.org/observations/99338748"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 76.834,
+    "end": 80.685,
+    "narration": "前も後ろも見えていますが、どちらへ行くにも、絶望的に遅いです。",
+    "subtitle": "前も後ろも見えていますが、どちらへ行くにも絶望的に遅いです。",
+    "kana": "マ'エモ/ウシロモ'/ミエ'テ/イマ'_スガ、ド'チラエ/イクニモ'、ゼツボオ'テキニ/オソイ'デ_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "eyes",
+     "slow"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_7",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 76.83333333333333,
+      "end": 78.43333333333334,
+      "source": "https://www.inaturalist.org/observations/11317444"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_92",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "遅い",
+        "at": 0.4,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 190
+       }
+      ],
+      "start": 78.43333333333334,
+      "end": 80.9,
+      "source": "https://www.inaturalist.org/observations/323736560"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 80.885,
+    "end": 84.127,
+    "narration": "体の色は変えられても、泳ぎの下手さは、ごまかせません。",
+    "subtitle": "体の色は変えられても、泳ぎの下手さはごまかせません。",
+    "kana": "カラダノ'/イロ'ワ/カエラレテモ'、オヨギ'ノ/ヘタ'サワ、ゴマカセマセ'ン",
+    "purpose": "たたみかけ3",
+    "references": [
+     "color"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_32",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 80.9,
+      "end": 82.33333333333333,
+      "source": "https://www.inaturalist.org/observations/417922460"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_88",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1,
+      "start": 82.33333333333333,
+      "end": 84.33333333333333,
+      "source": "https://www.inaturalist.org/observations/254707707"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 84.327,
+    "end": 87.805,
+    "narration": "よりによって、そんな泳ぎで、広い海に、住んでいます。",
+    "subtitle": "よりによって、そんな泳ぎで広い海に住んでいます。",
+    "kana": "ヨリ'ニヨッテ、ソンナ'/オヨギ'デ、ヒロ'イ/ウ'ミニ、ス'ンデ/イマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_11",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 84.33333333333333,
+      "end": 86.23333333333333,
+      "source": "https://www.inaturalist.org/observations/421117468"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_11",
+      "zoom": [
+       1.6,
+       1.75
+      ],
+      "focus": [
+       0.7,
+       0.8
+      ],
+      "at": 1,
+      "start": 86.23333333333333,
+      "end": 88.26666666666667,
+      "source": "https://www.inaturalist.org/observations/421117468"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 88.255,
+    "end": 92.073,
+    "narration": "それが、必死に泳いでも進まない、見かけ倒しの、うまづら、",
+    "subtitle": "それが、必死に泳いでも進まない見かけ倒しの馬面、",
+    "kana": "ソレガ'、ヒッシニ'/オヨ'イデモ/ススマナイ'、ミカケダオ'シノ、ウマズラ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_126",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "start": 88.26666666666667,
+      "end": 90.56666666666666,
+      "source": "https://www.inaturalist.org/observations/62669890"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_107",
+      "zoom": [
+       1.4,
+       1.6
+      ],
+      "focus": [
+       0.65,
+       0.6
+      ],
+      "at": 1,
+      "start": 90.56666666666666,
+      "end": 92.46666666666667,
+      "source": "https://www.inaturalist.org/observations/393719677"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 92.473,
+    "end": 93.636,
+    "narration": "タツノオトシゴです。",
+    "subtitle": "タツノオトシゴです。",
+    "kana": "タツノオトシ'ゴデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_108",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "タツノオトシゴです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 185
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 92.46666666666667,
+      "end": 95.23333333333333,
+      "source": "https://www.inaturalist.org/observations/75281078"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 36.25,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.456,
+    "narration": "タツノオトシゴの子育てが、ざつすぎる。",
+    "subtitle": "タツノオトシゴの子育てが雑すぎる。",
+    "kana": "タツノオトシ'ゴノ/コソ'ダテガ、ザ'/ツ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_2",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.62,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "タツノオトシゴの",
+        "x": 0.5,
+        "y": 0.56,
+        "size": 130,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "子育てが雑すぎる",
+        "x": 0.5,
+        "y": 0.65,
+        "size": 130,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.2666666666666666,
+      "source": "https://www.inaturalist.org/observations/206238641"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.256,
+    "end": 8.621,
+    "narration": "この、腹の出た生き物は、タツノオトシゴと言い、なんと、オスが妊娠して、子供を産みます。",
+    "subtitle": "この腹の出た生き物はタツノオトシゴと言い、なんとオスが妊娠して子供を産みます。",
+    "kana": "コノ'、ハラ'ノ/デタ'/イキ'モノワ、タツノオトシ'ゴト/イイ'、ナ'ント、オス'ガ/ニンシン'/_シテ'、コドモオ'/ウミマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "natgeo",
+     "birth"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_126",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.3,
+       0.4
+      ],
+      "start": 3.2666666666666666,
+      "end": 4.866666666666666,
+      "source": "https://www.inaturalist.org/observations/62669890"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_110",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：タツノオトシゴ",
+        "x": 0.3,
+        "y": 0.2
+       }
+      ],
+      "start": 4.866666666666666,
+      "end": 6.033333333333333,
+      "source": "https://www.inaturalist.org/observations/75281078"
+     },
+     {
+      "kind": "gfx",
+      "name": "birth",
+      "at": 2,
+      "start": 6.033333333333333,
+      "end": 8.8,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.801,
+    "end": 13.644,
+    "narration": "そんな、立派な父親の、タツノオトシゴですが、産んだあとの態度が、最悪です。",
+    "subtitle": "そんな立派な父親のタツノオトシゴですが、産んだ後の態度が最悪です。",
+    "kana": "ソンナ'、リッパナ'/_チチオヤノ'、タツノオトシ'ゴデ_スガ、ウンダ'/ア'トノ/タ'イドガ、サイアクデ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "birth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_131",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.72,
+       0.5
+      ],
+      "start": 8.8,
+      "end": 10.533333333333333,
+      "source": "https://www.inaturalist.org/observations/71519407"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_2",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 1,
+      "start": 10.533333333333333,
+      "end": 11.8,
+      "source": "https://www.inaturalist.org/observations/206238641"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_106",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 2,
+      "start": 11.8,
+      "end": 14.033333333333333,
+      "source": "https://www.inaturalist.org/observations/393719677"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 14.044,
+    "end": 15.324,
+    "narration": "産んだら、放置。",
+    "subtitle": "産んだら放置。",
+    "kana": "ウンダ'ラ、ホ'オチ",
+    "purpose": "特大テロップ",
+    "references": [
+     "birth"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_108",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.35,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "産んだら放置",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 175
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 14.033333333333333,
+      "end": 16.033333333333335,
+      "source": "https://www.inaturalist.org/observations/75281078"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 16.024,
+    "end": 20.984,
+    "narration": "種類によっては、一度に、1000匹以上も産むのに、エサもやらず、守りもしません。",
+    "subtitle": "種類によっては一度に1000匹以上も産むのに、エサもやらず、守りもしません。",
+    "kana": "シュ'ルイニ/ヨッテワ'、イチ'ドニ、セン'ビキ/イ'ジョオモ/ウム'ノニ、エサ'モ/ヤラ'ズ、マモリ'モ/シマセ'ン",
+    "purpose": "短所1",
+    "references": [
+     "natgeo",
+     "birth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "birth",
+      "start": 16.033333333333335,
+      "end": 19.2,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_55",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 2,
+      "start": 19.2,
+      "end": 21.166666666666668,
+      "source": "https://www.inaturalist.org/observations/254707693"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 21.164,
+    "end": 24.321,
+    "narration": "産むだけ産んで知らん顔とは、親としても、失格です。",
+    "subtitle": "産むだけ産んで知らん顔とは、親としても失格です。",
+    "kana": "ウムダケ'/ウンデ'/シラ'ンカオトワ、オヤ'ト/_シテモ'、シッカクデ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_107",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.65,
+       0.55
+      ],
+      "start": 21.166666666666668,
+      "end": 22.733333333333334,
+      "source": "https://www.inaturalist.org/observations/393719677"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_107",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.65,
+       0.6
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "親失格",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 170
+       }
+      ],
+      "start": 22.733333333333334,
+      "end": 24.633333333333333,
+      "source": "https://www.inaturalist.org/observations/393719677"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 24.621,
+    "end": 29.208,
+    "narration": "しかも、大人になれるのは、1000匹のうち、5匹もいないと、言われています。",
+    "subtitle": "しかも大人になれるのは1000匹のうち、5匹もいないと言われています。",
+    "kana": "_シカ'モ、オトナニ'/ナレ'ル/ノワ'、セン'ビキノ/ウチ'、ゴ'_ヒキモ/イナイト'、イワレテ'/イマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "birth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_97",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "start": 24.633333333333333,
+      "end": 26.3,
+      "source": "https://www.inaturalist.org/observations/285896271"
+     },
+     {
+      "kind": "gfx",
+      "name": "dots",
+      "at": 1,
+      "start": 26.3,
+      "end": 29.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 29.388,
+    "end": 33.537,
+    "narration": "それが、腹だけ立派で、中身は無責任な、だらしない父親、",
+    "subtitle": "それが、腹だけ立派で中身は無責任なだらしない父親、",
+    "kana": "ソレガ'、ハラダケ'/リッパデ'、ナカ'ミワ/ムセ'キニンナ、ダラシナイ'/_チチオヤ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_11",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "start": 29.4,
+      "end": 31.166666666666668,
+      "source": "https://www.inaturalist.org/observations/421117468"
+     },
+     {
+      "kind": "photo",
+      "asset": "sh_51",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 1,
+      "start": 31.166666666666668,
+      "end": 33.9,
+      "source": "https://www.inaturalist.org/observations/254707692"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 33.887,
+    "end": 35.05,
+    "narration": "タツノオトシゴです。",
+    "subtitle": "タツノオトシゴです。",
+    "kana": "タツノオトシ'ゴデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sh_131",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.65,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "タツノオトシゴです",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 140
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 33.9,
+      "end": 36.266666666666666,
+      "source": "https://www.inaturalist.org/observations/71519407"
+     }
+    ]
+   }
+  ]
+ }
+}

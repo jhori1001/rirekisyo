@@ -1,0 +1,108 @@
+{
+ "brain98": {
+  "title": "Encephalization of the Koala, Phascolarctos cinereus",
+  "url": "https://connectsci.au/am/article/20/3/315/36542/Encephalization-of-The-Koala-Phascolarctos",
+  "publisher": "Australian Mammalogy (1998)",
+  "facts": [
+   "大人のコアラ27頭の平均で、脳は19.2g、体重は8.0kg(体重の約0.24%)",
+   "体の大きさから予想される哺乳類の平均より脳が小さい"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "brain26": {
+  "title": "Frontiers in Neurology のコアラの脳の解説",
+  "url": "https://public-pages-files-2025.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1733030/pdf",
+  "publisher": "Frontiers",
+  "facts": [
+   "大脳の表面はシワがなく滑らか",
+   "脳は体のわりに小さく、頭蓋骨の中の約61%しか占めない。栄養の乏しいユーカリ食に合わせた省エネと考えられている"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "voice": {
+  "title": "Koalas use a novel vocal organ to produce unusually low-pitched mating calls",
+  "url": "https://ui.adsabs.harvard.edu/abs/2013CBio...23R1035C",
+  "publisher": "Current Biology (2013)",
+  "facts": [
+   "鳴き声の高さは平均27.1Hzで、体重8kgの動物から予想される値の約20分の1。ゾウくらいの大きさの動物に相当",
+   "オスの鳴き声。のどの奥に専用の大きなひだがある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "finger": {
+  "title": "Koalas have fingerprints almost identical to ours",
+  "url": "https://www.pbs.org/wgbh/nova/article/koala-fingerprints",
+  "publisher": "PBS NOVA",
+  "facts": [
+   "顕微鏡で詳しく見ても人間の指紋と簡単には区別できない(アデレード大学、1996年)"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "plate": {
+  "title": "Koala (Wikipediaの記述) / Why We're Stunned Koalas Haven't Gone Extinct Yet",
+  "url": "https://www.sciencing.com/1884681/why-stunned-koalas-not-extinct",
+  "publisher": "Sciencing ほか",
+  "facts": [
+   "枝から取って平らな面(皿)に置いた葉は食べないとされる。食べ物だと認識できないためと説明されている"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "penguins": {
+  "title": "Koala Nature Note",
+  "url": "https://penguins.org.au/assets/conservation/education/Nature-Notes/2024/2023_koala_Nature-Note.pdf",
+  "publisher": "Phillip Island Nature Parks",
+  "facts": [
+   "1日に500〜1000gの葉を食べるが、得られるエネルギーは朝食のシリアル1杯分くらい"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "lazoo": {
+  "title": "Koala",
+  "url": "https://lazoo.org/?p=4104",
+  "publisher": "Los Angeles Zoo",
+  "facts": [
+   "毒があり栄養の少ない食事のため、エネルギーを節約して1日18〜20時間眠る",
+   "パップは母親の特別な柔らかいフン"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ifaw": {
+  "title": "Koalas",
+  "url": "https://www.ifaw.org/animals/koalas",
+  "publisher": "IFAW",
+  "facts": [
+   "1日に最大20時間眠る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "pap": {
+  "title": "Pap not poop: The 'gift' a mother koala gives her joey",
+  "url": "https://australiangeographic.com.au/news/2022/07/pap-not-poop-the-gift-a-mother-koala-gives-her-joey",
+  "publisher": "Australian Geographic",
+  "facts": [
+   "パップは盲腸の中身に由来する、柔らかく水っぽいフンのようなもの",
+   "5〜6か月、体重300gほどで食べ始める。子が頭を前後に動かして母親の総排出腔(おしり)をこすり、出してもらう"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "natgeo": {
+  "title": "Why koala moms feed their babies poop",
+  "url": "https://www.nationalgeographic.com/animals/article/koala-mom-poop",
+  "publisher": "National Geographic",
+  "facts": [
+   "パップで、ユーカリの繊維を消化し、おそらく毒の分解も始める腸内細菌を受け取る",
+   "袋から顔を出し始める頃に食べる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

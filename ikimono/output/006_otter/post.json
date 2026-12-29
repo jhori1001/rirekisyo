@@ -1,0 +1,98 @@
+{
+ "pid": "006_otter",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "006_otter-main",
+   "type": "regularVideo",
+   "title": "ラッコの性格が悪すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/006_otter/main.mp4",
+    "bytes": 41388077,
+    "sha256": "b86d25947885962ac49cf26bb54bd24bd241dfe8d133e52d196239669b61df88"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/006_otter/thumbnail_01.png",
+    "bytes": 1341788,
+    "sha256": "7524b501952a160b915a099dacc5c24195094b9fea1e957d4bcdf03598a57f12"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/006_otter/description.txt",
+   "description": "石を道具に使い、お腹の上で食事をする、かわいいラッコ。\nところがオスは、子供を人質に取って母親からエサを奪うことがあります。\n顔のかわいさだけで許されている、裏の顔を解説しました。\n\n※人質、盗み、アザラシを襲う話は、アメリカのカリフォルニア州での観察記録です。すべてのラッコがするわけではありません。盗みの割合は研究者の見積もりです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ラッコ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ラッコ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "006_otter-shorts",
+   "type": "short",
+   "title": "ラッコの食べる量が多すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/006_otter/shorts.mp4",
+    "bytes": 12750627,
+    "sha256": "e21dbee094d100d4e54c615d7be0528a05bd26d458fc5a9425e1b5d20f39201b"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/006_otter/description_shorts.txt",
+   "description": "ラッコは1日に、体重の約4分の1を食べます。\n体重60キロの人間でいえば、毎日15キロです。\n\n※食べる量には幅があり、ここでは体重の約25%で計算しています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ラッコ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ラッコ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "006_otter-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/006_otter/shorts.mp4",
+    "bytes": 12750627,
+    "sha256": "e21dbee094d100d4e54c615d7be0528a05bd26d458fc5a9425e1b5d20f39201b"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/006_otter/cover_shorts.png",
+    "bytes": 3139910,
+    "sha256": "5409d0a7e8b1c7aa27465c1843c685f0e64f6bf16746c0958418b7ab8bebc704"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/006_otter/caption_sns.txt",
+   "caption": "ラッコの食べる量が多すぎる\n\nラッコは1日に、体重の約4分の1を食べます。\n体重60キロの人間でいえば、毎日15キロです。\n\n※食べる量には幅があり、ここでは体重の約25%で計算しています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ラッコ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "006_otter-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/006_otter/shorts.mp4",
+    "bytes": 12750627,
+    "sha256": "e21dbee094d100d4e54c615d7be0528a05bd26d458fc5a9425e1b5d20f39201b"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/006_otter/cover_shorts.png",
+    "bytes": 3139910,
+    "sha256": "5409d0a7e8b1c7aa27465c1843c685f0e64f6bf16746c0958418b7ab8bebc704"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/006_otter/caption_sns.txt",
+   "caption": "ラッコの食べる量が多すぎる\n\nラッコは1日に、体重の約4分の1を食べます。\n体重60キロの人間でいえば、毎日15キロです。\n\n※食べる量には幅があり、ここでは体重の約25%で計算しています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ラッコ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

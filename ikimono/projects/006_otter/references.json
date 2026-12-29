@@ -1,0 +1,101 @@
+{
+ "alaska": {
+  "title": "Weasels Afloat",
+  "url": "https://www.gi.alaska.edu/alaska-science-forum/weasels-afloat",
+  "publisher": "University of Alaska Fairbanks Geophysical Institute",
+  "facts": [
+   "イタチの仲間",
+   "研究者リードマンとエステスは、オスのラッコが摂取カロリーの約3分の1を盗みで得ていると見積もった(カリフォルニアのモントレー)",
+   "オスが子供をつかまえて人質にし、母親がエサを渡すまで離さないことがある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ucsc": {
+  "title": "The Dark Side of California Sea Otters",
+  "url": "https://ucscsciencenotes.com/?p=4435",
+  "publisher": "UC Santa Cruz Science Notes",
+  "facts": [
+   "オスは子供をさらい、母親がエサを渡すまで水中に押さえつける。「人質行動」という名前が付くほど起きている"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "fur": {
+  "title": "The Fantastic Fur of Sea Otters / Sea otter",
+  "url": "https://www.kqed.org/science/25908/the-fantastic-fur-of-sea-otters",
+  "publisher": "KQED ほか",
+  "facts": [
+   "毛は1平方インチに約65万〜100万本、1平方センチに10万〜15万本ほど",
+   "動物の中で最も密な毛とされる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "tool": {
+  "title": "Sea Otter Facts",
+  "url": "https://whc.vetmed.ucdavis.edu/node/1111",
+  "publisher": "UC Davis",
+  "facts": [
+   "石などの硬い物を道具に使って貝などを割る",
+   "前足の下(脇)のたるんだ皮膚を袋のように使い、石やエサをしまう"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "cbd": {
+  "title": "Sea otter: Natural history",
+  "url": "https://www.biologicaldiversity.org/species/mammals/sea_otter/natural_history.html",
+  "publisher": "Center for Biological Diversity",
+  "facts": [
+   "あお向けに浮かび、胸をテーブルにして食べる",
+   "貝、カニ、ウニ、ヒトデ、アワビなどを食べる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "usgs": {
+  "title": "Sea Otter (Enhydra lutris)",
+  "url": "https://pubs.usgs.gov/publication/70186426",
+  "publisher": "U.S. Geological Survey",
+  "facts": [
+   "クジラやアザラシと違って脂肪の層がなく、密な毛で体を守る",
+   "体温を保つため、1日に体重の約25%を食べる必要がある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "harris": {
+  "title": "Lesions and behavior associated with forced copulation of juvenile Pacific harbor seals by southern sea otters",
+  "url": "https://pubs.usgs.gov/publication/70003437",
+  "publisher": "Aquatic Mammals 36:331 (2010) / USGS",
+  "facts": [
+   "2000〜2002年のカリフォルニア州モントレー湾で、オスのラッコがゼニガタアザラシの子供を追い回し、かみつき、襲った例が19件報告された",
+   "アザラシの子供15頭の死体が回収された",
+   "交尾で受けたけがで死んだメスのラッコも2頭記録されている"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "usgsdeath": {
+  "title": "USGSのラッコの死因調査",
+  "url": "https://webarchive.library.unt.edu/web/20120916083344/http://www.usgs.gov/newsroom/article.asp?ID=3116",
+  "publisher": "U.S. Geological Survey",
+  "facts": [
+   "死因に交尾の時のけがが含まれる",
+   "交尾の時、オスはメスの鼻にかみつく"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "care": {
+  "title": "Enhydra lutris",
+  "url": "https://animaldiversity.org/accounts/Enhydra_lutris",
+  "publisher": "Animal Diversity Web",
+  "facts": [
+   "オスは子育てを一切しない。母親だけが約6か月育てる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

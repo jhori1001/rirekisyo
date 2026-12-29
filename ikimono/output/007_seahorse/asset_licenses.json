@@ -1,0 +1,338 @@
+{
+ "footage": {
+  "sh_106": {
+   "file": "sh_106.jpg",
+   "kind": "photo",
+   "author": "Gregor Bailar",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/393719677",
+   "title": "Hippocampus trimaculatus obs 393719677",
+   "species": "Hippocampus trimaculatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721699008/original.jpg",
+   "sha1": "906700f284ad7809a675fe4d4eb5e763af92c378"
+  },
+  "sh_107": {
+   "file": "sh_107.jpg",
+   "kind": "photo",
+   "author": "Gregor Bailar",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/393719677",
+   "title": "Hippocampus trimaculatus obs 393719677",
+   "species": "Hippocampus trimaculatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721699019/original.jpg",
+   "sha1": "febc99326a90f67a0d56074f7f3e4918c8181230"
+  },
+  "sh_108": {
+   "file": "sh_108.jpg",
+   "kind": "photo",
+   "author": "M Rutherford",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/75281078",
+   "title": "Hippocampus abdominalis obs 75281078",
+   "species": "Hippocampus abdominalis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123136867/original.jpg",
+   "sha1": "cf333c8d6dc42150f155450e904685c214446a84"
+  },
+  "sh_11": {
+   "file": "sh_11.jpg",
+   "kind": "photo",
+   "author": "Tory Bush",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/421117468",
+   "title": "Hippocampus ingens obs 421117468",
+   "species": "Hippocampus ingens",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776400475/original.jpg",
+   "sha1": "772c578400421c5dbf885ebd23aee90a153b5144"
+  },
+  "sh_110": {
+   "file": "sh_110.jpg",
+   "kind": "photo",
+   "author": "M Rutherford",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/75281078",
+   "title": "Hippocampus abdominalis obs 75281078",
+   "species": "Hippocampus abdominalis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123136872/original.jpg",
+   "sha1": "16aa35473e02d72fce7efa533ab8a76553891e22"
+  },
+  "sh_111": {
+   "file": "sh_111.jpg",
+   "kind": "photo",
+   "author": "M Rutherford",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/75281078",
+   "title": "Hippocampus abdominalis obs 75281078",
+   "species": "Hippocampus abdominalis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123136792/original.jpg",
+   "sha1": "9e8b9aafdc963ab2fa700badb1e1b886e01704e8"
+  },
+  "sh_113": {
+   "file": "sh_113.jpeg",
+   "kind": "photo",
+   "author": "Kelvin Perrie",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/120751280",
+   "title": "Hippocampus abdominalis obs 120751280",
+   "species": "Hippocampus abdominalis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204263990/original.jpeg",
+   "sha1": "ecfbf923f184f1b11e57202c536b1e44ad8966f1"
+  },
+  "sh_126": {
+   "file": "sh_126.jpeg",
+   "kind": "photo",
+   "author": "Alejandro Treviño",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/62669890",
+   "title": "Hippocampus abdominalis obs 62669890",
+   "species": "Hippocampus abdominalis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100451051/original.jpeg",
+   "sha1": "d06af465aca0c9f40f3f3399599c89fc2086f5b5"
+  },
+  "sh_131": {
+   "file": "sh_131.jpg",
+   "kind": "photo",
+   "author": "Eldon E Ball",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/71519407",
+   "title": "Hippocampus abdominalis obs 71519407",
+   "species": "Hippocampus abdominalis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116452650/original.jpg",
+   "sha1": "1ad99200d1a98242414519573cfa31c22a8985af"
+  },
+  "sh_132": {
+   "file": "sh_132.jpg",
+   "kind": "photo",
+   "author": "Eldon E Ball",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/71519407",
+   "title": "Hippocampus abdominalis obs 71519407",
+   "species": "Hippocampus abdominalis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116557291/original.jpg",
+   "sha1": "d95e5ec7657e2c329195c6c73f99757c5bdb1fa8"
+  },
+  "sh_133": {
+   "file": "sh_133.jpg",
+   "kind": "photo",
+   "author": "ATMEC Team",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/99338748",
+   "title": "Hippocampus spinosissimus obs 99338748",
+   "species": "Hippocampus spinosissimus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165572407/original.jpg",
+   "sha1": "d0d3c295d1b1c7b57a9de43d15eee77102972f5c"
+  },
+  "sh_19": {
+   "file": "sh_19.jpg",
+   "kind": "photo",
+   "author": "TheMongrelKoi",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/45182622",
+   "title": "Hippocampus reidi obs 45182622",
+   "species": "Hippocampus reidi",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71635955/original.jpg",
+   "sha1": "a6ec437875835b084d6ae24d0ee40f01f179c860"
+  },
+  "sh_2": {
+   "file": "sh_2.jpeg",
+   "kind": "photo",
+   "author": "Daniel Eisenhauer",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/206238641",
+   "title": "Hippocampus whitei obs 206238641",
+   "species": "Hippocampus whitei",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364753654/original.jpeg",
+   "sha1": "d67eabcd305415d645b817baf0312a62903d2ac9"
+  },
+  "sh_20": {
+   "file": "sh_20.jpg",
+   "kind": "photo",
+   "author": "Matteo Bellucci",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/358793027",
+   "title": "Hippocampus reidi obs 358793027",
+   "species": "Hippocampus reidi",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/654567526/original.jpg",
+   "sha1": "31b46537710b7be400b165829d765c425c9e89d0"
+  },
+  "sh_32": {
+   "file": "sh_32.jpg",
+   "kind": "photo",
+   "author": "Gregor Bailar",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/417922460",
+   "title": "Hippocampus spinosissimus obs 417922460",
+   "species": "Hippocampus spinosissimus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769901012/original.jpg",
+   "sha1": "2f912663efeab643b6b4ba6a1adfba22f3c72683"
+  },
+  "sh_47": {
+   "file": "sh_47.jpeg",
+   "kind": "photo",
+   "author": "Alberto Alcalá",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/78494085",
+   "title": "Hippocampus ingens obs 78494085",
+   "species": "Hippocampus ingens",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128466102/original.jpeg",
+   "sha1": "b344cf77d5a1a7f92ea0c4d37434694ad62d9f33"
+  },
+  "sh_51": {
+   "file": "sh_51.jpg",
+   "kind": "photo",
+   "author": "Donald Davesne",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/254707692",
+   "title": "Hippocampus hippocampus obs 254707692",
+   "species": "Hippocampus hippocampus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456288990/original.jpg",
+   "sha1": "69bbe89a51b8a12f133f5bd62528b0594723f140"
+  },
+  "sh_55": {
+   "file": "sh_55.jpg",
+   "kind": "photo",
+   "author": "Donald Davesne",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/254707693",
+   "title": "Hippocampus hippocampus obs 254707693",
+   "species": "Hippocampus hippocampus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456289042/original.jpg",
+   "sha1": "f598cebbaa34a88e191ff13a940a5508534fefa8"
+  },
+  "sh_64": {
+   "file": "sh_64.jpeg",
+   "kind": "photo",
+   "author": "Rachel Crane",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/164755832",
+   "title": "Hippocampus bargibanti obs 164755832",
+   "species": "Hippocampus bargibanti",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285105013/original.jpeg",
+   "sha1": "40e7074b4537d7dca3245bd5e0ba8f579a6d4259"
+  },
+  "sh_7": {
+   "file": "sh_7.jpeg",
+   "kind": "photo",
+   "author": "Christopher Mark",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/11317444",
+   "title": "Hippocampus breviceps obs 11317444",
+   "species": "Hippocampus breviceps",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16110488/original.jpeg",
+   "sha1": "3437db6bcdd617e89ce5259719bf4b560a2ae46e"
+  },
+  "sh_73": {
+   "file": "sh_73.jpg",
+   "kind": "photo",
+   "author": "Donald Davesne",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/382120725",
+   "title": "Hippocampus reidi obs 382120725",
+   "species": "Hippocampus reidi",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699248699/original.jpg",
+   "sha1": "0f338fba71a71e775b32371c423b11a8f7a3d322"
+  },
+  "sh_75": {
+   "file": "sh_75.jpg",
+   "kind": "photo",
+   "author": "Donald Davesne",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/382120725",
+   "title": "Hippocampus reidi obs 382120725",
+   "species": "Hippocampus reidi",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699248729/original.jpg",
+   "sha1": "8f330b195bebf8aba13dbc10193250159f2dbc90"
+  },
+  "sh_88": {
+   "file": "sh_88.jpg",
+   "kind": "photo",
+   "author": "Donald Davesne",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/254707707",
+   "title": "Hippocampus hippocampus obs 254707707",
+   "species": "Hippocampus hippocampus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456289706/original.jpg",
+   "sha1": "1446b007e07f71185b83e168ad08a1308de596b4"
+  },
+  "sh_92": {
+   "file": "sh_92.jpg",
+   "kind": "photo",
+   "author": "Julien Renoult",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/323736560",
+   "title": "Hippocampus hippocampus obs 323736560",
+   "species": "Hippocampus hippocampus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585827338/original.jpg",
+   "sha1": "ab0f0c949099460ad334ac0de8b4875fc0f5bacf"
+  },
+  "sh_97": {
+   "file": "sh_97.jpg",
+   "kind": "photo",
+   "author": "Pierre Pericard",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/285896271",
+   "title": "Hippocampus bargibanti obs 285896271",
+   "species": "Hippocampus bargibanti",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513917156/original.jpg",
+   "sha1": "24a2f8f26b5a53846d8d640fb2295dff5b590a42"
+  }
+ },
+ "audio": {
+  "narration": {
+   "credit": "VOICEVOX:青山龍星",
+   "terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+   "note": "個人利用はクレジット表記で商用可。企業が関わる場合は「ななはぴ」への事前確認が必要"
+  },
+  "bgm": {
+   "file": "Shake.mp3",
+   "title": "Shake",
+   "author": "Anno Domini Beats",
+   "start": 18.93,
+   "source_url": "https://www.youtube.com/watch?v=y-kREhscl-I",
+   "terms_url": "https://studio.youtube.com/",
+   "license": "YouTube オーディオ ライブラリのライセンス(帰属表示不要・収益化動画を含むあらゆる動画で使用可。曲ファイル単体の配布は禁止)",
+   "checked": "ライセンス画面のスクリーンショットをユーザーが確認"
+  },
+  "sfx": {
+   "synth": "factory/audio.py による自作合成音",
+   "provided": {
+    "impact": {
+     "file": "impact.mp3",
+     "gain": 2.2,
+     "title": "衝撃音",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)"
+    }
+   }
+  }
+ },
+ "graphics": "factory/graphics.html による自作図解。国境線は Natural Earth(パブリックドメイン)",
+ "fonts": "Noto Sans JP / Dela Gothic One (SIL OFL 1.1)"
+}

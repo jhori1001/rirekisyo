@@ -1,0 +1,1033 @@
+{
+ "main": {
+  "m01": [
+   {
+    "kind": "photo",
+    "asset": "ko_149",
+    "zoom": [
+     1,
+     1.06
+    ],
+    "focus": [
+     0.45,
+     0.4
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "コアラの",
+      "x": 0.5,
+      "y": 0.62,
+      "size": 150,
+      "grad": [
+       "#FF3A2E",
+       "#B00010",
+       "#3A0004"
+      ],
+      "glow": "#000000"
+     },
+     {
+      "type": "impact",
+      "text": "頭が悪すぎる",
+      "x": 0.5,
+      "y": 0.8,
+      "size": 190,
+      "grad": [
+       "#FF3A2E",
+       "#B00010",
+       "#3A0004"
+      ],
+      "glow": "#000000"
+     }
+    ]
+   }
+  ],
+  "m02": [
+   {
+    "kind": "photo",
+    "asset": "ko_138",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_137",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "対象：コアラ",
+      "x": 0.2,
+      "y": 0.1
+     }
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_26",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "at": 2
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_8",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.45,
+     0.45
+    ],
+    "at": 3
+   }
+  ],
+  "m03": [
+   {
+    "kind": "photo",
+    "asset": "ko_133",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.55,
+     0.35
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "voice",
+    "at": 2
+   }
+  ],
+  "m04": [
+   {
+    "kind": "photo",
+    "asset": "ko_22",
+    "zoom": [
+     1.3,
+     1.45
+    ],
+    "focus": [
+     0.6,
+     0.4
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "finger",
+    "at": 1
+   }
+  ],
+  "m05": [
+   {
+    "kind": "photo",
+    "asset": "ko_45",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_89",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "at": 2
+   }
+  ],
+  "m06": [
+   {
+    "kind": "photo",
+    "asset": "ko_150",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.45,
+     0.45
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_61",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "at": 1
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_47",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "at": 2
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_47",
+    "zoom": [
+     1.4,
+     1.55
+    ],
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "at": 3
+   }
+  ],
+  "m07": [
+   {
+    "kind": "photo",
+    "asset": "ko_4",
+    "zoom": [
+     1.3,
+     1.45
+    ],
+    "focus": [
+     0.6,
+     0.3
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "脳が小さすぎる",
+      "x": 0.5,
+      "y": 0.78,
+      "size": 215
+     }
+    ],
+    "vignette": 1.4,
+    "shake": 1
+   }
+  ],
+  "m08": [
+   {
+    "kind": "gfx",
+    "name": "brain"
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_67",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.45,
+     0.4
+    ],
+    "at": 2
+   },
+   {
+    "kind": "gfx",
+    "name": "brain",
+    "at": 3
+   }
+  ],
+  "m09": [
+   {
+    "kind": "photo",
+    "asset": "ko_3",
+    "zoom": [
+     1.3,
+     1.45
+    ],
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_3",
+    "zoom": [
+     1.9,
+     2.1
+    ],
+    "focus": [
+     0.5,
+     0.33
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "見た目通り",
+      "at": 0.4,
+      "x": 0.75,
+      "y": 0.25,
+      "size": 130
+     }
+    ]
+   }
+  ],
+  "m10": [
+   {
+    "kind": "photo",
+    "asset": "ko_152",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.6,
+     0.5
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "plate",
+    "at": 1
+   }
+  ],
+  "m11": [
+   {
+    "kind": "photo",
+    "asset": "ko_116",
+    "zoom": [
+     1,
+     1.12
+    ],
+    "focus": [
+     0.45,
+     0.4
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_116",
+    "zoom": [
+     1.5,
+     1.65
+    ],
+    "focus": [
+     0.42,
+     0.32
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "脳みそ休業",
+      "at": 0.4,
+      "x": 0.75,
+      "y": 0.25,
+      "size": 130
+     }
+    ]
+   }
+  ],
+  "m12": [
+   {
+    "kind": "photo",
+    "asset": "ko_45",
+    "zoom": [
+     1.3,
+     1.45
+    ],
+    "focus": [
+     0.55,
+     0.4
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_76",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.55,
+     0.35
+    ],
+    "at": 1
+   },
+   {
+    "kind": "gfx",
+    "name": "cereal",
+    "at": 2
+   }
+  ],
+  "m13": [
+   {
+    "kind": "photo",
+    "asset": "ko_149",
+    "zoom": [
+     1.4,
+     1.55
+    ],
+    "focus": [
+     0.42,
+     0.35
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_149",
+    "zoom": [
+     1.9,
+     2.1
+    ],
+    "focus": [
+     0.42,
+     0.33
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "判断ミス",
+      "at": 0.4,
+      "x": 0.75,
+      "y": 0.25,
+      "size": 150
+     }
+    ]
+   }
+  ],
+  "m14": [
+   {
+    "kind": "photo",
+    "asset": "ko_31",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_93",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.55,
+     0.45
+    ],
+    "at": 1
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_95",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "at": 2
+   }
+  ],
+  "m15": [
+   {
+    "kind": "photo",
+    "asset": "ko_151",
+    "zoom": [
+     1,
+     1.15
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "1日最大20時間寝る",
+      "x": 0.5,
+      "y": 0.78,
+      "size": 185
+     }
+    ],
+    "vignette": 1.4,
+    "shake": 1
+   }
+  ],
+  "m15b": [
+   {
+    "kind": "photo",
+    "asset": "ko_128",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_162",
+    "zoom": [
+     1.4,
+     1.55
+    ],
+    "focus": [
+     0.55,
+     0.4
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "休みすぎ",
+      "at": 0.4,
+      "x": 0.75,
+      "y": 0.25,
+      "size": 140
+     }
+    ]
+   }
+  ],
+  "m16": [
+   {
+    "kind": "photo",
+    "asset": "ko_133",
+    "zoom": [
+     1.5,
+     1.65
+    ],
+    "focus": [
+     0.55,
+     0.3
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "brain",
+    "at": 1
+   }
+  ],
+  "m17": [
+   {
+    "kind": "photo",
+    "asset": "ko_22",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.45,
+     0.35
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_1",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.45,
+     0.3
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "気づかない",
+      "at": 0.4,
+      "x": 0.75,
+      "y": 0.25,
+      "size": 130
+     }
+    ]
+   }
+  ],
+  "m18": [
+   {
+    "kind": "photo",
+    "asset": "ko_152",
+    "zoom": [
+     1.3,
+     1.45
+    ],
+    "focus": [
+     0.65,
+     0.45
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_128",
+    "zoom": [
+     1,
+     1.12
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "1人前",
+      "at": 0.4,
+      "x": 0.8,
+      "y": 0.25,
+      "size": 150
+     }
+    ]
+   }
+  ],
+  "m19": [
+   {
+    "kind": "photo",
+    "asset": "ko_162",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_89",
+    "zoom": [
+     1.3,
+     1.45
+    ],
+    "focus": [
+     0.45,
+     0.35
+    ],
+    "at": 1
+   }
+  ],
+  "m20": [
+   {
+    "kind": "photo",
+    "asset": "ko_2",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_145",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.45,
+     0.4
+    ],
+    "at": 1
+   }
+  ],
+  "m21": [
+   {
+    "kind": "photo",
+    "asset": "ko_4",
+    "zoom": [
+     1.6,
+     1.8
+    ],
+    "focus": [
+     0.6,
+     0.28
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "コアラです",
+      "x": 0.5,
+      "y": 0.78,
+      "size": 240
+     }
+    ],
+    "vignette": 1.4,
+    "shake": 1
+   }
+  ]
+ },
+ "shorts": {
+  "s01": [
+   {
+    "kind": "photo",
+    "asset": "ko_61",
+    "zoom": [
+     1,
+     1.08
+    ],
+    "focus": [
+     0.48,
+     0.45
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "コアラの",
+      "x": 0.5,
+      "y": 0.56,
+      "size": 150,
+      "grad": [
+       "#FF3A2E",
+       "#B00010",
+       "#3A0004"
+      ],
+      "glow": "#000000"
+     },
+     {
+      "type": "impact",
+      "text": "離乳食が汚すぎる",
+      "x": 0.5,
+      "y": 0.65,
+      "size": 150,
+      "grad": [
+       "#FF3A2E",
+       "#B00010",
+       "#3A0004"
+      ],
+      "glow": "#000000"
+     }
+    ]
+   }
+  ],
+  "s02": [
+   {
+    "kind": "photo",
+    "asset": "ko_47",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.42,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_137",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "対象：コアラ",
+      "x": 0.3,
+      "y": 0.2
+     }
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_0",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "at": 2
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_0",
+    "zoom": [
+     1.4,
+     1.55
+    ],
+    "focus": [
+     0.75,
+     0.55
+    ],
+    "at": 3
+   }
+  ],
+  "s03": [
+   {
+    "kind": "photo",
+    "asset": "ko_4",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.6,
+     0.4
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_138",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "at": 1
+   }
+  ],
+  "s04": [
+   {
+    "kind": "photo",
+    "asset": "ko_3",
+    "zoom": [
+     1.3,
+     1.45
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "お母さんの",
+      "x": 0.5,
+      "y": 0.6,
+      "size": 160
+     },
+     {
+      "type": "impact",
+      "text": "ウンコ",
+      "x": 0.5,
+      "y": 0.71,
+      "size": 240
+     }
+    ],
+    "vignette": 1.2,
+    "shake": 1
+   }
+  ],
+  "s05": [
+   {
+    "kind": "gfx",
+    "name": "flow",
+    "opt": {
+     "top": "離乳食の作り方",
+     "items": [
+      [
+       "母親の\n腸"
+      ],
+      [
+       "柔らかい\nフン",
+       "#C9A56A"
+      ],
+      [
+       "赤ちゃん\nの口"
+      ]
+     ],
+     "sub": "袋から顔を出して尻をこする"
+    }
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_0",
+    "zoom": [
+     1.3,
+     1.45
+    ],
+    "focus": [
+     0.6,
+     0.55
+    ],
+    "at": 2
+   }
+  ],
+  "s06": [
+   {
+    "kind": "photo",
+    "asset": "ko_2",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_2",
+    "zoom": [
+     1.5,
+     1.65
+    ],
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "清潔感ゼロ",
+      "at": 0.3,
+      "x": 0.5,
+      "y": 0.27,
+      "size": 140
+     }
+    ]
+   }
+  ],
+  "s07": [
+   {
+    "kind": "gfx",
+    "name": "flow",
+    "opt": {
+     "top": "フンの中身",
+     "items": [
+      [
+       "母親の\n細菌",
+       "#8CC152"
+      ],
+      [
+       "赤ちゃん\nの腸"
+      ],
+      [
+       "葉っぱを\n分解"
+      ]
+     ],
+     "sub": "葉っぱを食べる準備です"
+    }
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_45",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.55,
+     0.4
+    ],
+    "at": 2
+   }
+  ],
+  "s08": [
+   {
+    "kind": "photo",
+    "asset": "ko_67",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.4,
+     0.45
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "ko_116",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.45,
+     0.4
+    ],
+    "at": 1
+   }
+  ],
+  "s09": [
+   {
+    "kind": "photo",
+    "asset": "ko_149",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.42,
+     0.4
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "コアラです",
+      "x": 0.5,
+      "y": 0.6,
+      "size": 190
+     }
+    ],
+    "vignette": 1.2,
+    "shake": 1
+   }
+  ]
+ }
+}

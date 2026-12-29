@@ -1,0 +1,98 @@
+{
+ "pid": "005_koala",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "005_koala-main",
+   "type": "regularVideo",
+   "title": "コアラの頭が悪すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/005_koala/main.mp4",
+    "bytes": 38788989,
+    "sha256": "db7f4b935bdd9e9b8ae5bc388818f74c3ab634c19eef796b62bb3ce3e0b2825d"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/005_koala/thumbnail_01.png",
+    "bytes": 1514550,
+    "sha256": "df1fc5373b06429a8a8c7e1c5862386918f39aff686efe8ba76d5812703501e2"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/005_koala/description.txt",
+   "description": "ゾウ並みの低い声と、人間そっくりの指紋を持つコアラ。\nところが、肝心の脳は体重の約0.2%しかありません。\n皿に乗せた葉っぱも食べ物だと分からないと言われる、残念な頭の中身を解説しました。\n\n※声の話はオスの鳴き声です。皿の話は広く紹介されているもので、元になった実験は確認できていません。脳が小さいのは、栄養の少ない食事に合わせた省エネだとも考えられています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#コアラ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "コアラ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "005_koala-shorts",
+   "type": "short",
+   "title": "コアラの離乳食が汚すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/005_koala/shorts.mp4",
+    "bytes": 12537714,
+    "sha256": "ef494977a91b4e9e2466a0925841804cd4688ec0631dc8d72a2b556cb3897e9c"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/005_koala/description_shorts.txt",
+   "description": "コアラの赤ちゃんの離乳食は、お母さんのフン。\nユーカリの葉を消化する細菌を、これでもらいます。\n\n※「パップ」と呼ばれる、普段のフンとは違う特別に柔らかいフンです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#コアラ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "コアラ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "005_koala-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/005_koala/shorts.mp4",
+    "bytes": 12537714,
+    "sha256": "ef494977a91b4e9e2466a0925841804cd4688ec0631dc8d72a2b556cb3897e9c"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/005_koala/cover_shorts.png",
+    "bytes": 4810207,
+    "sha256": "c487759cb234a97e662362f1d4b534ca2092aed4d68505cb4db3fc8e05dd239f"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/005_koala/caption_sns.txt",
+   "caption": "コアラの離乳食が汚すぎる\n\nコアラの赤ちゃんの離乳食は、お母さんのフン。\nユーカリの葉を消化する細菌を、これでもらいます。\n\n※「パップ」と呼ばれる、普段のフンとは違う特別に柔らかいフンです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#コアラ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "005_koala-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/005_koala/shorts.mp4",
+    "bytes": 12537714,
+    "sha256": "ef494977a91b4e9e2466a0925841804cd4688ec0631dc8d72a2b556cb3897e9c"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/005_koala/cover_shorts.png",
+    "bytes": 4810207,
+    "sha256": "c487759cb234a97e662362f1d4b534ca2092aed4d68505cb4db3fc8e05dd239f"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/005_koala/caption_sns.txt",
+   "caption": "コアラの離乳食が汚すぎる\n\nコアラの赤ちゃんの離乳食は、お母さんのフン。\nユーカリの葉を消化する細菌を、これでもらいます。\n\n※「パップ」と呼ばれる、普段のフンとは違う特別に柔らかいフンです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#コアラ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

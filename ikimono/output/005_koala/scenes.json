@@ -1,0 +1,1709 @@
+{
+ "main": {
+  "duration": 107.31,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 1.933,
+    "narration": "コアラの頭が、悪すぎる。",
+    "subtitle": "コアラの頭が悪すぎる。",
+    "kana": "コ'アラノ/アタマ'ガ、ワルスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_149",
+      "zoom": [
+       1,
+       1.06
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "コアラの",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "頭が悪すぎる",
+        "x": 0.5,
+        "y": 0.8,
+        "size": 190,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.933333333333333,
+      "source": "https://www.inaturalist.org/observations/328248107"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.933,
+    "end": 9.365,
+    "narration": "この、ボーッとした顔の生き物は、コアラと言い、オーストラリアの木の上で暮らす、体重、8キロほどの動物です。",
+    "subtitle": "このボーッとした顔の生き物はコアラと言い、オーストラリアの木の上で暮らす、体重8キロほどの動物です。",
+    "kana": "コノ'、ボオット'/_シタ'/カオノ'/イキ'モノワ、コ'アラト/イイ'、オオ_ストラ'リアノ/キ'ノ/ウエデ'/クラス'、タイジュウ'、ハ_チキロホドノ'/ドオブツデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "brain98",
+     "voice"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_138",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 2.933333333333333,
+      "end": 4.933333333333334,
+      "source": "https://www.inaturalist.org/observations/191663109"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_137",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：コアラ",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 4.933333333333334,
+      "end": 5.766666666666667,
+      "source": "https://www.inaturalist.org/observations/191663109"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_26",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2,
+      "start": 5.766666666666667,
+      "end": 7.466666666666667,
+      "source": "https://www.inaturalist.org/observations/120218756"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_8",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 3,
+      "start": 7.466666666666667,
+      "end": 9.533333333333333,
+      "source": "https://www.inaturalist.org/observations/205816189"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 9.545,
+    "end": 15.668,
+    "narration": "こう見えて、オスの鳴き声はすごく、同じ大きさの動物より、約20倍も低い、ゾウ並みの声を出せます。",
+    "subtitle": "こう見えてオスの鳴き声はすごく、同じ大きさの動物より約20倍も低い、ゾウ並みの声を出せます。",
+    "kana": "コオ'/ミエ'テ、オス'ノ/ナキゴ'エワ/スゴ'ク、オナジ'/オオキ'サノ/ドオブツヨ'リ、ヤ'ク/ニジュウ'バイモ/_ヒク'イ、ゾオナミノ'/コ'エオ/ダセマ'_ス",
+    "purpose": "長所1",
+    "references": [
+     "voice"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_133",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.35
+      ],
+      "start": 9.533333333333333,
+      "end": 13.166666666666666,
+      "source": "https://www.inaturalist.org/observations/209021247"
+     },
+     {
+      "kind": "gfx",
+      "name": "voice",
+      "at": 2,
+      "start": 13.166666666666666,
+      "end": 15.833333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 15.848,
+    "end": 21.427,
+    "narration": "さらに、指には、指紋まであって、顕微鏡で見ても、人間と、簡単には見分けられません。",
+    "subtitle": "さらに指には指紋まであって、顕微鏡で見ても、人間と簡単には見分けられません。",
+    "kana": "サ'ラニ、ユビ'ニワ、シモンマ'デ/ア'ッテ、ケンビキョオデ'/ミ'テモ、ニンゲント'、カンタンニワ'/ミワケラレマセ'ン",
+    "purpose": "長所2",
+    "references": [
+     "finger"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_22",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 15.833333333333334,
+      "end": 18.2,
+      "source": "https://www.inaturalist.org/observations/198609778"
+     },
+     {
+      "kind": "gfx",
+      "name": "finger",
+      "at": 1,
+      "start": 18.2,
+      "end": 21.6,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 21.607,
+    "end": 26.823,
+    "narration": "そのうえ、毒のある、ユーカリの葉を、お腹の細菌の力も借りて、毎日食べています。",
+    "subtitle": "そのうえ毒のあるユーカリの葉を、お腹の細菌の力も借りて毎日食べています。",
+    "kana": "ソノウエ'、ドク'ノ/ア'ル、ユウカリノ'/ハオ'、オナカノ'/サイキンノ'/_チカラ'モ/カリテ'、マ'イニ_チ/タベ'テ/イマ'_ス",
+    "purpose": "長所3",
+    "references": [
+     "pap",
+     "natgeo",
+     "lazoo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_45",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 21.6,
+      "end": 25.833333333333332,
+      "source": "https://www.inaturalist.org/observations/262236073"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_89",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2,
+      "start": 25.833333333333332,
+      "end": 27.133333333333333,
+      "source": "https://www.inaturalist.org/observations/199085019"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 27.123,
+    "end": 33.021,
+    "narration": "そんな、特別な体を持つ、コアラですが、残念ながら、頭の中身が、まったく足りていません。",
+    "subtitle": "そんな特別な体を持つコアラですが、残念ながら、頭の中身がまったく足りていません。",
+    "kana": "ソンナ'、トクベツナ'/カラダオ'/モ'ツ、コ'アラデ_スガ、ザンネンナ'ガラ、アタマ'ノ/ナカ'ミガ、マッタ_ク'/タリテ'/イマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "brain98"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_150",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 27.133333333333333,
+      "end": 29.066666666666666,
+      "source": "https://www.inaturalist.org/observations/328248107"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_61",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1,
+      "start": 29.066666666666666,
+      "end": 29.9,
+      "source": "https://www.inaturalist.org/observations/183808890"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_47",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2,
+      "start": 29.9,
+      "end": 31.9,
+      "source": "https://www.inaturalist.org/observations/262236073"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_47",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 3,
+      "start": 31.9,
+      "end": 33.43333333333333,
+      "source": "https://www.inaturalist.org/observations/262236073"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 33.421,
+    "end": 34.979,
+    "narration": "脳が、小さすぎる。",
+    "subtitle": "脳が小さすぎる。",
+    "kana": "ノ'オガ、チイサスギ'ル",
+    "purpose": "特大テロップ1",
+    "references": [
+     "brain98"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_4",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.6,
+       0.3
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "脳が小さすぎる",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 215
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 33.43333333333333,
+      "end": 35.733333333333334,
+      "source": "https://www.inaturalist.org/observations/418394339"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 35.729,
+    "end": 43.633,
+    "narration": "脳の重さは、約19グラムで、体重の、0.2パーセントほどしかありません。しかも、表面にはシワがほとんどなく、ツルツルです。",
+    "subtitle": "脳の重さは約19グラムで、体重の0.2%ほどしかありません。しかも表面にはシワがほとんどなく、ツルツルです。",
+    "kana": "ノ'オノ/オモ'サワ、ヤ'クジュウ/キュウグ'ラムデ、タイジュウノ'、レ'エテン/ニパアセントホド_シカ'/アリマセ'ン、_シカ'モ、ヒョオメ'ンニワ/シワガ'/ホト'ンド/ナ'ク、ツル'ツルデ_ス",
+    "purpose": "短所1",
+    "references": [
+     "brain98",
+     "brain26"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "brain",
+      "start": 35.733333333333334,
+      "end": 40.63333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_67",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 2,
+      "start": 40.63333333333333,
+      "end": 42.96666666666667,
+      "source": "https://www.inaturalist.org/observations/265802941"
+     },
+     {
+      "kind": "gfx",
+      "name": "brain",
+      "at": 3,
+      "start": 42.96666666666667,
+      "end": 43.8,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 43.813,
+    "end": 47.685,
+    "narration": "見るからに、頭が悪そうな顔ですが、中身も、見た目通りでした。",
+    "subtitle": "見るからに頭が悪そうな顔ですが、中身も見た目通りでした。",
+    "kana": "ミ'ルカラニ、アタマ'ガ/ワル'ソオナ/カオデ'_スガ、ナカ'ミモ、ミタメド'オリデ_シタ",
+    "purpose": "短所1への悪口",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_3",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "start": 43.8,
+      "end": 46.13333333333333,
+      "source": "https://www.inaturalist.org/observations/418394339"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_3",
+      "zoom": [
+       1.9,
+       2.1
+      ],
+      "focus": [
+       0.5,
+       0.33
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "見た目通り",
+        "at": 0.4,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 130
+       }
+      ],
+      "start": 46.13333333333333,
+      "end": 48.03333333333333,
+      "source": "https://www.inaturalist.org/observations/418394339"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 48.035,
+    "end": 54.499,
+    "narration": "実際、大好物の葉っぱも、枝から取って、皿に乗せると、食べ物だと分からず、食べないと言われています。",
+    "subtitle": "実際、大好物の葉っぱも、枝から取って皿に乗せると、食べ物だと分からず食べないと言われています。",
+    "kana": "ジッサイ'、ダイコ'オブツノ/ハッパモ'、エダカラ'/ト'ッテ、サラニ'/ノセルト'、タベモ'ノダト/ワカラ'ズ、タベ'ナイト/イワレテ'/イマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "plate"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_152",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 48.03333333333333,
+      "end": 50.03333333333333,
+      "source": "https://www.inaturalist.org/observations/328248107"
+     },
+     {
+      "kind": "gfx",
+      "name": "plate",
+      "at": 1,
+      "start": 50.03333333333333,
+      "end": 54.666666666666664,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 54.679,
+    "end": 58.337,
+    "narration": "目の前のごちそうに気づかないとは、脳みそが、仕事をしていません。",
+    "subtitle": "目の前のごちそうに気づかないとは、脳みそが仕事をしていません。",
+    "kana": "メノマ'エノ/ゴ_チソオニ'/キズカ'ナイトワ、ノオミ'ソガ、シゴトオ'/_シテ'/イマセ'ン",
+    "purpose": "短所2への悪口",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_116",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "start": 54.666666666666664,
+      "end": 56.5,
+      "source": "https://www.inaturalist.org/observations/265803533"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_116",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.42,
+       0.32
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "脳みそ休業",
+        "at": 0.4,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 130
+       }
+      ],
+      "start": 56.5,
+      "end": 58.7,
+      "source": "https://www.inaturalist.org/observations/265803533"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 58.687,
+    "end": 67.679,
+    "narration": "さらに、主食のユーカリは、栄養がとても少なく、1日、500グラムから、1キロ食べても、シリアル、いちにんまえくらいの、エネルギーにしかなりません。",
+    "subtitle": "さらに主食のユーカリは栄養がとても少なく、1日500グラムから1キロ食べても、シリアル1人前くらいのエネルギーにしかなりません。",
+    "kana": "サ'ラニ、_シュショクノ'/ユウカリワ'、エエヨオガ'/トテモ'/_スクナ'ク、イチニチ'、ゴヒャクグ'ラムカラ、イチ'キロ/タベ'テモ、シ'リアル、イチニンマエク'ライノ、エネ'ルギイニ_シカ/ナリマセ'ン",
+    "purpose": "短所3",
+    "references": [
+     "penguins",
+     "lazoo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_45",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "start": 58.7,
+      "end": 60.53333333333333,
+      "source": "https://www.inaturalist.org/observations/262236073"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_76",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.35
+      ],
+      "at": 1,
+      "start": 60.53333333333333,
+      "end": 61.86666666666667,
+      "source": "https://www.inaturalist.org/observations/225445517"
+     },
+     {
+      "kind": "gfx",
+      "name": "cereal",
+      "at": 2,
+      "start": 61.86666666666667,
+      "end": 67.86666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 67.859,
+    "end": 71.923,
+    "narration": "よりによって、それを主食に選ぶ、判断能力が、壊滅的です。",
+    "subtitle": "よりによってそれを主食に選ぶ、判断能力が壊滅的です。",
+    "kana": "ヨリ'ニヨッテ、ソレオ'/_シュショクニ'/エラ'ブ、ハンダンノ'オリョクガ、カイメツ'テキデ_ス",
+    "purpose": "短所3への悪口",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_149",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.42,
+       0.35
+      ],
+      "start": 67.86666666666666,
+      "end": 69.93333333333334,
+      "source": "https://www.inaturalist.org/observations/328248107"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_149",
+      "zoom": [
+       1.9,
+       2.1
+      ],
+      "focus": [
+       0.42,
+       0.33
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "判断ミス",
+        "at": 0.4,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 69.93333333333334,
+      "end": 72.26666666666667,
+      "source": "https://www.inaturalist.org/observations/328248107"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 72.273,
+    "end": 77.159,
+    "narration": "そこで、賢く工夫するかと思えば、エネルギーを節約するために、ひたすら寝るだけです。",
+    "subtitle": "そこで賢く工夫するかと思えば、エネルギーを節約するために、ひたすら寝るだけです。",
+    "kana": "ソコデ'、カ_シコ'_ク/クフウ'/スル'カト/オモ'エバ、エネ'ルギイオ/セツヤ_ク'/スル'/タメ'ニ、_ヒタスラ'/ネルダケデ_ス'",
+    "purpose": "短所4",
+    "references": [
+     "lazoo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_31",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 72.26666666666667,
+      "end": 74.6,
+      "source": "https://www.inaturalist.org/observations/229196069"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_93",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 1,
+      "start": 74.6,
+      "end": 76.2,
+      "source": "https://www.inaturalist.org/observations/270552085"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_95",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2,
+      "start": 76.2,
+      "end": 77.56666666666666,
+      "source": "https://www.inaturalist.org/observations/270552085"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 77.559,
+    "end": 80.652,
+    "narration": "いちにち、最大、20時間、寝る。",
+    "subtitle": "1日最大20時間寝る。",
+    "kana": "イチ'ニチ、サイダイ'、ニジュウジ'カン、ネル'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "lazoo",
+     "ifaw"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_151",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "1日最大20時間寝る",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 185
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 77.56666666666666,
+      "end": 81.26666666666667,
+      "source": "https://www.inaturalist.org/observations/328248107"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 81.252,
+    "end": 83.897,
+    "narration": "ただでさえ足りない頭を、さらに休ませています。",
+    "subtitle": "ただでさえ足りない頭を、さらに休ませています。",
+    "kana": "タ'ダデサエ/タリナイ'/アタマ'オ、サ'ラニ/ヤス'マセテ/イマ'_ス",
+    "purpose": "短所4への悪口",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_128",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 81.26666666666667,
+      "end": 82.7,
+      "source": "https://www.inaturalist.org/observations/327700135"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_162",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "休みすぎ",
+        "at": 0.4,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 82.7,
+      "end": 84.23333333333333,
+      "source": "https://www.inaturalist.org/observations/293647251"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 84.247,
+    "end": 87.479,
+    "narration": "声だけはゾウ並みですが、脳みそは、19グラムです。",
+    "subtitle": "声だけはゾウ並みですが、脳みそは19グラムです。",
+    "kana": "コエダケワ'/ゾオナミデ'_スガ、ノオミ'ソワ、ジュウ'/キュウグ'ラムデ_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "voice",
+     "brain98"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_133",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.55,
+       0.3
+      ],
+      "start": 84.23333333333333,
+      "end": 85.73333333333333,
+      "source": "https://www.inaturalist.org/observations/209021247"
+     },
+     {
+      "kind": "gfx",
+      "name": "brain",
+      "at": 1,
+      "start": 85.73333333333333,
+      "end": 87.66666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 87.679,
+    "end": 91.541,
+    "narration": "人間そっくりの指紋があるのに、皿の葉っぱには、気づかないそうです。",
+    "subtitle": "人間そっくりの指紋があるのに、皿の葉っぱには気づかないそうです。",
+    "kana": "ニンゲン'/ソック'リノ/シモンガ'/ア'ルノニ、サラノ'/ハッパニワ'、キズカ'ナイ/ソオデ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "finger",
+     "plate"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_22",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "start": 87.66666666666667,
+      "end": 89.5,
+      "source": "https://www.inaturalist.org/observations/198609778"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_1",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.3
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "気づかない",
+        "at": 0.4,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 130
+       }
+      ],
+      "start": 89.5,
+      "end": 91.73333333333333,
+      "source": "https://www.inaturalist.org/observations/418394339"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 91.741,
+    "end": 96.722,
+    "narration": "毒の葉を、食べる根性がありながら、もらえる力は、シリアル、いちにんまえです。",
+    "subtitle": "毒の葉を食べる根性がありながら、もらえる力はシリアル1人前です。",
+    "kana": "ドク'ノ/ハオ'、タベ'ル/コ'ンジョオガ/アリナ'ガラ、モラエル'/_チカラ'ワ、シ'リアル、イチニンマ'エデ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "penguins",
+     "lazoo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_152",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.65,
+       0.45
+      ],
+      "start": 91.73333333333333,
+      "end": 94.1,
+      "source": "https://www.inaturalist.org/observations/328248107"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_128",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "1人前",
+        "at": 0.4,
+        "x": 0.8,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 94.1,
+      "end": 96.93333333333334,
+      "source": "https://www.inaturalist.org/observations/327700135"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 96.922,
+    "end": 100.73,
+    "narration": "挙げ句の果てに、起きたと思えば、また、ユーカリを食べています。",
+    "subtitle": "挙げ句の果てに、起きたと思えばまたユーカリを食べています。",
+    "kana": "アゲクノ'/ハテ'ニ、オキ'タト/オモ'エバ、マタ'、ユウカリオ'/タベ'テ/イマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "lazoo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_162",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 96.93333333333334,
+      "end": 99.0,
+      "source": "https://www.inaturalist.org/observations/293647251"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_89",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "at": 1,
+      "start": 99.0,
+      "end": 101.16666666666667,
+      "source": "https://www.inaturalist.org/observations/199085019"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 101.18,
+    "end": 104.583,
+    "narration": "それが、脳みそをケチって寝続ける、天才的なバカ、",
+    "subtitle": "それが、脳みそをケチって寝続ける天才的なバカ、",
+    "kana": "ソレガ'、ノオミ'ソオ/ケ'チッテ/ネツズケ'ル、テンサイ'テキナ/バ'カ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_2",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 101.16666666666667,
+      "end": 103.63333333333334,
+      "source": "https://www.inaturalist.org/observations/418394339"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_145",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1,
+      "start": 103.63333333333334,
+      "end": 104.96666666666667,
+      "source": "https://www.inaturalist.org/observations/67443362"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 104.983,
+    "end": 105.708,
+    "narration": "コアラです。",
+    "subtitle": "コアラです。",
+    "kana": "コ'アラデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_4",
+      "zoom": [
+       1.6,
+       1.8
+      ],
+      "focus": [
+       0.6,
+       0.28
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "コアラです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 240
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 104.96666666666667,
+      "end": 107.3,
+      "source": "https://www.inaturalist.org/observations/418394339"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 37.23,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.189,
+    "narration": "コアラの離乳食が、汚すぎる。",
+    "subtitle": "コアラの離乳食が汚すぎる。",
+    "kana": "コ'アラノ/リニュ'ウショクガ、_キタナスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_61",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.48,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "コアラの",
+        "x": 0.5,
+        "y": 0.56,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "離乳食が汚すぎる",
+        "x": 0.5,
+        "y": 0.65,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.0,
+      "source": "https://www.inaturalist.org/observations/183808890"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.989,
+    "end": 8.376,
+    "narration": "この、鼻のでかい生き物は、コアラと言い、赤ちゃんを、お腹の袋に入れて、大事に育てます。",
+    "subtitle": "この鼻のでかい生き物はコアラと言い、赤ちゃんをお腹の袋に入れて大事に育てます。",
+    "kana": "コノ'、ハナノ'/デカ'イ/イキ'モノワ、コ'アラト/イイ'、ア'カチャンオ、オナカノ'/_フクロ'ニ/イレテ'、ダイジニ'/ソダテマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "pap",
+     "natgeo"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_47",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.42,
+       0.5
+      ],
+      "start": 3.0,
+      "end": 4.7,
+      "source": "https://www.inaturalist.org/observations/262236073"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_137",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：コアラ",
+        "x": 0.3,
+        "y": 0.2
+       }
+      ],
+      "start": 4.7,
+      "end": 5.5,
+      "source": "https://www.inaturalist.org/observations/191663109"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_0",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2,
+      "start": 5.5,
+      "end": 7.433333333333334,
+      "source": "https://www.inaturalist.org/observations/190585782"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_0",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.75,
+       0.55
+      ],
+      "at": 3,
+      "start": 7.433333333333334,
+      "end": 8.566666666666666,
+      "source": "https://www.inaturalist.org/observations/190585782"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.556,
+    "end": 12.641,
+    "narration": "そんな、子供思いのコアラですが、離乳食に、とんでもない物を出します。",
+    "subtitle": "そんな子供思いのコアラですが、離乳食にとんでもない物を出します。",
+    "kana": "ソンナ'、コドモオモ'イノ/コ'アラデ_スガ、リニュ'ウショクニ、トンデモナイ'/モノ'オ/ダシマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_4",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 8.566666666666666,
+      "end": 10.6,
+      "source": "https://www.inaturalist.org/observations/418394339"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_138",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1,
+      "start": 10.6,
+      "end": 13.033333333333333,
+      "source": "https://www.inaturalist.org/observations/191663109"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 13.041,
+    "end": 14.545,
+    "narration": "お母さんの、ウンコ。",
+    "subtitle": "お母さんのウンコ。",
+    "kana": "オカ'アサンノ、ウ'ンコ",
+    "purpose": "特大テロップ",
+    "references": [
+     "natgeo",
+     "pap"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_3",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "お母さんの",
+        "x": 0.5,
+        "y": 0.6,
+        "size": 160
+       },
+       {
+        "type": "impact",
+        "text": "ウンコ",
+        "x": 0.5,
+        "y": 0.71,
+        "size": 240
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 13.033333333333333,
+      "end": 15.233333333333333,
+      "source": "https://www.inaturalist.org/observations/418394339"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 15.245,
+    "end": 20.835,
+    "narration": "パップという、柔らかいフンで、赤ちゃんが、母親の尻を、頭でこすって、出してもらいます。",
+    "subtitle": "パップという柔らかいフンで、赤ちゃんが母親の尻を頭でこすって出してもらいます。",
+    "kana": "パ'ッ_プト/イウ'、ヤワラカ'イ/フ'ンデ、ア'カチャンガ、ハハオヤノ'/シリ'オ、アタマ'デ/コス'ッテ、ダ'_シテ/モライマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "pap"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "flow",
+      "opt": {
+       "top": "離乳食の作り方",
+       "items": [
+        [
+         "母親の\n腸"
+        ],
+        [
+         "柔らかい\nフン",
+         "#C9A56A"
+        ],
+        [
+         "赤ちゃん\nの口"
+        ]
+       ],
+       "sub": "袋から顔を出して尻をこする",
+       "head": "ミス報告書"
+      },
+      "start": 15.233333333333333,
+      "end": 18.966666666666665,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_0",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "at": 2,
+      "start": 18.966666666666665,
+      "end": 21.0,
+      "source": "https://www.inaturalist.org/observations/190585782"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 21.015,
+    "end": 24.78,
+    "narration": "赤ちゃんのごはんが、尻から出るとは、清潔感が、ゼロです。",
+    "subtitle": "赤ちゃんのごはんが尻から出るとは、清潔感がゼロです。",
+    "kana": "ア'カチャンノ/ゴ'ハンガ、シリ'カラ/デ'ルトワ、セエケツ'カンガ、ゼ'ロデ_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_2",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 21.0,
+      "end": 23.233333333333334,
+      "source": "https://www.inaturalist.org/observations/418394339"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_2",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "清潔感ゼロ",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 140
+       }
+      ],
+      "start": 23.233333333333334,
+      "end": 25.066666666666666,
+      "source": "https://www.inaturalist.org/observations/418394339"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 25.08,
+    "end": 30.595,
+    "narration": "ただ、これで、母親の腸の細菌をもらい、ユーカリの葉っぱを、消化できるからだになります。",
+    "subtitle": "ただ、これで母親の腸の細菌をもらい、ユーカリの葉っぱを消化できる体になります。",
+    "kana": "タ'ダ、コレデ'、ハハオヤノ'/チョ'オノ/サイキンオ'/モライ'、ユウカリノ'/ハッパオ'、ショオカ'/デキルカラダニ'/ナリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "pap",
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "flow",
+      "opt": {
+       "top": "フンの中身",
+       "items": [
+        [
+         "母親の\n細菌",
+         "#8CC152"
+        ],
+        [
+         "赤ちゃん\nの腸"
+        ],
+        [
+         "葉っぱを\n分解"
+        ]
+       ],
+       "sub": "葉っぱを食べる準備です",
+       "head": "ミス報告書"
+      },
+      "start": 25.066666666666666,
+      "end": 29.133333333333333,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_45",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 2,
+      "start": 29.133333333333333,
+      "end": 30.766666666666666,
+      "source": "https://www.inaturalist.org/observations/262236073"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 30.775,
+    "end": 34.956,
+    "narration": "それが、母親の尻から、離乳食をもらう、意味不明な生き物、",
+    "subtitle": "それが、母親の尻から離乳食をもらう意味不明な生き物、",
+    "kana": "ソレガ'、ハハオヤノ'/シリ'カラ、リニュ'ウショクオ/モラウ'、イ'ミ/フメエナ'/イキ'モノ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_67",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 30.766666666666666,
+      "end": 32.666666666666664,
+      "source": "https://www.inaturalist.org/observations/265802941"
+     },
+     {
+      "kind": "photo",
+      "asset": "ko_116",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1,
+      "start": 32.666666666666664,
+      "end": 35.3,
+      "source": "https://www.inaturalist.org/observations/265803533"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 35.306,
+    "end": 36.031,
+    "narration": "コアラです。",
+    "subtitle": "コアラです。",
+    "kana": "コ'アラデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ko_149",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.42,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "コアラです",
+        "x": 0.5,
+        "y": 0.6,
+        "size": 190
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 35.3,
+      "end": 37.233333333333334,
+      "source": "https://www.inaturalist.org/observations/328248107"
+     }
+    ]
+   }
+  ]
+ }
+}
