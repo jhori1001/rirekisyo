@@ -1,10 +1,8 @@
 {
  "pid": "007_seahorse",
- "ready": false,
- "blockers": [
-  "チャンネル主の承認がまだ"
- ],
- "approved_at": null,
+ "ready": true,
+ "blockers": [],
+ "approved_at": "2026-12-29 09:58",
  "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
  "videos": [
   {
@@ -13,8 +11,8 @@
    "title": "タツノオトシゴの泳ぎが下手すぎる",
    "video": {
     "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/007_seahorse/main.mp4",
-    "bytes": 38520087,
-    "sha256": "ef832d473cfd175d9d5402d12328747c1854268f435683489c97388708a5d8b6"
+    "bytes": 39280044,
+    "sha256": "b91d70c551a242739b982f193d47aee0e21d4058efb57522fa97675047a353bc"
    },
    "thumbnail": {
     "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/007_seahorse/thumbnail_01.png",

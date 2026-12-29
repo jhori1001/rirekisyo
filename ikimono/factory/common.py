@@ -12,8 +12,8 @@ def sh(*a, **k):
     if r.returncode: raise RuntimeError(f"{a[0]} failed: {r.stderr[-1500:]}")
     return r
 def cens(o):
-    """画面・サムネ・タイトル・概要欄に出す文字の伏せ字(死ぬ→◯ぬ、死んで→◯んで)。声と台本はそのまま。熟語(餓死・必死など)は対象外"""
-    if isinstance(o, str): return re.sub(r"(?<![一-龥])死(?=[ぬんねにの])", "◯", o)
+    """画面・サムネ・タイトル・概要欄に出す文字の伏せ字。「死」はどの形でも◯にする(死ぬ→◯ぬ、死なせた→◯なせた、餓死→餓◯)。声と台本はそのまま"""
+    if isinstance(o, str): return o.replace("死", "◯")
     return json.loads(cens(json.dumps(o, ensure_ascii=False)))
 def proj(pid): return PROJECTS/pid
 def out(pid): (OUTPUT/pid/"work").mkdir(parents=True, exist_ok=True); return OUTPUT/pid
