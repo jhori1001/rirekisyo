@@ -1,0 +1,97 @@
+{
+ "ielc": {
+  "title": "Hippopotamus Fact Sheet: Physical Characteristics",
+  "url": "https://ielc.libguides.com/sdzg/factsheets/hippopotamus/characteristics",
+  "publisher": "San Diego Zoo Wildlife Alliance Library",
+  "facts": [
+   "平均体重はオスが約1546kg、メスが約1385kg"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "behav": {
+  "title": "Hippopotamus Fact Sheet: Behavior",
+  "url": "https://ielc.libguides.com/sdzg/factsheets/hippopotamus/behavior",
+  "publisher": "San Diego Zoo Wildlife Alliance Library",
+  "facts": [
+   "立場の弱いオスは、優位なオスの顔に向けてフンを飛ばすことがよくある",
+   "ナワバリの境目でオス同士がフンを浴びせ合う"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sdzoo": {
+  "title": "Hippo",
+  "url": "https://animals.sandiegozoo.org/node/111",
+  "publisher": "San Diego Zoo",
+  "facts": [
+   "犬歯の長さは51cm",
+   "陸上では時速24km"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "az": {
+  "title": "Inside the World of the Hippopotamus",
+  "url": "https://a-z-animals.com/blog/inside-the-world-of-the-hippopotamus/",
+  "publisher": "A-Z Animals",
+  "facts": [
+   "噛む力はライオンの約3倍とされる"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "natgeo": {
+  "title": "Hippopotamus",
+  "url": "https://www.nationalgeographic.com/animals/mammals/facts/hippopotamus",
+  "publisher": "National Geographic",
+  "facts": [
+   "赤い油のような液体を出し、皮膚を潤し日焼けと細菌から守る",
+   "1日最大16時間を水の中で過ごす",
+   "息は最長約5分止められる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "spray": {
+  "title": "Why Do Hippos Spray Poop?",
+  "url": "https://biologyinsights.com/why-do-hippos-spray-poop-the-science-behind-the-behavior/",
+  "publisher": "Biology Insights",
+  "facts": [
+   "オスは短く平たい尻尾を素早く振り、フンを最大約2mまき散らす。ナワバリの印とされる"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "yale": {
+  "title": "The plural of hippo? Well, one very dirty river",
+  "url": "https://news.yale.edu/2018/05/16/plural-hippo-well-one-very-dirty-river",
+  "publisher": "Yale University",
+  "facts": [
+   "ケニアのマラ川には4000頭以上のカバがいて、毎日約8500kgのフンを出す",
+   "たまったフンが酸素を減らし、増水で下流へ流れて魚の大量死につながる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "live": {
+  "title": "Hippo Poop Suffocates Fish",
+  "url": "https://www.livescience.com/62593-hippo-poop-suffocates-fish.html",
+  "publisher": "Live Science",
+  "facts": [
+   "カバのフンで川の酸素が減り、魚が窒息して死ぬ"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ifaw": {
+  "title": "Hippopotamuses",
+  "url": "https://www.ifaw.org/international/animals/hippopotamuses",
+  "publisher": "IFAW",
+  "facts": [
+   "泳ぐことも浮くこともできず、水の底を歩いて移動する"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

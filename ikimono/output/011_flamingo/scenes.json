@@ -1,0 +1,1668 @@
+{
+ "main": {
+  "duration": 104.32,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.264,
+    "narration": "フラミンゴの住む場所が、ひどすぎる。",
+    "subtitle": "フラミンゴの住む場所がひどすぎる。",
+    "kana": "フラミ'ンゴノ/ス'ム/バショガ'、ヒドスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_203",
+      "zoom": [
+       2.15,
+       2.25
+      ],
+      "focus": [
+       0.8,
+       0.2
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "フラミンゴの住む場所が",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "ひどすぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 210,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.1666666666666665,
+      "source": "https://www.inaturalist.org/observations/371848901"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.164,
+    "end": 7.463,
+    "narration": "この、無駄に派手な生き物は、フラミンゴと言い、世界に、6種類います。",
+    "subtitle": "この無駄に派手な生き物はフラミンゴと言い、世界に6種類います。",
+    "kana": "コノ'、ムダニ'/ハデ'ナ/イキ'モノワ、フラミ'ンゴト/イイ'、セ'カイニ、ロク'シュルイ/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "zoo10"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_201",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 3.1666666666666665,
+      "end": 4.366666666666666,
+      "source": "https://www.inaturalist.org/observations/371848901"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_47",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.2,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：フラミンゴ",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 4.366666666666666,
+      "end": 5.766666666666667,
+      "source": "https://www.inaturalist.org/observations/321104806"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_12",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.6,
+      "start": 5.766666666666667,
+      "end": 7.633333333333334,
+      "source": "https://www.inaturalist.org/observations/187061594"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 7.643,
+    "end": 13.979,
+    "narration": "得意技の、片足立ちは、筋肉の力をほとんど使わず、死んだ後の体でも、立たせることができたほどです。",
+    "subtitle": "得意技の片足立ちは筋肉の力をほとんど使わず、◯んだ後の体でも立たせることができたほどです。",
+    "kana": "トク'イ/ワザ'ノ、カタアシ'ダチワ、キ'ンニクノ/_チカラ'オ/ホト'ンド/_ツカワ'ズ、シンダ'/ア'トノ/カラダデモ'、タタセ'ル/コト'ガ/デキ'タホドデ_ス",
+    "purpose": "長所",
+    "references": [
+     "leg"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_239",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 7.633333333333334,
+      "end": 9.333333333333334,
+      "source": "https://www.inaturalist.org/observations/33617518"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_195",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.7,
+      "start": 9.333333333333334,
+      "end": 11.433333333333334,
+      "source": "https://www.inaturalist.org/observations/254621898"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_13",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.6
+      ],
+      "at": 3.8,
+      "start": 11.433333333333334,
+      "end": 14.166666666666666,
+      "source": "https://www.inaturalist.org/observations/371846020"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 14.159,
+    "end": 19.631,
+    "narration": "頭の中には、塩を捨てる器官があり、しょっぱい水を飲んでも、塩分を、鼻から外に出せます。",
+    "subtitle": "頭の中には塩を捨てる器官があり、しょっぱい水を飲んでも塩分を鼻から外に出せます。",
+    "kana": "アタマ'ノ/ナ'カニワ、シオ'オ/_ステル'/キ'カンガ/ア'リ、ショッパ'イ/ミズオ'/ノ'ンデモ、エ'ンブンオ、ハナカラ'/ソ'トニ/ダセマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "salt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_130",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 14.166666666666666,
+      "end": 15.766666666666667,
+      "source": "https://www.inaturalist.org/observations/321104743"
+     },
+     {
+      "kind": "gfx",
+      "name": "flow",
+      "at": 1.6,
+      "opt": {
+       "top": "塩の捨て方",
+       "items": [
+        [
+         "しょっぱい\n水",
+         "#A9D3E8"
+        ],
+        [
+         "頭の腺で\n塩を集める"
+        ],
+        [
+         "鼻から\n捨てる"
+        ]
+       ],
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 15.766666666666667,
+      "end": 18.366666666666667,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_18",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 4.2,
+      "start": 18.366666666666667,
+      "end": 19.8,
+      "source": "https://www.inaturalist.org/observations/321104803"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 19.811,
+    "end": 24.067,
+    "narration": "ヒナには、夫婦そろって、真っ赤なミルクを出し、口移しで与えます。",
+    "subtitle": "ヒナには夫婦そろって真っ赤なミルクを出し、口移しで与えます。",
+    "kana": "ヒ'ナニワ、フ'ウ_フ/ソロ'ッテ、マッカ'ナ/ミ'ルクオ/ダ'シ、_クチウ'_ツシデ/アタエマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "zoo10"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_80",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 19.8,
+      "end": 21.6,
+      "source": "https://www.inaturalist.org/observations/243386199"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 1.8,
+      "opt": {
+       "top": "ヒナに飲ませるミルクの色",
+       "n": "真っ赤",
+       "sub": "オスもメスも出す",
+       "head": "ミス報告書"
+      },
+      "start": 21.6,
+      "end": 24.233333333333334,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 24.247,
+    "end": 31.585,
+    "narration": "そんな、優雅で高性能な、フラミンゴですが、アフリカの、コフラミンゴという種類は、家選びの、センスが終わっています。",
+    "subtitle": "そんな優雅で高性能なフラミンゴですが、アフリカのコフラミンゴという種類は、家選びのセンスが終わっています。",
+    "kana": "ソンナ'、ユ'ウガデ/コオセ'エノオナ、フラミ'ンゴデ_スガ、アフリカノ'、コフラミ'ンゴト/イウ'/シュ'ルイワ、イエエ'ラビノ、セ'ンスガ/オワッテ'/イマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "smith"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_206",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 24.233333333333334,
+      "end": 25.933333333333334,
+      "source": "https://www.inaturalist.org/observations/390802607"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_218",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.7,
+      "start": 25.933333333333334,
+      "end": 27.633333333333333,
+      "source": "https://www.inaturalist.org/observations/117136408"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_266",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 3.4,
+      "start": 27.633333333333333,
+      "end": 32.0,
+      "source": "https://www.inaturalist.org/observations/259524779"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 31.985,
+    "end": 34.588,
+    "narration": "肌が、焼ける湖で、子育て。",
+    "subtitle": "肌が焼ける湖で子育て。",
+    "kana": "ハ'ダガ、ヤケル'/ミズウ'ミデ、コソ'ダテ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "smith"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_221",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "肌が焼ける湖で子育て",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 180
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 32.0,
+      "end": 35.3,
+      "source": "https://www.inaturalist.org/observations/131647553"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 35.288,
+    "end": 42.509,
+    "narration": "コフラミンゴが、子育てをする、タンザニアの、ナトロンこは、アルカリ性がとても強く、慣れない動物なら、肌が焼けるほどです。",
+    "subtitle": "コフラミンゴが子育てをするタンザニアのナトロン湖は、アルカリ性がとても強く、慣れない動物なら肌が焼けるほどです。",
+    "kana": "コフラミ'ンゴガ、コソ'ダテオ/スル'、タンザニアノ'、ナ'/トロ'ン/コ'ワ、アルカリセエガ'/トテモ'/ツヨ'ク、ナレ'ナイ/ドオブツナラ'、ハ'ダガ/ヤケルホドデ_ス'",
+    "purpose": "短所1",
+    "references": [
+     "nasa",
+     "smith"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_277",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 35.3,
+      "end": 37.3,
+      "source": "https://www.inaturalist.org/observations/63830408"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 2.0,
+      "opt": {
+       "top": "ナトロン湖のアルカリ性",
+       "n": "pH10.5",
+       "sub": "アンモニア水に近い強さ(最大)",
+       "head": "ミス報告書"
+      },
+      "start": 37.3,
+      "end": 39.7,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_212",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.4,
+      "start": 39.7,
+      "end": 42.7,
+      "source": "https://www.inaturalist.org/observations/272660533"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 42.689,
+    "end": 47.127,
+    "narration": "脚の皮膚が厚くて平気とはいえ、そこを選ぶ、危機感のなさは、異常です。",
+    "subtitle": "脚の皮膚が厚くて平気とはいえ、そこを選ぶ危機感のなさは異常です。",
+    "kana": "アシ'ノ/ヒ'フガ/ア_ツクテ'/ヘエ_キトワ'/イ'エ、ソコオ'/エラ'ブ、_キキ'カンノ/ナ'サワ、イジョオデ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "skin"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_251",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.35
+      ],
+      "start": 42.7,
+      "end": 44.3,
+      "source": "https://www.inaturalist.org/observations/112727418"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_199",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.6,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "危機感ゼロ",
+        "at": 0.4,
+        "x": 0.7,
+        "y": 0.22,
+        "size": 125
+       }
+      ],
+      "start": 44.3,
+      "end": 47.46666666666667,
+      "source": "https://www.inaturalist.org/observations/371848901"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 47.477,
+    "end": 50.997,
+    "narration": "湖の、泥の温度は、最高で、50度にもなります。",
+    "subtitle": "湖の泥の温度は最高で50度にもなります。",
+    "kana": "ミズウ'ミノ、ドロ'ノ/オ'ンドワ、サイコオデ'、ゴジュウ'ドニモ/ナリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "nasa"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "num",
+      "opt": {
+       "top": "湖の泥の温度(最高)",
+       "n": "50度",
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 47.46666666666667,
+      "end": 51.166666666666664,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 51.177,
+    "end": 54.387,
+    "narration": "普通の風呂より熱い泥とは、罰ゲームにも、程があります。",
+    "subtitle": "普通の風呂より熱い泥とは、罰ゲームにも程があります。",
+    "kana": "_フツウノ'/フロ'ヨリ/アツ'イ/ドロ'トワ、バツゲ'エムニモ、ホドガ'/アリマ'_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_198",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 51.166666666666664,
+      "end": 52.666666666666664,
+      "source": "https://www.inaturalist.org/observations/215645891"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_198",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "at": 1.5,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "罰ゲーム",
+        "at": 0.3,
+        "x": 0.22,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 52.666666666666664,
+      "end": 54.733333333333334,
+      "source": "https://www.inaturalist.org/observations/215645891"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 54.737,
+    "end": 59.921,
+    "narration": "それなのに、世界の、コフラミンゴの、約75%が、この湖で生まれています。",
+    "subtitle": "それなのに、世界のコフラミンゴの約75%が、この湖で生まれています。",
+    "kana": "ソレナ'ノニ、セ'カイノ、コフラミ'ンゴノ、ヤ'ク/ナ'ナジュウ/ゴパアセ'ントガ、コノ'/ミズウ'ミデ/ウマレテ'/イマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "smith"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_228",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 54.733333333333334,
+      "end": 55.93333333333333,
+      "source": "https://www.inaturalist.org/observations/134339844"
+     },
+     {
+      "kind": "gfx",
+      "name": "pie",
+      "at": 1.2,
+      "opt": {
+       "top": "世界のコフラミンゴが生まれる場所",
+       "k": 0.75,
+       "a": "ナトロン湖",
+       "az": 38,
+       "n": "約75%",
+       "nz": 84,
+       "sub": "が生まれる",
+       "head": "ミス報告書"
+      },
+      "start": 55.93333333333333,
+      "end": 60.1,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 60.101,
+    "end": 64.603,
+    "narration": "人間なら、絶対に預けたくない、考えうる限り、最悪の保育園です。",
+    "subtitle": "人間なら絶対に預けたくない、考えうる限り最悪の保育園です。",
+    "kana": "ニンゲンナラ'、ゼッタイニ'/アズケタク'ナイ、カンガエウ'ル/カ'ギリ、サイアクノ'/ホイク'エンデ_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_260",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.35
+      ],
+      "start": 60.1,
+      "end": 61.5,
+      "source": "https://www.inaturalist.org/observations/141773970"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_260",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.4,
+       0.25
+      ],
+      "at": 1.4,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "最悪",
+        "at": 0.3,
+        "x": 0.78,
+        "y": 0.25,
+        "size": 190
+       }
+      ],
+      "start": 61.5,
+      "end": 64.96666666666667,
+      "source": "https://www.inaturalist.org/observations/141773970"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 64.953,
+    "end": 70.243,
+    "narration": "しかも、暑さをしのぐ方法のひとつは、自分の脚に、フンや尿をかけて、冷やすことです。",
+    "subtitle": "しかも暑さをしのぐ方法の一つは、自分の脚にフンや尿をかけて冷やすことです。",
+    "kana": "_シカ'モ、アツ'サオ/シノ'グ/ホオホオノ'/_ヒト'ツワ、ジブンノ'/アシ'ニ、フ'ンヤ/ニョ'オオ/カケ'テ、ヒヤ'_ス/コト'デ_ス",
+    "purpose": "短所4",
+    "references": [
+     "poop"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_223",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 64.96666666666667,
+      "end": 66.66666666666667,
+      "source": "https://www.inaturalist.org/observations/32137518"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_203",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.8
+      ],
+      "at": 1.7,
+      "start": 66.66666666666667,
+      "end": 68.56666666666666,
+      "source": "https://www.inaturalist.org/observations/371848901"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_200",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 3.6,
+      "start": 68.56666666666666,
+      "end": 70.63333333333334,
+      "source": "https://www.inaturalist.org/observations/371848901"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 70.643,
+    "end": 72.254,
+    "narration": "脚に、ウンコをかける。",
+    "subtitle": "脚にウンコをかける。",
+    "kana": "アシ'ニ、ウ'ンコオ/カケ'ル",
+    "purpose": "特大テロップ2",
+    "references": [
+     "poop"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_201",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.35,
+       0.8
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "脚にウンコをかける",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 190
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 70.63333333333334,
+      "end": 72.96666666666667,
+      "source": "https://www.inaturalist.org/observations/371848901"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 72.954,
+    "end": 75.855,
+    "narration": "いくら暑いとはいえ、やり方が、汚すぎます。",
+    "subtitle": "いくら暑いとはいえ、やり方が汚すぎます。",
+    "kana": "イ'クラ/アツ'イトワ/イ'エ、ヤリカタガ'、_キタナスギマ'_ス",
+    "purpose": "悪口4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_193",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.35
+      ],
+      "start": 72.96666666666667,
+      "end": 74.36666666666666,
+      "source": "https://www.inaturalist.org/observations/245376410"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_193",
+      "zoom": [
+       1.6,
+       1.8
+      ],
+      "focus": [
+       0.57,
+       0.25
+      ],
+      "at": 1.4,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "汚い",
+        "at": 0.3,
+        "x": 0.8,
+        "y": 0.25,
+        "size": 170
+       }
+      ],
+      "start": 74.36666666666666,
+      "end": 76.2,
+      "source": "https://www.inaturalist.org/observations/245376410"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 76.205,
+    "end": 81.315,
+    "narration": "片足でも、完璧に立てるのに、コフラミンゴは、立つ場所を選ぶ頭が、空っぽです。",
+    "subtitle": "片足でも完璧に立てるのに、コフラミンゴは、立つ場所を選ぶ頭が空っぽです。",
+    "kana": "カタアシデモ'、カンペキニ'/タテ'ルノニ、コフラミ'ンゴワ、タ'ツ/バショオ'/エラ'ブ/アタマ'ガ、カラッポデ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "leg",
+     "nasa"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_239",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "start": 76.2,
+      "end": 77.9,
+      "source": "https://www.inaturalist.org/observations/33617518"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_221",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.7,
+      "start": 77.9,
+      "end": 81.5,
+      "source": "https://www.inaturalist.org/observations/131647553"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 81.515,
+    "end": 86.272,
+    "narration": "体に、塩を捨てる器官はあっても、バカを捨てる器官は、付いていなかったようです。",
+    "subtitle": "体に塩を捨てる器官はあっても、バカを捨てる器官は付いていなかったようです。",
+    "kana": "カラダニ'、シオ'オ/_ステル'/キ'カンワ/ア'ッテモ、バ'カオ/_ステル'/キ'カンワ、ツ'イテ/イナカッタ'/ヨ'オデ_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "salt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_131",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 81.5,
+      "end": 83.2,
+      "source": "https://www.inaturalist.org/observations/321104743"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_242",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.7,
+      "start": 83.2,
+      "end": 86.46666666666667,
+      "source": "https://www.inaturalist.org/observations/68706930"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 86.472,
+    "end": 91.379,
+    "narration": "赤いミルクで大事に育てる場所が、よりによって、最高50度の、泥の湖です。",
+    "subtitle": "赤いミルクで大事に育てる場所が、よりによって最高50度の泥の湖です。",
+    "kana": "アカイ'/ミ'ルクデ/ダイジニ'/ソダテ'ル/バショガ'、ヨリ'ニヨッテ、サイコオ'/ゴジュウ'ドノ、ドロ'ノ/ミズウ'ミデ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "zoo10",
+     "nasa",
+     "smith"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_260",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "start": 86.46666666666667,
+      "end": 88.36666666666666,
+      "source": "https://www.inaturalist.org/observations/141773970"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_277",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 1.9,
+      "start": 88.36666666666666,
+      "end": 91.56666666666666,
+      "source": "https://www.inaturalist.org/observations/63830408"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 91.579,
+    "end": 95.963,
+    "narration": "敵が近づきにくい湖ですが、誰だって、近づきたくないだけの話です。",
+    "subtitle": "敵が近づきにくい湖ですが、誰だって近づきたくないだけの話です。",
+    "kana": "テキガ'/_チカズキニク'イ/ミズウ'ミデ_スガ、ダ'レダッテ、_チカズ_キタク'ナイダケノ/ハナシ'デ_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "natron"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_214",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 91.56666666666666,
+      "end": 93.26666666666667,
+      "source": "https://www.inaturalist.org/observations/134339849"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_268",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.7,
+      "start": 93.26666666666667,
+      "end": 96.4,
+      "source": "https://www.inaturalist.org/observations/193232760"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 96.413,
+    "end": 101.522,
+    "narration": "それが、敵も嫌がる湖に、大勢で押し寄せる、ド派手な、変人集団、",
+    "subtitle": "それが、敵も嫌がる湖に大勢で押し寄せるド派手な変人集団、",
+    "kana": "ソレガ'、テキモ'/イヤガ'ル/ミズウ'ミニ、オオゼ'エデ/オシヨセ'ル、ド'ハデナ、ヘンジンシュ'ウダン",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_226",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.35
+      ],
+      "start": 96.4,
+      "end": 98.1,
+      "source": "https://www.inaturalist.org/observations/32137518"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_211",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 1.7,
+      "start": 98.1,
+      "end": 101.93333333333334,
+      "source": "https://www.inaturalist.org/observations/272660901"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 101.922,
+    "end": 102.925,
+    "narration": "フラミンゴです。",
+    "subtitle": "フラミンゴです。",
+    "kana": "フラミ'ンゴデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_196",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.25
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "フラミンゴです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 220
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 101.93333333333334,
+      "end": 104.33333333333333,
+      "source": "https://www.inaturalist.org/observations/254621898"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 36.64,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.264,
+    "narration": "フラミンゴのピンクが、嘘すぎる。",
+    "subtitle": "フラミンゴのピンクが嘘すぎる。",
+    "kana": "フラミ'ンゴノ/ピ'ンクガ、ウ'ソ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_130",
+      "zoom": [
+       1.35,
+       1.45
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "フラミンゴの",
+        "x": 0.5,
+        "y": 0.66,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "ピンクが嘘すぎる",
+        "x": 0.5,
+        "y": 0.75,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.1666666666666665,
+      "source": "https://www.inaturalist.org/observations/321104743"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.164,
+    "end": 8.38,
+    "narration": "この、自己主張の激しい生き物は、フラミンゴと言い、鮮やかな、ピンク色で有名です。",
+    "subtitle": "この自己主張の激しい生き物はフラミンゴと言い、鮮やかなピンク色で有名です。",
+    "kana": "コノ'、ジコシュ'チョオノ/ハゲシ'イ/イキ'モノワ、フラミ'ンゴト/イイ'、アザ'ヤカナ、ピンクイロデ'/ユウメエデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "pink"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_47",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 3.1666666666666665,
+      "end": 4.666666666666667,
+      "source": "https://www.inaturalist.org/observations/321104806"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_195",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 1.5,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：フラミンゴ",
+        "x": 0.35,
+        "y": 0.2
+       }
+      ],
+      "start": 4.666666666666667,
+      "end": 6.166666666666667,
+      "source": "https://www.inaturalist.org/observations/254621898"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_80",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 3.0,
+      "start": 6.166666666666667,
+      "end": 8.566666666666666,
+      "source": "https://www.inaturalist.org/observations/243386199"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.56,
+    "end": 13.755,
+    "narration": "そんな、美しい羽を持つ、フラミンゴですが、その色は、自分の力ではありません。",
+    "subtitle": "そんな美しい羽を持つフラミンゴですが、その色は自分の力ではありません。",
+    "kana": "ソンナ'、ウ_ツクシ'イ/ハネオ'/モ'ツ、フラミ'ンゴデ_スガ、ソノ'/イロ'ワ、ジブンノ'/_チカラデワアリマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "pink"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_111",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 8.566666666666666,
+      "end": 10.366666666666667,
+      "source": "https://www.inaturalist.org/observations/194434248"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_203",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.35
+      ],
+      "at": 1.8,
+      "start": 10.366666666666667,
+      "end": 14.166666666666666,
+      "source": "https://www.inaturalist.org/observations/371848901"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 14.155,
+    "end": 15.723,
+    "narration": "エサで、染まっただけ。",
+    "subtitle": "エサで染まっただけ。",
+    "kana": "エサ'デ、ソマッタ'ダケ",
+    "purpose": "特大テロップ",
+    "references": [
+     "pink"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_202",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.3,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "エサで",
+        "x": 0.5,
+        "y": 0.6,
+        "size": 190
+       },
+       {
+        "type": "impact",
+        "text": "染まっただけ",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 180
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 14.166666666666666,
+      "end": 16.433333333333334,
+      "source": "https://www.inaturalist.org/observations/371848901"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 16.423,
+    "end": 21.415,
+    "narration": "ヒナの時は、灰色で、藻や、小エビの色素が、体に溜まって、色づきます。",
+    "subtitle": "ヒナの時は灰色で、藻や小エビの色素が体にたまって色づきます。",
+    "kana": "ヒ'ナノ/トキ'ワ、ハイイロデ'、モヤ'、コエビノ'/_シキ'ソガ、カラダニ'/タマッテ'、イロズキマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "pink"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_260",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "start": 16.433333333333334,
+      "end": 17.833333333333332,
+      "source": "https://www.inaturalist.org/observations/141773970"
+     },
+     {
+      "kind": "gfx",
+      "name": "flow",
+      "at": 1.4,
+      "opt": {
+       "top": "ピンクになるまで",
+       "items": [
+        [
+         "灰色の\nヒナ",
+         "#C9CCD1"
+        ],
+        [
+         "藻や\n小エビ",
+         "#F2B8A0"
+        ],
+        [
+         "ピンクの\n大人",
+         "#F58FA0"
+        ]
+       ],
+       "sub": "エサの色素がたまる",
+       "head": "ミス報告書"
+      },
+      "start": 17.833333333333332,
+      "end": 21.6,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 21.595,
+    "end": 24.88,
+    "narration": "もとは、地味な灰色のくせに、生まれつきの顔をしています。",
+    "subtitle": "もとは地味な灰色のくせに、生まれつきの顔をしています。",
+    "kana": "モト'ワ、ジ'ミナ/ハイイロノ'/_クセ'ニ、ウマレ_ツキノ'/カオオ'/_シテ'/イマ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_129",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 21.6,
+      "end": 22.9,
+      "source": "https://www.inaturalist.org/observations/403624067"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_131",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.62,
+       0.45
+      ],
+      "at": 1.3,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "元は灰色",
+        "at": 0.3,
+        "x": 0.3,
+        "y": 0.27,
+        "size": 140
+       }
+      ],
+      "start": 22.9,
+      "end": 25.166666666666668,
+      "source": "https://www.inaturalist.org/observations/321104743"
+     }
+    ]
+   },
+   {
+    "id": "s07b",
+    "start": 25.18,
+    "end": 30.545,
+    "narration": "オオフラミンゴは、恋の季節になると、色つきの油を、念入りに塗って、化粧までします。",
+    "subtitle": "オオフラミンゴは恋の季節になると、色つきの油を念入りに塗って化粧までします。",
+    "kana": "オオフラミ'ンゴワ、コ'イノ/キ'セツニ/ナ'ルト、イロ_ツキノ'/アブラオ'、ネンイリニ'/ヌッテ'、ケショ'オマデ/シマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "makeup"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_114",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 25.166666666666668,
+      "end": 26.966666666666665,
+      "source": "https://www.inaturalist.org/observations/132412662"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_268",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.8,
+      "start": 26.966666666666665,
+      "end": 30.833333333333332,
+      "source": "https://www.inaturalist.org/observations/193232760"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 30.845,
+    "end": 34.141,
+    "narration": "それが、エサと化粧でごまかしている、メッキの美人、",
+    "subtitle": "それが、エサと化粧でごまかしているメッキの美人、",
+    "kana": "ソレガ'、エサ'ト/ケショ'オデ/ゴマカ'_シテ/イル'、メッキノ'/ビ'ジン",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_48",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.42,
+       0.4
+      ],
+      "start": 30.833333333333332,
+      "end": 32.333333333333336,
+      "source": "https://www.inaturalist.org/observations/321104806"
+     },
+     {
+      "kind": "photo",
+      "asset": "fl_196",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 1.5,
+      "start": 32.333333333333336,
+      "end": 34.43333333333333,
+      "source": "https://www.inaturalist.org/observations/254621898"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 34.441,
+    "end": 35.444,
+    "narration": "フラミンゴです。",
+    "subtitle": "フラミンゴです。",
+    "kana": "フラミ'ンゴデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fl_132",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "フラミンゴです",
+        "x": 0.5,
+        "y": 0.66,
+        "size": 180
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 34.43333333333333,
+      "end": 36.63333333333333,
+      "source": "https://www.inaturalist.org/observations/321104743"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "sun": {
+  "title": "Stone thieves on Ross Island",
+  "url": "https://antarcticsun.usap.gov/science/4684",
+  "publisher": "The Antarctic Sun (USAP)",
+  "facts": [
+   "隣の巣から石を盗むのは普通に見られる行動。見つかるとつつかれ、追われ、翼で叩かれる",
+   "群れの外側の巣が狙われやすい"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nsf": {
+  "title": "Adélie penguin nest stone theft (2021)",
+  "url": "https://par.nsf.gov/servlets/purl/10278376",
+  "publisher": "NSF Public Access Repository",
+  "facts": [
+   "ロス島の20の小群の調査。外側の巣は石を取られそうになる回数が多く、盗みの成功率も高い"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "calif": {
+  "title": "Material Girls",
+  "url": "https://researcharchive.calacademy.org/calwild/2004spring/stories/materialgirls.html",
+  "publisher": "California Academy of Sciences",
+  "facts": [
+   "石を積んだ巣は、卵を雪解け水や湿気から守る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "auk": {
+  "title": "Female Adélie Penguins acquire nest material from extrapair males after engaging in extrapair copulations",
+  "url": "https://sora.unm.edu/sites/default/files/journals/auk/v115n02/p0526-p0528.pdf",
+  "publisher": "The Auk (1998, Hunter & Davis)",
+  "facts": [
+   "メスがつがい以外のオスと交尾した後、そのオスの巣から石を持ち帰る例が観察された"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "aad": {
+  "title": "Adélie penguin",
+  "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/",
+  "publisher": "Australian Antarctic Division",
+  "facts": [
+   "最大約175mまで潜れるが、普段は70mより浅い所で食べる",
+   "氷が割れていない時は、海まで50km以上歩くことがある",
+   "両親が交代で卵やヒナを守り、エサを取りに行く"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "cool": {
+  "title": "Adelie Penguins",
+  "url": "https://coolantarctica.com/Antarctica%20fact%20file/wildlife/adelie-penguin.php",
+  "publisher": "Cool Antarctica",
+  "facts": [
+   "背の高さは平均70cm"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "body": {
+  "title": "Adelie penguin",
+  "url": "https://nzbirdsonline.org.nz/assets/95597/1691727472-041_adelie-20penguin.pdf",
+  "publisher": "New Zealand Birds Online",
+  "facts": [
+   "体重はオスが約5.0kg、メスが約4.6kg"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "poo03": {
+  "title": "Pressures produced when penguins pooh: calculations on avian defaecation",
+  "url": "https://link.springer.com/article/10.1007%2Fs00300-003-0563-3",
+  "publisher": "Polar Biology (2003)",
+  "facts": [
+   "ヒゲペンギンとアデリーペンギンは、巣の外へ尻を向けてフンを約40cm飛ばす。圧力は10〜60kPaと計算された"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

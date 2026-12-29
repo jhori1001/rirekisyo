@@ -1,0 +1,1654 @@
+{
+ "main": {
+  "duration": 102.62,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.072,
+    "narration": "カバのウンコが、迷惑すぎる。",
+    "subtitle": "カバのウンコが迷惑すぎる。",
+    "kana": "カ'バノ/ウ'ンコガ、メ'エワ_ク/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_33",
+      "zoom": [
+       1.42,
+       1.48
+      ],
+      "focus": [
+       0.4,
+       0.52
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カバのウンコが",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "迷惑すぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 220,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.966666666666667,
+      "source": "https://www.inaturalist.org/observations/32088742"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.972,
+    "end": 9.18,
+    "narration": "この、口ばかりでかい生き物は、カバと言い、体重は、オスの平均で、約、1500キロです。",
+    "subtitle": "この口ばかりでかい生き物はカバと言い、体重はオスの平均で約1500キロです。",
+    "kana": "コノ'、_クチバ'カリ/デカ'イ/イキ'モノワ、カ'バト/イイ'、タイジュウワ'、オス'ノ/ヘエキンデ'、ヤ'ク、セ'ン/ゴヒャッ'キロデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "ielc"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_157",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 2.966666666666667,
+      "end": 4.166666666666667,
+      "source": "https://www.inaturalist.org/observations/265052706"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_162",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.2,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：カバ",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 4.166666666666667,
+      "end": 5.566666666666666,
+      "source": "https://www.inaturalist.org/observations/362286545"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_24",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.6,
+      "start": 5.566666666666666,
+      "end": 9.366666666666667,
+      "source": "https://www.inaturalist.org/observations/111237080"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 9.36,
+    "end": 14.341,
+    "narration": "牙の長さは、約50センチ。噛む力は、ライオンの、約3倍とも言われます。",
+    "subtitle": "牙の長さは約50センチ。噛む力はライオンの約3倍とも言われます。",
+    "kana": "キ'バノ/ナガ'サワ、ヤ'ク/ゴジュッセ'ンチ、カ'ム/_チカラ'ワ、ライオンノ'、ヤ'_ク/サン'バイトモ/イワレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "sdzoo",
+     "az"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_78",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 9.366666666666667,
+      "end": 10.766666666666667,
+      "source": "https://www.inaturalist.org/observations/393453588"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_16",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.4,
+      "start": 10.766666666666667,
+      "end": 12.366666666666667,
+      "source": "https://www.inaturalist.org/observations/327105803"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_170",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.0,
+      "start": 12.366666666666667,
+      "end": 14.533333333333333,
+      "source": "https://www.inaturalist.org/observations/386423497"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 14.521,
+    "end": 18.991,
+    "narration": "皮膚からは、赤い液体を出して、日焼けや細菌から、自分の体を守ります。",
+    "subtitle": "皮膚からは赤い液体を出して、日焼けや細菌から自分の体を守ります。",
+    "kana": "ヒ'_フカラワ、アカイ'/エ_キタイオ'/ダ'_シテ、ヒヤケヤ'/サイキンカラ'、ジブンノ'/カラダオ'/マモリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_151",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 14.533333333333333,
+      "end": 16.333333333333332,
+      "source": "https://www.inaturalist.org/observations/68223482"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_71",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1.8,
+      "start": 16.333333333333332,
+      "end": 19.166666666666668,
+      "source": "https://www.inaturalist.org/observations/149728803"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 19.171,
+    "end": 25.123,
+    "narration": "巨体なのに、陸では、時速、24キロで走り、息も、最長で、約5分止められます。",
+    "subtitle": "巨体なのに陸では時速24キロで走り、息も最長で約5分止められます。",
+    "kana": "キョタイナ'ノニ、リクデワ'、ジソク'、ニ'ジュウ/ヨン'キロデ/ハシリ'、イ'キモ、サイチョオデ'、ヤ'ク/ゴ'フン/トメラレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "sdzoo",
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_104",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "start": 19.166666666666668,
+      "end": 21.566666666666666,
+      "source": "https://www.inaturalist.org/observations/324056188"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_82",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 2.4,
+      "start": 21.566666666666666,
+      "end": 25.3,
+      "source": "https://www.inaturalist.org/observations/198735472"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 25.303,
+    "end": 29.345,
+    "narration": "そんな、立派な体を持つカバですが、トイレの、しつけがなっていません。",
+    "subtitle": "そんな立派な体を持つカバですが、トイレのしつけがなっていません。",
+    "kana": "ソンナ'、リッパナ'/カラダオ'/モ'_ツ/カ'バデ_スガ、ト'イレノ、_シツケガ'/ナ'ッテ/イマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_163",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 25.3,
+      "end": 27.1,
+      "source": "https://www.inaturalist.org/observations/362286545"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_67",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.8,
+      "start": 27.1,
+      "end": 29.733333333333334,
+      "source": "https://www.inaturalist.org/observations/167521338"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 29.745,
+    "end": 31.356,
+    "narration": "ウンコを、まき散らす。",
+    "subtitle": "ウンコをまき散らす。",
+    "kana": "ウ'ンコオ、マ_キチラス'",
+    "purpose": "特大テロップ1",
+    "references": [
+     "spray"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_162",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.25,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウンコをまき散らす",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 190
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 29.733333333333334,
+      "end": 32.06666666666667,
+      "source": "https://www.inaturalist.org/observations/362286545"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 32.056,
+    "end": 38.275,
+    "narration": "オスは、出しながら、短い尻尾を、高速で振り、最大で、約2メートル先まで、飛ばすとされます。",
+    "subtitle": "オスは出しながら短い尻尾を高速で振り、最大で約2メートル先まで飛ばすとされます。",
+    "kana": "オス'ワ、ダシナ'ガラ、ミジカ'イ/シッポ'オ、コオソクデ'/フリ'、サイダイデ'、ヤ'ク/ニメエトルサキマ'デ、トバ_スト'/サレマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "spray"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hspray",
+      "start": 32.06666666666667,
+      "end": 36.06666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_103",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 4.0,
+      "start": 36.06666666666667,
+      "end": 38.46666666666667,
+      "source": "https://www.inaturalist.org/observations/324056188"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 38.455,
+    "end": 41.569,
+    "narration": "なわばりの印とはいえ、品性の、かけらもありません。",
+    "subtitle": "ナワバリの印とはいえ、品性のかけらもありません。",
+    "kana": "ナワバリ'ノ/シル_シトワ'/イ'エ、ヒ'ンセエノ、カケラモアリマセ'ン",
+    "purpose": "悪口1",
+    "references": [
+     "spray"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_24",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "start": 38.46666666666667,
+      "end": 39.86666666666667,
+      "source": "https://www.inaturalist.org/observations/111237080"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_103",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.22,
+       0.38
+      ],
+      "at": 1.4,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "品性ゼロ",
+        "at": 0.3,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 39.86666666666667,
+      "end": 41.93333333333333,
+      "source": "https://www.inaturalist.org/observations/324056188"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 41.919,
+    "end": 47.37,
+    "narration": "さらに、立場の弱いオスが、強いオスの、顔に向けて、フンを浴びせることも、よくあります。",
+    "subtitle": "さらに、立場の弱いオスが強いオスの顔に向けてフンを浴びせることもよくあります。",
+    "kana": "サ'ラニ、タ'チバノ/ヨワ'イ/オス'ガ、ツヨ'イ/オス'ノ、カオニ'/ムケテ'、フ'ンオ/アビセル'/コト'モ、ヨ'ク/アリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "behav"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_170",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 41.93333333333333,
+      "end": 43.733333333333334,
+      "source": "https://www.inaturalist.org/observations/386423497"
+     },
+     {
+      "kind": "gfx",
+      "name": "flow",
+      "at": 1.8,
+      "opt": {
+       "top": "フンの行き先",
+       "items": [
+        [
+         "立場の\n弱いオス"
+        ],
+        [
+         "フン",
+         "#C9A56A"
+        ],
+        [
+         "強いオスの\n顔面",
+         "#F2B8A0"
+        ]
+       ],
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 43.733333333333334,
+      "end": 46.13333333333333,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_171",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 4.2,
+      "start": 46.13333333333333,
+      "end": 47.53333333333333,
+      "source": "https://www.inaturalist.org/observations/386423497"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 47.55,
+    "end": 51.955,
+    "narration": "目上の顔面に、ウンコとは、礼儀を、母親の腹に、忘れています。",
+    "subtitle": "目上の顔面にウンコとは、礼儀を母親の腹に忘れています。",
+    "kana": "メウエノ'/ガンメンニ'、ウ'ンコトワ、レエギ'オ、ハハオヤノ'/ハラ'ニ、ワスレテ'/イマ'_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_66",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 47.53333333333333,
+      "end": 48.833333333333336,
+      "source": "https://www.inaturalist.org/observations/167521338"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_66",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.44,
+       0.4
+      ],
+      "at": 1.3,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "無礼者",
+        "at": 0.3,
+        "x": 0.78,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 48.833333333333336,
+      "end": 52.3,
+      "source": "https://www.inaturalist.org/observations/167521338"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 52.305,
+    "end": 59.815,
+    "narration": "量も異常で、ケニアの、マラ川では、4000頭以上のカバが、毎日、約、8500キロのフンを、出しています。",
+    "subtitle": "量も異常で、ケニアのマラ川では4000頭以上のカバが、毎日約8500キロのフンを出しています。",
+    "kana": "リョ'オモ/イジョオデ'、ケ'ニアノ、マラ'ガワデワ、ヨンセントオ'/イ'ジョオノ/カ'バガ、マイニチ'、ヤ'ク、ハッセ'ン/ゴヒャッ'キロノ/フ'ンオ、ダ'_シテ/イマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "yale"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_39",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 52.3,
+      "end": 54.5,
+      "source": "https://www.inaturalist.org/observations/40805779"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 2.2,
+      "opt": {
+       "top": "マラ川のカバが1日に出すフン",
+       "n": "8500キロ",
+       "sub": "4000頭以上の合計",
+       "head": "ミス報告書"
+      },
+      "start": 54.5,
+      "end": 56.7,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_69",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.4,
+      "start": 56.7,
+      "end": 60.0,
+      "source": "https://www.inaturalist.org/observations/265395544"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 59.995,
+    "end": 63.44,
+    "narration": "川を、便器だと思っている、自分勝手の、極みです。",
+    "subtitle": "川を便器だと思っている、自分勝手の極みです。",
+    "kana": "カワ'オ、ベ'ンキダト/オモ'ッテ/イル'、ジブンカ'ッテノ、キワミ'デ_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_97",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 60.0,
+      "end": 61.4,
+      "source": "https://www.inaturalist.org/observations/348932305"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_97",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 1.4,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "自分勝手",
+        "at": 0.3,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 170
+       }
+      ],
+      "start": 61.4,
+      "end": 63.8,
+      "source": "https://www.inaturalist.org/observations/348932305"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 63.79,
+    "end": 71.022,
+    "narration": "川底に溜まったフンは、水の酸素を奪い、増水で、一気に流れ出すと、魚の、大量死に、つながることがあります。",
+    "subtitle": "川底にたまったフンは水の酸素を奪い、増水で一気に流れ出すと、魚の大量◯につながることがあります。",
+    "kana": "カワゾコニ'/タマッタ'/フ'ンワ、ミズノ'/サ'ンソオ/ウバ'イ、ゾオスイデ'、イ'ッキニ/ナガレダ'_スト、サカナノ'、タイリョオ'シニ、ツナガル'/コト'ガ/アリマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "yale",
+     "live"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "flow",
+      "opt": {
+       "top": "川で起きること",
+       "items": [
+        [
+         "フンが\nたまる",
+         "#C9A56A"
+        ],
+        [
+         "酸素が\n減る"
+        ],
+        [
+         "増水で\n流れる"
+        ]
+       ],
+       "sub": "下流の魚が巻き込まれる",
+       "head": "ミス報告書"
+      },
+      "start": 63.8,
+      "end": 66.6,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_98",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.8,
+      "start": 66.6,
+      "end": 68.4,
+      "source": "https://www.inaturalist.org/observations/348932305"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_69",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 4.6,
+      "start": 68.4,
+      "end": 71.43333333333334,
+      "source": "https://www.inaturalist.org/observations/265395544"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 71.422,
+    "end": 73.63,
+    "narration": "ウンコで、魚が、窒息。",
+    "subtitle": "ウンコで魚が窒息。",
+    "kana": "ウ'ンコデ、サカナガ'、チッソク'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "live"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_5",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウンコで魚が窒息",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 200
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 71.43333333333334,
+      "end": 74.33333333333333,
+      "source": "https://www.inaturalist.org/observations/144595033"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 74.33,
+    "end": 77.733,
+    "narration": "川の住民にとっては、史上最悪の、ご近所さんです。",
+    "subtitle": "川の住民にとっては、史上最悪のご近所さんです。",
+    "kana": "カワ'ノ/ジュウミンニ'/ト'ッテワ、シジョオサ'イアクノ、ゴキ'ンジョサンデ_ス",
+    "purpose": "悪口4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_61",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 74.33333333333333,
+      "end": 75.63333333333334,
+      "source": "https://www.inaturalist.org/observations/351463426"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_61",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.3,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "迷惑住民",
+        "at": 0.3,
+        "x": 0.75,
+        "y": 0.22,
+        "size": 140
+       }
+      ],
+      "start": 75.63333333333334,
+      "end": 78.06666666666666,
+      "source": "https://www.inaturalist.org/observations/351463426"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 78.083,
+    "end": 81.837,
+    "narration": "噛む力は、猛獣級なのに、尻の締まりは、ガバガバです。",
+    "subtitle": "噛む力は猛獣級なのに、尻の締まりはガバガバです。",
+    "kana": "カ'ム/_チカラ'ワ、モオジュウ'キュウナノニ、シリ'ノ/シ'マリワ、ガ'バガバデ_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "az",
+     "spray"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_78",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 78.06666666666666,
+      "end": 79.86666666666666,
+      "source": "https://www.inaturalist.org/observations/393453588"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_98",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.8,
+      "start": 79.86666666666666,
+      "end": 82.03333333333333,
+      "source": "https://www.inaturalist.org/observations/348932305"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 82.037,
+    "end": 86.389,
+    "narration": "日焼け止めまで出して、肌は大事にするのに、川には、何の配慮もなしです。",
+    "subtitle": "日焼け止めまで出して肌は大事にするのに、川には何の配慮もなしです。",
+    "kana": "ヒヤケトメマ'デ/ダ'_シテ、ハ'ダワ/ダイジニ'/スル'ノニ、カワ'ニワ、ナ'ニノ/ハ'イリョモ/ナ'シデ_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "natgeo",
+     "yale"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_47",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 82.03333333333333,
+      "end": 83.83333333333333,
+      "source": "https://www.inaturalist.org/observations/198786138"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_38",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 1.8,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "配慮なし",
+        "at": 0.6,
+        "x": 0.75,
+        "y": 0.75,
+        "size": 130
+       }
+      ],
+      "start": 83.83333333333333,
+      "end": 86.6,
+      "source": "https://www.inaturalist.org/observations/40805779"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 86.589,
+    "end": 90.845,
+    "narration": "5分も息を止められる体で、つかっているのは、仲間のフンが沈む川です。",
+    "subtitle": "5分も息を止められる体で、つかっているのは仲間のフンが沈む川です。",
+    "kana": "ゴ'フンモ/イ'キオ/トメラレル'/カラダデ'、_ツカッテ'/イル'/ノワ'、ナカマ'ノ/フ'ンガ/シズム'/カワ'デ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "natgeo",
+     "yale"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_154",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 86.6,
+      "end": 88.4,
+      "source": "https://www.inaturalist.org/observations/127972687"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_39",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.8,
+      "start": 88.4,
+      "end": 91.03333333333333,
+      "source": "https://www.inaturalist.org/observations/40805779"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 91.045,
+    "end": 96.016,
+    "narration": "そして今日も、オスは、1500キロの巨体で、尻尾を、全力で振っています。",
+    "subtitle": "そして今日もオスは、1500キロの巨体で、尻尾を全力で振っています。",
+    "kana": "ソ_シテ'/キョ'オモ、オス'ワ、セ'ン/ゴヒャッ'キロノ/キョタイデ'、シッポ'オ、ゼンリョクデ'/フッテ'/イマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "ielc",
+     "spray"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_175",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 91.03333333333333,
+      "end": 92.93333333333334,
+      "source": "https://www.inaturalist.org/observations/57708017"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_162",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.3,
+       0.5
+      ],
+      "at": 1.9,
+      "start": 92.93333333333334,
+      "end": 96.46666666666667,
+      "source": "https://www.inaturalist.org/observations/362286545"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 96.466,
+    "end": 100.135,
+    "narration": "それが、川も仲間も、フンまみれにする、歩く公害、",
+    "subtitle": "それが、川も仲間もフンまみれにする歩く公害、",
+    "kana": "ソレガ'、カワモナ'カマモ、フン'マミレニ/スル'、アル'_ク/コオガイ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_176",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 96.46666666666667,
+      "end": 98.06666666666666,
+      "source": "https://www.inaturalist.org/observations/131546760"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_42",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 1.6,
+      "start": 98.06666666666666,
+      "end": 100.53333333333333,
+      "source": "https://www.inaturalist.org/observations/168507069"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 100.535,
+    "end": 101.218,
+    "narration": "カバです。",
+    "subtitle": "カバです。",
+    "kana": "カ'バデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_99",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カバです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 250
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 100.53333333333333,
+      "end": 102.63333333333334,
+      "source": "https://www.inaturalist.org/observations/189278026"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 37.17,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.253,
+    "narration": "カバの泳ぎ方が、インチキすぎる。",
+    "subtitle": "カバの泳ぎ方がインチキすぎる。",
+    "kana": "カ'バノ/オヨギカ'タガ、イ'ン_チキ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_84",
+      "zoom": [
+       1.17,
+       1.24
+      ],
+      "focus": [
+       0.42,
+       0.62
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カバの泳ぎ方が",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "インチキすぎる",
+        "x": 0.5,
+        "y": 0.7899999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.1666666666666665,
+      "source": "https://www.inaturalist.org/observations/198735472"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.153,
+    "end": 9.553,
+    "narration": "この、年中ふやけた生き物は、カバと言い、1日、最大、16時間も、水につかって過ごします。",
+    "subtitle": "この年中ふやけた生き物はカバと言い、1日最大16時間も水につかって過ごします。",
+    "kana": "コノ'、ネ'ンジュウ/フヤケ'タ/イキ'モノワ、カ'バト/イイ'、イチニチ'、サイダイ'、ジュウ'/ロクジ'カンモ、ミズニ'/_ツカッテ'/スゴシマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_149",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "start": 3.1666666666666665,
+      "end": 4.566666666666666,
+      "source": "https://www.inaturalist.org/observations/265395547"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_33",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.4,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：カバ",
+        "x": 0.3,
+        "y": 0.2
+       }
+      ],
+      "start": 4.566666666666666,
+      "end": 5.966666666666667,
+      "source": "https://www.inaturalist.org/observations/32088742"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_39",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.8,
+      "start": 5.966666666666667,
+      "end": 9.733333333333333,
+      "source": "https://www.inaturalist.org/observations/40805779"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 9.733,
+    "end": 14.064,
+    "narration": "そんな、水辺のぬしのようなカバですが、泳ぎに、重大な問題があります。",
+    "subtitle": "そんな水辺の主のようなカバですが、泳ぎに重大な問題があります。",
+    "kana": "ソンナ'、ミズベノ'/ヌ'シノ/ヨ'オナ/カ'バデ_スガ、オヨギ'ニ、ジュウダイナ'/モンダイガ'/アリマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "ifaw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_82",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.6
+      ],
+      "start": 9.733333333333333,
+      "end": 11.533333333333333,
+      "source": "https://www.inaturalist.org/observations/198735472"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_61",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.8,
+      "start": 11.533333333333333,
+      "end": 14.466666666666667,
+      "source": "https://www.inaturalist.org/observations/351463426"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 14.464,
+    "end": 15.883,
+    "narration": "実は、泳げない。",
+    "subtitle": "実は泳げない。",
+    "kana": "ジツ'ワ、オヨゲ'ナイ",
+    "purpose": "特大テロップ",
+    "references": [
+     "ifaw"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_9",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "実は",
+        "x": 0.5,
+        "y": 0.6,
+        "size": 170
+       },
+       {
+        "type": "impact",
+        "text": "泳げない",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 220
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 14.466666666666667,
+      "end": 16.566666666666666,
+      "source": "https://www.inaturalist.org/observations/149728796"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 16.583,
+    "end": 20.625,
+    "narration": "泳ぐことも、浮くこともできず、水の底を歩いて、進んでいるだけです。",
+    "subtitle": "泳ぐことも浮くこともできず、水の底を歩いて進んでいるだけです。",
+    "kana": "オヨ'グ/コト'モ、ウ_ク'/コト'モ/デキ'ズ、ミズノ'/ソコオ'/アル'イテ、ススンデ'/イルダケデ_ス'",
+    "purpose": "短所1",
+    "references": [
+     "ifaw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hwalk",
+      "start": 16.566666666666666,
+      "end": 20.8,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 20.805,
+    "end": 24.955,
+    "narration": "泳いでいる顔をして、実際は、ただの散歩という、とんだハッタリです。",
+    "subtitle": "泳いでいる顔をして実際はただの散歩という、とんだハッタリです。",
+    "kana": "オヨ'イデ/イル'/カオオ'/_シテ'、ジッサイワ'、タ'ダノ/サンポト'/イウ'、トンダ'/ハッタリデ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_154",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.62,
+       0.5
+      ],
+      "start": 20.8,
+      "end": 22.2,
+      "source": "https://www.inaturalist.org/observations/127972687"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_154",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.65,
+       0.45
+      ],
+      "at": 1.4,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "ハッタリ",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 150
+       }
+      ],
+      "start": 22.2,
+      "end": 25.266666666666666,
+      "source": "https://www.inaturalist.org/observations/127972687"
+     }
+    ]
+   },
+   {
+    "id": "s07b",
+    "start": 25.255,
+    "end": 29.553,
+    "narration": "1日最大、16時間もつかって、上達の気配が、ありません。",
+    "subtitle": "1日最大16時間もつかって、上達の気配がありません。",
+    "kana": "イチニチ'/サイダイ'、ジュウ'/ロクジ'カンモ/_ツカッテ'、ジョオタツノ'/ケ'ハイガ、アリマセ'ン",
+    "purpose": "悪口2",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_33",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 25.266666666666666,
+      "end": 26.766666666666666,
+      "source": "https://www.inaturalist.org/observations/32088742"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_149",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 1.5,
+      "start": 26.766666666666666,
+      "end": 29.866666666666667,
+      "source": "https://www.inaturalist.org/observations/265395547"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 29.853,
+    "end": 34.984,
+    "narration": "それが、毎日水に入って、一度も泳いでいない、見かけだけの、水泳部員、",
+    "subtitle": "それが、毎日水に入って一度も泳いでいない見かけだけの水泳部員、",
+    "kana": "ソレガ'、マイニチ'スイニ/ハ'イッテ、イチ'ドモ/オヨ'イデ/イナイ'、ミカケダケノ'、スイエエブ'イン",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_59",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 29.866666666666667,
+      "end": 31.566666666666666,
+      "source": "https://www.inaturalist.org/observations/351463426"
+     },
+     {
+      "kind": "photo",
+      "asset": "hi_71",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.42,
+       0.5
+      ],
+      "at": 1.7,
+      "start": 31.566666666666666,
+      "end": 35.3,
+      "source": "https://www.inaturalist.org/observations/149728803"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 35.284,
+    "end": 35.967,
+    "narration": "カバです。",
+    "subtitle": "カバです。",
+    "kana": "カ'バデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hi_84",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カバです",
+        "x": 0.5,
+        "y": 0.66,
+        "size": 200
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 35.3,
+      "end": 37.166666666666664,
+      "source": "https://www.inaturalist.org/observations/198735472"
+     }
+    ]
+   }
+  ]
+ }
+}

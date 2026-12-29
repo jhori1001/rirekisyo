@@ -1,0 +1,98 @@
+{
+ "pid": "008_giraffe",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "008_giraffe-main",
+   "type": "regularVideo",
+   "title": "キリンの水の飲み方が下手すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/008_giraffe/main.mp4",
+    "bytes": 40635366,
+    "sha256": "99c30e8ce643bbfc0d86cf28594934bcc1c8ac28d238138947f8310655bb8e4b"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/008_giraffe/thumbnail_01.png",
+    "bytes": 1261705,
+    "sha256": "6de6d1df549763c482b874ac31765a79927a9b5c9d101c936baeab86519bec33"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/008_giraffe/description.txt",
+   "description": "11キロの心臓と45センチの舌を持つ、世界一背の高い動物。\nところが、首が地面に届かないので、前脚を大きく開いた格好で水を飲みます。\n水場から飲まずに去る率まで高いと報告されている、残念なキリンを解説しました。\n\n※背の高さはオスの最大値です。「飲まずに去る率が最も高い」は、敵に狙われる哺乳類と比べた報告です。蹴りの強さは広く紹介されている話です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#キリン #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "キリン",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "008_giraffe-shorts",
+   "type": "short",
+   "title": "キリンの出産が雑すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/008_giraffe/shorts.mp4",
+    "bytes": 13829574,
+    "sha256": "221f23cb1a839cf44eeac1d770daa881357a9ab692ce5a7708c4406cdb7d5076"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/008_giraffe/description_shorts.txt",
+   "description": "キリンのお母さんは立ったまま出産します。\n赤ちゃんの人生は、1.5メートル以上の高さからの落下で始まります。\n\n※背の高さはメスの最大値です。立つまでの時間には個体差があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#キリン #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "キリン",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "008_giraffe-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/008_giraffe/shorts.mp4",
+    "bytes": 13829574,
+    "sha256": "221f23cb1a839cf44eeac1d770daa881357a9ab692ce5a7708c4406cdb7d5076"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/008_giraffe/cover_shorts.png",
+    "bytes": 2966757,
+    "sha256": "3bdd74b5db1e0ddf0b2cf37690c20c1702b849823ec11951d0fc6a906ef2e3c5"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/008_giraffe/caption_sns.txt",
+   "caption": "キリンの出産が雑すぎる\n\nキリンのお母さんは立ったまま出産します。\n赤ちゃんの人生は、1.5メートル以上の高さからの落下で始まります。\n\n※背の高さはメスの最大値です。立つまでの時間には個体差があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#キリン #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "008_giraffe-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/008_giraffe/shorts.mp4",
+    "bytes": 13829574,
+    "sha256": "221f23cb1a839cf44eeac1d770daa881357a9ab692ce5a7708c4406cdb7d5076"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/008_giraffe/cover_shorts.png",
+    "bytes": 2966757,
+    "sha256": "3bdd74b5db1e0ddf0b2cf37690c20c1702b849823ec11951d0fc6a906ef2e3c5"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/008_giraffe/caption_sns.txt",
+   "caption": "キリンの出産が雑すぎる\n\nキリンのお母さんは立ったまま出産します。\n赤ちゃんの人生は、1.5メートル以上の高さからの落下で始まります。\n\n※背の高さはメスの最大値です。立つまでの時間には個体差があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#キリン #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

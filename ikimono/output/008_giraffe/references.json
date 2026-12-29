@@ -1,0 +1,79 @@
+{
+ "sdzoo": {
+  "title": "Giraffe",
+  "url": "https://animals.sandiegozoo.org/node/66",
+  "publisher": "San Diego Zoo",
+  "facts": [
+   "オスは最大5.5m、メスは最大4.3m",
+   "へその緒が短く、出産の途中で切れて赤ちゃんは地面に落ちる",
+   "赤ちゃんは約1時間で立って歩ける",
+   "水分の多い葉を食べるので長く水を飲まずにいられる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "heart": {
+  "title": "Giraffes: Facts",
+  "url": "https://www.livescience.com/27336-giraffes.html",
+  "publisher": "Live Science",
+  "facts": [
+   "サンディエゴ動物園によると心臓は長さ約0.6m、重さ約11kg"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "bp": {
+  "title": "How do giraffes cope with high blood pressure?",
+  "url": "https://www.discoverwildlife.com/mammals/giraffes-high-blood-pressure",
+  "publisher": "BBC Wildlife",
+  "facts": [
+   "血圧は200〜250mmHgで、多くの哺乳類の2倍以上。頭まで血を送るため"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "tongue": {
+  "title": "Giraffe Fact Sheet",
+  "url": "https://www.pbs.org/wnet/nature/blog/giraffe-fact-sheet",
+  "publisher": "PBS Nature",
+  "facts": [
+   "舌は約18インチ(46cm)。葉を巻き取って食べる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mental": {
+  "title": "20 things you might not know about giraffes",
+  "url": "https://www.mentalfloss.com/article/56318/20-things-you-might-not-know-about-giraffes",
+  "publisher": "Mental Floss",
+  "facts": [
+   "走る速さの記録は時速34.7マイル(56km)",
+   "蹴りはライオンに大ケガを負わせ、殺すこともあるとされる"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "drink": {
+  "title": "Watch incredible close-up footage of a giraffe doing the splits just to take a sip of water",
+  "url": "https://www.discoverwildlife.com/mammals/watch-giraffe-drinking",
+  "publisher": "BBC Wildlife",
+  "facts": [
+   "首は脚より短く、立ったままでは地面に届かない。前脚を大きく開いて水を飲む",
+   "飲んでいる間は無防備で、捕食者に狙われやすい",
+   "獲物になる哺乳類の中で、水場から飲まずに去る率が最も高い"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "natgeo": {
+  "title": "Giraffe",
+  "url": "https://www.nationalgeographic.com/animals/mammals/facts/giraffe",
+  "publisher": "National Geographic",
+  "facts": [
+   "キリンは世界一背の高い哺乳類",
+   "母親は立ったまま産み、赤ちゃんは5フィート(約1.5m)以上の高さから地面に落ちる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

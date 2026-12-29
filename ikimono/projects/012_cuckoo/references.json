@@ -1,0 +1,105 @@
+{
+ "wiki": {
+  "title": "Common cuckoo",
+  "url": "https://en.wikipedia.org/wiki/Common_cuckoo",
+  "publisher": "Wikipedia",
+  "facts": [
+   "全長は32〜34cm",
+   "ハイタカに似た胸のしま模様があり、相手の鳥を怖がらせて巣に近づきやすくする",
+   "卵を1個取り除いて自分の卵を産む"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "bto": {
+  "title": "Cuckoo Tracking Project",
+  "url": "https://www.bto.org/get-involved/volunteer/projects/cuckoo-tracking",
+  "publisher": "British Trust for Ornithology",
+  "facts": [
+   "イギリスのカッコウは熱帯アフリカ(コンゴ盆地など)へ渡って冬を過ごす"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "behind": {
+  "title": "Female cuckoos might have the last laugh",
+  "url": "https://communities.springernature.com/posts/female-cuckoos-might-have-the-last-laugh",
+  "publisher": "Springer Nature Research Communities",
+  "facts": [
+   "産卵は素早くひそかで、早ければ10秒ほどで終わる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "country": {
+  "title": "Guide to cuckoos",
+  "url": "https://www.countryfile.com/go-outdoors/the-secret-crimes-of-the-cuckoo/",
+  "publisher": "BBC Countryfile Magazine",
+  "facts": [
+   "メスは1シーズンに最大25個の卵を産む"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "cam": {
+  "title": "Birds evolve 'signature' patterns to distinguish cuckoo eggs from their own",
+  "url": "https://www.cam.ac.uk/research/news/birds-evolve-signature-patterns-to-distinguish-cuckoo-eggs-from-their-own",
+  "publisher": "University of Cambridge",
+  "facts": [
+   "カッコウの卵は、狙う相手の卵の色や模様によく似ている"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "oumnh": {
+  "title": "Cuckoo",
+  "url": "https://oumnh.ox.ac.uk/node/4964346",
+  "publisher": "Oxford University Museum of Natural History",
+  "facts": [
+   "他の鳥の巣の卵を1個取り除いて自分の卵を産む。子育ては全て相手の鳥に任せる",
+   "卵は相手の卵に似せてある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "york": {
+  "title": "Female cuckoo calls misdirect host defences towards the wrong enemy (York & Davies)",
+  "url": "https://www.nature.com/articles/s41559-017-0279-3.pdf",
+  "publisher": "Nature Ecology & Evolution (2017)",
+  "facts": [
+   "産卵後のメスの声はハイタカの声に似ていて、巣の持ち主の注意をそらし、卵が受け入れられやすくなる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "adw": {
+  "title": "Cuculus canorus",
+  "url": "https://animaldiversity.org/accounts/Cuculus_canorus",
+  "publisher": "Animal Diversity Web",
+  "facts": [
+   "ヒナは育ての親だけから世話とエサを受け、育ての親よりずっと大きくなる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "natgeo": {
+  "title": "Brood parasites",
+  "url": "https://www.nationalgeographic.com/animals/article/brood-parasites-mothers-day",
+  "publisher": "National Geographic",
+  "facts": [
+   "生まれてすぐ、目も見えないヒナが、他の卵を背中に乗せて巣の外へ押し出す"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "begging": {
+  "title": "Nestling cuckoos exploit hosts with begging calls that mimic a brood",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1689031",
+  "publisher": "Proceedings of the Royal Society B (1998)",
+  "facts": [
+   "カッコウのヒナ1羽の鳴き声は、ヒナ全員分の鳴き声に聞こえるほど速い。育ての親(ヨーロッパヨシキリ)は、それにつられてヒナ全員分と同じくらいのエサを運ぶ"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

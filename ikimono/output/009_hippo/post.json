@@ -1,0 +1,98 @@
+{
+ "pid": "009_hippo",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "009_hippo-main",
+   "type": "regularVideo",
+   "title": "カバのウンコが迷惑すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/009_hippo/main.mp4",
+    "bytes": 54578729,
+    "sha256": "9d9bb3ddff01e69a41b518a82c6ca3f341a6ced9fb72b6b2820951cd4f0923db"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/009_hippo/thumbnail_01.png",
+    "bytes": 1825392,
+    "sha256": "5d85565518ef72c088fbe105c50d0b1bcc36dec791d946d524dfffe2be0c78c0"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/009_hippo/description.txt",
+   "description": "50センチの牙と1500キロの巨体を持つカバ。\nところが、尻尾を高速で振ってフンをまき散らし、川の酸素まで減らしてしまいます。\n魚まで巻き込む、カバのトイレ事情を解説しました。\n\n※フンをまき散らすのは主にオスで、ナワバリの印と考えられています。魚が巻き込まれる話は、ケニアのマラ川での研究です。走る速さには諸説あり、ここではサンディエゴ動物園の数字を使っています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カバ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "カバ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "009_hippo-shorts",
+   "type": "short",
+   "title": "カバの泳ぎ方がインチキすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/009_hippo/shorts.mp4",
+    "bytes": 11361673,
+    "sha256": "f1b6d444730e248bc5e278c2a2177284296a3020bfcf63fa2f388e1b964e7876"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/009_hippo/description_shorts.txt",
+   "description": "1日最大16時間も水の中にいるカバ。\n実は泳げず、水の底を歩いているだけです。\n\n※16時間は最も長い時の値です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カバ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "カバ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "009_hippo-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/009_hippo/shorts.mp4",
+    "bytes": 11361673,
+    "sha256": "f1b6d444730e248bc5e278c2a2177284296a3020bfcf63fa2f388e1b964e7876"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/009_hippo/cover_shorts.png",
+    "bytes": 3075711,
+    "sha256": "ef1b8937bd8916331766bf406b77574af94ffa4ec46022055c5a7dcb77bab71a"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/009_hippo/caption_sns.txt",
+   "caption": "カバの泳ぎ方がインチキすぎる\n\n1日最大16時間も水の中にいるカバ。\n実は泳げず、水の底を歩いているだけです。\n\n※16時間は最も長い時の値です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カバ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "009_hippo-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/009_hippo/shorts.mp4",
+    "bytes": 11361673,
+    "sha256": "f1b6d444730e248bc5e278c2a2177284296a3020bfcf63fa2f388e1b964e7876"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/009_hippo/cover_shorts.png",
+    "bytes": 3075711,
+    "sha256": "ef1b8937bd8916331766bf406b77574af94ffa4ec46022055c5a7dcb77bab71a"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/009_hippo/caption_sns.txt",
+   "caption": "カバの泳ぎ方がインチキすぎる\n\n1日最大16時間も水の中にいるカバ。\n実は泳げず、水の底を歩いているだけです。\n\n※16時間は最も長い時の値です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カバ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

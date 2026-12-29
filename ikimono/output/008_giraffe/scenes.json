@@ -1,0 +1,1668 @@
+{
+ "main": {
+  "duration": 101.52,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.691,
+    "narration": "キリンの、水の飲み方が、下手すぎる。",
+    "subtitle": "キリンの水の飲み方が下手すぎる。",
+    "kana": "キリンノ'、ミズノ'/ノミ'カタガ、ヘタ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_94",
+      "zoom": [
+       1.08,
+       1.13
+      ],
+      "focus": [
+       0.5,
+       0.61
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "キリンの水の飲み方が",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "下手すぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 200,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.6,
+      "source": "https://www.inaturalist.org/observations/221902846"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.591,
+    "end": 9.127,
+    "narration": "この、無駄にでかい生き物は、キリンと言い、オスの背の高さは、最大、5.5メートルです。",
+    "subtitle": "この無駄にでかい生き物はキリンと言い、オスの背の高さは最大5.5メートルです。",
+    "kana": "コノ'、ムダニ'/デカ'イ/イキ'モノワ、キリント'/イイ'、オス'ノ/セ'ノ/タカ'サワ、サイダイ'、ゴ'オテン/ゴメ'エトルデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "sdzoo"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_113",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.3
+      ],
+      "start": 3.6,
+      "end": 4.6,
+      "source": "https://www.inaturalist.org/observations/215799824"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_3",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.0,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：キリン",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 4.6,
+      "end": 5.8,
+      "source": "https://www.inaturalist.org/observations/249706797"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_107",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 2.2,
+      "start": 5.8,
+      "end": 9.3,
+      "source": "https://www.inaturalist.org/observations/217551158"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 9.307,
+    "end": 15.899,
+    "narration": "心臓は、約11キロもあり、多くの哺乳類の、2倍以上の血圧で、高い所の脳まで、血を送ります。",
+    "subtitle": "心臓は約11キロもあり、多くの哺乳類の2倍以上の血圧で、高い所の脳まで血を送ります。",
+    "kana": "シンゾオワ'、ヤ'クジュウ/イチ'キロモ/ア'リ、オ'オクノ/ホニュ'ウルイノ、ニ'バイ/イ'ジョオノ/ケツアツデ'、タカ'イ/トコロノ'/ノ'オマデ、チオ'/オクリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "heart",
+     "bp"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_7",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.35
+      ],
+      "start": 9.3,
+      "end": 10.5,
+      "source": "https://www.inaturalist.org/observations/330772102"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 1.2,
+      "opt": {
+       "top": "キリンの心臓の重さ",
+       "n": "約11キロ",
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 10.5,
+      "end": 12.3,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_109",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.3
+      ],
+      "at": 3.0,
+      "start": 12.3,
+      "end": 16.066666666666666,
+      "source": "https://www.inaturalist.org/observations/277559614"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 16.079,
+    "end": 20.729,
+    "narration": "舌の長さは、約45センチ。木の葉っぱを巻き取って食べる、便利な道具です。",
+    "subtitle": "舌の長さは約45センチ。木の葉っぱを巻き取って食べる便利な道具です。",
+    "kana": "_シタ'ノ/ナガ'サワ、ヤ'ク/ヨ'ンジュウ/ゴセ'ンチ、キ'ノ/ハッパオ'/マ_キトッテ'/タベ'ル、ベ'ンリナ/ドオグ'デ_ス",
+    "purpose": "長所",
+    "references": [
+     "tongue"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_39",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.3,
+       0.45
+      ],
+      "start": 16.066666666666666,
+      "end": 17.666666666666668,
+      "source": "https://www.inaturalist.org/observations/390638225"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_94",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "at": 1.6,
+      "start": 17.666666666666668,
+      "end": 20.9,
+      "source": "https://www.inaturalist.org/observations/221902846"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 20.909,
+    "end": 26.424,
+    "narration": "さらに、時速、56キロで走った記録があり、その蹴りは、ライオンを倒すとまで言われます。",
+    "subtitle": "さらに時速56キロで走った記録があり、その蹴りはライオンを倒すとまで言われます。",
+    "kana": "サ'ラニ、ジソク'、ゴジュウ'/ロッ'キロデ/ハシ'ッタ/キロクガ'/ア'リ、ソノ'/ケ'リワ、ライオンオ'/タオ'_ストマデ/イワレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "mental"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_47",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 20.9,
+      "end": 22.9,
+      "source": "https://www.inaturalist.org/observations/313286589"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_31",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.0,
+      "start": 22.9,
+      "end": 24.5,
+      "source": "https://www.inaturalist.org/observations/283931873"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_29",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 3.6,
+      "start": 24.5,
+      "end": 26.6,
+      "source": "https://www.inaturalist.org/observations/283931873"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 26.604,
+    "end": 31.916,
+    "narration": "そんな、規格外の体を持つキリンですが、水を飲むという、基本動作で、苦戦しています。",
+    "subtitle": "そんな規格外の体を持つキリンですが、水を飲むという基本動作で苦戦しています。",
+    "kana": "ソンナ'、_キカク'ガイノ/カラダオ'/モ'_ツ/キリンデ'_スガ、ミズオ'/ノ'ムト/イウ'、_キホンド'オサデ、_クセン'/_シテ'/イマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "drink"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_37",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.35
+      ],
+      "start": 26.6,
+      "end": 28.1,
+      "source": "https://www.inaturalist.org/observations/243187039"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_110",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "at": 1.5,
+      "start": 28.1,
+      "end": 29.6,
+      "source": "https://www.inaturalist.org/observations/277559614"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_61",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "at": 3.0,
+      "start": 29.6,
+      "end": 32.3,
+      "source": "https://www.inaturalist.org/observations/18951591"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 32.316,
+    "end": 34.417,
+    "narration": "首が、地面に、届かない。",
+    "subtitle": "首が地面に届かない。",
+    "kana": "クビガ'、ジ'メンニ、トドカ'ナイ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "drink"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_61",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.3
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "首が地面に届かない",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 190
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 32.3,
+      "end": 35.13333333333333,
+      "source": "https://www.inaturalist.org/observations/18951591"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 35.117,
+    "end": 39.736,
+    "narration": "あれだけ首が長いのに、あしのほうが長いため、立ったままでは、水に届きません。",
+    "subtitle": "あれだけ首が長いのに、脚のほうが長いため、立ったままでは水に届きません。",
+    "kana": "アレダケ'/クビガ'/ナガ'イノニ、ア'シノ/ホ'オガ/ナガ'イ/タメ'、タ'ッタ/ママ'デワ、ミズニ'/トドキマセ'ン",
+    "purpose": "短所1",
+    "references": [
+     "drink"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_63",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.65,
+       0.5
+      ],
+      "start": 35.13333333333333,
+      "end": 36.833333333333336,
+      "source": "https://www.inaturalist.org/observations/60847966"
+     },
+     {
+      "kind": "gfx",
+      "name": "gdrink",
+      "at": 1.7,
+      "start": 36.833333333333336,
+      "end": 39.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 39.916,
+    "end": 44.268,
+    "narration": "長い首が、一番の自慢なのに、肝心な所で、宝の持ち腐れです。",
+    "subtitle": "長い首が一番の自慢なのに、肝心な所で宝の持ち腐れです。",
+    "kana": "ナガ'イ/クビガ'、イチ'バンノ/ジマンナ'ノニ、カンジンナ'/トコロデ'、タカラ'ノ/モチグサレデ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_131",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 39.9,
+      "end": 41.5,
+      "source": "https://www.inaturalist.org/observations/224260090"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_131",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.6,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "宝の持ち腐れ",
+        "at": 0.3,
+        "x": 0.7,
+        "y": 0.22,
+        "size": 115
+       }
+      ],
+      "start": 41.5,
+      "end": 44.63333333333333,
+      "source": "https://www.inaturalist.org/observations/224260090"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 44.618,
+    "end": 49.087,
+    "narration": "そこで、まえあしを、左右に大きく開いて、股を広げた格好で飲みます。",
+    "subtitle": "そこで前脚を左右に大きく開いて、股を広げた格好で飲みます。",
+    "kana": "ソコデ'、マエアシオ'、サ'ユウニ/オ'オ_キクヒライテ、マタ'オ/ヒロゲタ'/カッコオデ'/ノミマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "drink"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_60",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 44.63333333333333,
+      "end": 46.63333333333333,
+      "source": "https://www.inaturalist.org/observations/18951591"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_62",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "at": 2.0,
+      "start": 46.63333333333333,
+      "end": 49.266666666666666,
+      "source": "https://www.inaturalist.org/observations/18951591"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 49.267,
+    "end": 53.587,
+    "narration": "背の高さは、世界一なのに、飲む姿は、みっともないの、ひとことです。",
+    "subtitle": "背の高さは世界一なのに、飲む姿はみっともないの一言です。",
+    "kana": "セ'ノ/タカ'サワ、セカ'イイチナノニ、ノ'ム/ス'ガタワ、ミットモナ'イ/ノ'、_ヒト'コトデ_ス",
+    "purpose": "悪口2",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_59",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.35,
+       0.6
+      ],
+      "start": 49.266666666666666,
+      "end": 50.766666666666666,
+      "source": "https://www.inaturalist.org/observations/18951591"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_60",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 1.5,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "みっともない",
+        "at": 0.5,
+        "x": 0.72,
+        "y": 0.2,
+        "size": 120
+       }
+      ],
+      "start": 50.766666666666666,
+      "end": 53.93333333333333,
+      "source": "https://www.inaturalist.org/observations/18951591"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 53.937,
+    "end": 57.895,
+    "narration": "しかも、この姿勢の間は、隙だらけで、敵に狙われやすくなります。",
+    "subtitle": "しかも、この姿勢の間は隙だらけで、敵に狙われやすくなります。",
+    "kana": "_シカ'モ、コノ'/_シセエノ'/アイダワ'、_スキダ'ラケデ、テキニ'/ネラワレヤ_スクナリマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "drink"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_29",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "start": 53.93333333333333,
+      "end": 55.733333333333334,
+      "source": "https://www.inaturalist.org/observations/283931873"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_59",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.35,
+       0.7
+      ],
+      "at": 1.8,
+      "start": 55.733333333333334,
+      "end": 58.06666666666667,
+      "source": "https://www.inaturalist.org/observations/18951591"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 58.075,
+    "end": 61.691,
+    "narration": "水をひとくち飲むだけで、命がけになるとは、要領が悪すぎます。",
+    "subtitle": "水を一口飲むだけで命がけになるとは、要領が悪すぎます。",
+    "kana": "ミズオ'/_ヒト'_クチ/ノ'ムダケデ、イノチガケニ'/ナ'ルトワ、ヨオリョ'オガ/ワルスギマ'_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_26",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 58.06666666666667,
+      "end": 59.666666666666664,
+      "source": "https://www.inaturalist.org/observations/264715964"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_26",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "at": 1.6,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "要領悪い",
+        "at": 0.4,
+        "x": 0.78,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 59.666666666666664,
+      "end": 62.03333333333333,
+      "source": "https://www.inaturalist.org/observations/264715964"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 62.041,
+    "end": 68.462,
+    "narration": "そして、敵に狙われる哺乳類の中で、水場に来ても、飲まずに去る率が、最も高いと、報告されています。",
+    "subtitle": "そして、敵に狙われる哺乳類の中で、水場に来ても飲まずに去る率が最も高いと報告されています。",
+    "kana": "ソ_シテ'、テキニ'/ネラワレル'/ホニュ'ウルイノ/ナ'カデ、ミズバニ'/キ'テモ、ノマズニ'/サ'ル/リ'ツガ、モット'モ/タカ'イト、ホオコ_ク'/サレテ'/イマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "drink"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_63",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.65,
+       0.45
+      ],
+      "start": 62.03333333333333,
+      "end": 64.03333333333333,
+      "source": "https://www.inaturalist.org/observations/60847966"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_58",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 2.0,
+      "start": 64.03333333333333,
+      "end": 65.83333333333333,
+      "source": "https://www.inaturalist.org/observations/252317690"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 3.8,
+      "opt": {
+       "top": "飲まずに水場を去る率",
+       "n": "最も高い",
+       "sub": "敵に狙われる哺乳類の中で",
+       "head": "ミス報告書"
+      },
+      "start": 65.83333333333333,
+      "end": 68.86666666666666,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 68.862,
+    "end": 70.483,
+    "narration": "水を飲まずに、帰る。",
+    "subtitle": "水を飲まずに帰る。",
+    "kana": "ミズオ'/ノマズニ'、カ'エル",
+    "purpose": "特大テロップ2",
+    "references": [
+     "drink"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_32",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "水を飲まずに帰る",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 200
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 68.86666666666666,
+      "end": 71.16666666666667,
+      "source": "https://www.inaturalist.org/observations/281582749"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 71.183,
+    "end": 74.287,
+    "narration": "何をしに来たのか分からない、筋金入りの、ビビりです。",
+    "subtitle": "何をしに来たのか分からない、筋金入りのビビりです。",
+    "kana": "ナ'ニオ/シニ'/キ'タ/ノカ'/ワカラ'ナイ、スジガネイリノ'、ビビ'リデ_ス",
+    "purpose": "悪口4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_87",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 71.16666666666667,
+      "end": 72.66666666666667,
+      "source": "https://www.inaturalist.org/observations/269059922"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_87",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.5,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "ビビり",
+        "at": 0.4,
+        "x": 0.78,
+        "y": 0.25,
+        "size": 180
+       }
+      ],
+      "start": 72.66666666666667,
+      "end": 74.63333333333334,
+      "source": "https://www.inaturalist.org/observations/269059922"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 74.637,
+    "end": 79.736,
+    "narration": "脳まで血を送る、11キロの心臓も、足元の水までは、面倒を見てくれません。",
+    "subtitle": "脳まで血を送る11キロの心臓も、足元の水までは面倒を見てくれません。",
+    "kana": "ノ'オマデ/チオ'/オクル'、ジュウ'/イチ'キロノ/シンゾオモ'、アシモ'トノ/ミズマ'デワ、メンド'オオ/ミ'テ/クレマセ'ン",
+    "purpose": "たたみかけ1",
+    "references": [
+     "heart",
+     "drink"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_21",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.35,
+       0.2
+      ],
+      "start": 74.63333333333334,
+      "end": 76.43333333333334,
+      "source": "https://www.inaturalist.org/observations/50387811"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_63",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.62,
+       0.4
+      ],
+      "at": 1.8,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "担当外",
+        "at": 0.4,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 76.43333333333334,
+      "end": 79.93333333333334,
+      "source": "https://www.inaturalist.org/observations/60847966"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 79.936,
+    "end": 84.8,
+    "narration": "45センチの舌まで持っていて、水の前では、股を開いて、頭を下げています。",
+    "subtitle": "45センチの舌まで持っていて、水の前では股を開いて頭を下げています。",
+    "kana": "ヨ'ンジュウ/ゴセ'ンチノ/_シタ'マデ/モ'ッテ/イテ'、ミズノ'/マ'エデワ、マタ'オ/ヒラ'イテ、アタマ'オ/サゲ'テ/イマ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "tongue",
+     "drink"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_39",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.25,
+       0.5
+      ],
+      "start": 79.93333333333334,
+      "end": 81.63333333333334,
+      "source": "https://www.inaturalist.org/observations/390638225"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_56",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "at": 1.7,
+      "start": 81.63333333333334,
+      "end": 85.0,
+      "source": "https://www.inaturalist.org/observations/68224611"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 85.0,
+    "end": 89.405,
+    "narration": "ライオンを倒すという脚は、水を飲む間だけ、ただの、つっかえ棒です。",
+    "subtitle": "ライオンを倒すという脚は、水を飲む間だけただのつっかえ棒です。",
+    "kana": "ライオンオ'/タオ'_スト/イウ'/アシ'ワ、ミズオ'/ノ'ム/アイダダケ'、タ'ダノ、ツッカエ'ボオデ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "mental",
+     "drink"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_47",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "start": 85.0,
+      "end": 86.8,
+      "source": "https://www.inaturalist.org/observations/313286589"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_62",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "at": 1.8,
+      "start": 86.8,
+      "end": 89.6,
+      "source": "https://www.inaturalist.org/observations/18951591"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 89.605,
+    "end": 94.32,
+    "narration": "よりによって、世界一背の高い動物が、足元の水に、困っているのです。",
+    "subtitle": "よりによって、世界一背の高い動物が、足元の水に困っているのです。",
+    "kana": "ヨリ'ニヨッテ、セカ'イイ_チ/セ'ノ/タカ'イ/ドオブツガ'、アシモ'トノ/ミズニ'、コマ'ッテ/イル'/ノデ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "natgeo",
+     "drink"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_37",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.3
+      ],
+      "start": 89.6,
+      "end": 91.4,
+      "source": "https://www.inaturalist.org/observations/243187039"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_59",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.35,
+       0.75
+      ],
+      "at": 1.8,
+      "start": 91.4,
+      "end": 94.76666666666667,
+      "source": "https://www.inaturalist.org/observations/18951591"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 94.77,
+    "end": 98.973,
+    "narration": "それが、股を大きく広げて水を飲む、ずうたいだけの、でくの坊、",
+    "subtitle": "それが、股を大きく広げて水を飲む、図体だけのでくの坊、",
+    "kana": "ソレガ'、マタ'オ/オ'オ_キクヒロゲテ/ミズオ'/ノ'ム、ズウタイダケノ'、デクノ'ボオ",
+    "purpose": "締め",
+    "references": [
+     "drink"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_13",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "start": 94.76666666666667,
+      "end": 96.46666666666667,
+      "source": "https://www.inaturalist.org/observations/244907825"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_35",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.7,
+      "start": 96.46666666666667,
+      "end": 99.36666666666666,
+      "source": "https://www.inaturalist.org/observations/68205321"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 99.373,
+    "end": 100.119,
+    "narration": "キリンです。",
+    "subtitle": "キリンです。",
+    "kana": "キリンデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_94",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "キリンです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 240
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 99.36666666666666,
+      "end": 101.53333333333333,
+      "source": "https://www.inaturalist.org/observations/221902846"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 37.05,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.029,
+    "narration": "キリンの出産が、雑すぎる。",
+    "subtitle": "キリンの出産が雑すぎる。",
+    "kana": "キリンノ'/シュッサンガ'、ザ_ツ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_131",
+      "zoom": [
+       1,
+       1.05
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "キリンの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "出産が雑すぎる",
+        "x": 0.5,
+        "y": 0.8099999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.933333333333333,
+      "source": "https://www.inaturalist.org/observations/224260090"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.929,
+    "end": 8.935,
+    "narration": "この、見下ろし癖のついた生き物は、キリンと言い、メスの背の高さは、最大、4.3メートルです。",
+    "subtitle": "この見下ろし癖のついた生き物はキリンと言い、メスの背の高さは最大4.3mです。",
+    "kana": "コノ'、ミオロシ'ヘキノ/ツ'イタ/イキ'モノワ、キリント'/イイ'、メ'スノ/セ'ノ/タカ'サワ、サイダイ'、ヨ'ンテン/サンメ'エトルデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "sdzoo"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_107",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.42,
+       0.4
+      ],
+      "start": 2.933333333333333,
+      "end": 3.933333333333333,
+      "source": "https://www.inaturalist.org/observations/217551158"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_113",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.3
+      ],
+      "at": 1.0,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：キリン",
+        "x": 0.3,
+        "y": 0.2
+       }
+      ],
+      "start": 3.933333333333333,
+      "end": 5.233333333333333,
+      "source": "https://www.inaturalist.org/observations/215799824"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_21",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.3
+      ],
+      "at": 2.3,
+      "start": 5.233333333333333,
+      "end": 9.1,
+      "source": "https://www.inaturalist.org/observations/50387811"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 9.115,
+    "end": 14.075,
+    "narration": "そんな、スラッとした体で、子供を産むキリンですが、産み方が、とにかく乱暴です。",
+    "subtitle": "そんなスラッとした体で子供を産むキリンですが、産み方がとにかく乱暴です。",
+    "kana": "ソンナ'、スラ'ット/_シタ'/カラダデ'、コドモオ'/ウム'/キリンデ'_スガ、ウミ'カタガ、ト'ニカク/ランボオデ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_116",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.42,
+       0.5
+      ],
+      "start": 9.1,
+      "end": 10.9,
+      "source": "https://www.inaturalist.org/observations/167216710"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_25",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.8,
+      "start": 10.9,
+      "end": 14.466666666666667,
+      "source": "https://www.inaturalist.org/observations/264715964"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 14.475,
+    "end": 15.669,
+    "narration": "赤ちゃんを、落とす。",
+    "subtitle": "赤ちゃんを落とす。",
+    "kana": "ア'カチャンオ、オト'ス",
+    "purpose": "特大テロップ",
+    "references": [
+     "natgeo",
+     "sdzoo"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_126",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "赤ちゃんを",
+        "x": 0.5,
+        "y": 0.6,
+        "size": 170
+       },
+       {
+        "type": "impact",
+        "text": "落とす",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 230
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 14.466666666666667,
+      "end": 16.366666666666667,
+      "source": "https://www.inaturalist.org/observations/329118478"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 16.369,
+    "end": 21.756,
+    "narration": "母親は、立ったまま産むので、赤ちゃんは、1.5メートル以上の高さから、地面に落ちます。",
+    "subtitle": "母親は立ったまま産むので、赤ちゃんは1.5メートル以上の高さから地面に落ちます。",
+    "kana": "ハハオヤワ'、タ'ッタ/ママ'/ウム'ノデ、ア'カチャンワ、イ'ッテン/ゴメ'エトル/イ'ジョオノ/タカ'サカラ、ジ'メンニ/オチマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "gbirth",
+      "start": 16.366666666666667,
+      "end": 19.966666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_126",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "at": 3.6,
+      "start": 19.966666666666665,
+      "end": 21.933333333333334,
+      "source": "https://www.inaturalist.org/observations/329118478"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 21.936,
+    "end": 25.499,
+    "narration": "人生最初の出来事が落下とは、母親が、ガサツすぎます。",
+    "subtitle": "人生最初の出来事が落下とは、母親がガサツすぎます。",
+    "kana": "ジンセエサ'イショノ/デキ'ゴトガ/ラッカトワ'、ハハオヤガ'、ガサ_ツ'/スギマ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_103",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 21.933333333333334,
+      "end": 23.333333333333332,
+      "source": "https://www.inaturalist.org/observations/264715939"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_116",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.4,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "ガサツ",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 170
+       }
+      ],
+      "start": 23.333333333333332,
+      "end": 25.8,
+      "source": "https://www.inaturalist.org/observations/167216710"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 25.799,
+    "end": 30.503,
+    "narration": "へその緒は、途中でちぎれ、赤ちゃんは、約1時間で、立って歩きます。",
+    "subtitle": "へその緒は途中でちぎれ、赤ちゃんは約1時間で立って歩きます。",
+    "kana": "ヘソノ'オワ、トチュウデ'/チギレ'、ア'カチャンワ、ヤ'ク/イチジ'カンデ、タ'ッテ/アルキマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "sdzoo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_104",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "start": 25.8,
+      "end": 27.3,
+      "source": "https://www.inaturalist.org/observations/264715939"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_66",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 1.5,
+      "start": 27.3,
+      "end": 28.6,
+      "source": "https://www.inaturalist.org/observations/257024330"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_95",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.8,
+      "start": 28.6,
+      "end": 30.8,
+      "source": "https://www.inaturalist.org/observations/236460973"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 30.803,
+    "end": 34.803,
+    "narration": "それが、我が子を高い所からいきなり落とす、鬼のような母親、",
+    "subtitle": "それが、我が子を高い所からいきなり落とす鬼のような母親、",
+    "kana": "ソレガ'、ワガコオ'/タカ'イ/トコロカラ'/イキナリ'/オト'ス、オニ'ノ/ヨ'オナ/ハハオヤ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_25",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 30.8,
+      "end": 32.4,
+      "source": "https://www.inaturalist.org/observations/264715964"
+     },
+     {
+      "kind": "photo",
+      "asset": "gi_96",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "at": 1.6,
+      "start": 32.4,
+      "end": 35.1,
+      "source": "https://www.inaturalist.org/observations/236460973"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 35.103,
+    "end": 35.849,
+    "narration": "キリンです。",
+    "subtitle": "キリンです。",
+    "kana": "キリンデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gi_94",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.47,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "キリンです",
+        "x": 0.5,
+        "y": 0.66,
+        "size": 190
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 35.1,
+      "end": 37.03333333333333,
+      "source": "https://www.inaturalist.org/observations/221902846"
+     }
+    ]
+   }
+  ]
+ }
+}

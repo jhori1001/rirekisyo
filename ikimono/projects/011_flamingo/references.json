@@ -1,0 +1,115 @@
+{
+ "zoo10": {
+  "title": "10 things you didn't know about flamingos",
+  "url": "https://www.smithsonianmag.com/blogs/national-zoo-conservation-biology-institute/2021/07/13/10-things-you-didnt-know-about-flamingos/",
+  "publisher": "Smithsonian's National Zoo",
+  "facts": [
+   "フラミンゴは6種類",
+   "両親とも真っ赤なミルク(素嚢乳)を出してヒナに口移しで与える"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "leg": {
+  "title": "Scientists Pinpoint How A Flamingo Balances On One Leg",
+  "url": "https://www.npr.org/sections/thetwo-way/2017/05/25/530046238/scientists-pinpoint-how-a-flamingo-balances-on-one-leg",
+  "publisher": "NPR / Biology Letters (2017)",
+  "facts": [
+   "片足立ちは筋力をほとんど使わない。死んだ体でも片足で立たせることができた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "salt": {
+  "title": "Wading in rising waters: East Africa's flamingos",
+  "url": "https://www.nathab.com/blog/wading-in-rising-waters-east-africas-flamingos-face-uncertain-future",
+  "publisher": "Natural Habitat Adventures",
+  "facts": [
+   "真水がない時は、頭にある腺で余分な塩を取り除き、鼻から外へ出せる"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "smith": {
+  "title": "The Deadly Lake Where 75 Percent of the World's Lesser Flamingos Are Born",
+  "url": "https://www.smithsonianmag.com/travel/flamingos-find-life-among-death-180959265/",
+  "publisher": "Smithsonian Magazine",
+  "facts": [
+   "ナトロン湖で世界のコフラミンゴの約75%が生まれる",
+   "水は皮膚や目を焼くほどの強いアルカリ性"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nasa": {
+  "title": "Lake Natron, Tanzania",
+  "url": "https://earthobservatory.nasa.gov/IOTD/view.php?id=3042",
+  "publisher": "NASA Earth Observatory",
+  "facts": [
+   "雨の量によってpHは9〜10.5になり、アンモニア水に近いアルカリ性",
+   "泥の温度は最高50度"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "skin": {
+  "title": "Flamingos Thrive in a Hostile Home",
+  "url": "https://discovermagazine.com/planet-earth/flamingos-thrive-in-a-hostile-home",
+  "publisher": "Discover Magazine",
+  "facts": [
+   "厚い皮膚とうろこのある脚のおかげで、強いアルカリ性の水でもやけどをしない"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "poop": {
+  "title": "7 Strange Ways Animals Beat the Heat",
+  "url": "https://www.discovermagazine.com/7-strange-ways-animals-beat-the-heat-44034",
+  "publisher": "Discover Magazine",
+  "facts": [
+   "フラミンゴや一部のコウノトリなど脚の長い鳥は、自分の脚にフンや尿をかけ、蒸発する時の熱で体を冷やす"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "natron": {
+  "title": "Lake Natron",
+  "url": "https://en.wikipedia.org/wiki/Lake_Natron",
+  "publisher": "Wikipedia",
+  "facts": [
+   "強いアルカリ性の環境が、巣に近づこうとする捕食者を防ぐ"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "pink": {
+  "title": "Why Are Flamingos Pink?",
+  "url": "https://www.livescience.com/32968-why-are-flamingos-pink.html",
+  "publisher": "Live Science",
+  "facts": [
+   "孵った時は灰色。藻や小さなエビなどに含まれるカロテノイドという色素でピンクになる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "zoo": {
+  "title": "Causes of Color: Flamingos",
+  "url": "https://www.webexhibits.org/causesofcolor/7D.html",
+  "publisher": "WebExhibits",
+  "facts": [
+   "色素が足りないと白か薄いピンクになるため、動物園ではエサに色素やエビを加える"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "makeup": {
+  "title": "Flamingos Apply Makeup to Impress Mates",
+  "url": "https://www.nationalgeographic.com/animals/article/101110-flamingos-makeup-mating-science-animals",
+  "publisher": "National Geographic (2010)",
+  "facts": [
+   "スペインのオオフラミンゴの研究。尾の付け根の腺から出る色素入りの油を羽に塗り、繁殖期に回数が増える"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

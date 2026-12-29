@@ -1,0 +1,1680 @@
+{
+ "main": {
+  "duration": 99.31,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.435,
+    "narration": "カッコウの子育てが、人任せすぎる。",
+    "subtitle": "カッコウの子育てが人任せすぎる。",
+    "kana": "カ'ッコオノ/コソ'ダテガ、_ヒトマ'カセ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_48",
+      "zoom": [
+       1.85,
+       1.92
+      ],
+      "focus": [
+       0.72,
+       0.25
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カッコウの子育てが",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "人任せすぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 200,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.3333333333333335,
+      "source": "https://www.inaturalist.org/observations/47145458"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.335,
+    "end": 8.135,
+    "narration": "この、目つきの悪い生き物は、カッコウと言い、体長は、約33センチです。",
+    "subtitle": "この目つきの悪い生き物はカッコウと言い、体長は約33センチです。",
+    "kana": "コノ'、メ'_ツキノ/ワル'イ/イキ'モノワ、カ'ッコオト/イイ'、タイチョオワ'、ヤ'_ク/サ'ンジュウ/サンセ'ンチデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "wiki"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_48",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.2
+      ],
+      "start": 3.3333333333333335,
+      "end": 4.533333333333333,
+      "source": "https://www.inaturalist.org/observations/47145458"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_37",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 1.2,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：カッコウ",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 4.533333333333333,
+      "end": 5.933333333333334,
+      "source": "https://www.inaturalist.org/observations/141136764"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_104",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.6,
+      "start": 5.933333333333334,
+      "end": 8.3,
+      "source": "https://www.inaturalist.org/observations/83027647"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 8.315,
+    "end": 13.52,
+    "narration": "夏は、イギリスで過ごすカッコウも、冬は、アフリカ中部で暮らす、長距離旅行者です。",
+    "subtitle": "夏はイギリスで過ごすカッコウも、冬はアフリカ中部で暮らす、長距離旅行者です。",
+    "kana": "ナツ'ワ、イギリスデ'/スゴ'_ス/カ'ッコオモ、フユ'ワ、アフリカチュ'ウブデ/クラス'、チョオキョリリョコオシャデ'_ス",
+    "purpose": "長所",
+    "references": [
+     "bto"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_38",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 8.3,
+      "end": 10.1,
+      "source": "https://www.inaturalist.org/observations/164663371"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_86",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 1.8,
+      "start": 10.1,
+      "end": 11.7,
+      "source": "https://www.inaturalist.org/observations/283887286"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_181",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 3.4,
+      "start": 11.7,
+      "end": 13.7,
+      "source": "https://www.inaturalist.org/observations/66664729"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 13.7,
+    "end": 18.873,
+    "narration": "メスの産卵は、早ければ、10秒。1シーズンに、最大、25個も産みます。",
+    "subtitle": "メスの産卵は早ければ10秒。1シーズンに最大25個も産みます。",
+    "kana": "メ'スノ/サンランワ'、ハヤ'ケレバ、ジュウ'ビョオ、_ヒトシ'イズンニ、サイダイ'、ニ'ジュウ/ゴ'コモ/ウミマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "behind",
+     "country"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_168",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 13.7,
+      "end": 15.3,
+      "source": "https://www.inaturalist.org/observations/175731954"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 1.6,
+      "opt": {
+       "top": "1シーズンに産む卵",
+       "n": "最大25個",
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 15.3,
+      "end": 19.066666666666666,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 19.053,
+    "end": 23.245,
+    "narration": "さらに、ほかの鳥の卵に、そっくりな卵を産むという、特技もあります。",
+    "subtitle": "さらに、ほかの鳥の卵にそっくりな卵を産むという特技もあります。",
+    "kana": "サ'ラニ、ホカノ'/トリノ'/タマ'ゴニ、ソック'リナ/タマ'ゴオ/ウムト'/イウ'、ト'クギモ/アリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "cam",
+     "oumnh"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_169",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.35
+      ],
+      "start": 19.066666666666666,
+      "end": 20.466666666666665,
+      "source": "https://www.inaturalist.org/observations/175731954"
+     },
+     {
+      "kind": "gfx",
+      "name": "eggs",
+      "at": 1.4,
+      "start": 20.466666666666665,
+      "end": 23.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 23.425,
+    "end": 27.415,
+    "narration": "そんな、多才なカッコウですが、親としての仕事は、ひとつもしません。",
+    "subtitle": "そんな多才なカッコウですが、親としての仕事は一つもしません。",
+    "kana": "ソンナ'、タサイナ'/カ'ッコオデ_スガ、オヤ'ト/_シテノ'/シゴトワ'、_ヒト'ツ/モシマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "oumnh"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_137",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 23.433333333333334,
+      "end": 25.033333333333335,
+      "source": "https://www.inaturalist.org/observations/358736160"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_143",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.6,
+      "start": 25.033333333333335,
+      "end": 26.433333333333334,
+      "source": "https://www.inaturalist.org/observations/176242470"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_50",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.0,
+      "start": 26.433333333333334,
+      "end": 27.8,
+      "source": "https://www.inaturalist.org/observations/47145458"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 27.815,
+    "end": 30.183,
+    "narration": "子育てを、他人に、丸投げ。",
+    "subtitle": "子育てを他人に丸投げ。",
+    "kana": "コソ'ダテオ、タニンニ'、マルナゲ'",
+    "purpose": "特大テロップ1",
+    "references": [
+     "oumnh"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_145",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "子育てを丸投げ",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 215
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 27.8,
+      "end": 30.866666666666667,
+      "source": "https://www.inaturalist.org/observations/176242470"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 30.883,
+    "end": 36.515,
+    "narration": "ほかの鳥の巣に入り込み、元からある卵を、1個取り除き、自分の卵を産んで、立ち去ります。",
+    "subtitle": "ほかの鳥の巣に入り込み、元からある卵を1個取り除き、自分の卵を産んで立ち去ります。",
+    "kana": "ホカノ'/トリノ'/ス'ニ/ハイリコ'ミ、モト'カラ/ア'ル/タマ'ゴオ、イ'ッコ/トリノゾ'キ、ジブンノ'/タマ'ゴオ/ウンデ'、タ_チサリマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "oumnh",
+     "wiki"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "flow",
+      "opt": {
+       "top": "カッコウの産卵",
+       "items": [
+        [
+         "巣に\n入る"
+        ],
+        [
+         "卵を1個\n取り除く",
+         "#F2B8A0"
+        ],
+        [
+         "産んで\n逃げる"
+        ]
+       ],
+       "sub": "産卵は早ければ10秒",
+       "head": "ミス報告書"
+      },
+      "start": 30.866666666666667,
+      "end": 34.266666666666666,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_59",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 3.4,
+      "start": 34.266666666666666,
+      "end": 36.7,
+      "source": "https://www.inaturalist.org/observations/209495701"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 36.695,
+    "end": 40.449,
+    "narration": "人の子を抜き取って、自分の子を置いていくとは、血も涙もありません。",
+    "subtitle": "人の子を抜き取って自分の子を置いていくとは、血も涙もありません。",
+    "kana": "_ヒトノ'/コオ'/ヌ_キト'ッテ、ジブンノ'/コオ'/オイテ'/イ_クトワ'、チモ'/ナミダモアリマセ'ン",
+    "purpose": "悪口1",
+    "references": [
+     "oumnh"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_173",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.25
+      ],
+      "start": 36.7,
+      "end": 38.3,
+      "source": "https://www.inaturalist.org/observations/140246600"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_173",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.5,
+       0.15
+      ],
+      "at": 1.6,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "薄情",
+        "at": 0.4,
+        "x": 0.78,
+        "y": 0.25,
+        "size": 160
+       }
+      ],
+      "start": 38.3,
+      "end": 40.8,
+      "source": "https://www.inaturalist.org/observations/140246600"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 40.799,
+    "end": 46.826,
+    "narration": "しかも、胸の模様は、タカそっくり。産んだ後のメスは、タカに似た声まで出して、相手の気をそらします。",
+    "subtitle": "しかも胸の模様はタカそっくり。産んだ後のメスは、タカに似た声まで出して相手の気をそらします。",
+    "kana": "_シカ'モ、ムネ'ノ/モヨオワ'、タカ'/ソック'リ、ウンダ'/ア'トノ/メ'スワ、タカニ'/ニタ'/コ'エマデ/ダ'_シテ、アイテ'ノ/キオ'/ソラシマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "wiki",
+     "york"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_47",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "start": 40.8,
+      "end": 42.8,
+      "source": "https://www.inaturalist.org/observations/247914774"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_87",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.0,
+      "start": 42.8,
+      "end": 44.8,
+      "source": "https://www.inaturalist.org/observations/116950794"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_39",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.25
+      ],
+      "at": 4.0,
+      "start": 44.8,
+      "end": 47.0,
+      "source": "https://www.inaturalist.org/observations/247145892"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 47.006,
+    "end": 50.643,
+    "narration": "変装までして、人の家に入る、手口が、悪質すぎます。",
+    "subtitle": "変装までして人の家に入る、手口が悪質すぎます。",
+    "kana": "ヘンソオマ'デ/_シテ'、_ヒトノ'/イエ'ニ/ハ'イル、テ'グチガ、ア_クシ_ツ'/スギマ'_ス",
+    "purpose": "悪口2",
+    "references": [
+     "wiki"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_64",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "start": 47.0,
+      "end": 48.3,
+      "source": "https://www.inaturalist.org/observations/388172329"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_64",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.38,
+       0.28
+      ],
+      "at": 1.3,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "悪質",
+        "at": 0.4,
+        "x": 0.78,
+        "y": 0.25,
+        "size": 160
+       }
+      ],
+      "start": 48.3,
+      "end": 51.0,
+      "source": "https://www.inaturalist.org/observations/388172329"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 50.993,
+    "end": 56.401,
+    "narration": "押しつけられた親は、自分より、はるかに大きくなった、カッコウのヒナに、エサを運び続けます。",
+    "subtitle": "押しつけられた親は、自分よりはるかに大きくなったカッコウのヒナに、エサを運び続けます。",
+    "kana": "オ_シツケ'ラレタ/オヤ'ワ、ジブンヨ'リ、ハ'ルカニ/オ'オ_キクナッタ、カ'ッコオノ/ヒ'ナニ、エサ'オ/ハコビツズケマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "adw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_2",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.42
+      ],
+      "start": 51.0,
+      "end": 53.0,
+      "source": "https://www.inaturalist.org/observations/85476479"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_1",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.42
+      ],
+      "at": 2.0,
+      "start": 53.0,
+      "end": 55.0,
+      "source": "https://www.inaturalist.org/observations/85476479"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_52",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 4.0,
+      "start": 55.0,
+      "end": 56.56666666666667,
+      "source": "https://www.inaturalist.org/observations/50083533"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 56.581,
+    "end": 61.765,
+    "narration": "カッコウの親は、他人をタダ働きさせて、お礼もない、厚かましいにも、程がある鳥です。",
+    "subtitle": "カッコウの親は、他人をタダ働きさせてお礼もない、厚かましいにも程がある鳥です。",
+    "kana": "カ'ッコオノ/オヤ'ワ、タニンオ'/タダバ'タラ_キ/サセテ'、オレエモ'/ナ'イ、ア_ツカマシ'イニモ、ホドガ'/ア'ル/トリデ'_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_137",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 56.56666666666667,
+      "end": 58.266666666666666,
+      "source": "https://www.inaturalist.org/observations/358736160"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_137",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "at": 1.7,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "お礼なし",
+        "at": 0.4,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 130
+       }
+      ],
+      "start": 58.266666666666666,
+      "end": 59.96666666666667,
+      "source": "https://www.inaturalist.org/observations/358736160"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_4",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 3.4,
+      "start": 59.96666666666667,
+      "end": 62.1,
+      "source": "https://www.inaturalist.org/observations/53722074"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 62.115,
+    "end": 67.171,
+    "narration": "そしてヒナも、生まれてすぐ、まだ目も開かないうちに、残った卵を、背中に乗せます。",
+    "subtitle": "そしてヒナも、生まれてすぐ、まだ目も開かないうちに、残った卵を背中に乗せます。",
+    "kana": "ソ_シテ'/ヒ'ナモ、ウマレテ'/ス'グ、マ'ダ/メ'モ/ヒラカ'ナイ/ウチニ'、ノコ'ッタ/タマ'ゴオ、セナカニ'/ノセマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "evict",
+      "start": 62.1,
+      "end": 66.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_17",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 4.6,
+      "start": 66.7,
+      "end": 67.56666666666666,
+      "source": "https://www.inaturalist.org/observations/78030593"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 67.571,
+    "end": 69.129,
+    "narration": "ヒナが、卵を捨てる。",
+    "subtitle": "ヒナが卵を捨てる。",
+    "kana": "ヒ'ナガ、タマ'ゴオ/_ステル'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_17",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ヒナが卵を捨てる",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 200
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 67.56666666666666,
+      "end": 69.83333333333333,
+      "source": "https://www.inaturalist.org/observations/78030593"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 69.829,
+    "end": 73.925,
+    "narration": "巣の外へ放り出すとは、親が親なら、子も子で、根っからの悪党です。",
+    "subtitle": "巣の外へ放り出すとは、親が親なら子も子で、根っからの悪党です。",
+    "kana": "ス'ノ/ソ'トエ/ホオリダ'_ストワ、オヤ'ガ/オヤ'ナラ、コモ'/コデ'、ネッカラノ'/ア_クト'オデ_ス",
+    "purpose": "悪口4",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_141",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 69.83333333333333,
+      "end": 71.23333333333333,
+      "source": "https://www.inaturalist.org/observations/61133853"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_141",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.45,
+       0.25
+      ],
+      "at": 1.4,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "悪党",
+        "at": 0.4,
+        "x": 0.78,
+        "y": 0.25,
+        "size": 190
+       }
+      ],
+      "start": 71.23333333333333,
+      "end": 74.26666666666667,
+      "source": "https://www.inaturalist.org/observations/61133853"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 74.275,
+    "end": 78.104,
+    "narration": "アフリカまで飛ぶ体力があって、子育てだけは、めんどくさがるのです。",
+    "subtitle": "アフリカまで飛ぶ体力があって、子育てだけは面倒くさがるのです。",
+    "kana": "アフリカマ'デ/トブ'/タ'イリョクガ/ア'ッテ、コソダテダケワ'、メンド_クサガ'ル/ノデ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "bto",
+     "oumnh"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_86",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "start": 74.26666666666667,
+      "end": 76.06666666666666,
+      "source": "https://www.inaturalist.org/observations/283887286"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_143",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.8,
+      "start": 76.06666666666666,
+      "end": 78.3,
+      "source": "https://www.inaturalist.org/observations/176242470"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 78.304,
+    "end": 81.451,
+    "narration": "10秒の早業も、やっていることは、置き逃げです。",
+    "subtitle": "10秒の早業も、やっていることは置き逃げです。",
+    "kana": "ジュウ'ビョオノ/ハヤワザ'モ、ヤ'ッテ/イル'/コト'ワ、オキニゲデ_ス'",
+    "purpose": "たたみかけ2",
+    "references": [
+     "behind"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_168",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.55,
+       0.3
+      ],
+      "start": 78.3,
+      "end": 79.6,
+      "source": "https://www.inaturalist.org/observations/175731954"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_38",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.3,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "置き逃げ",
+        "at": 0.5,
+        "x": 0.25,
+        "y": 0.78,
+        "size": 130
+       }
+      ],
+      "start": 79.6,
+      "end": 81.66666666666667,
+      "source": "https://www.inaturalist.org/observations/164663371"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 81.651,
+    "end": 85.917,
+    "narration": "最大、25個も産んでおきながら、自分で育てた数は、ゼロです。",
+    "subtitle": "最大25個も産んでおきながら、自分で育てた数はゼロです。",
+    "kana": "サイダイ'、ニ'ジュウ/ゴ'コモ/ウンデ'/オキナ'ガラ、ジブンデ'/ソダテ'タ/カ'ズワ、ゼ'ロデ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "country",
+     "oumnh"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_39",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.2
+      ],
+      "start": 81.66666666666667,
+      "end": 83.66666666666667,
+      "source": "https://www.inaturalist.org/observations/247145892"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 2.0,
+      "opt": {
+       "top": "自分で育てた数",
+       "n": "ゼロ",
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 83.66666666666667,
+      "end": 86.13333333333334,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 86.117,
+    "end": 91.195,
+    "narration": "よりによって、そっくりな卵を作る才能まで、他人をだますために、使っています。",
+    "subtitle": "よりによって、そっくりな卵を作る才能まで、他人をだますために使っています。",
+    "kana": "ヨリ'ニヨッテ、ソック'リナ/タマ'ゴオ/_ツク'ル/サイノオマ'デ、タニンオ'/ダマ'_ス/タメ'ニ、_ツカッテ'/イマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "cam"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_37",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.65,
+       0.3
+      ],
+      "start": 86.13333333333334,
+      "end": 87.63333333333334,
+      "source": "https://www.inaturalist.org/observations/141136764"
+     },
+     {
+      "kind": "gfx",
+      "name": "eggs",
+      "at": 1.5,
+      "start": 87.63333333333334,
+      "end": 91.63333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 91.645,
+    "end": 96.637,
+    "narration": "それが、子育ては人任せ、邪魔な卵は、巣から捨てる、最低な一家、",
+    "subtitle": "それが、子育ては人任せ、邪魔な卵は巣から捨てる最低な一家、",
+    "kana": "ソレガ'、コソ'ダテワ/_ヒトマ'カセ、ジャマナ'/タマ'ゴワ、ス'カラ/_ステル'、サイテエナ'/イ'ッカ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_67",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "start": 91.63333333333334,
+      "end": 93.43333333333334,
+      "source": "https://www.inaturalist.org/observations/388172329"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_53",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 1.8,
+      "start": 93.43333333333334,
+      "end": 97.03333333333333,
+      "source": "https://www.inaturalist.org/observations/50083533"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 97.037,
+    "end": 97.911,
+    "narration": "カッコウです。",
+    "subtitle": "カッコウです。",
+    "kana": "カ'ッコオデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_48",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.72,
+       0.2
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カッコウです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 230
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 97.03333333333333,
+      "end": 99.3,
+      "source": "https://www.inaturalist.org/observations/47145458"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.51,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.211,
+    "narration": "カッコウのヒナが、図々しすぎる。",
+    "subtitle": "カッコウのヒナが図々しすぎる。",
+    "kana": "カ'ッコオノ/ヒ'ナガ、ズウズウ_シスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_17",
+      "zoom": [
+       1.3,
+       1.4
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カッコウのヒナが",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "図々しすぎる",
+        "x": 0.5,
+        "y": 0.77,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.1,
+      "source": "https://www.inaturalist.org/observations/78030593"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.111,
+    "end": 7.345,
+    "narration": "この、かわいげのない生き物は、カッコウのヒナと言い、ほかの鳥の巣で生まれます。",
+    "subtitle": "このかわいげのない生き物はカッコウのヒナと言い、ほかの鳥の巣で生まれます。",
+    "kana": "コノ'、カワイゲノ'/ナ'イ/イキ'モノワ、カ'ッコオノ/ヒ'ナト/イイ'、ホカノ'/トリノ'/ス'デ/ウマレマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "oumnh"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_141",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 3.1,
+      "end": 4.7,
+      "source": "https://www.inaturalist.org/observations/61133853"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_17",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "at": 1.6,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：カッコウのヒナ",
+        "x": 0.4,
+        "y": 0.2
+       }
+      ],
+      "start": 4.7,
+      "end": 6.1,
+      "source": "https://www.inaturalist.org/observations/78030593"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_4",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.52,
+       0.45
+      ],
+      "at": 3.0,
+      "start": 6.1,
+      "end": 7.533333333333333,
+      "source": "https://www.inaturalist.org/observations/53722074"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.525,
+    "end": 13.083,
+    "narration": "育ての親より、はるかに大きく育つ、立派なヒナですが、エサのねだり方に、遠慮がありません。",
+    "subtitle": "育ての親よりはるかに大きく育つ立派なヒナですが、エサのねだり方に遠慮がありません。",
+    "kana": "ソダテ'ノ/オヤ'ヨリ、ハ'ルカニ/オ'オ_キクソダツ、リッパナ'/ヒ'ナデ_スガ、エサ'ノ/ネダリ'カタニ、エンリョガ'/アリマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "adw",
+     "begging"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_1",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 7.533333333333333,
+      "end": 9.333333333333334,
+      "source": "https://www.inaturalist.org/observations/85476479"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_123",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "at": 1.8,
+      "start": 9.333333333333334,
+      "end": 13.466666666666667,
+      "source": "https://www.inaturalist.org/observations/306878334"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 13.483,
+    "end": 15.264,
+    "narration": "いちわで、大家族のふり。",
+    "subtitle": "1羽で大家族のふり。",
+    "kana": "イ'チワデ、ダイカ'ゾクノ/フリ'",
+    "purpose": "特大テロップ",
+    "references": [
+     "begging"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_52",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "1羽で",
+        "x": 0.5,
+        "y": 0.6,
+        "size": 190
+       },
+       {
+        "type": "impact",
+        "text": "大家族のふり",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 180
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 13.466666666666667,
+      "end": 15.966666666666667,
+      "source": "https://www.inaturalist.org/observations/50083533"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 15.964,
+    "end": 19.591,
+    "narration": "たったいちわなのに、ヒナ全員分に聞こえるほど、速く鳴き続けます。",
+    "subtitle": "たった1羽なのに、ヒナ全員分に聞こえるほど速く鳴き続けます。",
+    "kana": "タッタ'/イチ'ワナノニ、ヒ'ナ/ゼンイン'ブンニ/_キコエルホド'、ハヤクナ_キツズケマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "begging"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "beg",
+      "start": 15.966666666666667,
+      "end": 19.766666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 19.771,
+    "end": 22.672,
+    "narration": "人の家に上がり込んで、態度が、でかすぎます。",
+    "subtitle": "人の家に上がり込んで、態度がでかすぎます。",
+    "kana": "_ヒトノ'/イエ'ニ/アガリコ'ンデ、タ'イドガ、デカスギマ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_0",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "start": 19.766666666666666,
+      "end": 21.066666666666666,
+      "source": "https://www.inaturalist.org/observations/85476479"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_0",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.5,
+       0.2
+      ],
+      "at": 1.3,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "態度でか",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 190
+       }
+      ],
+      "start": 21.066666666666666,
+      "end": 22.966666666666665,
+      "source": "https://www.inaturalist.org/observations/85476479"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 22.972,
+    "end": 27.505,
+    "narration": "だまされた親鳥は、なんわものヒナがいる時のように、せっせと、エサを運びます。",
+    "subtitle": "だまされた親鳥は、何羽ものヒナがいる時のようにせっせとエサを運びます。",
+    "kana": "ダマ'サレタ/オヤ'ドリワ、ナ'ンワモノ/ヒ'ナガ/イル'/トキ'ノ/ヨ'オニ、セ'ッセト、エサ'オ/ハコビマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "begging"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_2",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 22.966666666666665,
+      "end": 24.766666666666666,
+      "source": "https://www.inaturalist.org/observations/85476479"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_124",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.65,
+       0.4
+      ],
+      "at": 1.8,
+      "start": 24.766666666666666,
+      "end": 27.7,
+      "source": "https://www.inaturalist.org/observations/306878334"
+     }
+    ]
+   },
+   {
+    "id": "s07b",
+    "start": 27.685,
+    "end": 31.899,
+    "narration": "しかも、この親鳥が産んだ卵を、巣から捨てたのは、このヒナ自身です。",
+    "subtitle": "しかも、この親鳥が産んだ卵を巣から捨てたのは、このヒナ自身です。",
+    "kana": "_シカ'モ、コノ'/オヤ'ドリガ/ウンダ'/タマ'ゴオ、ス'カラ/_ステタ'/ノワ'、コノ'/ヒナジ'シンデ_ス",
+    "purpose": "短所3",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "evict",
+      "start": 27.7,
+      "end": 32.2,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 32.199,
+    "end": 36.849,
+    "narration": "それが、大家族のふりで、飯をだまし取る、史上最悪の、いそうろう、",
+    "subtitle": "それが、大家族のふりで飯をだまし取る史上最悪の居候、",
+    "kana": "ソレガ'、ダイカ'ゾクノ/フリデ'、メシ'オ/ダマ_シト'ル、シジョオサ'イアクノ、イソオロオ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_53",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.65,
+       0.5
+      ],
+      "start": 32.2,
+      "end": 33.8,
+      "source": "https://www.inaturalist.org/observations/50083533"
+     },
+     {
+      "kind": "photo",
+      "asset": "cu_172",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.6,
+      "start": 33.8,
+      "end": 37.13333333333333,
+      "source": "https://www.inaturalist.org/observations/63994187"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 37.149,
+    "end": 38.312,
+    "narration": "カッコウのヒナです。",
+    "subtitle": "カッコウのヒナです。",
+    "kana": "カ'ッコオノ/ヒ'ナデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cu_67",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カッコウのヒナです",
+        "x": 0.5,
+        "y": 0.66,
+        "size": 160
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 37.13333333333333,
+      "end": 39.5,
+      "source": "https://www.inaturalist.org/observations/388172329"
+     }
+    ]
+   }
+  ]
+ }
+}

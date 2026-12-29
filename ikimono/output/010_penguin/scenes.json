@@ -1,0 +1,1770 @@
+{
+ "main": {
+  "duration": 108.37,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.083,
+    "narration": "ペンギンの治安が、悪すぎる。",
+    "subtitle": "ペンギンの治安が悪すぎる。",
+    "kana": "ペンギンノ'/チアンガ'、ワルスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_42",
+      "zoom": [
+       1.55,
+       1.62
+      ],
+      "focus": [
+       0.5,
+       0.28
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ペンギンの治安が",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "悪すぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 220,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.966666666666667,
+      "source": "https://www.inaturalist.org/observations/417146891"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.983,
+    "end": 9.991,
+    "narration": "この、たんそくで白黒の生き物は、アデリーペンギンと言い、背の高さは、約70センチ、体重は、約5キロです。",
+    "subtitle": "この短足で白黒の生き物はアデリーペンギンと言い、背の高さは約70センチ、体重は約5キロです。",
+    "kana": "コノ'、タンソクデ'/シ'ロクロノ/イキ'モノワ、アデリイペ'ンギント/イイ'、セ'ノ/タカ'サワ、ヤ'ク/ナナジュッセ'ンチ、タイジュウワ'、ヤ'ク/ゴ'キロデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "cool",
+     "body"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_83",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 2.966666666666667,
+      "end": 4.166666666666667,
+      "source": "https://www.inaturalist.org/observations/32791711"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_65",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "at": 1.2,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：アデリーペンギン",
+        "x": 0.27,
+        "y": 0.1
+       }
+      ],
+      "start": 4.166666666666667,
+      "end": 5.566666666666666,
+      "source": "https://www.inaturalist.org/observations/73050713"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_27",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "at": 2.6,
+      "start": 5.566666666666666,
+      "end": 6.966666666666667,
+      "source": "https://www.inaturalist.org/observations/161077364"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_33",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 4.0,
+      "start": 6.966666666666667,
+      "end": 10.166666666666666,
+      "source": "https://www.inaturalist.org/observations/199466069"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 10.171,
+    "end": 14.64,
+    "narration": "海では、最大で、175メートルの深さまで、もぐる能力があります。",
+    "subtitle": "海では最大で175メートルの深さまで潜る能力があります。",
+    "kana": "ウ'ミデワ、サイダイデ'、ヒャク'/ナ'ナジュウ/ゴメ'エトルノ/_フカ'サマデ、モグ'ル/ノ'オリョクガ/アリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "aad"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_1",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 10.166666666666666,
+      "end": 11.966666666666667,
+      "source": "https://www.inaturalist.org/observations/8516359"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_125",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "at": 1.8,
+      "start": 11.966666666666667,
+      "end": 14.833333333333334,
+      "source": "https://www.inaturalist.org/observations/260460655"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 14.82,
+    "end": 20.793,
+    "narration": "海が、遠くまで凍っていれば、50キロ以上の、氷の上を、歩いて、海へ向かうこともあります。",
+    "subtitle": "海が遠くまで凍っていれば、50キロ以上の氷の上を歩いて海へ向かうこともあります。",
+    "kana": "ウ'ミガ、トオクマ'デ/コオッテ'/イレ'バ、ゴジュッ'キロ/イ'ジョオノ、コオリノ'/ウエオ'、アル'イテ、ウ'ミエ/ムカウ'/コト'モ/アリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "aad"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_123",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "start": 14.833333333333334,
+      "end": 16.833333333333332,
+      "source": "https://www.inaturalist.org/observations/72041666"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_49",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.0,
+      "start": 16.833333333333332,
+      "end": 18.433333333333334,
+      "source": "https://www.inaturalist.org/observations/244872409"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_61",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.6,
+      "start": 18.433333333333334,
+      "end": 20.966666666666665,
+      "source": "https://www.inaturalist.org/observations/334103612"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 20.973,
+    "end": 25.784,
+    "narration": "子育ても、夫婦で交代。片方がヒナを守り、片方が、エサを取りに行きます。",
+    "subtitle": "子育ても夫婦で交代。片方がヒナを守り、片方がエサを取りに行きます。",
+    "kana": "コソ'ダテモ、フ'ウフデ/コオタイ'、カタホ'オガ/ヒ'ナオ/マモリ'、カタホ'オガ、エサ'オ/トリニ'/イキマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "aad"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_96",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 20.966666666666665,
+      "end": 22.766666666666666,
+      "source": "https://www.inaturalist.org/observations/420536345"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_97",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 1.8,
+      "start": 22.766666666666666,
+      "end": 24.366666666666667,
+      "source": "https://www.inaturalist.org/observations/420536345"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_0",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.4,
+      "start": 24.366666666666667,
+      "end": 25.966666666666665,
+      "source": "http://naturewatch.org.nz/observations/2606939"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 25.964,
+    "end": 31.66,
+    "narration": "そんな、働き者の、アデリーペンギンですが、巣の材料の集め方が、完全に、泥棒です。",
+    "subtitle": "そんな働き者のアデリーペンギンですが、巣の材料の集め方が完全に泥棒です。",
+    "kana": "ソンナ'、ハタラキモノノ'、アデリイペ'ンギンデ_スガ、ス'ノ/ザイリョ'オノ/アツメ'カタガ、カンゼンニ'、ドロボオデ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "sun"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_82",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 25.966666666666665,
+      "end": 27.566666666666666,
+      "source": "https://www.inaturalist.org/observations/418070347"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_77",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.6,
+      "start": 27.566666666666666,
+      "end": 29.166666666666668,
+      "source": "https://www.inaturalist.org/observations/333591074"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_68",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 3.2,
+      "start": 29.166666666666668,
+      "end": 32.06666666666667,
+      "source": "http://www.inaturalist.org/observations/194722"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 32.06,
+    "end": 34.001,
+    "narration": "隣の巣から、石を盗む。",
+    "subtitle": "隣の巣から石を盗む。",
+    "kana": "トナリノ'/ス'カラ、イシ'オ/ヌス'ム",
+    "purpose": "特大テロップ1",
+    "references": [
+     "sun"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_68",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "隣の巣から石を盗む",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 190
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 32.06666666666667,
+      "end": 34.7,
+      "source": "http://www.inaturalist.org/observations/194722"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 34.701,
+    "end": 41.272,
+    "narration": "卵を、ゆきどけみずから守るため、小石を積んで、巣を作りますが、近所から取ってくるのが、当たり前になっています。",
+    "subtitle": "卵を雪解け水から守るため、小石を積んで巣を作りますが、近所から取ってくるのが当たり前になっています。",
+    "kana": "タマ'ゴオ、ユキドケ'/ミ'ズカラ/マモ'ル/タメ'、コイシオ'/ツンデ'、ス'オ/_ツクリマ'_スガ、キ'ンジョカラ/ト'ッテ/ク'ル/ノガ'、アタリマエニ'/ナ'ッテ/イマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "sun",
+     "calif"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_43",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "start": 34.7,
+      "end": 36.9,
+      "source": "https://www.inaturalist.org/observations/417146891"
+     },
+     {
+      "kind": "gfx",
+      "name": "steal",
+      "at": 2.2,
+      "start": 36.9,
+      "end": 39.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_98",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 5.0,
+      "start": 39.7,
+      "end": 41.46666666666667,
+      "source": "https://www.inaturalist.org/observations/146135208"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 41.452,
+    "end": 45.612,
+    "narration": "人の家の壁をはがして、自分の家に使うような、手癖の悪すぎる鳥です。",
+    "subtitle": "人の家の壁をはがして自分の家に使うような、手癖の悪すぎる鳥です。",
+    "kana": "_ヒトノ'/イエ'ノ/カベオ'/ハガ'_シテ、ジブンノ'/イエ'ニ/_ツカウ'/ヨ'オナ、テ_クセ'ノ/ワルスギ'ル/トリデ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_48",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "start": 41.46666666666667,
+      "end": 43.06666666666667,
+      "source": "https://www.inaturalist.org/observations/190178083"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_110",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.6,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "現行犯",
+        "at": 0.4,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 130
+       }
+      ],
+      "start": 43.06666666666667,
+      "end": 45.96666666666667,
+      "source": "https://www.inaturalist.org/observations/340201363"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 45.962,
+    "end": 52.202,
+    "narration": "見つかれば、つつかれ、追い回され、翼で、叩かれます。それでも、盗みは、日常風景です。",
+    "subtitle": "見つかればつつかれ、追い回され、翼で叩かれます。それでも盗みは日常風景です。",
+    "kana": "ミ_ツカレ'バ、_ツツ'カレ、オイマワ'サレ、ツバサデ'、タタカレマ'_ス、ソレデ'モ、ヌスミワ'、ニチジョオフ'ウケエデ_ス",
+    "purpose": "短所2",
+    "references": [
+     "sun"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_80",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 45.96666666666667,
+      "end": 47.666666666666664,
+      "source": "https://www.inaturalist.org/observations/140002570"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_51",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.7,
+      "start": 47.666666666666664,
+      "end": 49.36666666666667,
+      "source": "https://www.inaturalist.org/observations/203019106"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_55",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 3.4,
+      "start": 49.36666666666667,
+      "end": 52.36666666666667,
+      "source": "https://www.inaturalist.org/observations/110930019"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 52.382,
+    "end": 55.369,
+    "narration": "叩かれるのを覚悟で盗む、ふてぶてしい、こそどろです。",
+    "subtitle": "叩かれるのを覚悟で盗む、ふてぶてしいこそ泥です。",
+    "kana": "タタ'カレル/ノオ'/カ'クゴデ/ヌス'ム、_フテブテシ'イ、コ'ソ/ド'ロデ_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_45",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 52.36666666666667,
+      "end": 53.766666666666666,
+      "source": "https://www.inaturalist.org/observations/197015730"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_45",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.4,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "常習犯",
+        "at": 0.4,
+        "x": 0.78,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 53.766666666666666,
+      "end": 55.733333333333334,
+      "source": "https://www.inaturalist.org/observations/197015730"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 55.719,
+    "end": 62.609,
+    "narration": "2021年の研究では、群れの、外側にある巣が、より多く狙われ、盗みの成功率も高いと、分かりました。",
+    "subtitle": "2021年の研究では、群れの外側にある巣がより多く狙われ、盗みの成功率も高いと分かりました。",
+    "kana": "ニセ'ン/ニ'ジュウ/イチ'ネンノ/ケンキュウデワ'、ムレ'ノ、ソトガワニ'/ア'ル/ス'ガ、ヨリ'/オ'オク/ネラワレ'、ヌスミノ'/セエコオ'リツモ/タカ'イト、ワカリマ'_シタ",
+    "purpose": "短所3",
+    "references": [
+     "nsf",
+     "sun"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_69",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 55.733333333333334,
+      "end": 57.53333333333333,
+      "source": "http://www.inaturalist.org/observations/194722"
+     },
+     {
+      "kind": "gfx",
+      "name": "ring",
+      "at": 1.8,
+      "start": 57.53333333333333,
+      "end": 60.13333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_119",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.4,
+      "start": 60.13333333333333,
+      "end": 62.8,
+      "source": "https://www.inaturalist.org/observations/145825150"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 62.789,
+    "end": 66.437,
+    "narration": "盗みやすい外側ほど狙われるとは、やり口の、汚い世界です。",
+    "subtitle": "盗みやすい外側ほど狙われるとは、やり口の汚い世界です。",
+    "kana": "ヌスミヤス'イ/ソトガワホド'/ネラワレルトワ'、ヤリ_クチノ'、_キタナ'イ/セ'カイデ_ス",
+    "purpose": "悪口3",
+    "references": [
+     "nsf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_7",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 62.8,
+      "end": 64.2,
+      "source": "https://www.inaturalist.org/observations/203282243"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_31",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.4,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "外側狙い",
+        "at": 0.4,
+        "x": 0.28,
+        "y": 0.2,
+        "size": 130
+       }
+      ],
+      "start": 64.2,
+      "end": 66.8,
+      "source": "http://naturewatch.org.nz/observations/391580"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 66.787,
+    "end": 75.193,
+    "narration": "さらに、1998年の研究では、一部のメスが、夫以外のオスと交尾し、その巣から、石を持ち帰る例が、報告されました。",
+    "subtitle": "さらに1998年の研究では、一部のメスが夫以外のオスと交尾し、その巣から石を持ち帰る例が報告されました。",
+    "kana": "サ'ラニ、セ'ン/キュ'ウヒャ_ク/キュ'ウジュウ/ハチ'ネンノ/ケンキュウデワ'、イチ'ブノ/メ'スガ、オットイ'ガイノ/オス'ト/コ'オビ/シ'、ソノ'/ス'カラ、イシ'オ/モ_チカ'エル/レ'エガ、ホオコ_ク'/サレマ'_シタ",
+    "purpose": "短所4",
+    "references": [
+     "auk"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_121",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "start": 66.8,
+      "end": 69.0,
+      "source": "https://www.inaturalist.org/observations/31444037"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_55",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.2,
+      "start": 69.0,
+      "end": 71.4,
+      "source": "https://www.inaturalist.org/observations/110930019"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 4.6,
+      "opt": {
+       "top": "1998年に報告された行動",
+       "n": "石を持ち帰り",
+       "sub": "交尾の後に石を持ち帰ったメスがいた",
+       "head": "ミス報告書"
+      },
+      "start": 71.4,
+      "end": 75.6,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 75.593,
+    "end": 77.95,
+    "narration": "浮気して、石を、持ち帰る。",
+    "subtitle": "浮気して石を持ち帰る。",
+    "kana": "ウワキ'/_シテ'、イシ'オ、モ_チカ'エル",
+    "purpose": "特大テロップ2",
+    "references": [
+     "auk"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_82",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "浮気して石を持ち帰る",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 175
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 75.6,
+      "end": 78.66666666666667,
+      "source": "https://www.inaturalist.org/observations/418070347"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 78.65,
+    "end": 82.159,
+    "narration": "浮気相手の石を、平気で持ち帰るとは、神経を疑います。",
+    "subtitle": "浮気相手の石を平気で持ち帰るとは、神経を疑います。",
+    "kana": "ウワキア'イテノ/イシ'オ、ヘエキデ'/モ_チカ'エルトワ、シ'ンケエオ/ウタガイマ'_ス",
+    "purpose": "悪口4",
+    "references": [
+     "auk"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_121",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.75,
+       0.45
+      ],
+      "start": 78.66666666666667,
+      "end": 80.26666666666667,
+      "source": "https://www.inaturalist.org/observations/31444037"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_34",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1.6,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "お持ち帰り",
+        "at": 0.4,
+        "x": 0.72,
+        "y": 0.22,
+        "size": 130
+       }
+      ],
+      "start": 80.26666666666667,
+      "end": 82.5,
+      "source": "https://www.inaturalist.org/observations/199466069"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 82.509,
+    "end": 86.563,
+    "narration": "175メートルも潜れるのに、石は、隣の家からも盗みます。",
+    "subtitle": "175メートルも潜れるのに、石は隣の家からも盗みます。",
+    "kana": "ヒャク'/ナ'ナジュウ/ゴメ'エトルモ/モグレ'ルノニ、イシ'ワ、トナリノ'/イエ'カラモ/ヌスミマ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "aad",
+     "sun"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_1",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "start": 82.5,
+      "end": 84.2,
+      "source": "https://www.inaturalist.org/observations/8516359"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_118",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.65
+      ],
+      "at": 1.7,
+      "start": 84.2,
+      "end": 86.76666666666667,
+      "source": "https://www.inaturalist.org/observations/145825150"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 86.763,
+    "end": 91.413,
+    "narration": "50キロも歩ける脚があるのに、石泥棒の現場は、すぐそこの、ご近所です。",
+    "subtitle": "50キロも歩ける脚があるのに、石泥棒の現場はすぐそこのご近所です。",
+    "kana": "ゴジュッ'キロモ/アルケ'ル/アシ'ガ/ア'ルノニ、イシド'ロボオノ/ゲンバワ'、ス'グ/ソコノ'、ゴキ'ンジョデ_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "aad",
+     "sun"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_123",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "start": 86.76666666666667,
+      "end": 88.56666666666666,
+      "source": "https://www.inaturalist.org/observations/72041666"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_13",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.8,
+      "start": 88.56666666666666,
+      "end": 91.6,
+      "source": "https://www.inaturalist.org/observations/414805937"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 91.613,
+    "end": 96.456,
+    "narration": "夫婦で力を合わせて、守っているその巣にも、盗品が、混ざっているかもしれません。",
+    "subtitle": "夫婦で力を合わせて守っているその巣にも、盗品が混ざっているかもしれません。",
+    "kana": "フ'ウフデ/_チカラ'オ/アワセ'テ、マモ'ッテ/イル'/ソノ'/ス'ニモ、トオヒンガ'、マザ'ッテ/イルカモ'/シレマセ'ン",
+    "purpose": "たたみかけ3",
+    "references": [
+     "aad",
+     "sun"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_97",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "start": 91.6,
+      "end": 93.4,
+      "source": "https://www.inaturalist.org/observations/420536345"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_43",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.7
+      ],
+      "at": 1.8,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "盗品",
+        "at": 0.4,
+        "x": 0.78,
+        "y": 0.22,
+        "size": 160
+       }
+      ],
+      "start": 93.4,
+      "end": 96.66666666666667,
+      "source": "https://www.inaturalist.org/observations/417146891"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 96.656,
+    "end": 101.317,
+    "narration": "よりによって、体は、白と黒なのに、やっていることは、真っ黒です。",
+    "subtitle": "よりによって、体は白と黒なのに、やっていることは真っ黒です。",
+    "kana": "ヨリ'ニヨッテ、カラダワ'、シ'ロト/ク'ロナノニ、ヤ'ッテ/イル'/コト'ワ、マック'ロデ_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "sun"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_33",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.65,
+       0.4
+      ],
+      "start": 96.66666666666667,
+      "end": 98.26666666666667,
+      "source": "https://www.inaturalist.org/observations/199466069"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_109",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.6,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "腹黒",
+        "at": 0.5,
+        "x": 0.25,
+        "y": 0.75,
+        "size": 170
+       }
+      ],
+      "start": 98.26666666666667,
+      "end": 101.76666666666667,
+      "source": "https://www.inaturalist.org/observations/340201363"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 101.767,
+    "end": 105.319,
+    "narration": "それが、盗みに浮気に、なんでもありの、ふだつきのワル、",
+    "subtitle": "それが、盗みに浮気に何でもありの札付きのワル、",
+    "kana": "ソレガ'、ヌスミニ'/ウワキニ'、ナ'ンデモ/ア'リノ、フダ_ツキノ'/ワ'ル",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_49",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.65,
+       0.5
+      ],
+      "start": 101.76666666666667,
+      "end": 103.46666666666667,
+      "source": "https://www.inaturalist.org/observations/244872409"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_80",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 1.7,
+      "start": 103.46666666666667,
+      "end": 105.73333333333333,
+      "source": "https://www.inaturalist.org/observations/140002570"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 105.719,
+    "end": 106.967,
+    "narration": "アデリーペンギンです。",
+    "subtitle": "アデリーペンギンです。",
+    "kana": "アデリイペ'ンギンデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_110",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "アデリーペンギンです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 180
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 105.73333333333333,
+      "end": 108.36666666666666,
+      "source": "https://www.inaturalist.org/observations/340201363"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.66,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 1.923,
+    "narration": "ペンギンのフンが、飛びすぎる。",
+    "subtitle": "ペンギンのフンが飛びすぎる。",
+    "kana": "ペンギンノ'/フ'ンガ、トビスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_43",
+      "zoom": [
+       1.95,
+       2.05
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ペンギンのフンが",
+        "x": 0.5,
+        "y": 0.66,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "飛びすぎる",
+        "x": 0.5,
+        "y": 0.75,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.8333333333333335,
+      "source": "https://www.inaturalist.org/observations/417146891"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.823,
+    "end": 8.167,
+    "narration": "この、よちよち歩きの生き物は、アデリーペンギンと言い、背の高さは、約70センチです。",
+    "subtitle": "このよちよち歩きの生き物はアデリーペンギンと言い、背の高さは約70センチです。",
+    "kana": "コノ'、ヨ'チヨチ/アルキ'ノ/イキ'モノワ、アデリイペ'ンギント/イイ'、セ'ノ/タカ'サワ、ヤ'ク/ナナジュッセ'ンチデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "cool"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_68",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "start": 2.8333333333333335,
+      "end": 4.433333333333334,
+      "source": "http://www.inaturalist.org/observations/194722"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_0",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.3,
+       0.4
+      ],
+      "at": 1.6,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：アデリーペンギン",
+        "x": 0.4,
+        "y": 0.2
+       }
+      ],
+      "start": 4.433333333333334,
+      "end": 6.033333333333333,
+      "source": "http://naturewatch.org.nz/observations/2606939"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_98",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 3.2,
+      "start": 6.033333333333333,
+      "end": 8.333333333333334,
+      "source": "https://www.inaturalist.org/observations/146135208"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.347,
+    "end": 13.413,
+    "narration": "夫婦で交代しながら、卵を守る働き者ですが、トイレの方法が、攻撃的です。",
+    "subtitle": "夫婦で交代しながら卵を守る働き者ですが、トイレの方法が攻撃的です。",
+    "kana": "フ'ウフデ/コオタイ'/シナ'ガラ、タマ'ゴオ/マモ'ル/ハタラキモノデ'_スガ、ト'イレノ/ホオホオガ'、コオゲキ'テキデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "aad",
+     "poo03"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_96",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "start": 8.333333333333334,
+      "end": 9.933333333333334,
+      "source": "https://www.inaturalist.org/observations/420536345"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_97",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 1.6,
+      "start": 9.933333333333334,
+      "end": 11.333333333333334,
+      "source": "https://www.inaturalist.org/observations/420536345"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_74",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.0,
+      "start": 11.333333333333334,
+      "end": 13.766666666666667,
+      "source": "https://www.inaturalist.org/observations/333591074"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 13.763,
+    "end": 15.182,
+    "narration": "フンを、発射する。",
+    "subtitle": "フンを発射する。",
+    "kana": "フ'ンオ、ハッシャ'/スル'",
+    "purpose": "特大テロップ",
+    "references": [
+     "poo03"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_77",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "フンを",
+        "x": 0.5,
+        "y": 0.6,
+        "size": 190
+       },
+       {
+        "type": "impact",
+        "text": "発射する",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 220
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 13.766666666666667,
+      "end": 15.866666666666667,
+      "source": "https://www.inaturalist.org/observations/333591074"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 15.882,
+    "end": 19.765,
+    "narration": "巣の外へ尻を向け、約40センチ先まで、一気に飛ばします。",
+    "subtitle": "巣の外へ尻を向け、約40センチ先まで一気に飛ばします。",
+    "kana": "ス'ノ/ソ'トエ/シリ'オ/ムケ'、ヤ'ク/ヨンジュッセン_チサキマ'デ、イ'ッキニ/トバシマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "poo03"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "shoot",
+      "start": 15.866666666666667,
+      "end": 19.933333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 19.945,
+    "end": 24.307,
+    "narration": "家の外なら、汚しても構わないという、後始末が、最悪の鳥です。",
+    "subtitle": "家の外なら汚しても構わないという、後始末が最悪の鳥です。",
+    "kana": "イエ'ノ/ソ'トナラ、ヨゴ_シテモ'/カマワ'ナイト/イウ'、アトシ'マツガ、サイアクノ'/トリデ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_61",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 19.933333333333334,
+      "end": 21.333333333333332,
+      "source": "https://www.inaturalist.org/observations/334103612"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_61",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.75,
+       0.45
+      ],
+      "at": 1.4,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "後始末最悪",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 140
+       }
+      ],
+      "start": 21.333333333333332,
+      "end": 24.6,
+      "source": "https://www.inaturalist.org/observations/334103612"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 24.607,
+    "end": 28.266,
+    "narration": "身長の、半分以上の距離を、尻の力で飛ばす計算です。",
+    "subtitle": "身長の半分以上の距離を、尻の力で飛ばす計算です。",
+    "kana": "シンチョオノ'、ハンブ'ン/イ'ジョオノ/キョ'リオ、シリ'ノ/_チカラ'デ/トバ_ス'/ケエサンデ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "cool",
+     "poo03"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "vs",
+      "opt": {
+       "a": "身長",
+       "an": "70cm",
+       "b": "飛距離",
+       "bn": "40cm",
+       "sub": "アデリーペンギンの場合",
+       "head": "ミス報告書"
+      },
+      "start": 24.6,
+      "end": 27.2,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_119",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.2,
+       0.6
+      ],
+      "at": 2.6,
+      "start": 27.2,
+      "end": 28.433333333333334,
+      "source": "https://www.inaturalist.org/observations/145825150"
+     }
+    ]
+   },
+   {
+    "id": "s07b",
+    "start": 28.446,
+    "end": 31.593,
+    "narration": "卵には優しいのに、後ろへの配慮は、皆無です。",
+    "subtitle": "卵には優しいのに、後ろへの配慮は皆無です。",
+    "kana": "タマ'ゴニワ/ヤサシ'イノニ、ウシロエノ'/ハ'イリョワ、カ'イムデ_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_43",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "start": 28.433333333333334,
+      "end": 29.733333333333334,
+      "source": "https://www.inaturalist.org/observations/417146891"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_13",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.3,
+      "start": 29.733333333333334,
+      "end": 31.9,
+      "source": "https://www.inaturalist.org/observations/414805937"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 31.893,
+    "end": 36.917,
+    "narration": "それが、卵は大事にしながら、尻から外へ撃ちまくる、行儀の悪すぎる親、",
+    "subtitle": "それが、卵は大事にしながら尻から外へ撃ちまくる行儀の悪すぎる親、",
+    "kana": "ソレガ'、タマ'ゴワ/ダイジニ'/シナ'ガラ、シリ'カラ/ソ'トエ/ウチマク'ル、ギョオギノ'/ワルスギ'ル/オヤ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_74",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 31.9,
+      "end": 33.6,
+      "source": "https://www.inaturalist.org/observations/333591074"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_65",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.7,
+      "start": 33.6,
+      "end": 37.233333333333334,
+      "source": "https://www.inaturalist.org/observations/73050713"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 37.217,
+    "end": 38.465,
+    "narration": "アデリーペンギンです。",
+    "subtitle": "アデリーペンギンです。",
+    "kana": "アデリイペ'ンギンデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_42",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "アデリーペンギンです",
+        "x": 0.5,
+        "y": 0.66,
+        "size": 150
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 37.233333333333334,
+      "end": 39.666666666666664,
+      "source": "https://www.inaturalist.org/observations/417146891"
+     }
+    ]
+   }
+  ]
+ }
+}
