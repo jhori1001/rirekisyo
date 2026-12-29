@@ -1,6 +1,6 @@
 {
  "main": {
-  "duration": 110.03,
+  "duration": 91.42,
   "width": 1920,
   "height": 1080,
   "fps": 30,
@@ -52,37 +52,32 @@
       "punch": 1.0,
       "punch_z": 1.3,
       "start": 1.2,
-      "end": 2.1333333333333333,
+      "end": 2.2,
       "source": "https://www.inaturalist.org/observations/173165604"
      }
     ]
    },
    {
     "id": "m02",
-    "start": 2.134,
-    "end": 6.465,
-    "narration": "抜け出すうでは、本物です。ただし、出たあとに、問題があります。",
-    "subtitle": "抜け出す腕は、本物です。ただし、出たあとに問題があります。",
-    "kana": "ヌケダ'スウデワ、ホンモノデ'_ス、タ'ダシ、デタ'/ア'トニ、モンダイガ'/アリマ'_ス",
-    "purpose": "結末の予告",
+    "start": 2.184,
+    "end": 4.691,
+    "narration": "タコは、海にすむ、骨のない生き物です。",
+    "subtitle": "タコは、海にすむ骨のない生き物です。",
+    "kana": "タ'コワ、ウ'ミニ/ス'ム、ホネ'ノ/ナ'イ/イキ'モノデ_ス",
+    "purpose": "特徴",
     "references": [],
     "bgm": null,
-    "sfx": [
-     [
-      "pop",
-      0.6
-     ]
-    ],
+    "sfx": [],
     "shots": [
      {
       "kind": "photo",
-      "asset": "oct_jet2",
+      "asset": "oct_ghost",
       "zoom": [
        1,
-       1.15
+       1.1
       ],
       "focus": [
-       0.5,
+       0.45,
        0.45
       ],
       "overlay": [
@@ -90,89 +85,64 @@
         "type": "tag",
         "text": "対象：マダコ",
         "x": 0.13,
-        "y": 0.1,
-        "at": 0.1
+        "y": 0.1
        }
       ],
-      "start": 2.1333333333333333,
-      "end": 4.0,
-      "source": "https://www.inaturalist.org/observations/136894796"
+      "start": 2.2,
+      "end": 3.566666666666667,
+      "source": "https://www.inaturalist.org/observations/343163830"
      },
      {
       "kind": "photo",
-      "asset": "oct_twoeyes",
+      "asset": "oct_blue",
       "zoom": [
-       1.0,
-       1.15
-      ],
-      "focus": [
-       0.5,
-       0.45
-      ],
-      "at": 1,
-      "start": 4.0,
-      "end": 5.5,
-      "source": "https://www.inaturalist.org/observations/94982893"
-     },
-     {
-      "kind": "photo",
-      "asset": "oct_funnel",
-      "zoom": [
-       1.0,
+       1,
        1.1
       ],
       "focus": [
        0.5,
        0.5
       ],
-      "at": 2,
-      "start": 5.5,
-      "end": 6.766666666666667,
-      "source": "https://www.inaturalist.org/observations/343163830"
+      "at": 1,
+      "start": 3.566666666666667,
+      "end": 4.866666666666666,
+      "source": "https://www.inaturalist.org/observations/299781028"
      }
     ]
    },
    {
     "id": "m03",
-    "start": 6.765,
-    "end": 12.45,
-    "narration": "マダコに、骨はありません。実験では、両目の間隔より、五ミリ狭い穴も、通り抜けました。",
-    "subtitle": "マダコに、骨はありません。実験では、両目の間隔より5ミリ狭い穴も通り抜けました。",
-    "kana": "マダコニ'、ホネワアリマセ'ン、ジッケンデワ'、リョオメノ'/カンカクヨ'リ、ゴ'ミリ/セマ'イ/アナ'モ、トオリヌケマ'_シタ",
-    "purpose": "能力",
+    "start": 4.871,
+    "end": 8.743,
+    "narration": "腕は、八本。心臓は、みっつ。血は、青い。",
+    "subtitle": "腕は8本。心臓は3つ。血は、青い。",
+    "kana": "ウデ'ワ、ハッ'ポン、シンゾオワ'、ミ'ッツ、チワ'、アオ'イ",
+    "purpose": "特徴(最後のバカにする材料)",
     "references": [
-     "squeeze_release",
-     "beak_limit_myth"
+     "three_hearts",
+     "blue_blood"
     ],
     "bgm": null,
     "sfx": [
      [
-      "whoosh",
-      0.7
+      "pop",
+      0.05
+     ],
+     [
+      "pop",
+      0.38
+     ],
+     [
+      "pop",
+      0.72
      ]
     ],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "oct_den",
-      "zoom": [
-       1.0,
-       1.12
-      ],
-      "focus": [
-       0.5,
-       0.45
-      ],
-      "start": 6.766666666666667,
-      "end": 8.433333333333334,
-      "source": "https://www.inaturalist.org/observations/108899266"
-     },
-     {
       "kind": "gfx",
-      "name": "gap",
-      "at": 1,
-      "start": 8.433333333333334,
-      "end": 12.633333333333333,
+      "name": "spec",
+      "start": 4.866666666666666,
+      "end": 9.033333333333333,
       "opt": {
        "head": "ミス報告書"
       },
@@ -181,19 +151,122 @@
     ]
    },
    {
+    "id": "m03b",
+    "start": 9.043,
+    "end": 13.608,
+    "narration": "心臓のうち、ふたつは、えら専用。血が青いのは、銅という金属のせい。",
+    "subtitle": "心臓のうち2つは、えら専用。血が青いのは、銅という金属のせい。",
+    "kana": "シンゾオノ'/ウチ'、_フタツワ'、エラセ'ンヨオ、チガ'/アオ'イ/ノワ'、ド'オト/イウ'/キ'ンゾクノ/セ'イ",
+    "purpose": "特徴の説明",
+    "references": [
+     "three_hearts",
+     "blue_blood"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oct_walk",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 9.033333333333333,
+      "end": 11.566666666666666,
+      "source": "https://www.inaturalist.org/observations/289308645"
+     },
+     {
+      "kind": "photo",
+      "asset": "oct_cy_side",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "写真：ワモンダコ",
+        "x": 0.15,
+        "y": 0.1
+       }
+      ],
+      "start": 11.566666666666666,
+      "end": 13.8,
+      "source": "https://www.inaturalist.org/observations/319018177"
+     }
+    ]
+   },
+   {
     "id": "m04",
-    "start": 12.63,
-    "end": 14.315,
-    "narration": "採寸の意味が、ない。",
-    "subtitle": "採寸の意味が、ない。",
-    "kana": "サイスンノ'/イ'ミガ、ナ'イ",
-    "purpose": "短文オチ",
+    "start": 13.788,
+    "end": 15.516,
+    "narration": "設定を、盛りすぎです。",
+    "subtitle": "設定を、盛りすぎです。",
+    "kana": "セッテエオ'、モリスギデ_ス'",
+    "purpose": "特徴へのツッコミ",
     "references": [],
     "bgm": null,
     "sfx": [
      [
       "ding",
-      0.0
+      0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oct_stare",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "shake": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "盛りすぎ",
+        "at": 0.45,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 130
+       }
+      ],
+      "start": 13.8,
+      "end": 15.9,
+      "source": "https://www.inaturalist.org/observations/173165604"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 15.916,
+    "end": 22.284,
+    "narration": "しかも、体がとても柔らかい。マダコの実験では、両目の間隔より、五ミリ狭い穴も、通り抜けました。",
+    "subtitle": "しかも、体がとても柔らかい。マダコの実験では、両目の間隔より5ミリ狭い穴も通り抜けました。",
+    "kana": "_シカ'モ、カラダガ'/トテモ'/ヤワラカ'イ、マダコノ'/ジッケンデワ'、リョオメノ'/カンカクヨ'リ、ゴ'ミリ/セマ'イ/アナ'モ、トオリヌケマ'_シタ",
+    "purpose": "長所1",
+    "references": [
+     "squeeze_release"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "whoosh",
+      0.75
      ]
     ],
     "shots": [
@@ -201,28 +274,38 @@
       "kind": "photo",
       "asset": "oct_hide",
       "zoom": [
-       1.7,
-       1.85
+       1.5,
+       1.7
       ],
       "focus": [
        0.43,
        0.52
       ],
-      "shake": 1,
-      "start": 12.633333333333333,
-      "end": 14.7,
+      "start": 15.9,
+      "end": 17.9,
       "source": "https://www.inaturalist.org/observations/85407385"
+     },
+     {
+      "kind": "gfx",
+      "name": "gap",
+      "at": 1,
+      "start": 17.9,
+      "end": 22.466666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
    },
    {
-    "id": "m05",
-    "start": 14.715,
-    "end": 21.211,
-    "narration": "しかも、ちゃんと手順がありました。まず穴を探り、狭ければ、うでを、八本、全部、先に通す。",
-    "subtitle": "しかも、ちゃんと手順がありました。まず穴を探り、狭ければ、腕を8本全部、先に通す。",
-    "kana": "_シカ'モ、チャント'/テジュンガ'/アリマ'_シタ、マ'ズ/アナ'オ/サグリ'、セマ'ケレバ、ウデ'オ、ハッ'ポン、ゼ'ンブ、サキニ'/ト'オス",
-    "purpose": "意外な事実",
+    "id": "m05b",
+    "start": 22.464,
+    "end": 26.219,
+    "narration": "穴を探って、腕を先に通す。ちゃんと、手順まであります。",
+    "subtitle": "穴を探って、腕を先に通す。ちゃんと手順まであります。",
+    "kana": "アナ'オ/サグッテ'、ウデ'オ/サキニ'/ト'オス、チャント'、テジュンマ'デ/アリマ'_ス",
+    "purpose": "長所1の補足",
     "references": [
      "squeeze_paper",
      "squeeze_release"
@@ -231,164 +314,46 @@
     "sfx": [
      [
       "pops",
-      0.6
+      0.3
      ]
     ],
     "shots": [
-     {
-      "kind": "photo",
-      "asset": "oct_slit",
-      "zoom": [
-       1.2,
-       1.4
-      ],
-      "focus": [
-       0.52,
-       0.4
-      ],
-      "start": 14.7,
-      "end": 16.666666666666668,
-      "source": "https://www.inaturalist.org/observations/189392864"
-     },
      {
       "kind": "gfx",
       "name": "arms8",
-      "at": 1,
-      "start": 16.666666666666668,
-      "end": 21.4,
+      "start": 22.466666666666665,
+      "end": 24.566666666666666,
       "opt": {
        "head": "ミス報告書"
       },
       "source": "オリジナル図解(factory/graphics.html)"
-     }
-    ]
-   },
-   {
-    "id": "m07",
-    "start": 21.391,
-    "end": 24.367,
-    "narration": "うで、全員退勤。頭は、残業。",
-    "subtitle": "腕、全員退勤。頭は、残業。",
-    "kana": "ウデ'、ゼンイン'/タイキン'、アタマ'ワ、ザンギョオ'",
-    "purpose": "人間への置換",
-    "references": [],
-    "bgm": null,
-    "sfx": [
-     [
-      "don",
-      0.72
-     ]
-    ],
-    "shots": [
-     {
-      "kind": "gfx",
-      "name": "left",
-      "opt": {
-       "at": 1.45,
-       "head": "ミス報告書"
-      },
-      "start": 21.4,
-      "end": 24.866666666666667,
-      "source": "オリジナル図解(factory/graphics.html)"
-     }
-    ]
-   },
-   {
-    "id": "m24",
-    "start": 24.867,
-    "end": 29.401,
-    "narration": "ちなみに、神経細胞の、さんぶんのにいじょうは、うでと体にあるとされています。",
-    "subtitle": "ちなみに神経細胞の3分の2以上は、腕と体にあるとされています。",
-    "kana": "チナミニ'、シンケエサ'イボオノ、サンブンノニ'/イジョオワ'、ウデ'ト/カラダニ'/ア'ルト/サレテ'/イマ'_ス",
-    "purpose": "知らなかった事実",
-    "references": [
-     "neurons_oist"
-    ],
-    "bgm": null,
-    "sfx": [],
-    "shots": [
-     {
-      "kind": "photo",
-      "asset": "oct_blue",
-      "zoom": [
-       1.0,
-       1.1
-      ],
-      "focus": [
-       0.5,
-       0.5
-      ],
-      "start": 24.866666666666667,
-      "end": 26.633333333333333,
-      "source": "https://www.inaturalist.org/observations/299781028"
      },
      {
-      "kind": "gfx",
-      "name": "nerve",
-      "at": 1,
-      "start": 26.633333333333333,
-      "end": 29.633333333333333,
-      "opt": {
-       "head": "ミス報告書"
-      },
-      "source": "オリジナル図解(factory/graphics.html)"
-     }
-    ]
-   },
-   {
-    "id": "m25",
-    "start": 29.621,
-    "end": 33.887,
-    "narration": "ただし、完全な独断ではありません。頭への報告は、しています。",
-    "subtitle": "ただし、完全な独断ではありません。頭への報告は、しています。",
-    "kana": "タ'ダシ、カンゼンナ'/ドクダンデワアリマセ'ン、アタマ'エノ/ホオコクワ'、_シテ'/イマ'_ス",
-    "purpose": "正確な補足を職場の笑いに",
-    "references": [
-     "neurons_oist"
-    ],
-    "bgm": null,
-    "sfx": [
-     [
-      "ding",
-      0.62
-     ]
-    ],
-    "shots": [
-     {
       "kind": "photo",
-      "asset": "oct_dark",
+      "asset": "oct_den",
       "zoom": [
-       1.1,
-       1.25
+       1,
+       1.12
       ],
       "focus": [
        0.5,
-       0.5
+       0.45
       ],
-      "overlay": [
-       {
-        "type": "stamp",
-        "text": "報告済",
-        "at": 1.7,
-        "x": 0.26,
-        "y": 0.26,
-        "size": 130
-       }
-      ],
-      "start": 29.633333333333333,
-      "end": 34.3,
-      "source": "https://www.inaturalist.org/observations/255331848"
+      "at": 1,
+      "start": 24.566666666666666,
+      "end": 26.4,
+      "source": "https://www.inaturalist.org/observations/108899266"
      }
     ]
    },
    {
-    "id": "m16",
-    "start": 34.307,
-    "end": 42.297,
-    "narration": "しかも短時間なら、空気にも耐えます。二分三十秒、さらして水に戻しても、最大代謝率は、さらさない個体と、明らかな差なし。",
-    "subtitle": "しかも短時間なら、空気にも耐えます。2分30秒さらして水に戻しても、最大代謝率は、さらさない個体と明らかな差なし。",
-    "kana": "_シカ'モ/タンジ'カンナラ、ク'ウキニモ/タエマ'_ス、ニブン'/サンジュウ'ビョオ、サラ_シテ'/ミズニ'/モド'_シテモ、サイダイタイシャ'リツワ、サラサナイ'/コタイト'、アキ'ラカナ/サ'/ナ'シ",
-    "purpose": "科学的説明",
+    "id": "m06",
+    "start": 26.399,
+    "end": 29.097,
+    "narration": "短い時間なら、水の外でも、耐えられます。",
+    "subtitle": "短い時間なら、水の外でも耐えられます。",
+    "kana": "ミジカ'イ/ジカンナラ'、ミズノ'/ソ'トデモ、タエラレマ'_ス",
+    "purpose": "長所2",
     "references": [
      "land_crawling"
     ],
@@ -399,202 +364,195 @@
       "kind": "photo",
       "asset": "oct_hand",
       "zoom": [
-       1.0,
+       1,
        1.1
       ],
       "focus": [
        0.5,
        0.45
       ],
-      "start": 34.3,
-      "end": 36.666666666666664,
+      "start": 26.4,
+      "end": 27.5,
       "source": "https://www.inaturalist.org/observations/187608962"
      },
      {
       "kind": "photo",
       "asset": "oct_bucket",
       "zoom": [
-       1.0,
-       1.2
+       1,
+       1.15
       ],
       "focus": [
        0.6,
        0.6
       ],
       "at": 1,
-      "overlay": [],
-      "start": 36.666666666666664,
-      "end": 39.1,
-      "source": "https://www.inaturalist.org/observations/283945885"
-     },
-     {
-      "kind": "photo",
-      "asset": "oct_funnel",
-      "zoom": [
-       1.0,
-       1.12
-      ],
-      "focus": [
-       0.5,
-       0.5
-      ],
-      "at": 2,
       "overlay": [
        {
         "type": "tag",
-        "text": "測定：水に戻したあと ※短時間の結果です",
-        "x": 0.27,
+        "text": "※2分30秒の実験での結論",
+        "x": 0.2,
         "y": 0.1,
         "size": 40
        }
       ],
-      "start": 39.1,
-      "end": 42.53333333333333,
-      "source": "https://www.inaturalist.org/observations/343163830"
+      "start": 27.5,
+      "end": 29.266666666666666,
+      "source": "https://www.inaturalist.org/observations/283945885"
      }
     ]
    },
    {
-    "id": "m17",
-    "start": 42.517,
-    "end": 44.149,
-    "narration": "カップめんなら、まだ硬い。",
-    "subtitle": "カップ麺なら、まだ硬い。",
-    "kana": "カップ'メンナラ、マ'ダ/カタイ'",
-    "purpose": "数字の置換",
-    "references": [],
-    "bgm": null,
-    "sfx": [
-     [
-      "pop",
-      0.1
-     ]
+    "id": "m07",
+    "start": 29.277,
+    "end": 32.744,
+    "narration": "神経細胞は、五億個以上。いかにも、賢そうです。",
+    "subtitle": "神経細胞は、5億個以上。いかにも、賢そうです。",
+    "kana": "シンケエサ'イボオワ、ゴ'オ_クコ/イ'ジョオ、イカ'ニモ、カ_シコ'ソオデ_ス",
+    "purpose": "長所3",
+    "references": [
+     "neurons_oist"
     ],
+    "bgm": null,
+    "sfx": [],
     "shots": [
      {
-      "kind": "gfx",
-      "name": "noodle",
-      "start": 42.53333333333333,
-      "end": 44.53333333333333,
-      "opt": {
-       "head": "ミス報告書"
-      },
-      "source": "オリジナル図解(factory/graphics.html)"
+      "kind": "photo",
+      "asset": "oct_eye",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 29.266666666666666,
+      "end": 33.0,
+      "source": "https://www.inaturalist.org/observations/138126140"
      }
     ]
    },
    {
     "id": "m08",
-    "start": 44.549,
-    "end": 50.159,
-    "narration": "せんはっぴゃくななじゅうさんねんの記録では、イギリスの水族館で、魚が日ごとに、いっぴきずつ消えました。",
-    "subtitle": "1873年の記録では、イギリスの水族館で、魚が日ごとに1匹ずつ消えました。",
-    "kana": "センハッピャクナナジュウサ'ンネンノ/キロクデワ'、イギリスノ'/スイゾ'_クカンデ、サカナガ'/ヒゴトニ'、イッ_ピキズ'_ツ/キエマ'_シタ",
-    "purpose": "事件",
+    "start": 32.994,
+    "end": 36.578,
+    "narration": "米国獣医師会の記事いわく、八本足の、脱出名人。",
+    "subtitle": "米国獣医師会の記事いわく、「8本足の脱出名人」。",
+    "kana": "ベエコクジュウ'/イシ'カイノ/キ'ジ/イワク'、ハッ'ポン/アシ'ノ、ダッ_シュツメ'エジン",
+    "purpose": "長所のまとめ",
     "references": [
-     "brighton_1873"
+     "locking_lid"
     ],
-    "bgm": "tense",
-    "sfx": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "fanfare",
+      0.55
+     ]
+    ],
     "shots": [
      {
       "kind": "photo",
-      "asset": "oct_dark",
+      "asset": "oct_jet2",
       "zoom": [
-       1.0,
+       1,
        1.12
       ],
       "focus": [
        0.5,
-       0.5
+       0.45
       ],
-      "dark": 0.55,
-      "overlay": [
-       {
-        "type": "tag",
-        "text": "※写真はイメージ",
-        "x": 0.13,
-        "y": 0.07,
-        "size": 32
-       }
-      ],
-      "start": 44.53333333333333,
-      "end": 46.63333333333333,
-      "source": "https://www.inaturalist.org/observations/255331848"
+      "start": 33.0,
+      "end": 34.7,
+      "source": "https://www.inaturalist.org/observations/136894796"
      },
      {
-      "kind": "gfx",
-      "name": "case73",
+      "kind": "photo",
+      "asset": "oct_crawl",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.52,
+       0.4
+      ],
       "at": 1,
-      "start": 46.63333333333333,
-      "end": 50.333333333333336,
-      "opt": {
-       "head": "ミス報告書"
-      },
-      "source": "オリジナル図解(factory/graphics.html)"
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "脱出名人",
+        "at": 0.3,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 130
+       }
+      ],
+      "start": 34.7,
+      "end": 36.93333333333333,
+      "source": "https://www.inaturalist.org/observations/187036641"
      }
     ]
    },
    {
     "id": "m09",
-    "start": 50.339,
-    "end": 55.79,
-    "narration": "犯人は、タコ。毎晩、壁を伝って、魚の水槽へ、かよっていたそうです。",
-    "subtitle": "犯人は、タコ。毎晩、壁を伝って魚の水槽へ通っていたそうです。",
-    "kana": "ハ'ンニンワ、タ'コ、マ'イバン、カベオ'/_ツタッテ'、サカナノ'/スイソオエ'、カヨッテ'/イタ'/ソオデ'_ス",
-    "purpose": "真相",
-    "references": [
-     "brighton_1873"
+    "start": 36.928,
+    "end": 39.168,
+    "narration": "ただし、出たあとが、雑です。",
+    "subtitle": "ただし、出たあとが、雑です。",
+    "kana": "タ'ダシ、デタ'/ア'トガ、ザツデ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [],
+    "bgm": "stop",
+    "sfx": [
+     [
+      "don",
+      0.7
+     ]
     ],
-    "bgm": null,
-    "sfx": [],
     "shots": [
      {
       "kind": "photo",
-      "asset": "oct_peek",
+      "asset": "oct_twoeyes",
       "zoom": [
-       1.1,
-       1.3
+       1,
+       1.1
       ],
       "focus": [
        0.5,
-       0.4
+       0.45
       ],
-      "dark": 0.7,
-      "overlay": [
-       {
-        "type": "tag",
-        "text": "※写真はイメージ",
-        "x": 0.13,
-        "y": 0.07,
-        "size": 32
-       }
-      ],
-      "start": 50.333333333333336,
-      "end": 51.733333333333334,
-      "source": "https://www.inaturalist.org/observations/313177562"
+      "start": 36.93333333333333,
+      "end": 37.7,
+      "source": "https://www.inaturalist.org/observations/94982893"
      },
      {
-      "kind": "gfx",
-      "name": "crawl",
+      "kind": "photo",
+      "asset": "oct_funnel",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
       "at": 1,
-      "start": 51.733333333333334,
-      "end": 56.03333333333333,
-      "opt": {
-       "head": "ミス報告書"
-      },
-      "source": "オリジナル図解(factory/graphics.html)"
+      "start": 37.7,
+      "end": 39.666666666666664,
+      "source": "https://www.inaturalist.org/observations/343163830"
      }
     ]
    },
    {
     "id": "m10",
-    "start": 56.04,
-    "end": 60.371,
-    "narration": "よその水槽が、冷蔵庫。毎晩かよえば、そりゃ、バレます。",
-    "subtitle": "よその水槽が、冷蔵庫。毎晩通えば、そりゃバレます。",
-    "kana": "ヨ'ソノ/スイソオガ'、レエゾ'オコ、マ'イバン/カヨエ'バ、ソリャ'、バレマ'_ス",
-    "purpose": "人間への置換・雑さの証拠1",
+    "start": 39.668,
+    "end": 47.305,
+    "narration": "せんはっぴゃくななじゅうさんねん、イギリスの水族館では、タコが毎晩、水槽を抜け出し、別の水槽の魚を、食べていたそうです。",
+    "subtitle": "1873年、イギリスの水族館では、タコが毎晩水槽を抜け出し、別の水槽の魚を食べていたそうです。",
+    "kana": "センハッピャクナナ'ジュウサンネン、イギリスノ'/スイゾ'_クカンデワ、タ'コガ/マ'イバン、スイソオオ'/ヌケダ'シ、ベツノ'/スイソオノ'/サカナオ'、タベ'テ/イタ'/ソオデ'_ス",
+    "purpose": "短所1",
     "references": [
      "brighton_1873"
     ],
@@ -602,20 +560,50 @@
     "sfx": [
      [
       "chomp",
-      0.3
-     ],
-     [
-      "don",
       0.85
      ]
     ],
     "shots": [
      {
+      "kind": "photo",
+      "asset": "oct_dark",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "dark": 0.6,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "※当時の書籍に残る話",
+        "x": 0.17,
+        "y": 0.08,
+        "size": 36
+       }
+      ],
+      "start": 39.666666666666664,
+      "end": 42.766666666666666,
+      "source": "https://www.inaturalist.org/observations/255331848"
+     },
+     {
       "kind": "gfx",
-      "name": "fridge",
-      "at": 0,
-      "start": 56.03333333333333,
-      "end": 60.733333333333334,
+      "name": "crawl",
+      "at": 1,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "※当時の書籍に残る話",
+        "x": 0.17,
+        "y": 0.08,
+        "size": 36
+       }
+      ],
+      "start": 42.766666666666666,
+      "end": 47.5,
       "opt": {
        "head": "ミス報告書"
       },
@@ -625,81 +613,62 @@
    },
    {
     "id": "m11",
-    "start": 60.721,
-    "end": 64.529,
-    "narration": "なお、証拠の映像はありません。せんはっぴゃくななじゅうさんねんなので。",
-    "subtitle": "なお、証拠の映像はありません。1873年なので。",
-    "kana": "ナ'オ、ショオコノ'/エエゾオワアリマセ'ン、センハッピャクナナジュウサ'ンネンナノデ",
-    "purpose": "事実の留保を笑いに",
+    "start": 47.485,
+    "end": 50.312,
+    "narration": "毎晩、おなじ店。そりゃ、バレます。",
+    "subtitle": "毎晩、同じ店。そりゃ、バレます。",
+    "kana": "マ'イバン、オナジ'/ミセ'、ソリャ'、バレマ'_ス",
+    "purpose": "短所1へのツッコミ",
     "references": [
      "brighton_1873"
     ],
     "bgm": null,
-    "sfx": [],
+    "sfx": [
+     [
+      "don",
+      0.7
+     ]
+    ],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "oct_stare",
-      "zoom": [
-       1.1,
-       1.2
-      ],
-      "focus": [
-       0.42,
-       0.45
-      ],
-      "start": 60.733333333333334,
-      "end": 62.833333333333336,
-      "source": "https://www.inaturalist.org/observations/173165604"
-     },
-     {
-      "kind": "photo",
-      "asset": "oct_eye",
-      "zoom": [
-       1.0,
-       1.1
-      ],
-      "focus": [
-       0.55,
-       0.5
-      ],
-      "at": 1,
-      "overlay": [
-       {
-        "type": "stamp",
-        "text": "証拠不十分",
-        "at": 0.35,
-        "x": 0.27,
-        "y": 0.26,
-        "size": 110
-       }
-      ],
-      "start": 62.833333333333336,
-      "end": 64.93333333333334,
-      "source": "https://www.inaturalist.org/observations/138126140"
+      "kind": "gfx",
+      "name": "fridge",
+      "opt": {
+       "at": 0.95,
+       "head": "ミス報告書"
+      },
+      "start": 47.5,
+      "end": 50.733333333333334,
+      "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
    },
    {
     "id": "m12",
-    "start": 64.949,
-    "end": 70.239,
-    "narration": "2016年には、ニュージーランドでも、脱走が報じられました。別種のタコ、インキー。",
-    "subtitle": "2016年には、ニュージーランドでも脱走が報じられました。別種のタコ、インキー。",
-    "kana": "ニセ'ンジュウ/ロク'ネンニワ、ニュウジイラ'ンドデモ、ダッソオガ'/ホオジラレマ'_シタ、ベッシュノ'/タ'コ、イン'キイ",
-    "purpose": "第2の事件",
+    "start": 50.732,
+    "end": 58.519,
+    "narration": "2016年に報じられたのは、ニュージーランドの水族館。別種のタコが水槽を抜け出し、海へ続く排水口に、消えたとみられています。",
+    "subtitle": "2016年に報じられたのは、ニュージーランドの水族館。別種のタコが水槽を抜け出し、海へ続く排水口に消えたとみられています。",
+    "kana": "ニセ'ンジュウ/ロク'ネンニ/ホオジラレタ'/ノワ'、ニュウジイラ'ンドノ/スイゾ'_クカン、ベッシュノ'/タ'コガ/スイソオオ'/ヌケダ'シ、ウ'ミエ/ツズ_ク'/ハイスイコオニ'、キエタ'ト/ミ'ラレテ/イマ'_ス",
+    "purpose": "短所2",
     "references": [
-     "inky_drain"
+     "inky_drain",
+     "inky_route"
     ],
     "bgm": null,
-    "sfx": [],
+    "sfx": [
+     [
+      "whoosh",
+      0.8
+     ]
+    ],
     "shots": [
      {
       "kind": "photo",
       "asset": "oct_nz_spiky",
       "zoom": [
-       1.0,
-       1.08
+       1,
+       1.1
       ],
       "focus": [
        0.5,
@@ -713,19 +682,19 @@
         "y": 0.1
        }
       ],
-      "start": 64.93333333333334,
-      "end": 68.9,
+      "start": 50.733333333333334,
+      "end": 54.13333333333333,
       "source": "https://www.inaturalist.org/observations/162419732"
      },
      {
       "kind": "photo",
-      "asset": "oct_nz_eye",
+      "asset": "oct_nz_hang",
       "zoom": [
-       1.0,
+       1,
        1.12
       ],
       "focus": [
-       0.55,
+       0.5,
        0.45
       ],
       "at": 2,
@@ -733,68 +702,21 @@
        {
         "type": "tag",
         "text": "※本人の写真ではありません",
-        "x": 0.2,
-        "y": 0.1,
-        "size": 36
+        "x": 0.18,
+        "y": 0.08,
+        "size": 32
        }
       ],
-      "start": 68.9,
-      "end": 70.43333333333334,
-      "source": "https://www.inaturalist.org/observations/398400968"
-     }
-    ]
-   },
-   {
-    "id": "m13",
-    "start": 70.419,
-    "end": 75.838,
-    "narration": "夜に、水槽のすきまから出て、ゆかを渡り、海へ通じる排水口に、消えたとみられています。",
-    "subtitle": "夜に水槽の隙間から出て、床を渡り、海へ通じる排水口に消えたとみられています。",
-    "kana": "ヨ'ルニ、スイソオノ'/_スキマカラ'/デテ'、ユカオ'/ワタリ'、ウ'ミエ/ツウジル'/ハイスイコオニ'、キエタ'ト/ミ'ラレテ/イマ'_ス",
-    "purpose": "経路",
-    "references": [
-     "inky_drain",
-     "inky_route"
-    ],
-    "bgm": null,
-    "sfx": [
-     [
-      "whoosh",
-      0.75
-     ]
-    ],
-    "shots": [
-     {
-      "kind": "photo",
-      "asset": "oct_nz_hang",
-      "zoom": [
-       1.0,
-       1.15
-      ],
-      "focus": [
-       0.5,
-       0.45
-      ],
-      "dark": 0.75,
-      "overlay": [
-       {
-        "type": "tag",
-        "text": "※本人の写真ではありません",
-        "x": 0.2,
-        "y": 0.1,
-        "size": 36
-       }
-      ],
-      "start": 70.43333333333334,
-      "end": 73.26666666666667,
+      "start": 54.13333333333333,
+      "end": 55.96666666666667,
       "source": "https://www.inaturalist.org/observations/132925692"
      },
      {
       "kind": "gfx",
       "name": "route",
-      "at": 1,
-      "start": 73.26666666666667,
-      "end": 76.1,
+      "at": 3,
+      "start": 55.96666666666667,
+      "end": 58.7,
       "opt": {
        "head": "ミス報告書"
       },
@@ -803,47 +725,45 @@
     ]
    },
    {
-    "id": "m14",
-    "start": 76.088,
-    "end": 79.011,
-    "narration": "水族館いわく、書き置きも、なかったそうです。",
-    "subtitle": "水族館いわく、書き置きもなかったそうです。",
-    "kana": "スイゾ'_クカン/イワク'、カキオキモ'、ナ'カッタ/ソオデ'_ス",
-    "purpose": "関係者の談話でズラす",
-    "references": [
-     "inky_drain"
-    ],
+    "id": "m13",
+    "start": 58.699,
+    "end": 60.693,
+    "narration": "排水口を、玄関にするな。",
+    "subtitle": "排水口を、玄関にするな。",
+    "kana": "ハイスイコオオ'、ゲ'ンカンニ/スル'ナ",
+    "purpose": "短所2へのツッコミ",
+    "references": [],
     "bgm": null,
     "sfx": [
      [
-      "ding",
-      0.35
+      "don",
+      0.7
      ]
     ],
     "shots": [
      {
       "kind": "photo",
-      "asset": "oct_nz_sit",
+      "asset": "oct_nz_eye",
       "zoom": [
-       1.1,
-       1.2
+       1,
+       1.12
       ],
       "focus": [
-       0.45,
-       0.5
+       0.55,
+       0.45
       ],
       "overlay": [
        {
         "type": "tag",
         "text": "※本人の写真ではありません",
-        "x": 0.16,
-        "y": 0.07,
+        "x": 0.18,
+        "y": 0.08,
         "size": 32
        }
       ],
-      "start": 76.1,
-      "end": 77.3,
-      "source": "https://www.inaturalist.org/observations/335566418"
+      "start": 58.7,
+      "end": 59.733333333333334,
+      "source": "https://www.inaturalist.org/observations/398400968"
      },
      {
       "kind": "photo",
@@ -861,204 +781,33 @@
        {
         "type": "tag",
         "text": "※本人の写真ではありません",
-        "x": 0.16,
-        "y": 0.07,
+        "x": 0.18,
+        "y": 0.08,
         "size": 32
+       },
+       {
+        "type": "stamp",
+        "text": "玄関ではない",
+        "at": 0.1,
+        "x": 0.72,
+        "y": 0.28,
+        "size": 130
        }
       ],
-      "start": 77.3,
-      "end": 79.26666666666667,
+      "start": 59.733333333333334,
+      "end": 61.2,
       "source": "https://www.inaturalist.org/observations/234670987"
      }
     ]
    },
    {
-    "id": "m14b",
-    "start": 79.261,
-    "end": 81.085,
-    "narration": "その後の消息は、不明です。",
-    "subtitle": "その後の消息は、不明です。",
-    "kana": "ソノゴノ'/ショオソクワ'、フメエデ'_ス",
-    "purpose": "事実の留保",
-    "references": [
-     "inky_route"
-    ],
-    "bgm": null,
-    "sfx": [],
-    "shots": [
-     {
-      "kind": "photo",
-      "asset": "oct_nz_red",
-      "zoom": [
-       1.0,
-       1.15
-      ],
-      "focus": [
-       0.5,
-       0.55
-      ],
-      "dark": 0.7,
-      "overlay": [
-       {
-        "type": "tag",
-        "text": "※本人の写真ではありません",
-        "x": 0.16,
-        "y": 0.07,
-        "size": 32
-       }
-      ],
-      "start": 79.26666666666667,
-      "end": 81.5,
-      "source": "https://www.inaturalist.org/observations/139814636"
-     }
-    ]
-   },
-   {
-    "id": "m22",
-    "start": 81.485,
-    "end": 87.458,
-    "narration": "米国獣医師会の会報いわく、タコは、八本足の脱出名人。水槽のふたは、しっかり固定。",
-    "subtitle": "米国獣医師会の会報いわく、タコは「8本足の脱出名人」。水槽のふたは、しっかり固定。",
-    "kana": "ベエコクジュウ'/イシ'カイノ/カイホオ'/イワク'、タ'コワ、ハッ'ポン/アシ'ノ/ダッ_シュツメ'エジン、スイソオノ'/_フタワ'、シッカ'リ/コテエ'",
-    "purpose": "人間側の対応",
-    "references": [
-     "locking_lid"
-    ],
-    "bgm": null,
-    "sfx": [],
-    "shots": [
-     {
-      "kind": "photo",
-      "asset": "oct_cy_swim",
-      "zoom": [
-       1.0,
-       1.1
-      ],
-      "focus": [
-       0.5,
-       0.5
-      ],
-      "overlay": [
-       {
-        "type": "tag",
-        "text": "写真：ワモンダコ",
-        "x": 0.15,
-        "y": 0.1
-       }
-      ],
-      "start": 81.5,
-      "end": 83.43333333333334,
-      "source": "https://www.inaturalist.org/observations/148215492"
-     },
-     {
-      "kind": "photo",
-      "asset": "oct_cy_red",
-      "zoom": [
-       1.0,
-       1.12
-      ],
-      "focus": [
-       0.45,
-       0.45
-      ],
-      "at": 1,
-      "start": 83.43333333333334,
-      "end": 85.56666666666666,
-      "source": "https://www.inaturalist.org/observations/62186710"
-     },
-     {
-      "kind": "photo",
-      "asset": "oct_walk",
-      "zoom": [
-       1.1,
-       1.2
-      ],
-      "focus": [
-       0.62,
-       0.5
-      ],
-      "at": 2,
-      "overlay": [
-       {
-        "type": "tag",
-        "text": "写真：マダコ",
-        "x": 0.13,
-        "y": 0.1
-       }
-      ],
-      "start": 85.56666666666666,
-      "end": 87.63333333333334,
-      "source": "https://www.inaturalist.org/observations/289308645"
-     }
-    ]
-   },
-   {
-    "id": "m23",
-    "start": 87.638,
-    "end": 90.369,
-    "narration": "名人への対応が、ほぼ、ベビーゲート。",
-    "subtitle": "名人への対応が、ほぼベビーゲート。",
-    "kana": "メエジ'ンエノ/タイオオガ'、ホ'ボ、ベビイゲ'エト",
-    "purpose": "人間への置換",
-    "references": [],
-    "bgm": null,
-    "sfx": [
-     [
-      "ding",
-      0.6
-     ]
-    ],
-    "shots": [
-     {
-      "kind": "gfx",
-      "name": "gate",
-      "start": 87.63333333333334,
-      "end": 90.8,
-      "opt": {
-       "head": "ミス報告書"
-      },
-      "source": "オリジナル図解(factory/graphics.html)"
-     }
-    ]
-   },
-   {
-    "id": "m15",
-    "start": 90.789,
-    "end": 92.698,
-    "narration": "やはり問題は、出たあとです。",
-    "subtitle": "やはり問題は、出たあとです。",
-    "kana": "ヤハ'リ/モンダイワ'、デタ'/ア'トデ_ス",
-    "purpose": "折り返し・予告の回収",
-    "references": [],
-    "bgm": "stop",
-    "sfx": [],
-    "shots": [
-     {
-      "kind": "photo",
-      "asset": "oct_ghost",
-      "zoom": [
-       1.0,
-       1.1
-      ],
-      "focus": [
-       0.45,
-       0.45
-      ],
-      "overlay": [],
-      "start": 90.8,
-      "end": 93.1,
-      "source": "https://www.inaturalist.org/observations/343163830"
-     }
-    ]
-   },
-   {
-    "id": "m19",
-    "start": 93.098,
-    "end": 99.189,
-    "narration": "別種のワモンダコを、約三十匹飼った研究では、約いちねんよんかげつに、脱走が、じゅうさんけん。",
-    "subtitle": "別種のワモンダコを約30匹飼った研究では、約1年4か月に、脱走が13件。",
-    "kana": "ベッシュノ'/ワモンダ'コオ、ヤ'_ク/サンジュッ'_ピキ/カ'ッタ/ケンキュウデワ'、ヤクイチネンヨンカ'ゲツニ、ダッソオガ'、ジュウサ'ンケン",
-    "purpose": "記録",
+    "id": "m14",
+    "start": 61.193,
+    "end": 66.58,
+    "narration": "ワモンダコ、約三十匹の飼育では、約いちねんよんかげつで、脱走が、じゅうさんけん。",
+    "subtitle": "ワモンダコ約30匹の飼育では、約1年4か月で、脱走が13件。",
+    "kana": "ワモンダ'コ、ヤ'_ク/サンジュッ'_ピキノ/シイクデワ'、ヤクイチネンヨンカ'ゲツデ、ダッソオガ'、ジュウサ'ンケン",
+    "purpose": "短所3",
     "references": [
      "escape_statistics"
     ],
@@ -1069,7 +818,7 @@
       "kind": "photo",
       "asset": "oct_cy_white",
       "zoom": [
-       1.0,
+       1,
        1.08
       ],
       "focus": [
@@ -1084,32 +833,16 @@
         "y": 0.1
        }
       ],
-      "start": 93.1,
-      "end": 94.4,
+      "start": 61.2,
+      "end": 63.56666666666667,
       "source": "https://www.inaturalist.org/observations/196528101"
-     },
-     {
-      "kind": "photo",
-      "asset": "oct_cy_arms",
-      "zoom": [
-       1.0,
-       1.1
-      ],
-      "focus": [
-       0.48,
-       0.5
-      ],
-      "at": 1,
-      "start": 94.4,
-      "end": 96.2,
-      "source": "https://www.inaturalist.org/observations/170537321"
      },
      {
       "kind": "gfx",
       "name": "toll",
-      "at": 2,
-      "start": 96.2,
-      "end": 99.36666666666666,
+      "at": 1,
+      "start": 63.56666666666667,
+      "end": 66.76666666666667,
       "opt": {
        "head": "ミス報告書"
       },
@@ -1118,13 +851,13 @@
     ]
    },
    {
-    "id": "m20",
-    "start": 99.369,
-    "end": 101.822,
-    "narration": "そのうち、じゅういっけんは、死亡。",
-    "subtitle": "そのうち11件は、死亡。",
-    "kana": "ソノウチ'、ジュウイ'ッケンワ、シボオ'",
-    "purpose": "落差",
+    "id": "m15",
+    "start": 66.76,
+    "end": 70.131,
+    "narration": "そのうち、じゅういっけんで、タコは、死んでいます。",
+    "subtitle": "そのうち11件で、タコは死んでいます。",
+    "kana": "ソノウチ'、ジュウイ'ッケンデ、タ'コワ、シンデ'/イマ'_ス",
+    "purpose": "短所3の結末",
     "references": [
      "escape_statistics"
     ],
@@ -1138,20 +871,20 @@
        "dead": 1,
        "head": "ミス報告書"
       },
-      "start": 99.36666666666666,
-      "end": 102.36666666666666,
+      "start": 66.76666666666667,
+      "end": 70.66666666666667,
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
    },
    {
-    "id": "m21",
-    "start": 102.372,
-    "end": 104.004,
+    "id": "m16",
+    "start": 70.681,
+    "end": 72.313,
     "narration": "出口しか、見ていない。",
     "subtitle": "出口しか、見ていない。",
     "kana": "デ'グ_チシカ、ミ'テ/イナイ'",
-    "purpose": "人間目線の感想・特大テロップ",
+    "purpose": "特大テロップ",
     "references": [],
     "bgm": "stop",
     "sfx": [
@@ -1183,20 +916,200 @@
         "size": 186
        }
       ],
-      "start": 102.36666666666666,
-      "end": 104.96666666666667,
+      "start": 70.66666666666667,
+      "end": 73.26666666666667,
       "source": "https://www.inaturalist.org/observations/293119933"
      }
     ]
    },
    {
-    "id": "m26",
-    "start": 104.954,
-    "end": 108.73,
+    "id": "m17",
+    "start": 73.263,
+    "end": 76.079,
+    "narration": "腕は八本あるのに、計画書は、いちまいもない。",
+    "subtitle": "腕は8本あるのに、計画書は、1枚もない。",
+    "kana": "ウデ'ワ/ハッ'ポン/ア'ルノニ、ケエカ_クショワ'、イチマイ'モ/ナ'イ",
+    "purpose": "たたみかけ1",
+    "references": [],
+    "bgm": "A",
+    "sfx": [
+     [
+      "pop",
+      0.6
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "vs",
+      "opt": {
+       "a": "腕",
+       "an": "8本",
+       "b": "計画書",
+       "bn": "0枚",
+       "at": 1.1,
+       "head": "ミス報告書"
+      },
+      "start": 73.26666666666667,
+      "end": 76.3,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 76.299,
+    "end": 79.136,
+    "narration": "心臓はみっつあるのに、危機感は、ひとつもない。",
+    "subtitle": "心臓は3つあるのに、危機感は、ひとつもない。",
+    "kana": "シンゾオワ'/ミ'ッツ/ア'ルノニ、_キキ'カンワ、_ヒト'ツモ/ナ'イ",
+    "purpose": "たたみかけ2",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "pop",
+      0.6
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oct_face",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "危機感：0",
+        "at": 1.5,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 76.3,
+      "end": 79.36666666666666,
+      "source": "https://www.inaturalist.org/observations/388406859"
+     }
+    ]
+   },
+   {
+    "id": "m18b",
+    "start": 79.356,
+    "end": 81.596,
+    "narration": "血も青いが、考えも、青い。",
+    "subtitle": "血も青いが、考えも、青い。",
+    "kana": "チモ'/アオ'イガ、カンガ'エモ、アオ'イ",
+    "purpose": "たたみかけ3",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "pop",
+      0.6
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oct_blue",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "青二才",
+        "at": 1.0,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 79.36666666666666,
+      "end": 81.83333333333333,
+      "source": "https://www.inaturalist.org/observations/299781028"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 81.846,
+    "end": 85.739,
+    "narration": "神経細胞は五億個あるのに、出たあとのことは、誰も考えていない。",
+    "subtitle": "神経細胞は5億個あるのに、出たあとのことは、誰も考えていない。",
+    "kana": "シンケエサ'イボオワ/ゴ'オ_クコ/ア'ルノニ、デタ'/ア'トノ/コト'ワ、ダ'レモ/カンガ'エテ/イナイ'",
+    "purpose": "たたみかけ3",
+    "references": [],
+    "bgm": "stop",
+    "sfx": [
+     [
+      "don",
+      0.62
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oct_cy_arms",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.48,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "写真：ワモンダコ",
+        "x": 0.15,
+        "y": 0.1
+       }
+      ],
+      "start": 81.83333333333333,
+      "end": 83.66666666666667,
+      "source": "https://www.inaturalist.org/observations/170537321"
+     },
+     {
+      "kind": "gfx",
+      "name": "vs",
+      "opt": {
+       "a": "神経細胞",
+       "an": "5億",
+       "b": "出たあと",
+       "bn": "未定",
+       "at": 0.2,
+       "head": "ミス報告書"
+      },
+      "at": 1,
+      "start": 83.66666666666667,
+      "end": 86.33333333333333,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 86.339,
+    "end": 90.115,
     "narration": "タコ。抜け出すのは、得意。計画が、抜けている。",
     "subtitle": "タコ。抜け出すのは、得意。計画が、抜けている。",
     "kana": "タ'コ、ヌケダ'ス/ノワ'、トク'イ、ケエカクガ'、ヌケテ'/イル'",
-    "purpose": "オチ・冒頭の回収",
+    "purpose": "オチ",
     "references": [],
     "bgm": null,
     "sfx": [
@@ -1217,42 +1130,42 @@
        0.5,
        0.45
       ],
-      "start": 104.96666666666667,
-      "end": 107.3,
+      "start": 86.33333333333333,
+      "end": 88.66666666666667,
       "source": "https://www.inaturalist.org/observations/136894796"
      },
      {
       "kind": "photo",
-      "asset": "oct_face",
+      "asset": "oct_slit",
       "zoom": [
-       1.0,
-       1.12
+       1.2,
+       1.4
       ],
       "focus": [
-       0.5,
-       0.5
+       0.52,
+       0.4
       ],
       "at": 2,
       "overlay": [
        {
         "type": "stamp",
-        "text": "計画：白紙",
+        "text": "不合格",
         "at": 1.05,
         "x": 0.24,
         "y": 0.25,
         "size": 130
        }
       ],
-      "start": 107.3,
-      "end": 110.03333333333333,
-      "source": "https://www.inaturalist.org/observations/388406859"
+      "start": 88.66666666666667,
+      "end": 91.4,
+      "source": "https://www.inaturalist.org/observations/189392864"
      }
     ]
    }
   ]
  },
  "shorts": {
-  "duration": 35.89,
+  "duration": 30.03,
   "width": 1080,
   "height": 1920,
   "fps": 30,
@@ -1260,10 +1173,10 @@
    {
     "id": "s01",
     "start": 0.12,
-    "end": 2.381,
-    "narration": "タコ、仕事を、うでに任せすぎている。",
-    "subtitle": "タコ、仕事を腕に任せすぎている。",
-    "kana": "タ'コ、シゴトオ'、ウデ'ニ/マカセ'スギテ/イル'",
+    "end": 1.848,
+    "narration": "タコの頭が、遅刻しすぎる。",
+    "subtitle": "タコの頭が遅刻しすぎる。",
+    "kana": "タ'コノ/アタマ'ガ、_チコク'/_シスギ'ル",
     "purpose": "フック",
     "references": [],
     "bgm": "A",
@@ -1294,7 +1207,7 @@
        }
       ],
       "start": 0.0,
-      "end": 1.3333333333333333,
+      "end": 1.1,
       "source": "https://www.inaturalist.org/observations/184933472"
      },
      {
@@ -1311,20 +1224,20 @@
       "at": 1,
       "punch": 0.8,
       "punch_z": 1.25,
-      "start": 1.3333333333333333,
-      "end": 2.6333333333333333,
+      "start": 1.1,
+      "end": 2.2,
       "source": "https://www.inaturalist.org/observations/299781028"
      }
     ]
    },
    {
     "id": "s02",
-    "start": 2.631,
-    "end": 7.901,
-    "narration": "神経細胞は、五億個を超え、その、さんぶんのにいじょうが、うでと体にあるとされます。",
-    "subtitle": "神経細胞は、5億個超。その3分の2以上が、腕と体にあるとされます。",
-    "kana": "シンケエサ'イボオワ、ゴ'オ_クコオ/コエ'、ソノ'、サンブンノニ'/イジョオガ'、ウデ'ト/カラダニ'/ア'ルト/サレマ'_ス",
-    "purpose": "意外な事実",
+    "start": 2.198,
+    "end": 7.329,
+    "narration": "タコの腕は、八本。神経細胞の、さんぶんのにいじょうが、腕と体にあるとされます。",
+    "subtitle": "タコの腕は、8本。神経細胞の3分の2以上が、腕と体にあるとされます。",
+    "kana": "タ'コノ/ウデ'ワ、ハッ'ポン、シンケエサ'イボオノ、サンブンノニ'/イジョオガ'、ウデ'ト/カラダニ'/ア'ルト/サレマ'_ス",
+    "purpose": "特徴",
     "references": [
      "neurons_oist"
     ],
@@ -1335,23 +1248,23 @@
       "kind": "photo",
       "asset": "oct_twoeyes",
       "zoom": [
-       1.0,
-       1.12
+       1,
+       1.1
       ],
       "focus": [
        0.5,
        0.45
       ],
-      "start": 2.6333333333333333,
-      "end": 4.366666666666666,
+      "start": 2.2,
+      "end": 3.6666666666666665,
       "source": "https://www.inaturalist.org/observations/94982893"
      },
      {
       "kind": "gfx",
       "name": "nerve",
       "at": 1,
-      "start": 4.366666666666666,
-      "end": 8.066666666666666,
+      "start": 3.6666666666666665,
+      "end": 7.5,
       "opt": {
        "head": "ミス報告書"
       },
@@ -1361,12 +1274,68 @@
    },
    {
     "id": "s03",
-    "start": 8.081,
-    "end": 9.915,
-    "narration": "本社より、してんが大きい。",
-    "subtitle": "本社より、支店が大きい。",
-    "kana": "ホ'ンシャヨリ、_シテンガ'/オオキ'イ",
-    "purpose": "人間への置換",
+    "start": 7.509,
+    "end": 12.746,
+    "narration": "この腕が、かなり優秀。実験では、狭い穴に、八本とも、先に通しました。",
+    "subtitle": "この腕が、かなり優秀。実験では、狭い穴に8本とも、先に通しました。",
+    "kana": "コノ'/ウデ'ガ、カ'ナリ/ユウシュウ'、ジッケンデワ'、セマ'イ/アナ'ニ、ハッ'ポントモ、サキニ'/トオシマ'_シタ",
+    "purpose": "長所",
+    "references": [
+     "squeeze_release"
+    ],
+    "bgm": "B",
+    "sfx": [
+     [
+      "pops",
+      0.6
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oct_den",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "※マダコでの実験",
+        "x": 0.5,
+        "y": 0.12,
+        "size": 40
+       }
+      ],
+      "start": 7.5,
+      "end": 9.166666666666666,
+      "source": "https://www.inaturalist.org/observations/108899266"
+     },
+     {
+      "kind": "gfx",
+      "name": "arms8",
+      "at": 1,
+      "start": 9.166666666666666,
+      "end": 12.933333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 12.926,
+    "end": 14.345,
+    "narration": "問題は、残りです。",
+    "subtitle": "問題は、残りです。",
+    "kana": "モンダイワ'、ノコリ'デ_ス",
+    "purpose": "長所から短所へ",
     "references": [],
     "bgm": null,
     "sfx": [
@@ -1377,73 +1346,81 @@
     ],
     "shots": [
      {
-      "kind": "gfx",
-      "name": "org",
-      "start": 8.066666666666666,
-      "end": 10.3,
-      "opt": {
-       "head": "ミス報告書"
-      },
-      "source": "オリジナル図解(factory/graphics.html)"
+      "kind": "photo",
+      "asset": "oct_eye",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 12.933333333333334,
+      "end": 14.633333333333333,
+      "source": "https://www.inaturalist.org/observations/138126140"
      }
     ]
    },
    {
-    "id": "s04",
-    "start": 10.315,
-    "end": 15.499,
-    "narration": "ただし、腕は、完全には独立せず、中枢の神経と、情報をやり取りしています。",
-    "subtitle": "ただし、腕は完全には独立せず、中枢の神経と、情報をやり取りしています。",
-    "kana": "タ'ダシ、ウデ'ワ、カンゼンニワ'/ドクリ_ツ'/セ'ズ、チュウスウノ'/シ'ンケエト、ジョオホオオ'/ヤリ'トリ/_シテ'/イマ'_ス",
-    "purpose": "正確な補足",
+    "id": "s05",
+    "start": 14.645,
+    "end": 18.314,
+    "narration": "残りとは、頭と胴。腕が全部通るまで、穴の外です。",
+    "subtitle": "残りとは、頭と胴。腕が全部通るまで、穴の外です。",
+    "kana": "ノコリ'トワ、アタマ'ト/ド'オ、ウデ'ガ/ゼ'ンブ/ト'オルマデ、アナ'ノ/ソ'トデ_ス",
+    "purpose": "短所",
     "references": [
-     "neurons_oist"
+     "squeeze_release"
     ],
     "bgm": null,
     "sfx": [],
     "shots": [
      {
       "kind": "photo",
-      "asset": "oct_dark",
+      "asset": "oct_twoeyes",
       "zoom": [
-       1.0,
-       1.12
+       1.2,
+       1.3
       ],
       "focus": [
        0.5,
-       0.5
+       0.45
       ],
-      "start": 10.3,
-      "end": 12.933333333333334,
-      "source": "https://www.inaturalist.org/observations/255331848"
+      "start": 14.633333333333333,
+      "end": 16.233333333333334,
+      "source": "https://www.inaturalist.org/observations/94982893"
      },
      {
       "kind": "gfx",
-      "name": "talk",
-      "at": 1,
-      "start": 12.933333333333334,
-      "end": 15.666666666666666,
+      "name": "left",
       "opt": {
+       "a": "到着 ×8",
+       "b": "まだ外",
+       "at": 0.7,
        "head": "ミス報告書"
       },
+      "at": 1,
+      "start": 16.233333333333334,
+      "end": 18.566666666666666,
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
    },
    {
-    "id": "s05",
-    "start": 15.679,
-    "end": 17.077,
-    "narration": "ほうれんそうは、ある。",
-    "subtitle": "報連相は、ある。",
-    "kana": "ホウレ'ンソウワ、ア'ル",
-    "purpose": "短文オチ",
+    "id": "s06",
+    "start": 18.564,
+    "end": 21.828,
+    "narration": "腕は全員、着いているのに、頭が、まだ来ない。",
+    "subtitle": "腕は全員、着いているのに、頭が、まだ来ない。",
+    "kana": "ウデ'ワ/ゼンイン'、ツ'イテ/イル'ノニ、アタマ'ガ、マ'ダ/コ'ナイ",
+    "purpose": "ツッコミ",
     "references": [],
     "bgm": null,
     "sfx": [
      [
-      "pop",
-      0.1
+      "don",
+      0.7
      ]
     ],
     "shots": [
@@ -1451,41 +1428,47 @@
       "kind": "photo",
       "asset": "oct_redeyes",
       "zoom": [
-       1.0,
+       1,
        1.1
       ],
       "focus": [
        0.6,
        0.45
       ],
-      "overlay": [
-       {
-        "type": "stamp",
-        "text": "連絡済",
-        "at": 0.35,
-        "x": 0.5,
-        "y": 0.25,
-        "size": 150
-       }
-      ],
-      "start": 15.666666666666666,
-      "end": 17.5,
+      "start": 18.566666666666666,
+      "end": 20.533333333333335,
       "source": "https://www.inaturalist.org/observations/173165604"
+     },
+     {
+      "kind": "photo",
+      "asset": "oct_hide",
+      "zoom": [
+       1.0,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1,
+      "start": 20.533333333333335,
+      "end": 22.266666666666666,
+      "source": "https://www.inaturalist.org/observations/85407385"
      }
     ]
    },
    {
-    "id": "s06",
-    "start": 17.497,
-    "end": 21.977,
-    "narration": "実験のマダコが、狭い穴を抜けるときも、先に行くのは、うで、八本。",
-    "subtitle": "実験のマダコが狭い穴を抜けるときも、先に行くのは、腕8本。",
-    "kana": "ジッケンノ'/マダコガ'、セマ'イ/アナ'オ/ヌケル'/ト'キモ、サキニ'/イク'/ノワ'、ウデ'、ハッ'ポン",
-    "purpose": "行動",
+    "id": "s06b",
+    "start": 22.278,
+    "end": 24.902,
+    "narration": "最後は、体ごと押し込んで、通過します。",
+    "subtitle": "最後は、体ごと押し込んで、通過します。",
+    "kana": "サ'イゴワ、カラダゴト'/オ_シコ'ンデ、ツウカ'/シマ'_ス",
+    "purpose": "結末",
     "references": [
      "squeeze_release"
     ],
-    "bgm": "B",
+    "bgm": "stop",
     "sfx": [
      [
       "whoosh",
@@ -1494,174 +1477,74 @@
     ],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "oct_den",
-      "zoom": [
-       1.0,
-       1.12
-      ],
-      "focus": [
-       0.6,
-       0.45
-      ],
-      "start": 17.5,
-      "end": 19.966666666666665,
-      "source": "https://www.inaturalist.org/observations/108899266"
-     },
-     {
-      "kind": "gfx",
-      "name": "arms8",
-      "at": 2,
-      "start": 19.966666666666665,
-      "end": 22.166666666666668,
-      "opt": {
-       "head": "ミス報告書"
-      },
-      "source": "オリジナル図解(factory/graphics.html)"
-     }
-    ]
-   },
-   {
-    "id": "s07",
-    "start": 22.157,
-    "end": 25.463,
-    "narration": "現場は、全員到着。社長は、まだ外。",
-    "subtitle": "現場は、全員到着。社長は、まだ外。",
-    "kana": "ゲンバワ'、ゼンイン'/トオチャク'、シャチョオワ'、マ'ダ/ソ'ト",
-    "purpose": "例え",
-    "references": [],
-    "bgm": null,
-    "sfx": [
-     [
-      "don",
-      0.75
-     ]
-    ],
-    "shots": [
-     {
-      "kind": "gfx",
-      "name": "left",
-      "opt": {
-       "a": "到着 ×8",
-       "b": "まだ外",
-       "at": 1.35,
-       "head": "ミス報告書"
-      },
-      "start": 22.166666666666668,
-      "end": 25.9,
-      "source": "オリジナル図解(factory/graphics.html)"
-     }
-    ]
-   },
-   {
-    "id": "s08",
-    "start": 25.913,
-    "end": 27.887,
-    "narration": "頭と胴は、最後に押し込みます。",
-    "subtitle": "頭と胴は、最後に押し込みます。",
-    "kana": "アタマ'ト/ド'オワ、サ'イゴニ/オ_シコミマ'_ス",
-    "purpose": "手順",
-    "references": [
-     "squeeze_release"
-    ],
-    "bgm": null,
-    "sfx": [],
-    "shots": [
-     {
       "kind": "gfx",
       "name": "squeeze",
       "opt": {
        "push": 1,
        "head": "ミス報告書"
       },
-      "start": 25.9,
-      "end": 28.066666666666666,
+      "start": 22.266666666666666,
+      "end": 25.466666666666665,
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
    },
    {
-    "id": "s09",
-    "start": 28.067,
-    "end": 31.427,
-    "narration": "実験では、両目の間隔より、五ミリ狭い穴も通過。",
-    "subtitle": "実験では、両目の間隔より5ミリ狭い穴も通過。",
-    "kana": "ジッケンデワ'、リョオメノ'/カンカクヨ'リ、ゴ'ミリ/セマ'イ/アナ'モ/ツウカ'",
-    "purpose": "数字",
-    "references": [
-     "squeeze_release"
-    ],
-    "bgm": "stop",
-    "sfx": [],
-    "shots": [
-     {
-      "kind": "gfx",
-      "name": "gap",
-      "start": 28.066666666666666,
-      "end": 30.133333333333333,
-      "opt": {
-       "head": "ミス報告書"
-      },
-      "source": "オリジナル図解(factory/graphics.html)"
-     },
-     {
-      "kind": "photo",
-      "asset": "oct_slit",
-      "zoom": [
-       1.1,
-       1.3
-      ],
-      "focus": [
-       0.52,
-       0.4
-      ],
-      "at": 1,
-      "start": 30.133333333333333,
-      "end": 32.03333333333333,
-      "source": "https://www.inaturalist.org/observations/189392864"
-     }
-    ]
-   },
-   {
-    "id": "s10",
-    "start": 32.027,
-    "end": 34.789,
-    "narration": "社長、現場に、頭が上がりません。",
-    "subtitle": "社長、現場に頭が上がりません。",
-    "kana": "シャチョオ'、ゲンバニ'、アタマ'ガ/アガリマセ'ン",
-    "purpose": "オチ・冒頭の回収",
+    "id": "s07",
+    "start": 25.452,
+    "end": 28.833,
+    "narration": "タコ。腕は、優秀。頭は、遅刻。",
+    "subtitle": "タコ。腕は、優秀。頭は、遅刻。",
+    "kana": "タ'コ、ウデ'ワ、ユウシュウ'、アタマ'ワ、_チコク'",
+    "purpose": "オチ",
     "references": [],
     "bgm": null,
     "sfx": [
      [
       "stamp",
-      1.0
+      1.03
      ]
     ],
     "shots": [
      {
       "kind": "photo",
+      "asset": "oct_open",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 25.466666666666665,
+      "end": 27.566666666666666,
+      "source": "https://www.inaturalist.org/observations/184933472"
+     },
+     {
+      "kind": "photo",
       "asset": "oct_face",
       "zoom": [
-       1.0,
-       1.15
+       1,
+       1.12
       ],
       "focus": [
        0.5,
        0.5
       ],
+      "at": 2,
       "overlay": [
        {
         "type": "stamp",
-        "text": "腕に感謝",
-        "at": 1.75,
+        "text": "遅刻",
+        "at": 0.7,
         "x": 0.5,
         "y": 0.26,
-        "size": 150
+        "size": 170
        }
       ],
-      "start": 32.03333333333333,
-      "end": 35.9,
+      "start": 27.566666666666666,
+      "end": 30.033333333333335,
       "source": "https://www.inaturalist.org/observations/388406859"
      }
     ]

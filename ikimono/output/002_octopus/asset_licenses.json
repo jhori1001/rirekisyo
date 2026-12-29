@@ -24,6 +24,18 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/510250950/original.jpg",
    "sha1": "de69ae833f1650b4fc20b2c6d3765dbbe2bc1057"
   },
+  "oct_crawl": {
+   "file": "oct_crawl.jpeg",
+   "kind": "photo",
+   "author": "Yves Bas",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/187036641",
+   "title": "iNaturalist Octopus vulgaris obs 187036641",
+   "species": "Octopus vulgaris",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326999301/original.jpeg",
+   "sha1": "7021f123b02b8133c17026cf6c093896338acd69"
+  },
   "oct_cy_arms": {
    "file": "oct_cy_arms.jpg",
    "kind": "photo",
@@ -48,6 +60,18 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99606457/original.jpeg",
    "sha1": "0cb38f56b0f28e95a79f3371d1156fd5986b6df0"
   },
+  "oct_cy_side": {
+   "file": "oct_cy_side.jpg",
+   "kind": "photo",
+   "author": "Robin White",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/319018177",
+   "title": "iNaturalist Octopus cyanea obs 319018177",
+   "species": "Octopus cyanea",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576630175/original.jpg",
+   "sha1": "f69ed14e5b86069ea5ddd9b91d72865075daa9d8"
+  },
   "oct_cy_stare": {
    "file": "oct_cy_stare.jpg",
    "kind": "photo",
@@ -59,18 +83,6 @@
    "species": "Octopus cyanea",
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527553186/original.jpg",
    "sha1": "61fc035be146744031c2a182bbcb98c82eb74c0e"
-  },
-  "oct_cy_swim": {
-   "file": "oct_cy_swim.jpeg",
-   "kind": "photo",
-   "author": "cello caruso-turiello",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/148215492",
-   "title": "iNaturalist Octopus cyanea obs 148215492",
-   "species": "Octopus cyanea",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255191035/original.jpeg",
-   "sha1": "c5009eb9ac68205d2b027f4e1fb6eeaeed49c504"
   },
   "oct_cy_white": {
    "file": "oct_cy_white.jpg",
@@ -239,30 +251,6 @@
    "species": "Macroctopus maorum",
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/226339265/original.jpeg",
    "sha1": "d8525a795c22012a651c5a38b41dd62aaeb645fa"
-  },
-  "oct_nz_red": {
-   "file": "oct_nz_red.jpeg",
-   "kind": "photo",
-   "author": "lissybell",
-   "license": "CC0",
-   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-   "source_url": "https://www.inaturalist.org/observations/139814636",
-   "title": "iNaturalist Macroctopus maorum obs 139814636",
-   "species": "Macroctopus maorum",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239210879/original.jpeg",
-   "sha1": "a931a0f65d75d64fa50d6f1b52aeb39ed4fee817"
-  },
-  "oct_nz_sit": {
-   "file": "oct_nz_sit.jpg",
-   "kind": "photo",
-   "author": "Luca Davenport-Thomas",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/335566418",
-   "title": "iNaturalist Macroctopus maorum obs 335566418",
-   "species": "Macroctopus maorum",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609631100/original.jpg",
-   "sha1": "d19f18274b69031def232b7f648e622b6ae42b2c"
   },
   "oct_nz_spiky": {
    "file": "oct_nz_spiky.jpeg",

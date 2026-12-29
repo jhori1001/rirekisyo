@@ -15,7 +15,7 @@ JSONのみ返す: {{"短いID":{{"title":"","url":"","publisher":"","facts":["�
 def script(pid,fix=None):
     d=proj(pid); past=[p["title"] for p in db.q("SELECT title FROM projects WHERE pid!=?",pid)]; ex=(PROJECTS/"001_wombat/script.json").read_text()
     o=ask(f'''{RULE()}\n# 任務\n企画 {(d/"plan.json").read_text()}\n出典 {(d/"references.json").read_text()}\n過去動画 {past}
-構成の異なる台本を内部で3案作り、最も笑える1案だけを磨いて返す。過去と同じ構成・同じオチの型は使わない。出典にない事実は書かない。disputedは断定しない。
+構成の異なる台本を内部で3案作り、最も笑える1案だけを磨いて返す。構成は台本規則の順番(特徴→長所→短所→一気にバカにする)を守り、過去と同じネタ・同じオチは使わない。出典にない事実は書かない。disputedは断定しない。
 {"前回の指摘を必ず直す: "+json.dumps(fix,ensure_ascii=False)+" 前回の台本: "+(d/"script.json").read_text() if fix else ""}
 形式の見本(文章やネタは真似しない): {ex}
 JSONのみ: {{"titles":[10案],"title":"採用案","pattern":"","main":[...見本と同じ形...],"shorts":[...40秒以内・本編と別構成...]}}''')

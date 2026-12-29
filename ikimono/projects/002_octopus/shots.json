@@ -32,13 +32,13 @@
   "m02": [
    {
     "kind": "photo",
-    "asset": "oct_jet2",
+    "asset": "oct_ghost",
     "zoom": [
      1,
-     1.15
+     1.1
     ],
     "focus": [
-     0.5,
+     0.45,
      0.45
     ],
     "overlay": [
@@ -46,49 +46,66 @@
       "type": "tag",
       "text": "対象：マダコ",
       "x": 0.13,
-      "y": 0.1,
-      "at": 0.1
+      "y": 0.1
      }
     ]
    },
    {
     "kind": "photo",
-    "asset": "oct_twoeyes",
+    "asset": "oct_blue",
     "zoom": [
-     1.0,
-     1.15
-    ],
-    "focus": [
-     0.5,
-     0.45
-    ],
-    "at": 1
-   },
-   {
-    "kind": "photo",
-    "asset": "oct_funnel",
-    "zoom": [
-     1.0,
+     1,
      1.1
     ],
     "focus": [
      0.5,
      0.5
     ],
-    "at": 2
+    "at": 1
    }
   ],
   "m03": [
    {
+    "kind": "gfx",
+    "name": "spec"
+   }
+  ],
+  "m04": [
+   {
     "kind": "photo",
-    "asset": "oct_den",
+    "asset": "oct_stare",
     "zoom": [
-     1.0,
-     1.12
+     1.2,
+     1.3
     ],
     "focus": [
-     0.5,
+     0.42,
      0.45
+    ],
+    "shake": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "盛りすぎ",
+      "at": 0.45,
+      "x": 0.25,
+      "y": 0.25,
+      "size": 130
+     }
+    ]
+   }
+  ],
+  "m05": [
+   {
+    "kind": "photo",
+    "asset": "oct_hide",
+    "zoom": [
+     1.5,
+     1.7
+    ],
+    "focus": [
+     0.43,
+     0.52
     ]
    },
    {
@@ -97,192 +114,165 @@
     "at": 1
    }
   ],
-  "m04": [
+  "m06": [
    {
     "kind": "photo",
-    "asset": "oct_hide",
+    "asset": "oct_hand",
     "zoom": [
-     1.7,
-     1.85
-    ],
-    "focus": [
-     0.43,
-     0.52
-    ],
-    "shake": 1
-   }
-  ],
-  "m05": [
-   {
-    "kind": "photo",
-    "asset": "oct_slit",
-    "zoom": [
-     1.2,
-     1.4
-    ],
-    "focus": [
-     0.52,
-     0.4
-    ]
-   },
-   {
-    "kind": "gfx",
-    "name": "arms8",
-    "at": 1
-   }
-  ],
-  "m07": [
-   {
-    "kind": "gfx",
-    "name": "left",
-    "opt": {
-     "at": 1.45
-    }
-   }
-  ],
-  "m24": [
-   {
-    "kind": "photo",
-    "asset": "oct_blue",
-    "zoom": [
-     1.0,
+     1,
      1.1
     ],
     "focus": [
      0.5,
-     0.5
+     0.45
     ]
    },
    {
-    "kind": "gfx",
-    "name": "nerve",
-    "at": 1
-   }
-  ],
-  "m25": [
-   {
     "kind": "photo",
-    "asset": "oct_dark",
+    "asset": "oct_bucket",
     "zoom": [
-     1.1,
-     1.25
+     1,
+     1.15
     ],
     "focus": [
-     0.5,
-     0.5
+     0.6,
+     0.6
     ],
+    "at": 1,
     "overlay": [
      {
-      "type": "stamp",
-      "text": "報告済",
-      "at": 1.7,
-      "x": 0.26,
-      "y": 0.26,
-      "size": 130
+      "type": "tag",
+      "text": "※2分30秒の実験での結論",
+      "x": 0.2,
+      "y": 0.1,
+      "size": 40
      }
+    ]
+   }
+  ],
+  "m07": [
+   {
+    "kind": "photo",
+    "asset": "oct_eye",
+    "zoom": [
+     1,
+     1.15
+    ],
+    "focus": [
+     0.55,
+     0.5
     ]
    }
   ],
   "m08": [
    {
     "kind": "photo",
+    "asset": "oct_jet2",
+    "zoom": [
+     1,
+     1.12
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "oct_crawl",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.52,
+     0.4
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "脱出名人",
+      "at": 0.3,
+      "x": 0.25,
+      "y": 0.25,
+      "size": 130
+     }
+    ]
+   }
+  ],
+  "m09": [
+   {
+    "kind": "photo",
+    "asset": "oct_twoeyes",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "oct_funnel",
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "at": 1
+   }
+  ],
+  "m10": [
+   {
+    "kind": "photo",
     "asset": "oct_dark",
     "zoom": [
-     1.0,
+     1,
      1.12
     ],
     "focus": [
      0.5,
      0.5
     ],
-    "dark": 0.55,
+    "dark": 0.6,
     "overlay": [
      {
       "type": "tag",
-      "text": "※写真はイメージ",
-      "x": 0.13,
-      "y": 0.07,
-      "size": 32
-     }
-    ]
-   },
-   {
-    "kind": "gfx",
-    "name": "case73",
-    "at": 1
-   }
-  ],
-  "m09": [
-   {
-    "kind": "photo",
-    "asset": "oct_peek",
-    "zoom": [
-     1.1,
-     1.3
-    ],
-    "focus": [
-     0.5,
-     0.4
-    ],
-    "dark": 0.7,
-    "overlay": [
-     {
-      "type": "tag",
-      "text": "※写真はイメージ",
-      "x": 0.13,
-      "y": 0.07,
-      "size": 32
+      "text": "※当時の書籍に残る話",
+      "x": 0.17,
+      "y": 0.08,
+      "size": 36
      }
     ]
    },
    {
     "kind": "gfx",
     "name": "crawl",
-    "at": 1
-   }
-  ],
-  "m10": [
-   {
-    "kind": "gfx",
-    "name": "fridge",
-    "at": 0
+    "at": 1,
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "※当時の書籍に残る話",
+      "x": 0.17,
+      "y": 0.08,
+      "size": 36
+     }
+    ]
    }
   ],
   "m11": [
    {
-    "kind": "photo",
-    "asset": "oct_stare",
-    "zoom": [
-     1.1,
-     1.2
-    ],
-    "focus": [
-     0.42,
-     0.45
-    ]
-   },
-   {
-    "kind": "photo",
-    "asset": "oct_eye",
-    "zoom": [
-     1.0,
-     1.1
-    ],
-    "focus": [
-     0.55,
-     0.5
-    ],
-    "at": 1,
-    "overlay": [
-     {
-      "type": "stamp",
-      "text": "証拠不十分",
-      "at": 0.35,
-      "x": 0.27,
-      "y": 0.26,
-      "size": 110
-     }
-    ]
+    "kind": "gfx",
+    "name": "fridge",
+    "opt": {
+     "at": 0.95
+    }
    }
   ],
   "m12": [
@@ -290,8 +280,8 @@
     "kind": "photo",
     "asset": "oct_nz_spiky",
     "zoom": [
-     1.0,
-     1.08
+     1,
+     1.1
     ],
     "focus": [
      0.5,
@@ -308,13 +298,13 @@
    },
    {
     "kind": "photo",
-    "asset": "oct_nz_eye",
+    "asset": "oct_nz_hang",
     "zoom": [
-     1.0,
+     1,
      1.12
     ],
     "focus": [
-     0.55,
+     0.5,
      0.45
     ],
     "at": 2,
@@ -322,60 +312,36 @@
      {
       "type": "tag",
       "text": "※本人の写真ではありません",
-      "x": 0.2,
-      "y": 0.1,
-      "size": 36
-     }
-    ]
-   }
-  ],
-  "m13": [
-   {
-    "kind": "photo",
-    "asset": "oct_nz_hang",
-    "zoom": [
-     1.0,
-     1.15
-    ],
-    "focus": [
-     0.5,
-     0.45
-    ],
-    "dark": 0.75,
-    "overlay": [
-     {
-      "type": "tag",
-      "text": "※本人の写真ではありません",
-      "x": 0.2,
-      "y": 0.1,
-      "size": 36
+      "x": 0.18,
+      "y": 0.08,
+      "size": 32
      }
     ]
    },
    {
     "kind": "gfx",
     "name": "route",
-    "at": 1
+    "at": 3
    }
   ],
-  "m14": [
+  "m13": [
    {
     "kind": "photo",
-    "asset": "oct_nz_sit",
+    "asset": "oct_nz_eye",
     "zoom": [
-     1.1,
-     1.2
+     1,
+     1.12
     ],
     "focus": [
-     0.45,
-     0.5
+     0.55,
+     0.45
     ],
     "overlay": [
      {
       "type": "tag",
       "text": "※本人の写真ではありません",
-      "x": 0.16,
-      "y": 0.07,
+      "x": 0.18,
+      "y": 0.08,
       "size": 32
      }
     ]
@@ -396,90 +362,27 @@
      {
       "type": "tag",
       "text": "※本人の写真ではありません",
-      "x": 0.16,
-      "y": 0.07,
+      "x": 0.18,
+      "y": 0.08,
       "size": 32
-     }
-    ]
-   }
-  ],
-  "m16": [
-   {
-    "kind": "photo",
-    "asset": "oct_hand",
-    "zoom": [
-     1.0,
-     1.1
-    ],
-    "focus": [
-     0.5,
-     0.45
-    ]
-   },
-   {
-    "kind": "photo",
-    "asset": "oct_bucket",
-    "zoom": [
-     1.0,
-     1.2
-    ],
-    "focus": [
-     0.6,
-     0.6
-    ],
-    "at": 1,
-    "overlay": []
-   },
-   {
-    "kind": "photo",
-    "asset": "oct_funnel",
-    "zoom": [
-     1.0,
-     1.12
-    ],
-    "focus": [
-     0.5,
-     0.5
-    ],
-    "at": 2,
-    "overlay": [
+     },
      {
-      "type": "tag",
-      "text": "測定：水に戻したあと ※短時間の結果です",
-      "x": 0.27,
-      "y": 0.1,
-      "size": 40
+      "type": "stamp",
+      "text": "玄関ではない",
+      "at": 0.1,
+      "x": 0.72,
+      "y": 0.28,
+      "size": 130
      }
     ]
    }
   ],
-  "m17": [
-   {
-    "kind": "gfx",
-    "name": "noodle"
-   }
-  ],
-  "m15": [
-   {
-    "kind": "photo",
-    "asset": "oct_ghost",
-    "zoom": [
-     1.0,
-     1.1
-    ],
-    "focus": [
-     0.45,
-     0.45
-    ],
-    "overlay": []
-   }
-  ],
-  "m19": [
+  "m14": [
    {
     "kind": "photo",
     "asset": "oct_cy_white",
     "zoom": [
-     1.0,
+     1,
      1.08
     ],
     "focus": [
@@ -496,25 +399,12 @@
     ]
    },
    {
-    "kind": "photo",
-    "asset": "oct_cy_arms",
-    "zoom": [
-     1.0,
-     1.1
-    ],
-    "focus": [
-     0.48,
-     0.5
-    ],
-    "at": 1
-   },
-   {
     "kind": "gfx",
     "name": "toll",
-    "at": 2
+    "at": 1
    }
   ],
-  "m20": [
+  "m15": [
    {
     "kind": "gfx",
     "name": "toll",
@@ -523,7 +413,7 @@
     }
    }
   ],
-  "m21": [
+  "m16": [
    {
     "kind": "photo",
     "asset": "oct_cy_stare",
@@ -548,16 +438,53 @@
     ]
    }
   ],
-  "m22": [
+  "m17": [
+   {
+    "kind": "gfx",
+    "name": "vs",
+    "opt": {
+     "a": "腕",
+     "an": "8本",
+     "b": "計画書",
+     "bn": "0枚",
+     "at": 1.1
+    }
+   }
+  ],
+  "m18": [
    {
     "kind": "photo",
-    "asset": "oct_cy_swim",
+    "asset": "oct_face",
     "zoom": [
-     1.0,
-     1.1
+     1,
+     1.15
     ],
     "focus": [
      0.5,
+     0.5
+    ],
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "危機感：0",
+      "at": 1.5,
+      "x": 0.25,
+      "y": 0.25,
+      "size": 140
+     }
+    ]
+   }
+  ],
+  "m19": [
+   {
+    "kind": "photo",
+    "asset": "oct_cy_arms",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.48,
      0.5
     ],
     "overlay": [
@@ -570,47 +497,19 @@
     ]
    },
    {
-    "kind": "photo",
-    "asset": "oct_cy_red",
-    "zoom": [
-     1.0,
-     1.12
-    ],
-    "focus": [
-     0.45,
-     0.45
-    ],
-    "at": 1
-   },
-   {
-    "kind": "photo",
-    "asset": "oct_walk",
-    "zoom": [
-     1.1,
-     1.2
-    ],
-    "focus": [
-     0.62,
-     0.5
-    ],
-    "at": 2,
-    "overlay": [
-     {
-      "type": "tag",
-      "text": "写真：マダコ",
-      "x": 0.13,
-      "y": 0.1
-     }
-    ]
-   }
-  ],
-  "m23": [
-   {
     "kind": "gfx",
-    "name": "gate"
+    "name": "vs",
+    "opt": {
+     "a": "神経細胞",
+     "an": "5億",
+     "b": "出たあと",
+     "bn": "未定",
+     "at": 0.2
+    },
+    "at": 1
    }
   ],
-  "m26": [
+  "m20": [
    {
     "kind": "photo",
     "asset": "oct_jet",
@@ -625,20 +524,20 @@
    },
    {
     "kind": "photo",
-    "asset": "oct_face",
+    "asset": "oct_slit",
     "zoom": [
-     1.0,
-     1.12
+     1.2,
+     1.4
     ],
     "focus": [
-     0.5,
-     0.5
+     0.52,
+     0.4
     ],
     "at": 2,
     "overlay": [
      {
       "type": "stamp",
-      "text": "計画：白紙",
+      "text": "不合格",
       "at": 1.05,
       "x": 0.24,
       "y": 0.25,
@@ -647,26 +546,80 @@
     ]
    }
   ],
-  "m14b": [
+  "m03b": [
    {
     "kind": "photo",
-    "asset": "oct_nz_red",
+    "asset": "oct_walk",
     "zoom": [
-     1.0,
-     1.15
+     1,
+     1.1
     ],
     "focus": [
-     0.5,
-     0.55
+     0.6,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "oct_cy_side",
+    "zoom": [
+     1,
+     1.1
     ],
-    "dark": 0.7,
+    "focus": [
+     0.4,
+     0.4
+    ],
+    "at": 1,
     "overlay": [
      {
       "type": "tag",
-      "text": "※本人の写真ではありません",
-      "x": 0.16,
-      "y": 0.07,
-      "size": 32
+      "text": "写真：ワモンダコ",
+      "x": 0.15,
+      "y": 0.1
+     }
+    ]
+   }
+  ],
+  "m05b": [
+   {
+    "kind": "gfx",
+    "name": "arms8"
+   },
+   {
+    "kind": "photo",
+    "asset": "oct_den",
+    "zoom": [
+     1,
+     1.12
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "at": 1
+   }
+  ],
+  "m18b": [
+   {
+    "kind": "photo",
+    "asset": "oct_blue",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "青二才",
+      "at": 1.0,
+      "x": 0.25,
+      "y": 0.25,
+      "size": 150
      }
     ]
    }
@@ -715,8 +668,8 @@
     "kind": "photo",
     "asset": "oct_twoeyes",
     "zoom": [
-     1.0,
-     1.12
+     1,
+     1.1
     ],
     "focus": [
      0.5,
@@ -731,36 +684,11 @@
   ],
   "s03": [
    {
-    "kind": "gfx",
-    "name": "org"
-   }
-  ],
-  "s04": [
-   {
     "kind": "photo",
-    "asset": "oct_dark",
+    "asset": "oct_den",
     "zoom": [
-     1.0,
+     1,
      1.12
-    ],
-    "focus": [
-     0.5,
-     0.5
-    ]
-   },
-   {
-    "kind": "gfx",
-    "name": "talk",
-    "at": 1
-   }
-  ],
-  "s05": [
-   {
-    "kind": "photo",
-    "asset": "oct_redeyes",
-    "zoom": [
-     1.0,
-     1.1
     ],
     "focus": [
      0.6,
@@ -768,96 +696,129 @@
     ],
     "overlay": [
      {
-      "type": "stamp",
-      "text": "連絡済",
-      "at": 0.35,
+      "type": "tag",
+      "text": "※マダコでの実験",
       "x": 0.5,
-      "y": 0.25,
-      "size": 150
+      "y": 0.12,
+      "size": 40
      }
-    ]
-   }
-  ],
-  "s06": [
-   {
-    "kind": "photo",
-    "asset": "oct_den",
-    "zoom": [
-     1.0,
-     1.12
-    ],
-    "focus": [
-     0.6,
-     0.45
     ]
    },
    {
     "kind": "gfx",
     "name": "arms8",
-    "at": 2
+    "at": 1
    }
   ],
-  "s07": [
+  "s04": [
+   {
+    "kind": "photo",
+    "asset": "oct_eye",
+    "zoom": [
+     1,
+     1.15
+    ],
+    "focus": [
+     0.55,
+     0.5
+    ]
+   }
+  ],
+  "s05": [
+   {
+    "kind": "photo",
+    "asset": "oct_twoeyes",
+    "zoom": [
+     1.2,
+     1.3
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
    {
     "kind": "gfx",
     "name": "left",
     "opt": {
      "a": "到着 ×8",
      "b": "まだ外",
-     "at": 1.35
-    }
+     "at": 0.7
+    },
+    "at": 1
    }
   ],
-  "s08": [
+  "s06": [
+   {
+    "kind": "photo",
+    "asset": "oct_redeyes",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.6,
+     0.45
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "oct_hide",
+    "zoom": [
+     1.0,
+     1.25
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "at": 1
+   }
+  ],
+  "s07": [
+   {
+    "kind": "photo",
+    "asset": "oct_open",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.45,
+     0.45
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "oct_face",
+    "zoom": [
+     1,
+     1.12
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 2,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "遅刻",
+      "at": 0.7,
+      "x": 0.5,
+      "y": 0.26,
+      "size": 170
+     }
+    ]
+   }
+  ],
+  "s06b": [
    {
     "kind": "gfx",
     "name": "squeeze",
     "opt": {
      "push": 1
     }
-   }
-  ],
-  "s09": [
-   {
-    "kind": "gfx",
-    "name": "gap"
-   },
-   {
-    "kind": "photo",
-    "asset": "oct_slit",
-    "zoom": [
-     1.1,
-     1.3
-    ],
-    "focus": [
-     0.52,
-     0.4
-    ],
-    "at": 1
-   }
-  ],
-  "s10": [
-   {
-    "kind": "photo",
-    "asset": "oct_face",
-    "zoom": [
-     1.0,
-     1.15
-    ],
-    "focus": [
-     0.5,
-     0.5
-    ],
-    "overlay": [
-     {
-      "type": "stamp",
-      "text": "腕に感謝",
-      "at": 1.75,
-      "x": 0.5,
-      "y": 0.26,
-      "size": 150
-     }
-    ]
    }
   ]
  }

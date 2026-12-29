@@ -1,7 +1,7 @@
 抜け出す腕は、本物。問題は、そのあとです。
 水槽から脱走するタコの手口とその後を、無駄に真面目に解説しました。
 
-※穴抜けと空気中の実験はマダコ(Octopus vulgaris)、「インキー」と13件の脱走記録は別種の話です。1873年の事件は当時の書籍に残る逸話で、写真は事件の本人ではありません。
+※穴抜けと空気中の実験はマダコ(Octopus vulgaris)、ニュージーランドの脱走と13件の脱走記録は別種の話です。1873年の事件は当時の書籍に残る逸話で、写真は事件の本人ではありません。
 
 ▼ナレーション
 VOICEVOX:青山龍星
@@ -30,10 +30,11 @@ Shake / Anno Domini Beats https://www.youtube.com/watch?v=y-kREhscl-I
 [CC BY 4.0] https://creativecommons.org/licenses/by/4.0/
 ・Golfopolikayak https://www.inaturalist.org/observations/299781028
 ・Davide https://www.inaturalist.org/observations/283945885
+・Yves Bas https://www.inaturalist.org/observations/187036641
 ・Julien Renoult https://www.inaturalist.org/observations/170537321
 ・Dan Schofield https://www.inaturalist.org/observations/62186710
+・Robin White https://www.inaturalist.org/observations/319018177
 ・Daniel Eisenhauer https://www.inaturalist.org/observations/293119933
-・cello caruso-turiello https://www.inaturalist.org/observations/148215492
 ・Tom Heijnen https://www.inaturalist.org/observations/196528101
 ・Lennart Hudel https://www.inaturalist.org/observations/255331848
 ・Falk Viczian Solarboot-Projekte gGmbH https://www.inaturalist.org/observations/108899266
@@ -46,7 +47,6 @@ Shake / Anno Domini Beats https://www.youtube.com/watch?v=y-kREhscl-I
 ・ttsquid https://www.inaturalist.org/observations/234670987
 ・Luca Davenport-Thomas https://www.inaturalist.org/observations/398400968
 ・Luca Davenport-Thomas https://www.inaturalist.org/observations/132925692
-・Luca Davenport-Thomas https://www.inaturalist.org/observations/335566418
 ・Luca Davenport-Thomas https://www.inaturalist.org/observations/162419732
 ・Falk Viczian Solarboot-Projekte gGmbH https://www.inaturalist.org/observations/173165604
 ・Yves Bas https://www.inaturalist.org/observations/189392864
