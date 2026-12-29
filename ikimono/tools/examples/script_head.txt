@@ -1,0 +1,3 @@
+def L(id, text, read=None, pause=.18, speed=None, into=None, purpose="", refs=(), **k):
+    return dict(id=id, text=text, read=read, pause=pause, speed=speed, into=into, purpose=purpose, refs=list(refs), **k)
+IMP=dict(hide_sub=True, sfx=[("impact",-.1)])

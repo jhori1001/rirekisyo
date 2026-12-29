@@ -1,5 +1,6 @@
 // node graphics.js jobs.json : 各ジョブを jpeg連番→mp4 に。jobs=[{name,dur,W,H,opt,out}] (still:tなら1枚)
-const {chromium}=require('/opt/node22/lib/node_modules/playwright'),fs=require('fs'),path=require('path'),{spawn}=require('child_process');
+const pw=()=>{for(const m of ['playwright','/opt/node22/lib/node_modules/playwright'])try{return require(m)}catch(e){}throw Error('playwright が見つからない: npm install playwright')};
+const {chromium}=pw(),fs=require('fs'),path=require('path'),{spawn}=require('child_process');
 (async()=>{const jobs=JSON.parse(fs.readFileSync(process.argv[2])),geo=JSON.parse(fs.readFileSync(path.join(__dirname,'../assets/australia.json')));
 const b=await chromium.launch({args:['--allow-file-access-from-files']});let i=0;
 await Promise.all([0,1,2,3].map(async()=>{const p=await b.newPage();p.on('pageerror',e=>{console.error(e);process.exit(1)});await p.goto('file://'+path.join(__dirname,'graphics.html'));await p.evaluate(g=>ready(g),geo);

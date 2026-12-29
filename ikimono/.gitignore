@@ -4,3 +4,8 @@ library/files/
 output/*/work/
 library/bgm/
 library/sfx/
+work/
+config.local.json
+node_modules/
+package*.json
+.venv/

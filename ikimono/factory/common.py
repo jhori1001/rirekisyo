@@ -3,6 +3,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 PROJECTS, OUTPUT, FONTS = ROOT/"projects", ROOT/"output", ROOT/"assets/fonts"
 FPS = 30
 CFG = json.loads((ROOT/"config.json").read_text())
+if (ROOT/"config.local.json").exists(): CFG.update(json.loads((ROOT/"config.local.json").read_text()))  # このPCだけの設定(Gitに入れない)
 def load(p): return json.loads(pathlib.Path(p).read_text())
 def save(p, o):
     p = pathlib.Path(p); p.parent.mkdir(parents=True, exist_ok=True)

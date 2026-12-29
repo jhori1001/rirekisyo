@@ -8,7 +8,7 @@ python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
 docker run -d -p 127.0.0.1:50021:50021 voicevox/voicevox_engine:cpu-ubuntu24.04-latest
 ```
 ほかに ffmpeg、Node.js と Playwright(Chromium)、台本AI用の `claude` コマンド（Claude Code）を使います。
-Playwright の場所が違う環境では `factory/graphics.js` の require を直してください。
+別のPCで始める時は `HANDOFF.md` を読んでください。
 
 ## 毎日の使い方
 ```

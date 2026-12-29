@@ -51,7 +51,8 @@ def run(pid,frm=None):
             if m in done and frm: done.discard(m)
     db.status(pid,"確認待ち"); return True
 def new(subject,sci,title,hook):
-    n=max([int(p.name[:3]) for p in PROJECTS.iterdir() if p.name[:3].isdigit()]+[0])+1; pid=f"{n:03}_{sci.split()[0].lower()}"; save(proj(pid)/"plan.json",dict(subject=subject,scientific=sci,title=title,hook=hook)); register(pid); return pid
+    b=CFG.get("id_start",1); n=max([x for x in(int(p.name[:3]) for p in PROJECTS.iterdir() if p.name[:3].isdigit()) if b<=x<b+99]+[b-1])+1;  # PCごとに番号の範囲を分ける
+    pid=f"{n:03}_{sci.split()[0].lower()}"; save(proj(pid)/"plan.json",dict(subject=subject,scientific=sci,title=title,hook=hook)); register(pid); return pid
 def main():
     a=argparse.ArgumentParser(); s=a.add_subparsers(dest="c",required=True); r=s.add_parser("run"); r.add_argument("pid"); r.add_argument("--from",dest="frm"); n=s.add_parser("new"); [n.add_argument(x) for x in("subject","scientific","title","hook")]; s.add_parser("status"); b=s.add_parser("build-script"); b.add_argument("pid"); s.add_parser("approve").add_argument("pid"); g=a.parse_args()
     if g.c=="run": sys.exit(0 if run(g.pid,g.frm) else 1)
