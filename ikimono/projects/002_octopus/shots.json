@@ -94,7 +94,17 @@
      0.45
     ],
     "at": 2,
-    "shake": 1
+    "shake": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "設計ミス",
+      "at": 0.35,
+      "x": 0.25,
+      "y": 0.25,
+      "size": 140
+     }
+    ]
    }
   ],
   "m05": [
@@ -240,7 +250,22 @@
      0.5,
      0.5
     ],
-    "at": 1
+    "at": 1,
+    "overlay": []
+   },
+   {
+    "kind": "photo",
+    "asset": "oct_stare",
+    "zoom": [
+     1.3,
+     1.5
+    ],
+    "focus": [
+     0.42,
+     0.45
+    ],
+    "at": 2,
+    "shake": 1
    }
   ],
   "m09b": [
@@ -329,7 +354,7 @@
     "overlay": [
      {
       "type": "stamp",
-      "text": "三流以下",
+      "text": "ゴミ以下",
       "at": 0.6,
       "x": 0.25,
       "y": 0.25,
@@ -507,7 +532,7 @@
     "overlay": [
      {
       "type": "impact",
-      "text": "ただの自滅",
+      "text": "ただのバカ",
       "x": 0.5,
       "y": 0.64,
       "size": 210
@@ -523,16 +548,47 @@
   ],
   "m17": [
    {
-    "kind": "gfx",
-    "name": "vs",
-    "opt": {
-     "a": "腕",
-     "an": "8本",
-     "b": "命綱",
-     "bn": "0本",
-     "at": 1.3
-    },
-    "overlay": []
+    "kind": "photo",
+    "asset": "oct_cy_arms",
+    "zoom": [
+     1.05,
+     1.15
+    ],
+    "focus": [
+     0.48,
+     0.5
+    ],
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "写真：ワモンダコ",
+      "x": 0.15,
+      "y": 0.1
+     }
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "oct_crawl",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.52,
+     0.4
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "役立たず",
+      "at": 0.5,
+      "x": 0.25,
+      "y": 0.25,
+      "size": 150
+     }
+    ]
    }
   ],
   "m18": [
@@ -550,8 +606,8 @@
     "overlay": [
      {
       "type": "stamp",
-      "text": "心臓：停止",
-      "at": 1.6,
+      "text": "無駄死に",
+      "at": 1.5,
       "x": 0.25,
       "y": 0.25,
       "size": 140
@@ -574,8 +630,8 @@
     "overlay": [
      {
       "type": "stamp",
-      "text": "青二才",
-      "at": 1.6,
+      "text": "クソガキ",
+      "at": 1.9,
       "x": 0.25,
       "y": 0.25,
       "size": 140
@@ -586,36 +642,38 @@
   "m19": [
    {
     "kind": "photo",
-    "asset": "oct_cy_arms",
-    "zoom": [
-     1,
-     1.1
-    ],
-    "focus": [
-     0.48,
-     0.5
-    ],
-    "overlay": [
-     {
-      "type": "tag",
-      "text": "写真：ワモンダコ",
-      "x": 0.15,
-      "y": 0.1
-     }
-    ]
-   },
-   {
-    "kind": "photo",
     "asset": "oct_eye",
     "zoom": [
      1,
-     1.2
+     1.15
     ],
     "focus": [
      0.55,
      0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "oct_twoeyes",
+    "zoom": [
+     1.2,
+     1.35
     ],
-    "at": 2
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "生ゴミ",
+      "at": 0.5,
+      "x": 0.25,
+      "y": 0.25,
+      "size": 150
+     }
+    ]
    }
   ],
   "m20": [
@@ -635,11 +693,25 @@
     "overlay": [
      {
       "type": "impact",
-      "text": "家にいろ",
+      "text": "家で大人しくしてろ",
       "x": 0.5,
       "y": 0.62,
-      "size": 270
+      "size": 190
      }
+    ]
+   }
+  ],
+  "m19b": [
+   {
+    "kind": "photo",
+    "asset": "oct_open",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.45,
+     0.45
     ]
    }
   ]
@@ -822,11 +894,11 @@
     "overlay": [
      {
       "type": "stamp",
-      "text": "お荷物",
+      "text": "給料泥棒",
       "at": 1.1,
       "x": 0.5,
       "y": 0.26,
-      "size": 170
+      "size": 150
      }
     ]
    }
