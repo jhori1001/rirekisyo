@@ -24,9 +24,10 @@ def run(pid):
     tx=json.dumps([sc,spec,mt],ensure_ascii=False); ng=[w for w in CFG.get("ng_words",[]) if w in tx]; ck("使わない言葉が入っていない",not ng,ng)
     kn=[s["id"] for k in("main","shorts") for s in scenes[k]["scenes"] if any(w in re.sub(r"['/_、]","",s["kana"]) for w in CFG.get("ng_kana",[]))]; ck("既知の誤読なし",not kn,kn)
     A=[library.get(a) for a in meta.used(pid)]; ck("素材の許諾(商用可・改変可・出典あり)",all(library.ok(a["license"]) and a["source_url"] and a["author"] for a in A),f"{len(A)}点")
-    de=(o/"description.txt").read_text(); ck("概要欄にクレジットと文献",CFG["voice"]["credit"] in de and all(r["url"] in de for r in refs.values()) and all(a["source_url"] in de for a in A if library.short_credit(a)))
-    ck("YouTubeタイトル100字・概要欄5000バイト以内",len(mt["title"])<=100 and len(de.encode())<=5000 and "<" not in de and ">" not in de,len(de.encode())); ds=(o/"description_shorts.txt").read_text(); ra={x for l in sc["shorts"] for x in l["refs"]}; sa=[library.get(x["asset"]) for v in spec["shorts"].values() for x in v if "asset" in x]
-    ck("ショートの概要欄にクレジットと文献",CFG["voice"]["credit"] in ds and all(refs[r]["url"] in ds for r in ra) and all(x["source_url"] in ds for x in sa if library.short_credit(x)) and len(ds.encode())<=5000,len(ds.encode()))
+    de=(o/"description.txt").read_text(); ck("概要欄に音声・BGM・写真のクレジット",CFG["voice"]["credit"] in de and (not library.bgm_info(pid) or library.bgm_info(pid)["title"] in de) and (not any(library.short_credit(x) for x in A) or "作者名は画面右上に表示" in de))
+    ck("YouTubeタイトル100字・概要欄5000バイト以内",len(mt["title"])<=100 and len(de.encode())<=5000 and "<" not in de and ">" not in de,len(de.encode())); ds=(o/"description_shorts.txt").read_text()
+    ck("ショートの概要欄にもクレジット",ds.split("\n\n")[-2:]==de.split("\n\n")[-2:] and len(ds.encode())<=5000,len(ds.encode()))
+    vis={x["asset"] for k in("main","shorts") for v in spec[k].values() for x in v if "asset" in x}; tn=[t["asset"] for t in mt["thumbnails"] if t["asset"] not in vis and library.short_credit(library.get(t["asset"]))]; ck("サムネの写真は動画内でも作者名を表示",not tn,tn)
     ck("必須ファイル",all((o/f).exists() for f in "main.mp4 shorts.mp4 thumbnail_01.png thumbnail_02.png thumbnail_03.png title.txt description.txt hashtags.txt script.txt narration.wav subtitles.srt scenes.json references.json asset_licenses.json".split()))
     rv=load(proj(pid)/"review.json"); sco=rv["scores"]; ck("AI審査の修正必須項目がゼロ",not rv.get("fatal"),rv.get("fatal")); tot=sum(sco.values()); hard=all(c["ok"] for c in C)
     verdict="機械検査に不合格。修正必須" if not hard else "人の確認待ち" if tot>=90 else f"人の判断待ち(AI評価{tot}点は基準の90点未満。80点台は改善、79点以下は再制作が目安)"

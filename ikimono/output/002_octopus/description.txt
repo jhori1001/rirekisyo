@@ -4,58 +4,8 @@
 
 ※穴抜けと空気中の実験はマダコ(Octopus vulgaris)、ニュージーランドの脱走とワモンダコの脱走13件の記録は別種の話です。1873年の事件は1883年の書籍に残る逸話で、写真は事件の本人ではありません。脱走の件数は、水槽の条件によっても差がありました。
 
-▼ナレーション
 VOICEVOX:青山龍星
-
-▼BGM
-Shake / Anno Domini Beats https://www.youtube.com/watch?v=y-kREhscl-I
-
-▼参考文献
-・Overcoming environmental constraints: octopus uses 3-step or 4-step strategies to squeeze through small holes https://journals.biologists.com/jeb/article-abstract/229/21/jeb252825/373328/Overcoming-environmental-constraints-octopus-uses?redirectedFrom=fulltext
-・How octopuses squeeze through too small gaps https://www.eurekalert.org/news-releases/1149776
-・How octopuses squeeze through tiny openings, step by step https://www.sciencenews.org/article/octopuses-squeeze-escape-steps-video
-・Escaped octopus 'didn't even leave us a message' https://www.rnz.co.nz/news/regional/301319/escaped-octopus-'didn't-even-leave-us-a-message'
-・Inky's Daring Escape Shows How Smart Octopuses Are https://www.nationalgeographic.com/animals/article/160414-inky-octopus-escapes-intelligence
-・Sea Monsters Unmasked and Sea Fables Explained https://www.gutenberg.org/files/36677/36677-h/36677-h.htm
-・Midnight tank escapes: fact or fiction https://www.tonmo.com/threads/midnight-tank-escapes-fact-or-fiction.16560/
-・Improving Keeping for Octopuses by Testing Different Escape-Proof Designs on Tanks for "Big Blue Octopus" (Octopus cyanea) https://www.mdpi.com/2076-3417/11/18/8547
-・Scary smart https://www.avma.org/News/JAVMANews/Pages/150715a.aspx
-・Octopus crawling on land: physiological and biochemical responses of Octopus vulgaris to emersion https://link.springer.com/article/10.1007/s00227-023-04333-x
-・Do squid breathe through their skin? https://cob.silverchair.com/jeb/article/221/19/jeb185553/33833/Do-squid-breathe-through-their-skin
-・Do octopuses' arms have a mind of their own? https://oist.jp/node/35601
-・Thinking like an octopus https://news.harvard.edu/gazette/story/2010/10/thinking-like-an-octopus
-・Cephalopods: Octopus, Squid, Cuttlefish, and Nautilus https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives
-・Octopuses keep surprising us - here are eight examples how https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html
-・Blood Flow and Pressure Changes in Exercising Octopuses (Octopus vulgaris) https://cob.silverchair.com/jeb/article/131/1/175/5279/Blood-Flow-and-Pressure-Changes-in-Exercising
-
-▼使用素材（トリミング・拡大・色調整などの加工をしています）
-[CC BY 4.0] https://creativecommons.org/licenses/by/4.0/
-・Golfopolikayak https://www.inaturalist.org/observations/299781028
-・Davide https://www.inaturalist.org/observations/283945885
-・Yves Bas https://www.inaturalist.org/observations/187036641
-・Julien Renoult https://www.inaturalist.org/observations/170537321
-・Dan Schofield https://www.inaturalist.org/observations/62186710
-・Robin White https://www.inaturalist.org/observations/319018177
-・Daniel Eisenhauer https://www.inaturalist.org/observations/293119933
-・Tom Heijnen https://www.inaturalist.org/observations/196528101
-・Lennart Hudel https://www.inaturalist.org/observations/255331848
-・Falk Viczian Solarboot-Projekte gGmbH https://www.inaturalist.org/observations/108899266
-・Falk Viczian Solarboot-Projekte gGmbH https://www.inaturalist.org/observations/138126140
-・Vsevolod Rudyi https://www.inaturalist.org/observations/388406859
-・Clément Maouche https://www.inaturalist.org/observations/343163830
-・Lisa Bennett https://www.inaturalist.org/observations/187608962
-・Chris Taklis https://www.inaturalist.org/observations/85407385
-・Falk Viczian Solarboot-Projekte gGmbH https://www.inaturalist.org/observations/136894796
-・ttsquid https://www.inaturalist.org/observations/234670987
-・Luca Davenport-Thomas https://www.inaturalist.org/observations/398400968
-・Luca Davenport-Thomas https://www.inaturalist.org/observations/132925692
-・Luca Davenport-Thomas https://www.inaturalist.org/observations/162419732
-・Falk Viczian Solarboot-Projekte gGmbH https://www.inaturalist.org/observations/173165604
-・Yves Bas https://www.inaturalist.org/observations/189392864
-・Eridan Xharahi https://www.inaturalist.org/observations/94982893
-・Charlotte Kirchner https://www.inaturalist.org/observations/289308645
-
-▼制作について
-音声は合成音声です。図解はイメージ・模式図を含みます。生き物への悪口は、すべて敬意の裏返しです。
+BGM:Shake / Anno Domini Beats
+写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)
 
 #タコ #動物 #生き物 #雑学 #進化ミスってる

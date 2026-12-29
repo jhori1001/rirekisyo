@@ -1,37 +1,8 @@
 多い日は一晩に100個。
 サイコロみたいに四角いフンを出す動物、ウォンバットのお話です。
 
-▼ナレーション
 VOICEVOX:青山龍星
-
-▼BGM
-Shake / Anno Domini Beats https://www.youtube.com/watch?v=y-kREhscl-I
-
-▼参考文献
-・Intestines of non-uniform stiffness mold the corners of wombat feces https://pubs.rsc.org/en/content/articlelanding/2021/sm/d0sm01230k
-・Why do wombats do cube-shaped poo? https://www.sbs.com.au/news/why-do-wombats-do-cube-shaped-poo
-・Studying Wombats' Cubic Poop https://qbios.gatech.edu/node/312
-・Kudos for cracking cubed poo code https://www.utas.edu.au/about/news-and-stories/articles/2019/923-kudos-for-cracking-cubed-poo-code
-・Daft but brilliant science honoured https://www.bps.org.uk/psychologist/daft-brilliant-science-honoured
-・Why do wombats have square poop? https://news.uga.edu/why-do-wombats-have-square-poop/
-・New UGA study finds square-shaped poop might help wombats communicate https://www.wabe.org/new-uga-study-finds-square-shaped-poop-might-help-wombats-communicate/
-・Scientists Have Solved the Mystery of How Wombats Poop Cubes https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/
-
-▼使用素材（トリミング・拡大・色調整などの加工をしています）
-[CC BY 4.0] https://creativecommons.org/licenses/by/4.0/
-・Paul Dufour https://www.inaturalist.org/observations/261819963
-・Caleb Catto https://www.inaturalist.org/observations/306039708
-・Kai Squires https://www.inaturalist.org/observations/38679878
-・Kai Squires https://www.inaturalist.org/observations/40861642
-・pittafisher https://www.inaturalist.org/observations/240041116
-・Timo Walcher https://www.inaturalist.org/observations/342037923
-・Nicole Kearney https://www.inaturalist.org/observations/190524663
-・SNSSO https://www.inaturalist.org/observations/408437175
-・Barry Stewart https://www.inaturalist.org/observations/381755705
-・Nathan Ruser https://www.inaturalist.org/observations/55038059
-・Dean Hester https://www.inaturalist.org/observations/324041192
-
-▼制作について
-音声は合成音声です。図解はイメージ・模式図を含みます。生き物への悪口は、すべて敬意の裏返しです。
+BGM:Shake / Anno Domini Beats
+写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)
 
 #ウォンバット #動物 #生き物 #雑学 #進化ミスってる

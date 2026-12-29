@@ -10,29 +10,8 @@ def run(pid):
     tidy=lambda l:"".join(l["text"].replace("/","").replace("|","").replace("*","").replace("!",""))
     (o/"title.txt").write_text(m["title"]+"\n"); (o/"hashtags.txt").write_text(" ".join(m["hashtags"])+"\n")
     (o/"script.txt").write_text("【本編】\n"+"\n".join(map(tidy,sc["main"]))+"\n\n【ショート】\n"+"\n".join(map(tidy,sc["shorts"]))+"\n")
-    b=library.bgm_info(pid); bg=f'▼BGM\n{b["title"]} / {b["author"]} {b["source_url"]}\n\n' if b else ""
-    def write(name,head,rs,assets):
-        g={}  # 許諾ごとにまとめ、同じ出典は1回だけ書く(概要欄は5000バイトまで)
-        for a in assets:
-            if library.short_credit(a): g.setdefault((a["license"],a.get("license_url") or ""),{})[f'・{a["author"]} {a["source_url"]}']=1
-        cr="\n".join(f"[{l}] {u}".strip()+"\n"+"\n".join(v) for (l,u),v in g.items())
-        (o/name).write_text(f'''{head.strip()}
-
-▼ナレーション
-{CFG["voice"]["credit"]}
-
-{bg}▼参考文献
-'''+"\n".join(f'・{r["title"]} {r["url"]}' for r in rs)+f'''
-
-▼使用素材（トリミング・拡大・色調整などの加工をしています）
-{cr}
-
-▼制作について
-音声は合成音声です。図解はイメージ・模式図を含みます。生き物への悪口は、すべて敬意の裏返しです。
-
-{" ".join(m["hashtags"])}
-''')
-    write("description.txt",m["description"],refs.values(),A.values())
-    # ショートは話題が別なので、ショートで使った文献と素材だけを載せる
-    rs=[refs[k] for k in refs if any(k in l["refs"] for l in sc["shorts"])]
-    write("description_shorts.txt",m.get("shorts_description") or m["description"],rs,[A[a] for a in sorted({x["asset"] for v in load(proj(pid)/"shots.json")["shorts"].values() for x in v if "asset" in x})])
+    # 概要欄は短くする(チャンネル主の指定)。文献は references.json、写真の作者名と許諾は動画の画面右上と asset_licenses.json に残す
+    b=library.bgm_info(pid); lic=sorted({a["license"].upper() for a in A.values() if library.short_credit(a)})
+    cr=[CFG["voice"]["credit"]]+([f'BGM:{b["title"]} / {b["author"]}'] if b else [])+([f'写真:iNaturalist({"・".join(lic)}、加工あり。作者名は画面右上に表示)'] if lic else [])
+    for name,head in(("description.txt",m["description"]),("description_shorts.txt",m.get("shorts_description") or m["description"])):
+        (o/name).write_text(head.strip()+"\n\n"+"\n".join(cr)+"\n\n"+" ".join(m["hashtags"])+"\n")

@@ -7,7 +7,7 @@ def ask(prompt,tools="",timeout=900):
     r=subprocess.run(a,input=prompt,capture_output=True,text=True,timeout=timeout,cwd="/tmp")
     if r.returncode: raise RuntimeError("claude: "+(r.stderr or r.stdout)[-800:])
     t=json.loads(r.stdout)["result"]; m=re.search(r"```(?:json)?\s*(.*?)```",t,re.S); return json.loads(m[1] if m else t[t.index("{"):t.rindex("}")+1])
-RULE=lambda:(ROOT/"planning/style_guide.md").read_text()
+RULE=lambda:(ROOT/"planning/style_guide.md").read_text()+"\n"+(ROOT/"planning/goi.md").read_text()
 def research(pid):
     s=load(proj(pid)/"plan.json"); save(proj(pid)/"references.json",ask(f'''生き物「{s["subject"]}」について動画用の事実をWeb検索で調べる。企画: {json.dumps(s,ensure_ascii=False)}
 大学・論文・博物館・動物園・公的機関を優先し、衝撃的な主張は2つ以上の独立した出典で確認する。俗説は「俗説」と明記。検索で実際に確認できたことだけを書く。

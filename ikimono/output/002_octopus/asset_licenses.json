@@ -48,18 +48,6 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295792865/original.jpg",
    "sha1": "f5bf01cc56748be3dcd76e69c030e44150212902"
   },
-  "oct_cy_red": {
-   "file": "oct_cy_red.jpeg",
-   "kind": "photo",
-   "author": "Dan Schofield",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/62186710",
-   "title": "iNaturalist Octopus cyanea obs 62186710",
-   "species": "Octopus cyanea",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99606457/original.jpeg",
-   "sha1": "0cb38f56b0f28e95a79f3371d1156fd5986b6df0"
-  },
   "oct_cy_side": {
    "file": "oct_cy_side.jpg",
    "kind": "photo",
