@@ -22,7 +22,7 @@ def build_audio(pid,kind,L,total,synth=False):
         for name,fr in l.get("sfx",[]): fx.append((l["start"]+(l["end"]-l["start"])*fr,name))
     b=None if synth else library.bgm_info(pid); audio.mix(n,cues,fx,d,library.bgm(pid) if b else None,(b or {}).get("start",0)); return d/"work/mix.wav",cues,fx
 def shots(pid,kind,L,total):
-    spec=load(proj(pid)/"shots.json")[kind]; S=[]
+    spec=cens(load(proj(pid)/"shots.json")[kind]); S=[]
     for l in L:
         if l["id"] not in spec: raise ValueError(f"shots.json に {l['id']} がない")
         for s in spec[l["id"]]:
@@ -114,7 +114,7 @@ def render(pid,kind):
         if not dst.exists() and dst not in [j[3] for j in jobs]: jobs.append((s,W,H,dst,src,cred))
     if gj: save(wk/"gjobs.json",gj); sh("node",ROOT/"factory/graphics.js",wk/"gjobs.json")
     with ProcessPoolExecutor(4) as ex: list(ex.map(render_shot,sorted(jobs,key=lambda j:-j[0]["n"])))
-    name="main" if kind=="main" else "shorts"; assp=wk/f"{name}.ass"; subs.write(L,W,H,assp,o/"subtitles.srt" if kind=="main" else o/"subtitles_shorts.srt")
+    name="main" if kind=="main" else "shorts"; assp=wk/f"{name}.ass"; subs.write([{**l,"text":cens(l["text"])} for l in L],W,H,assp,o/"subtitles.srt" if kind=="main" else o/"subtitles_shorts.srt")
     lst=wk/f"{name}.txt"; lst.write_text("".join(f"file '{p}'\n" for p in paths))
     sh("ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",lst,"-i",mixp,"-vf",f"ass={assp}:fontsdir={FONTS}","-c:v","libx264","-preset","medium","-crf","22","-maxrate","8M","-bufsize","16M","-pix_fmt","yuv420p","-r",FPS,"-c:a","aac","-b:a","192k","-t",f"{total:.3f}","-movflags","+faststart",wk/f"{name}.part.mp4")
     os.replace(wk/f"{name}.part.mp4",o/f"{name}.mp4")
@@ -123,6 +123,6 @@ def render(pid,kind):
     scenes=[]
     for l in L:
         ss=[s for s in S if s["line"]==l["id"]]
-        scenes.append(dict(id=l["id"],start=l["start"],end=l["end"],narration=l.get("read") or voice.plain(l["text"]),subtitle=voice.plain(l["text"]),kana=l["kana"],purpose=l["purpose"],references=l["refs"],bgm=l.get("bgm"),sfx=l.get("sfx",[]),shots=[{k:v for k,v in s.items() if k not in("t0","f0","n","line")}|{"source":library.get(s["asset"])["source_url"] if "asset" in s else "オリジナル図解(factory/graphics.html)"} for s in ss]))
+        scenes.append(dict(id=l["id"],start=l["start"],end=l["end"],narration=l.get("read") or voice.plain(l["text"]),subtitle=cens(voice.plain(l["text"])),kana=l["kana"],purpose=l["purpose"],references=l["refs"],bgm=l.get("bgm"),sfx=l.get("sfx",[]),shots=[{k:v for k,v in s.items() if k not in("t0","f0","n","line")}|{"source":library.get(s["asset"])["source_url"] if "asset" in s else "オリジナル図解(factory/graphics.html)"} for s in ss]))
     f=o/"scenes.json"; J=load(f) if f.exists() else {}; J[name]={"duration":round(total,2),"width":W,"height":H,"fps":FPS,"scenes":scenes}; save(f,J)
     return total

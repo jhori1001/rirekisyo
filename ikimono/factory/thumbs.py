@@ -21,4 +21,4 @@ def make(t,dst):
     for i,c in enumerate(("#D7261E","#FFD91A")): d.rectangle((i*9,i*9,W-1-i*9,H-1-i*9),outline=c,width=9)
     im.convert("RGB").save(dst)
 def run(pid):
-    for i,t in enumerate(load(proj(pid)/"meta.json")["thumbnails"],1): make(t,out(pid)/f"thumbnail_{i:02}.png")
+    for i,t in enumerate(cens(load(proj(pid)/"meta.json")["thumbnails"]),1): make(t,out(pid)/f"thumbnail_{i:02}.png")

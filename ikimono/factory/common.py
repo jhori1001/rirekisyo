@@ -1,4 +1,4 @@
-import json, os, pathlib, subprocess
+import json, os, re, pathlib, subprocess
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PROJECTS, OUTPUT, FONTS = ROOT/"projects", ROOT/"output", ROOT/"assets/fonts"
 FPS = 30
@@ -11,5 +11,9 @@ def sh(*a, **k):
     r = subprocess.run([str(x) for x in a], capture_output=True, text=True, **k)
     if r.returncode: raise RuntimeError(f"{a[0]} failed: {r.stderr[-1500:]}")
     return r
+def cens(o):
+    """画面・サムネ・タイトル・概要欄に出す文字の伏せ字(死ぬ→◯ぬ、死んで→◯んで)。声と台本はそのまま。熟語(餓死・必死など)は対象外"""
+    if isinstance(o, str): return re.sub(r"(?<![一-龥])死(?=[ぬんねにの])", "◯", o)
+    return json.loads(cens(json.dumps(o, ensure_ascii=False)))
 def proj(pid): return PROJECTS/pid
 def out(pid): (OUTPUT/pid/"work").mkdir(parents=True, exist_ok=True); return OUTPUT/pid
