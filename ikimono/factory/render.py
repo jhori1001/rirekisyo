@@ -100,9 +100,11 @@ def render(pid,kind):
     W,H=(1920,1080) if kind=="main" else (1080,1920); o=out(pid); wk=o/"work"; seg=wk/"seg"; seg.mkdir(exist_ok=True)
     L,total=timeline(pid,kind); mixp,cues,fx=build_audio(pid,kind,L,total); S=shots(pid,kind,L,total); jobs=[];gj=[];paths=[]
     gsrc=hashlib.sha1((ROOT/"factory/graphics.html").read_bytes()).hexdigest()
+    hd=load(proj(pid)/"meta.json").get("gfx_head")  # 図解の見出し
     for s in S:
         spec={k:v for k,v in s.items() if k not in("f0","start","end","t0","line","at")}; cred=None
         if s["kind"]=="gfx":
+            if hd: s["opt"]={**(s.get("opt") or {}),"head":hd}
             gd=(s["n"]+1)/FPS; h=hashlib.sha1(json.dumps([gsrc,s["name"],s.get("opt"),gd,W,H]).encode()).hexdigest()[:14]; src=seg/f"g_{h}.mp4"
             if not src.exists(): gj.append(dict(name=s["name"],dur=gd,W=W,H=H,opt=s.get("opt"),out=str(src)))
         else:

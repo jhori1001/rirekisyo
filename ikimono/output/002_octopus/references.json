@@ -1,0 +1,162 @@
+{
+ "squeeze_paper": {
+  "title": "Overcoming environmental constraints: octopus uses 3-step or 4-step strategies to squeeze through small holes",
+  "url": "https://journals.biologists.com/jeb/article-abstract/229/21/jeb252825/373328/Overcoming-environmental-constraints-octopus-uses?redirectedFrom=fulltext",
+  "publisher": "Journal of Experimental Biology(2026年、Xinら、査読論文)",
+  "facts": [
+   "タコの穴抜けは「探る→腕を3〜5本移す→体を押し込む」という一定の手順で進み、穴の大きさによって3段階と4段階の戦略を使い分ける",
+   "確認範囲: 要旨と検索抜粋のみ。論文全文は未読"
+  ],
+  "confidence": "high"
+ },
+ "squeeze_release": {
+  "title": "How octopuses squeeze through too small gaps",
+  "url": "https://www.eurekalert.org/news-releases/1149776",
+  "publisher": "EurekAlert!(上記論文のニュースリリース)",
+  "facts": [
+   "両目の間隔を、脳を囲む最も硬い軟骨の大きさの目安とし、それよりわずかに広い穴と5mm小さい穴を用意して実験した",
+   "広い穴では、残りの腕・頭・外套膜(胴)を20秒で引き抜いた例がある",
+   "マダコ(Octopus vulgaris)は狭い穴では手順を1つ増やし、先に腕を全部通してから頭と胴を押し込んだ",
+   "別種のマヤダコ(Octopus maya)は、狭い穴には入ろうとしなかったと報じられている(「うまく適応できなかった」とする報道もある)",
+   "報道によると対象はマダコ3匹、マヤダコ4匹と少数",
+   "上記論文と同じ研究なので、独立した2つ目の出典には数えられない"
+  ],
+  "confidence": "high"
+ },
+ "beak_limit_myth": {
+  "title": "How octopuses squeeze through tiny openings, step by step",
+  "url": "https://www.sciencenews.org/article/octopuses-squeeze-escape-steps-video",
+  "publisher": "Science News",
+  "facts": [
+   "【俗説・単純化】「くちばしさえ通ればどんな隙間も抜けられる」は、確認した範囲では実験による裏付けが見つからなかった",
+   "2026年の研究が硬い部位の目安にしたのは、くちばしではなく脳を囲む軟骨。実験個体の両目の間隔は15〜35mmだったと報じられている",
+   "この研究は通過できる最小の穴を特定していないと報じられており、「何cmの穴まで通れる」とは断定できない",
+   "企画のフック「硬い部位がくちばし程度」は要修正。代案:「骨がなく、脳を囲む軟骨より狭い穴も抜ける」"
+  ],
+  "confidence": "disputed"
+ },
+ "inky_drain": {
+  "title": "Escaped octopus 'didn't even leave us a message'",
+  "url": "https://www.rnz.co.nz/news/regional/301319/escaped-octopus-'didn't-even-leave-us-a-message'",
+  "publisher": "RNZ(ニュージーランドの公共放送)",
+  "facts": [
+   "ニュージーランド国立水族館(ネーピア)のタコ「インキー」が水槽から脱走し、海へ水を戻す直径150mmの排水口に入ったとされる。2016年4月に報道された",
+   "マダコ(Octopus vulgaris)ではなく、別種のニュージーランド産のタコ(common New Zealand octopus)",
+   "排水口の直径約15cmは、KSLなど他の報道とも一致する"
+  ],
+  "confidence": "high"
+ },
+ "inky_route": {
+  "title": "Inky's Daring Escape Shows How Smart Octopuses Are",
+  "url": "https://www.nationalgeographic.com/animals/article/160414-inky-octopus-escapes-intelligence",
+  "publisher": "National Geographic(他の報道と照合)",
+  "facts": [
+   "複数の報道によると、水槽上部のわずかな隙間から夜間に出て、床を移動して排水管へ向かった",
+   "経路は床に残った跡からの推定。確認した報道に、脱走の瞬間の目撃や映像の記録は見当たらなかった",
+   "床の移動は約2.5m、排水管は約50mとする報道が多いが、管を「150フィート(約46m)超」とするものや、約2mを床までの距離とするものもある",
+   "海に着いた後の生死は確認されていない"
+  ],
+  "confidence": "medium"
+ },
+ "brighton_1873": {
+  "title": "Sea Monsters Unmasked and Sea Fables Explained",
+  "url": "https://www.gutenberg.org/files/36677/36677-h/36677-h.htm",
+  "publisher": "Project Gutenberg(Henry Lee著、1883年)",
+  "facts": [
+   "英ブライトン水族館のタコが毎晩水槽を抜け出し、壁伝いに別の水槽へ行ってランプフィッシュの幼魚を食べていたと記されている。時期は1873年5月",
+   "魚が日ごとに1匹ずつ消え、最後に犯人のタコが見つかったという",
+   "著者のリーは同館の博物学者。19世紀の逸話的な記録で、映像などの証拠はない"
+  ],
+  "confidence": "medium"
+ },
+ "tank_raid_legend": {
+  "title": "Midnight tank escapes: fact or fiction",
+  "url": "https://www.tonmo.com/threads/midnight-tank-escapes-fact-or-fiction.16560/",
+  "publisher": "TONMO(頭足類愛好家のフォーラム。俗説の確認用で、権威ある出典ではない)",
+  "facts": [
+   "【俗説】「夜に隣の水槽の魚を食べて戻るタコが防犯カメラに映った」という話は各地の水族館の話として広まっているが、信頼できる一次資料は見つからなかった",
+   "語られるたびに細部が変わる話だと指摘されている。1873年のブライトンの記録とは分けて扱うべき"
+  ],
+  "confidence": "disputed"
+ },
+ "escape_statistics": {
+  "title": "Improving Keeping for Octopuses by Testing Different Escape-Proof Designs on Tanks for \"Big Blue Octopus\" (Octopus cyanea)",
+  "url": "https://www.mdpi.com/2076-3417/11/18/8547",
+  "publisher": "Applied Sciences(MDPI、2021年、査読論文)",
+  "facts": [
+   "別種のワモンダコ(Octopus cyanea)29匹の飼育で、2017年6月〜2018年10月に脱走が13件起き、2件を除いて死亡した",
+   "重し付きのふたの600L水槽と、壁に人工芝を貼った2000L水槽では、550L水槽より脱走が有意に少なかった",
+   "飼育下でタコを失う理由として、脱走は最も多く報告されてきたものの一つとされる",
+   "注意: 要旨では個体数が33匹とされ、本文の29匹と一致しない"
+  ],
+  "confidence": "medium"
+ },
+ "locking_lid": {
+  "title": "Scary smart",
+  "url": "https://www.avma.org/News/JAVMANews/Pages/150715a.aspx",
+  "publisher": "米国獣医師会(AVMA)",
+  "facts": [
+   "タコを「8本足の脱出名人」と呼び、内部に通気口などの開口部がなく、外側からふたをしっかり固定できる水槽が必要だとしている"
+  ],
+  "confidence": "high"
+ },
+ "land_crawling": {
+  "title": "Octopus crawling on land: physiological and biochemical responses of Octopus vulgaris to emersion",
+  "url": "https://link.springer.com/article/10.1007/s00227-023-04333-x",
+  "publisher": "Marine Biology(Springer、2024年、Röcknerら、査読論文)",
+  "facts": [
+   "ポルトガルのカスカイス周辺で、マダコが潮だまりから這い出すという漁師の報告をきっかけに行われた研究",
+   "2分30秒空気にさらして水に戻しても、最大代謝率は対照群と有意差がなく、短時間なら空気中に耐えられると結論した",
+   "粘液に覆われたえらや皮膚から空気中の酸素を取り込んでいる可能性を挙げているが、これは仮説",
+   "陸上で生きられる上限時間を示した研究ではない。ネット上の「20〜30分」などの数字は、根拠となる研究を確認できなかった"
+  ],
+  "confidence": "high"
+ },
+ "skin_breathing": {
+  "title": "Do squid breathe through their skin?",
+  "url": "https://cob.silverchair.com/jeb/article/221/19/jeb185553/33833/Do-squid-breathe-through-their-skin",
+  "publisher": "Journal of Experimental Biology(2018年、Birkら)",
+  "facts": [
+   "マダコは皮膚からも酸素を取り込む。安静時に必要な酸素の約13%とする推定と、全摂取量の20〜73%とする推定が紹介されており、研究による差が大きい",
+   "よく引用される「41%」は、元論文での記載を確認できなかったため、断定して使わない方がよい"
+  ],
+  "confidence": "disputed"
+ },
+ "neurons_oist": {
+  "title": "Do octopuses' arms have a mind of their own?",
+  "url": "https://oist.jp/node/35601",
+  "publisher": "沖縄科学技術大学院大学(OIST)",
+  "facts": [
+   "タコの神経細胞は5億個を超え、その3分の2以上が腕と体にある",
+   "腕は完全に独立しているわけではなく、腕などの末梢神経系と中枢神経系の間で情報のやり取りがある"
+  ],
+  "confidence": "high"
+ },
+ "neurons_harvard": {
+  "title": "Thinking like an octopus",
+  "url": "https://news.harvard.edu/gazette/story/2010/10/thinking-like-an-octopus",
+  "publisher": "Harvard Gazette(ハーバード大学)",
+  "facts": [
+   "5億個の神経細胞のうち半分以上が腕にあると紹介している。総数はOISTと一致するが、腕の割合の表現はOISTより控えめ"
+  ],
+  "confidence": "high"
+ },
+ "three_hearts": {
+  "title": "Cephalopods: Octopus, Squid, Cuttlefish, and Nautilus",
+  "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+  "publisher": "スミソニアン協会 Smithsonian Ocean",
+  "facts": [
+   "心臓は3つ。2つの鰓心臓がえらへ血液を送り、残る1つが酸素を含んだ血液を全身へ送る"
+  ],
+  "confidence": "high"
+ },
+ "blue_blood": {
+  "title": "Octopuses keep surprising us - here are eight examples how",
+  "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
+  "publisher": "ロンドン自然史博物館",
+  "facts": [
+   "血液が青いのは、鉄を含むヘモグロビンではなく、銅を含むヘモシアニンで酸素を運ぶため。スミソニアン誌の説明とも一致する"
+  ],
+  "confidence": "high"
+ }
+}

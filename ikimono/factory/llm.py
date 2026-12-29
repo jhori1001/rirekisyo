@@ -25,7 +25,7 @@ def review(pid):
     d=proj(pid); o=ask(f'''あなたは執筆者とは別の審査会。甘い採点は禁止。{RULE()}
 台本 {(d/"script.json").read_text()}\n出典 {(d/"references.json").read_text()}\nメタ {(d/"meta.json").read_text()}
 映像の割り当て {(d/"shots.json").read_text() if (d/"shots.json").exists() else "未作成(映像は採点時に仮の5点とし、fatalにしない)"}
-自作図解: {re.findall(r"^([a-z]+)\(t,d\)",(ROOT/"factory/graphics.html").read_text(),re.M)}
+自作図解: {re.findall(r"^([a-z0-9]+)\(t,d\)",(ROOT/"factory/graphics.html").read_text(),re.M)}
 役割ごとに評価: {json.dumps(ROLES,ensure_ascii=False)}
 JSONのみ: {{"reviews":{{"役割":{{"good":"","problems":["修正必須の問題だけ"]}}}},"fatal":["科学的誤りなど点数に関係なく直すもの"],"scores":{{"タイトルの魅力":0,"冒頭のインパクト":0,"言葉選び":0,"毒舌とユーモアの自然さ":0,"話の展開":0,"オチの面白さ":0,"科学的な正確性":0,"ナレーションの品質":0,"映像と字幕の品質":0,"オリジナリティ":0}}}} 各10点満点。''')
     save(d/"review.json",o); return o
