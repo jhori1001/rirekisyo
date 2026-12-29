@@ -1,0 +1,1852 @@
+{
+ "main": {
+  "duration": 108.64,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.381,
+    "narration": "ナマケモノのトイレが、命がけすぎる。",
+    "subtitle": "ナマケモノのトイレが命がけすぎる。",
+    "kana": "ナマケモノ'ノ/ト'イレガ、イノチガケ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_road",
+      "zoom": [
+       1,
+       1.06
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ナマケモノの",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "トイレが命がけすぎる",
+        "x": 0.5,
+        "y": 0.8,
+        "size": 160,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.3666666666666667,
+      "source": "https://www.inaturalist.org/observations/272832026"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.381,
+    "end": 9.483,
+    "narration": "この、藻の生えた毛玉は、ナマケモノと言い、中南米の森で、一生のほとんどを、木の上で過ごしています。",
+    "subtitle": "この藻の生えた毛玉はナマケモノと言い、中南米の森で一生のほとんどを木の上で過ごしています。",
+    "kana": "コノ'、モノ'/ハエ'タ/モオ'/タマ'ワ、ナマケモノ'ト/イイ'、チュウナ'ンベエノ/モリデ'、イッショオノ'/ホト'ンドオ、キ'ノ/ウエデ'/スゴ'_シテ/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "natzoo",
+     "pauli"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_green",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.6,
+       0.35
+      ],
+      "start": 3.3666666666666667,
+      "end": 5.033333333333333,
+      "source": "https://www.inaturalist.org/observations/306897754"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_face",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ノドチャミユビナマケモノ",
+        "x": 0.24,
+        "y": 0.1
+       }
+      ],
+      "start": 5.033333333333333,
+      "end": 6.033333333333333,
+      "source": "https://www.inaturalist.org/observations/336925506"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_wire",
+      "zoom": [
+       1.3,
+       1.4
+      ],
+      "focus": [
+       0.42,
+       0.35
+      ],
+      "at": 2,
+      "start": 6.033333333333333,
+      "end": 8.333333333333334,
+      "source": "https://www.inaturalist.org/observations/30276764"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_palm",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 3,
+      "start": 8.333333333333334,
+      "end": 9.666666666666666,
+      "source": "https://www.inaturalist.org/observations/190111588"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 9.663,
+    "end": 15.817,
+    "narration": "首の骨は、ミユビナマケモノだと、人間より多い、8個から9個で、頭を、ほぼ真後ろまで回せます。",
+    "subtitle": "首の骨はミユビナマケモノだと人間より多い8〜9個で、頭をほぼ真後ろまで回せます。",
+    "kana": "クビノ'/ホネ'ワ、ミユビナ'マケモノダト、ニンゲンヨ'リ/オ'オイ、ハ'ッコカラ/キュ'ウコデ、アタマ'オ、ホ'ボ/マウ'シロマデ/マワセマ'_ス",
+    "purpose": "長所1",
+    "references": [
+     "livesci",
+     "natgeo_kids"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "neck",
+      "start": 9.666666666666666,
+      "end": 13.566666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_side",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 2,
+      "start": 13.566666666666666,
+      "end": 16.0,
+      "source": "https://www.inaturalist.org/observations/336925506"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 15.997,
+    "end": 20.36,
+    "narration": "握る力も、体重あたりで比べると、人間の約2倍と、言われています。",
+    "subtitle": "握る力も、体重あたりで比べると人間の約2倍と言われています。",
+    "kana": "ニギル'/_チカラ'モ、タイジュウア'タリデ/クラベルト'、ニンゲンノ'/ヤ'ク/ニ'バイト、イワレテ'/イマ'_ス",
+    "purpose": "長所2",
+    "references": [
+     "grip"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_claw",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 16.0,
+      "end": 18.333333333333332,
+      "source": "https://www.inaturalist.org/observations/192770932"
+     },
+     {
+      "kind": "gfx",
+      "name": "vs",
+      "opt": {
+       "a": "人間",
+       "an": "×1",
+       "b": "ナマケモノ",
+       "bn": "×2",
+       "at": 0.7,
+       "sub": "体重あたりの握る力(5匹での測定)",
+       "head": "ミス報告書"
+      },
+      "at": 1,
+      "start": 18.333333333333332,
+      "end": 20.533333333333335,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 20.54,
+    "end": 26.716,
+    "narration": "さらに、30メートルの高さから落ちても、無傷で済むことがあり、泳げば、地上の3倍も速く進みます。",
+    "subtitle": "さらに30メートルの高さから落ちても無傷で済むことがあり、泳げば地上の3倍も速く進みます。",
+    "kana": "サ'ラニ、サンジュウメ'エトルノ/タカ'サカラ/オチ'テモ、ム'キズデ/ス'ム/コト'ガ/ア'リ、オヨ'ゲバ、チジョオノ'/サン'バイモ/ハヤ_クススミマ'_ス",
+    "purpose": "長所3",
+    "references": [
+     "scf_facts",
+     "swim"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "fall30",
+      "start": 20.533333333333335,
+      "end": 22.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_sky",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1,
+      "start": 22.4,
+      "end": 24.366666666666667,
+      "source": "https://www.inaturalist.org/observations/347712804"
+     },
+     {
+      "kind": "gfx",
+      "name": "vs",
+      "opt": {
+       "a": "地上",
+       "an": "1倍",
+       "b": "水中",
+       "bn": "3倍",
+       "at": 0.6,
+       "sub": "進む速さ",
+       "head": "ミス報告書"
+      },
+      "at": 2,
+      "start": 24.366666666666667,
+      "end": 27.066666666666666,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 27.066,
+    "end": 33.626,
+    "narration": "そんな、無駄に高性能な体を持つ、ナマケモノですが、動きが絶望的に遅い、救いようのない、アホです。",
+    "subtitle": "そんな無駄に高性能な体を持つナマケモノですが、動きが絶望的に遅い救いようのないアホです。",
+    "kana": "ソンナ'、ムダニ'/コオセ'エノオナ/カラダオ'/モ'ツ、ナマケモノ'デ_スガ、ウゴキ'ガ/ゼツボオ'テキニ/オソイ'、_スクイヨオノ'/ナ'イ、ア'ホデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "natzoo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_up",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "start": 27.066666666666666,
+      "end": 29.466666666666665,
+      "source": "http://www.inaturalist.org/observations/9204"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_smile",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.3,
+       0.45
+      ],
+      "at": 1,
+      "start": 29.466666666666665,
+      "end": 30.566666666666666,
+      "source": "https://www.inaturalist.org/observations/255399724"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_rest",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2,
+      "start": 30.566666666666666,
+      "end": 32.13333333333333,
+      "source": "https://www.inaturalist.org/observations/103394175"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_rest",
+      "zoom": [
+       1.5,
+       1.7
+      ],
+      "focus": [
+       0.35,
+       0.55
+      ],
+      "at": 3,
+      "shake": 1,
+      "start": 32.13333333333333,
+      "end": 34.03333333333333,
+      "source": "https://www.inaturalist.org/observations/103394175"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 34.026,
+    "end": 34.581,
+    "narration": "動け。",
+    "subtitle": "動け。",
+    "kana": "ウゴ'ケ",
+    "purpose": "特大テロップ1",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_face",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "動け",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 300
+       }
+      ],
+      "start": 34.03333333333333,
+      "end": 35.333333333333336,
+      "source": "https://www.inaturalist.org/observations/336925506"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 35.331,
+    "end": 40.365,
+    "narration": "そんなに遅いくせに、週に1回、トイレのためだけに、わざわざ、地面まで下りてきます。",
+    "subtitle": "そんなに遅いくせに、週に1回、トイレのためだけにわざわざ地面まで下りてきます。",
+    "kana": "ソンナニ'/オソイ'/_クセ'ニ、シュ'ウニ/イッ'カイ、ト'イレノ/タメダケニ'、ワ'ザワザ、ジ'メンマデ/オリ'テ/キマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "pauli"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_down",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.6
+      ],
+      "start": 35.333333333333336,
+      "end": 36.5,
+      "source": "https://www.inaturalist.org/observations/255554413"
+     },
+     {
+      "kind": "gfx",
+      "name": "week",
+      "at": 1,
+      "start": 36.5,
+      "end": 38.56666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_ground",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "at": 2,
+      "start": 38.56666666666667,
+      "end": 40.53333333333333,
+      "source": "https://www.inaturalist.org/observations/420693576"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 40.545,
+    "end": 44.129,
+    "narration": "地面に下りれば、足の遅いこいつは、敵に狙われ放題です。",
+    "subtitle": "地面に下りれば、足の遅いこいつは敵に狙われ放題です。",
+    "kana": "ジ'メンニ/オリ'レバ、アシ'ノ/オソイ'/コイツワ'、テキニ'/ネラワレ'/ホ'オダイデ_ス",
+    "purpose": "短所1",
+    "references": [
+     "scf_poop"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_road",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 40.53333333333333,
+      "end": 42.86666666666667,
+      "source": "https://www.inaturalist.org/observations/272832026"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_bus",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "狙われ放題",
+        "at": 0.2,
+        "x": 0.3,
+        "y": 0.2,
+        "size": 120
+       }
+      ],
+      "start": 42.86666666666667,
+      "end": 44.3,
+      "source": "https://www.inaturalist.org/observations/181407397"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 44.309,
+    "end": 50.08,
+    "narration": "コスタリカの調査では、確認された死亡例の、半分以上が、地面や、地面の近くで起きていました。",
+    "subtitle": "コスタリカの調査では、確認された死亡例の半分以上が地面や地面の近くで起きていました。",
+    "kana": "コ_スタ'リカノ/チョ'オサデワ、カクニン'/サレタ'/シボオ'レエノ、ハンブ'ン/イ'ジョオガ、ジ'メンヤ、ジ'メンノ/チ'カクデ/オキ'テ/イマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "natgeo_moth",
+     "mongabay"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_hug",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "start": 44.3,
+      "end": 45.6,
+      "source": "https://www.inaturalist.org/observations/103100584"
+     },
+     {
+      "kind": "gfx",
+      "name": "half",
+      "at": 1,
+      "start": 45.6,
+      "end": 50.266666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m10b",
+    "start": 50.26,
+    "end": 53.673,
+    "narration": "そこまでして下りる理由は、いまだに、はっきり分かっていません。",
+    "subtitle": "そこまでして下りる理由は、いまだにはっきり分かっていません。",
+    "kana": "ソコマ'デ/_シテ'/オリ'ル/リユウワ'、イマダニ'、ハッキ'リ/ワカ'ッテ/イマセ'ン",
+    "purpose": "短所1",
+    "references": [
+     "scf_poop"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_tree",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "start": 50.266666666666666,
+      "end": 51.8,
+      "source": "http://www.inaturalist.org/observations/2603934"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_wave",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "謎",
+        "at": 0.6,
+        "x": 0.78,
+        "y": 0.3,
+        "size": 190
+       }
+      ],
+      "start": 51.8,
+      "end": 53.86666666666667,
+      "source": "https://www.inaturalist.org/observations/330931204"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 53.853,
+    "end": 57.992,
+    "narration": "たかがトイレで、この危険を冒すとは、判断能力が、壊滅的です。",
+    "subtitle": "たかがトイレでこの危険を冒すとは、判断能力が壊滅的です。",
+    "kana": "タカ'ガ/ト'イレデ、コノ'/_キケンオ'/オカ'_ストワ、ハンダンノ'オリョクガ、カイメツ'テキデ_ス",
+    "purpose": "短所1への悪口",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_bus",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.72,
+       0.45
+      ],
+      "start": 53.86666666666667,
+      "end": 56.0,
+      "source": "https://www.inaturalist.org/observations/181407397"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_wet",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "壊滅的",
+        "at": 0.6,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 56.0,
+      "end": 58.333333333333336,
+      "source": "https://www.inaturalist.org/observations/186279280"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 58.342,
+    "end": 64.465,
+    "narration": "しかも多い時は、1回で、体重の、さんぶんのいち近くも出すほど、溜め込む、だらしない生き物です。",
+    "subtitle": "しかも多い時は、1回で体重の3分の1近くも出すほど溜め込む、だらしない生き物です。",
+    "kana": "_シカ'モ/オ'オイ/トキ'ワ、イッ'カイデ、タイジュウノ'、サンブンノ'/イ'_チ/チ'カクモ/ダ'_スホド、タメコ'ム、ダラシナイ'/イキ'モノデ_ス",
+    "purpose": "短所2",
+    "references": [
+     "az_poop"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_moss",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 58.333333333333336,
+      "end": 60.266666666666666,
+      "source": "https://www.inaturalist.org/observations/380049738"
+     },
+     {
+      "kind": "gfx",
+      "name": "third",
+      "at": 1,
+      "start": 60.266666666666666,
+      "end": 62.6,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_up",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "at": 2,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "だらしない",
+        "at": 0.6,
+        "x": 0.74,
+        "y": 0.25,
+        "size": 125
+       }
+      ],
+      "start": 62.6,
+      "end": 64.63333333333334,
+      "source": "http://www.inaturalist.org/observations/9204"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 64.645,
+    "end": 69.53,
+    "narration": "おまけに、毛の中には、蛾が住み着いていて、出したてのフンに、卵を産みに行きます。",
+    "subtitle": "おまけに毛の中には蛾が住み着いていて、出したてのフンに卵を産みに行きます。",
+    "kana": "オマケニ'、ケノ'/ナ'カニワ、ガガ'/スミツ'イテ/イテ'、ダ_シタテノ'/フ'ンニ、タマ'ゴオ/ウミニ'/イキマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "pauli"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_green2",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 64.63333333333334,
+      "end": 66.13333333333334,
+      "source": "https://www.inaturalist.org/observations/306897754"
+     },
+     {
+      "kind": "gfx",
+      "name": "moth",
+      "at": 1,
+      "start": 66.13333333333334,
+      "end": 69.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 69.71,
+    "end": 73.881,
+    "narration": "体は虫だらけ、その虫はウンコ育ちで、存在が、気色悪いです。",
+    "subtitle": "体は虫だらけ、その虫はウンコ育ちで、存在が気色悪いです。",
+    "kana": "カラダワ'/ムシダ'ラケ、ソノ'/ムシワ'/ウ'ン/コソ'ダチデ、ソンザイガ'、_キショ'クワルイデ_ス",
+    "purpose": "短所3への悪口",
+    "references": [
+     "pauli"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_stripe",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 69.7,
+      "end": 70.86666666666666,
+      "source": "https://www.inaturalist.org/observations/324617772"
+     },
+     {
+      "kind": "gfx",
+      "name": "moth",
+      "at": 1,
+      "start": 70.86666666666666,
+      "end": 72.2,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_side",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 2,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "気色悪い",
+        "at": 0.3,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 72.2,
+      "end": 74.23333333333333,
+      "source": "https://www.inaturalist.org/observations/336925506"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 74.231,
+    "end": 80.183,
+    "narration": "そして、木の上の生き物のくせに、トイレと同じ、週に1回ペースで、木から落ちるとも、言われています。",
+    "subtitle": "そして木の上の生き物のくせに、トイレと同じ週に1回ペースで木から落ちるとも言われています。",
+    "kana": "ソ_シテ'、キ'ノ/ウエノ'/イキ'モノノ/_クセ'ニ、ト'イレト/オナジ'、シュ'ウニ/イッ'カイ/ペ'エスデ、キ'カラ/オチ'ルトモ、イワレテ'/イマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "scf_facts"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_dark",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 74.23333333333333,
+      "end": 76.23333333333333,
+      "source": "https://www.inaturalist.org/observations/366975067"
+     },
+     {
+      "kind": "gfx",
+      "name": "week",
+      "opt": {
+       "fall": 1,
+       "head": "ミス報告書"
+      },
+      "at": 1,
+      "start": 76.23333333333333,
+      "end": 78.43333333333334,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_branch",
+      "zoom": [
+       1,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 2,
+      "start": 78.43333333333334,
+      "end": 80.56666666666666,
+      "source": "https://www.inaturalist.org/observations/150910975"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 80.583,
+    "end": 81.98,
+    "narration": "木登り、向いてない。",
+    "subtitle": "木登り、向いてない。",
+    "kana": "キ'/ノボリ'、ムイテナイ'",
+    "purpose": "特大テロップ2",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_tree",
+      "zoom": [
+       1.3,
+       1.4
+      ],
+      "focus": [
+       0.38,
+       0.45
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "木登り、向いてない",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 186
+       }
+      ],
+      "start": 80.56666666666666,
+      "end": 82.73333333333333,
+      "source": "http://www.inaturalist.org/observations/2603934"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 82.73,
+    "end": 86.41,
+    "narration": "首は、真後ろまで回るくせに、頭は、まったく回りません。",
+    "subtitle": "首は真後ろまで回るくせに、頭は全く回りません。",
+    "kana": "クビワ'、マウ'シロマデ/マワル'/_クセ'ニ、アタマ'ワ、マッタク'/マワリマセ'ン",
+    "purpose": "たたみかけ1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_sit",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 82.73333333333333,
+      "end": 84.66666666666667,
+      "source": "https://www.inaturalist.org/observations/146778531"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_face",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.42,
+       0.42
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "回転停止",
+        "at": 0.5,
+        "x": 0.8,
+        "y": 0.26,
+        "size": 125
+       }
+      ],
+      "start": 84.66666666666667,
+      "end": 86.6,
+      "source": "https://www.inaturalist.org/observations/336925506"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 86.61,
+    "end": 92.274,
+    "narration": "握る力は、体重比で、人間の約2倍もあるくせに、週一で落ちるとまで言われる、ポンコツです。",
+    "subtitle": "握る力は体重比で人間の約2倍もあるくせに、週1で落ちるとまで言われるポンコツです。",
+    "kana": "ニギル'/_チカラ'ワ、タイジュウ'ヒデ、ニンゲンノ'/ヤ'ク/ニ'バイモ/ア'ル/_クセ'ニ、シュウ'イチデ/オチ'ルトマデ/イワレル'、ポンコツデ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_arm",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 86.6,
+      "end": 90.0,
+      "source": "https://www.inaturalist.org/observations/306302991"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_wave",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "at": 2,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "ポンコツ",
+        "at": 0.2,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 90.0,
+      "end": 92.46666666666667,
+      "source": "https://www.inaturalist.org/observations/330931204"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 92.474,
+    "end": 97.413,
+    "narration": "泳げば、地上の3倍速いくせに、住んでいるのは木の上という、意味不明な生き物です。",
+    "subtitle": "泳げば地上の3倍速いくせに、住んでいるのは木の上という意味不明な生き物です。",
+    "kana": "オヨ'ゲバ、チジョオノ'/サン'バイ/ハヤ'イ/_クセ'ニ、ス'ンデ/イル'/ノワ'/キ'ノ/ウエト'/イウ'、イ'ミ/フメエナ'/イキ'モノデ_ス",
+    "purpose": "たたみかけ3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "vs",
+      "opt": {
+       "a": "歩く",
+       "an": "1倍",
+       "b": "泳ぐ",
+       "bn": "3倍",
+       "at": 0.4,
+       "sub": "地上と水中の速さ",
+       "head": "ミス報告書"
+      },
+      "start": 92.46666666666667,
+      "end": 94.66666666666667,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_ball",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 1,
+      "start": 94.66666666666667,
+      "end": 96.26666666666667,
+      "source": "https://www.inaturalist.org/observations/294652782"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_curl",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "意味不明",
+        "at": 0.2,
+        "x": 0.78,
+        "y": 0.3,
+        "size": 150
+       }
+      ],
+      "start": 96.26666666666667,
+      "end": 97.6,
+      "source": "https://www.inaturalist.org/observations/34611129"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 97.613,
+    "end": 102.082,
+    "narration": "30メートル落ちても、無傷なことがあるくせに、トイレでは、死ぬことがあります。",
+    "subtitle": "30メートル落ちても無傷なことがあるくせに、トイレでは死ぬことがあります。",
+    "kana": "サンジュウメ'エトル/オチ'テモ、ム'キズナ/コト'ガ/ア'ル/_クセ'ニ、ト'イレデワ、シヌ'/コト'ガ/アリマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "scf_facts",
+     "natgeo_moth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "fall30",
+      "start": 97.6,
+      "end": 100.36666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_road",
+      "zoom": [
+       1.25,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "at": 2,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "トイレ中",
+        "at": 0.4,
+        "x": 0.27,
+        "y": 0.24,
+        "size": 140
+       }
+      ],
+      "start": 100.36666666666666,
+      "end": 102.53333333333333,
+      "source": "https://www.inaturalist.org/observations/272832026"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 102.532,
+    "end": 105.668,
+    "narration": "それが、ウンコに命をかける、筋金入りのバカ、",
+    "subtitle": "それが、ウンコに命をかける筋金入りのバカ、",
+    "kana": "ソレガ'、ウ'ンコニ/イ'ノチオ/カケ'ル、スジガネイリノ'/バ'カ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_hold",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 102.53333333333333,
+      "end": 104.63333333333334,
+      "source": "http://www.inaturalist.org/observations/2603934"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_sleep",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1,
+      "start": 104.63333333333334,
+      "end": 106.06666666666666,
+      "source": "https://www.inaturalist.org/observations/313712544"
+     }
+    ]
+   },
+   {
+    "id": "m22",
+    "start": 106.068,
+    "end": 107.039,
+    "narration": "ナマケモノです。",
+    "subtitle": "ナマケモノです。",
+    "kana": "ナマケモノ'デ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_sit",
+      "zoom": [
+       1.2,
+       1.32
+      ],
+      "focus": [
+       0.55,
+       0.42
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ナマケモノです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 215
+       }
+      ],
+      "start": 106.06666666666666,
+      "end": 108.63333333333334,
+      "source": "https://www.inaturalist.org/observations/146778531"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 38.64,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.115,
+    "narration": "ナマケモノの消化が、遅すぎる。",
+    "subtitle": "ナマケモノの消化が遅すぎる。",
+    "kana": "ナマケモノ'ノ/ショオカガ'、オソスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_face",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ナマケモノの",
+        "x": 0.5,
+        "y": 0.42,
+        "size": 145,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "消化が遅すぎる",
+        "x": 0.5,
+        "y": 0.51,
+        "size": 138,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.9,
+      "source": "https://www.inaturalist.org/observations/336925506"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.915,
+    "end": 7.907,
+    "narration": "この、やる気のない毛玉は、ナマケモノと言い、胃袋は、いつも葉っぱで、満タンです。",
+    "subtitle": "このやる気のない毛玉はナマケモノと言い、胃袋はいつも葉っぱで満タンです。",
+    "kana": "コノ'、ヤルキノ'/ナ'イ/ケダマワ'、ナマケモノ'ト/イイ'、イブ'クロワ、イ'ツモ/ハッパデ'、マン'タンデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "natgeo_digest"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_rest",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "start": 2.9,
+      "end": 4.566666666666666,
+      "source": "https://www.inaturalist.org/observations/103394175"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_green",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.35
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ノドチャミユビナマケモノ",
+        "x": 0.5,
+        "y": 0.2,
+        "size": 40
+       }
+      ],
+      "start": 4.566666666666666,
+      "end": 6.266666666666667,
+      "source": "https://www.inaturalist.org/observations/306897754"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_eat",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 2,
+      "start": 6.266666666666667,
+      "end": 8.1,
+      "source": "https://www.inaturalist.org/observations/319361857"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.087,
+    "end": 13.697,
+    "narration": "そんな、腹だけは常に満たされた、ナマケモノですが、消化が、絶望的に遅い、アホです。",
+    "subtitle": "そんな腹だけは常に満たされたナマケモノですが、消化が絶望的に遅いアホです。",
+    "kana": "ソンナ'、ハラダケワ'/ツ'ネニ/ミタ'サレタ、ナマケモノ'デ_スガ、ショオカガ'、ゼツボオ'テキニ/オソイ'、ア'ホデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "natgeo_digest"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_face",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "start": 8.1,
+      "end": 10.166666666666666,
+      "source": "https://www.inaturalist.org/observations/336925506"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_red",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 1,
+      "start": 10.166666666666666,
+      "end": 11.233333333333333,
+      "source": "https://www.inaturalist.org/observations/153528528"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_rest",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.35,
+       0.55
+      ],
+      "at": 2,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "アホ",
+        "at": 0.8,
+        "x": 0.5,
+        "y": 0.26,
+        "size": 190
+       }
+      ],
+      "start": 11.233333333333333,
+      "end": 13.866666666666667,
+      "source": "https://www.inaturalist.org/observations/103394175"
+     }
+    ]
+   },
+   {
+    "id": "s03b",
+    "start": 13.877,
+    "end": 17.269,
+    "narration": "葉っぱ1枚に、30日かかることもあると、言われています。",
+    "subtitle": "葉っぱ1枚に30日かかることもあると言われています。",
+    "kana": "ハッパ'/イチ'マイニ、サンジュウ'ニ_チ/カカ'ル/コト'モ/ア'ルト、イワレテ'/イマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "natgeo_digest",
+     "scf_slow"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "leafday",
+      "start": 13.866666666666667,
+      "end": 15.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_palm",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.65
+      ],
+      "at": 1,
+      "start": 15.433333333333334,
+      "end": 17.433333333333334,
+      "source": "https://www.inaturalist.org/observations/190111588"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 17.449,
+    "end": 23.807,
+    "narration": "しかも、葉っぱを分解するのは、お腹の中の細菌で、体が冷えすぎると、この細菌が、死んでしまいます。",
+    "subtitle": "しかも葉っぱを分解するのはお腹の中の細菌で、体が冷えすぎるとこの細菌が死んでしまいます。",
+    "kana": "_シカ'モ、ハッパオ'/ブンカイ'/スル'/ノワ'、オハ'ラノウチノ/サイキンデ'、カラダガ'/ヒエスギ'ルト、コノ'/サイキンガ'、シンデ'/シマイマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "scf_starve"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_curl",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 17.433333333333334,
+      "end": 19.4,
+      "source": "https://www.inaturalist.org/observations/34611129"
+     },
+     {
+      "kind": "gfx",
+      "name": "germ",
+      "at": 1,
+      "start": 19.4,
+      "end": 20.766666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "gfx",
+      "name": "germ",
+      "opt": {
+       "cold": 1,
+       "head": "ミス報告書"
+      },
+      "at": 2,
+      "start": 20.766666666666666,
+      "end": 24.0,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 23.987,
+    "end": 27.219,
+    "narration": "そうなると、腹いっぱい食べているのに、がしすることがあります。",
+    "subtitle": "そうなると、腹いっぱい食べているのに餓死することがあります。",
+    "kana": "ソ'オナルト、ハライッパイ'/タベ'テ/イル'ノニ、ガ'/_シス'ル/コト'ガ/アリマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "scf_starve"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_ball",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 24.0,
+      "end": 25.266666666666666,
+      "source": "https://www.inaturalist.org/observations/294652782"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_night",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 1,
+      "start": 25.266666666666666,
+      "end": 27.633333333333333,
+      "source": "https://www.inaturalist.org/observations/149090784"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 27.619,
+    "end": 28.323,
+    "narration": "食べた意味。",
+    "subtitle": "食べた意味。",
+    "kana": "タベ'タ/イ'ミ",
+    "purpose": "特大テロップ",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_sit",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.55,
+       0.42
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "食べた意味",
+        "x": 0.5,
+        "y": 0.6,
+        "size": 190
+       }
+      ],
+      "start": 27.633333333333333,
+      "end": 29.033333333333335,
+      "source": "https://www.inaturalist.org/observations/146778531"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 29.023,
+    "end": 32.404,
+    "narration": "胃袋はパンパンのくせに、栄養はからっぽの、ポンコツです。",
+    "subtitle": "胃袋はパンパンのくせに、栄養は空っぽのポンコツです。",
+    "kana": "イブ'クロワ/パンパンノ'/_クセ'ニ、エエヨオワ'/カラッポノ'、ポンコツデ'_ス",
+    "purpose": "悪口",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_moss",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 29.033333333333335,
+      "end": 30.533333333333335,
+      "source": "https://www.inaturalist.org/observations/380049738"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_side",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "ポンコツ",
+        "at": 0.5,
+        "x": 0.5,
+        "y": 0.26,
+        "size": 170
+       }
+      ],
+      "start": 30.533333333333335,
+      "end": 32.766666666666666,
+      "source": "https://www.inaturalist.org/observations/336925506"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 32.754,
+    "end": 35.869,
+    "narration": "それが、満腹で飢え死にする、奇跡的なバカ、",
+    "subtitle": "それが、満腹で飢え死にする奇跡的なバカ、",
+    "kana": "ソレガ'、マン_プクデ'/ウエジニニ'/スル'、_キセキ'テキナ/バ'カ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_hold",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 32.766666666666666,
+      "end": 35.0,
+      "source": "http://www.inaturalist.org/observations/2603934"
+     },
+     {
+      "kind": "photo",
+      "asset": "sl_sleep",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1,
+      "start": 35.0,
+      "end": 36.266666666666666,
+      "source": "https://www.inaturalist.org/observations/313712544"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 36.269,
+    "end": 37.239,
+    "narration": "ナマケモノです。",
+    "subtitle": "ナマケモノです。",
+    "kana": "ナマケモノ'デ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sl_face",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ナマケモノです",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 138
+       }
+      ],
+      "start": 36.266666666666666,
+      "end": 38.63333333333333,
+      "source": "https://www.inaturalist.org/observations/336925506"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "pid": "003_sloth",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "003_sloth-main",
+   "type": "regularVideo",
+   "title": "ナマケモノのトイレが命がけすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/main.mp4",
+    "bytes": 40045046,
+    "sha256": "e7d41a12c517e703e7fb329bde736855668092ef6d7959843cd8967a581713ea"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/thumbnail_01.png",
+    "bytes": 1623075,
+    "sha256": "ba3a401e61db08184ca067d8bcb89e988f4fd32585320fad398457298ffb2901"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/description.txt",
+   "description": "週に1回、トイレのためだけに木から下りてくるナマケモノ。\nそして、そのトイレで命を落とすこともあります。\n無駄に高性能な体を持つナマケモノの、残念な生き方を解説しました。\n\n※主役はミユビナマケモノの仲間です。死亡例の割合はコスタリカでの1つの調査、握る力は5匹での測定によるものです。地面で排便する理由には諸説あり、毛にすむ蛾や藻が栄養面で役立っているという仮説もあります。排便の量は多い時の値です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ナマケモノ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ナマケモノ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "003_sloth-shorts",
+   "type": "short",
+   "title": "ナマケモノの消化が遅すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/shorts.mp4",
+    "bytes": 14582047,
+    "sha256": "9fe042a4b3bf88262ad34986be10d7cf31ad6755b91855015359d410372103b4"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/description_shorts.txt",
+   "description": "葉っぱ1枚の消化に、30日かかることも。\n食べているのに餓死することもある、ナマケモノのお話です。\n\n※消化にかかる日数は、資料によって幅があります。餓死は、体が冷えて腸内の細菌が死んだ場合に起こるとされるものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ナマケモノ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ナマケモノ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  }
+ ]
+}
