@@ -71,22 +71,13 @@
   "confidence": "high",
   "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
  },
- "feet": {
-  "title": "These birds are aces in the sky or water - just don't ask them to walk",
-  "url": "https://www.audubon.org/magazine/birds-that-cant-walk",
-  "publisher": "National Audubon Society",
-  "facts": [
-   "脚と足はとても小さく弱い。枝の上を短い距離だけ横に動く程度"
-  ],
-  "confidence": "high",
-  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
- },
  "torpor": {
   "title": "This hummingbird survives cold nights by nearly freezing itself solid",
   "url": "https://www.sciencenews.org/article/hummingbirds-black-metaltail-cold-torpor",
   "publisher": "Science News / Biology Letters (2020)",
   "facts": [
-   "ペルーのアンデスのハチドリ6種26羽の調査。クロオハチドリの仲間で体温3.26度を記録。夜の体温を下げてエネルギーを節約する"
+   "ペルーのアンデスのハチドリ6種26羽の調査。クロオハチドリの仲間で体温3.26度を記録。夜の体温を下げてエネルギーを節約する",
+   "昼間に十分なエネルギーを蓄えられないことが多く、夜を越すために休眠が欠かせない"
   ],
   "confidence": "high",
   "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
