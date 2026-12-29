@@ -1,10 +1,8 @@
 {
  "pid": "002_octopus",
- "ready": false,
- "blockers": [
-  "チャンネル主の承認がまだ"
- ],
- "approved_at": null,
+ "ready": true,
+ "blockers": [],
+ "approved_at": "2026-12-29 07:53",
  "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
  "videos": [
   {
@@ -13,13 +11,13 @@
    "title": "タコの脱走が雑すぎる",
    "video": {
     "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/002_octopus/main.mp4",
-    "bytes": 37174169,
-    "sha256": "e1e754b6305303535987b9efb87deec1d0240fcb157db361fd96486c0d4c4f11"
+    "bytes": 37174235,
+    "sha256": "e7b9bda5a3bb3396119da43ded45c3d95fc8bd11e130d1723bc8665539621743"
    },
    "thumbnail": {
     "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/002_octopus/thumbnail_01.png",
-    "bytes": 1294590,
-    "sha256": "3c13fbe9b94f254fc598a9cda68fd6a63b6d8e423f39fb7f616be500ba9141bb"
+    "bytes": 2170374,
+    "sha256": "e639a42287e764ed60d12284be271e8711df06cdf429cd3a9a5f545684e1ccfd"
    },
    "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/002_octopus/description.txt",
    "description": "骨が1本もない体で、わずかな隙間から脱走するタコ。\nただし、逃げたあとのことは何も考えていません。\nそんなタコの脱走劇を解説しました。\n\n※穴抜けと空気中の実験はマダコ(Octopus vulgaris)、ニュージーランドの脱走とワモンダコの脱走13件の記録は別種の話です。1873年の事件は1883年の書籍に残る逸話で、写真は事件の本人ではありません。脱走の件数は、水槽の条件によっても差がありました。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#タコ #動物 #生き物 #雑学 #進化ミスってる\n",
@@ -59,6 +57,40 @@
    "made_for_kids": false,
    "language": "ja",
    "privacy": "private"
+  },
+  {
+   "id": "002_octopus-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/002_octopus/shorts.mp4",
+    "bytes": 10776371,
+    "sha256": "15d1727cc97c3d40abb128c8309d960c213be72a2dd9b2c1d60421dacc197f7e"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/002_octopus/cover_shorts.png",
+    "bytes": 4258260,
+    "sha256": "2e0906b7a39be6c82c1174cad053bae49896a15c0920d305ac339c27e104b5dc"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/002_octopus/caption_sns.txt",
+   "caption": "タコの心臓が多すぎる\n\n心臓が3つもあるのに、ジェット噴射で泳ぐたびに1つ止まるタコのお話です。\n\n※心臓が止まるのは、マダコがジェット噴射で泳ぐときの一時的なものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#タコ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "002_octopus-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/002_octopus/shorts.mp4",
+    "bytes": 10776371,
+    "sha256": "15d1727cc97c3d40abb128c8309d960c213be72a2dd9b2c1d60421dacc197f7e"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/002_octopus/cover_shorts.png",
+    "bytes": 4258260,
+    "sha256": "2e0906b7a39be6c82c1174cad053bae49896a15c0920d305ac339c27e104b5dc"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/002_octopus/caption_sns.txt",
+   "caption": "タコの心臓が多すぎる\n\n心臓が3つもあるのに、ジェット噴射で泳ぐたびに1つ止まるタコのお話です。\n\n※心臓が止まるのは、マダコがジェット噴射で泳ぐときの一時的なものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#タコ #動物 #生き物 #雑学 #進化ミスってる\n"
   }
  ]
 }

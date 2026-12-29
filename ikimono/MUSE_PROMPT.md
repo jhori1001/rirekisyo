@@ -8,6 +8,8 @@
 【今回の動画】
 ・ウォンバット
 https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/post.json
+・タコ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/002_octopus/post.json
 ・ナマケモノ
 https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/003_sloth/post.json
 
