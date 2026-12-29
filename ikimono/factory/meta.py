@@ -10,18 +10,19 @@ def run(pid):
     tidy=lambda l:"".join(l["text"].replace("/","").replace("|","").replace("*","").replace("!",""))
     (o/"title.txt").write_text(m["title"]+"\n"); (o/"hashtags.txt").write_text(" ".join(m["hashtags"])+"\n")
     (o/"script.txt").write_text("【本編】\n"+"\n".join(map(tidy,sc["main"]))+"\n\n【ショート】\n"+"\n".join(map(tidy,sc["shorts"]))+"\n")
-    g={}  # 許諾ごとにまとめ、同じ出典は1回だけ書く(概要欄は5000バイトまで)
-    for a in A.values():
-        if library.short_credit(a): g.setdefault((a["license"],a.get("license_url") or ""),{})[f'・{a["author"]} {a["source_url"]}']=1
-    cr="\n".join(f"[{l}] {u}".strip()+"\n"+"\n".join(v) for (l,u),v in g.items())
     b=library.bgm_info(pid); bg=f'▼BGM\n{b["title"]} / {b["author"]} {b["source_url"]}\n\n' if b else ""
-    (o/"description.txt").write_text(f'''{m["description"].strip()}
+    def write(name,head,rs,assets):
+        g={}  # 許諾ごとにまとめ、同じ出典は1回だけ書く(概要欄は5000バイトまで)
+        for a in assets:
+            if library.short_credit(a): g.setdefault((a["license"],a.get("license_url") or ""),{})[f'・{a["author"]} {a["source_url"]}']=1
+        cr="\n".join(f"[{l}] {u}".strip()+"\n"+"\n".join(v) for (l,u),v in g.items())
+        (o/name).write_text(f'''{head.strip()}
 
 ▼ナレーション
 {CFG["voice"]["credit"]}
 
 {bg}▼参考文献
-'''+"\n".join(f'・{r["title"]} {r["url"]}' for r in refs.values())+f'''
+'''+"\n".join(f'・{r["title"]} {r["url"]}' for r in rs)+f'''
 
 ▼使用素材（トリミング・拡大・色調整などの加工をしています）
 {cr}
@@ -31,3 +32,7 @@ def run(pid):
 
 {" ".join(m["hashtags"])}
 ''')
+    write("description.txt",m["description"],refs.values(),A.values())
+    # ショートは話題が別なので、ショートで使った文献と素材だけを載せる
+    rs=[refs[k] for k in refs if any(k in l["refs"] for l in sc["shorts"])]
+    write("description_shorts.txt",m.get("shorts_description") or m["description"],rs,[A[a] for a in sorted({x["asset"] for v in load(proj(pid)/"shots.json")["shorts"].values() for x in v if "asset" in x})])
