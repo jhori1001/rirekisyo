@@ -192,18 +192,6 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140517377/original.jpeg",
    "sha1": "998205fab641ea5939d32ad9398e3e26fe64c895"
   },
-  "oct_jet": {
-   "file": "oct_jet.jpg",
-   "kind": "photo",
-   "author": "Falk Viczian Solarboot-Projekte gGmbH",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/136894796",
-   "title": "iNaturalist Octopus vulgaris obs 136894796",
-   "species": "Octopus vulgaris",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233708239/original.jpg",
-   "sha1": "27ae0303b52f7ac0543f6cf90db20a0bc00c2daa"
-  },
   "oct_jet2": {
    "file": "oct_jet2.jpg",
    "kind": "photo",
@@ -275,18 +263,6 @@
    "species": "Octopus vulgaris",
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322883970/original.jpeg",
    "sha1": "4561c890052055932e9ae26ace2f68939ef664d4"
-  },
-  "oct_peek": {
-   "file": "oct_peek.jpg",
-   "kind": "photo",
-   "author": "Blanchemain Joël",
-   "license": "CC0",
-   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-   "source_url": "https://www.inaturalist.org/observations/313177562",
-   "title": "iNaturalist Octopus vulgaris obs 313177562",
-   "species": "Octopus vulgaris",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565526209/original.jpg",
-   "sha1": "2a690a784a7418133ba9a0c85097e3137ef883cf"
   },
   "oct_redeyes": {
    "file": "oct_redeyes.jpg",
@@ -376,7 +352,73 @@
      "source_url": "https://soundeffect-lab.info/",
      "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
      "terms_url": "https://soundeffect-lab.info/agreement/",
-     "checked": "入手元はユーザーの申告。条件は公式FAQの検索抜粋と解説記事で確認(規約本文は未読)"
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)"
+    },
+    "pop": {
+     "file": "パッ.mp3",
+     "gain": 0.8,
+     "title": "パッ",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/sound/anime/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)",
+     "fallback": true
+    },
+    "whoosh": {
+     "file": "高速移動.mp3",
+     "gain": 0.8,
+     "title": "高速移動",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/sound/battle/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)",
+     "fallback": true
+    },
+    "dull": {
+     "file": "間抜け1.mp3",
+     "gain": 0.9,
+     "title": "間抜け1",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/sound/anime/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)",
+     "fallback": true
+    },
+    "death": {
+     "file": "チーン1.mp3",
+     "gain": 0.9,
+     "title": "チーン1",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/sound/anime/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)",
+     "fallback": true
+    },
+    "ding": {
+     "file": "ひらめく2.mp3",
+     "gain": 0.8,
+     "title": "ひらめく2",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/sound/anime/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)",
+     "fallback": true
+    },
+    "chomp": {
+     "file": "食べ物をパクッ.mp3",
+     "gain": 0.9,
+     "title": "食べ物をパクッ",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/sound/anime/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)",
+     "fallback": true
     }
    }
   }

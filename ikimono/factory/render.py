@@ -17,7 +17,8 @@ def build_audio(pid,kind,L,total,synth=False):
     n=np.zeros(int(total*audio.SR),np.float32); cues=[];fx=[]
     for l in L:
         i=int(l["start"]*audio.SR); a=l["_a"][:len(n)-i]; n[i:i+len(a)]+=a
-        if l.get("bgm"): cues.append((l["start"] if l["bgm"]!="stop" else l["end"]-.05,l["bgm"]))
+        if l.get("bgm")=="none": cues.append((0,"stop"))  # 冒頭は無音。次のbgm指定で曲頭から始まる
+        elif l.get("bgm"): cues.append((l["start"] if l["bgm"]!="stop" else l["end"]-.05,l["bgm"]))
         for name,fr in l.get("sfx",[]): fx.append((l["start"]+(l["end"]-l["start"])*fr,name))
     b=None if synth else library.bgm_info(pid); audio.mix(n,cues,fx,d,library.bgm(pid) if b else None,(b or {}).get("start",0)); return d/"work/mix.wav",cues,fx
 def shots(pid,kind,L,total):

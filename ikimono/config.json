@@ -36,7 +36,73 @@
    "source_url": "https://soundeffect-lab.info/",
    "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
    "terms_url": "https://soundeffect-lab.info/agreement/",
-   "checked": "入手元はユーザーの申告。条件は公式FAQの検索抜粋と解説記事で確認(規約本文は未読)"
+   "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)"
+  },
+  "pop": {
+   "file": "パッ.mp3",
+   "gain": 0.8,
+   "title": "パッ",
+   "author": "効果音ラボ",
+   "source_url": "https://soundeffect-lab.info/sound/anime/",
+   "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+   "terms_url": "https://soundeffect-lab.info/agreement/",
+   "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)",
+   "fallback": true
+  },
+  "whoosh": {
+   "file": "高速移動.mp3",
+   "gain": 0.8,
+   "title": "高速移動",
+   "author": "効果音ラボ",
+   "source_url": "https://soundeffect-lab.info/sound/battle/",
+   "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+   "terms_url": "https://soundeffect-lab.info/agreement/",
+   "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)",
+   "fallback": true
+  },
+  "dull": {
+   "file": "間抜け1.mp3",
+   "gain": 0.9,
+   "title": "間抜け1",
+   "author": "効果音ラボ",
+   "source_url": "https://soundeffect-lab.info/sound/anime/",
+   "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+   "terms_url": "https://soundeffect-lab.info/agreement/",
+   "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)",
+   "fallback": true
+  },
+  "death": {
+   "file": "チーン1.mp3",
+   "gain": 0.9,
+   "title": "チーン1",
+   "author": "効果音ラボ",
+   "source_url": "https://soundeffect-lab.info/sound/anime/",
+   "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+   "terms_url": "https://soundeffect-lab.info/agreement/",
+   "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)",
+   "fallback": true
+  },
+  "ding": {
+   "file": "ひらめく2.mp3",
+   "gain": 0.8,
+   "title": "ひらめく2",
+   "author": "効果音ラボ",
+   "source_url": "https://soundeffect-lab.info/sound/anime/",
+   "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+   "terms_url": "https://soundeffect-lab.info/agreement/",
+   "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)",
+   "fallback": true
+  },
+  "chomp": {
+   "file": "食べ物をパクッ.mp3",
+   "gain": 0.9,
+   "title": "食べ物をパクッ",
+   "author": "効果音ラボ",
+   "source_url": "https://soundeffect-lab.info/sound/anime/",
+   "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+   "terms_url": "https://soundeffect-lab.info/agreement/",
+   "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)",
+   "fallback": true
   }
  },
  "publish_base": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output"

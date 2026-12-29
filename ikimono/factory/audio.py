@@ -42,8 +42,10 @@ def bgm(total,cues):
             if m and (i//16)%3!=2: add(b,marimba(m),t+h*beat/2,.42)
         if s=="B": add(b,noise(.08,.02,6000,"high"),t+beat/2,.14)
         if i%2: add(b,noise(.06,.012,1800,"high"),t,.13)
-    stop=[c for c,s in cues if s=="stop"]
-    if stop: i=int(stop[0]*SR); r=int(.12*SR); b[i:i+r]*=np.linspace(1,0,r); b[i+r:]=0
+    g=np.ones(len(b))
+    for i,(t,s) in enumerate(cues):
+        if s=="stop": g[int(t*SR):int(cues[i+1][0]*SR) if i+1<len(cues) else len(b)]=0
+    w=int(.1*SR); b*=np.convolve(g,np.ones(w)/w,"same")
     return b[:int(total*SR)]
 def bgm_file(path,total,cues,start=0):
     """配布元から入手したBGMをループ再生。tense=こもらせて小さく、stop=無音。"""
@@ -51,15 +53,18 @@ def bgm_file(path,total,cues,start=0):
     x=np.frombuffer(raw,np.float32).astype(float); n=int(total*SR); loud=np.flatnonzero(np.abs(x)>.01); x=x[int(start*SR):loud[-1]+1 if len(loud) else 0]  # 曲頭の指定と末尾の無音除去
     if len(x)<SR*5: raise ValueError("BGMが短すぎる(5秒未満)")
     k=SR//2; r=np.linspace(0,1,k); body=x[:-k].copy(); body[:k]=body[:k]*r+x[-k:]*(1-r)  # 継ぎ目をなめらかに
-    y=np.concatenate([x[:k],np.tile(body,n//len(body)+2)[k:]])[:n]; low=flt(y,500,"low"); g=np.ones(n); m=np.zeros(n)
+    y=np.concatenate([x[:k],np.tile(body,n//len(body)+2)[k:]])[:n]
+    if cues and cues[0][1]=="stop" and len(cues)>1: q=int(cues[1][0]*SR); y=np.concatenate([np.zeros(q),y])[:n]  # 無音明けに曲頭を合わせる
+    low=flt(y,500,"low"); g=np.ones(n); m=np.zeros(n)
     for i,(t,s) in enumerate(cues):
         a=int(t*SR); b=int(cues[i+1][0]*SR) if i+1<len(cues) else n
         if s=="stop": g[a:b]=0
         if s=="tense": m[a:b]=1
     w=np.ones(int(.1*SR))/int(.1*SR); g=np.convolve(g,w,"same"); m=np.convolve(m,w,"same"); return (y*(1-m)+low*m*.8)*g
 def sfx(name):
-    if name in CFG.get("sfx",{}):  # 持ち込み効果音。最大音量をそろえて使う
-        c=CFG["sfx"][name]; p=ROOT/"library/sfx"/c["file"]
+    c=CFG.get("sfx",{}).get(name)
+    if c and ((ROOT/"library/sfx"/c["file"]).exists() or not c.get("fallback")):  # 持ち込み効果音。最大音量をそろえて使う
+        p=ROOT/"library/sfx"/c["file"]
         if not p.exists(): raise RuntimeError(f"効果音ファイルがない: {p}")
         x=np.frombuffer(subprocess.run(["ffmpeg","-loglevel","error","-i",str(p),"-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout,np.float32).astype(float); return x/np.abs(x).max()*c.get("gain",1)
     t=np.arange(int(SR*1.2))/SR
@@ -77,6 +82,9 @@ def sfx(name):
         b=np.zeros(int(SR*1.1))
         for i,(m,a,l) in enumerate([(67,0,.11),(67,.12,.11),(72,.24,.55),(76,.24,.55),(79,.24,.55)]): add(b,flt(bassoon(m,l)*1.4,300,"high"),a,.8)
         return b
+    if name=="dull":  # 仮の間抜け音
+        b=np.zeros(int(SR*.6)); add(b,bassoon(50,.16),0,1.3); add(b,bassoon(44,.34),.17,1.4); return b
+    if name=="death": return sum(a*np.sin(2*np.pi*q*t)*np.exp(-t/d) for q,a,d in((2093,.5,.5),(4720,.2,.25),(2101,.3,.6)))*.35  # 仮の鈴
     raise KeyError(name)
 def write(p,x):
     x=np.clip(x,-1,1)
