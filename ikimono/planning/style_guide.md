@@ -34,4 +34,4 @@
 
 - 伏せ字(チャンネル主の指定。以後の全動画): 「死ぬ」は字幕・特大テロップ・サムネ・タイトル・概要欄で「◯ぬ」と書く(死んで→◯んで)。台本には「死ぬ」と書いてよい。書き出し時に factory/common.py の cens が自動で直し、検査でも確かめる。声は「しぬ」のまま。
 - サムネは冒頭のタイトル画面をそのまま使う(チャンネル主の指定。thumbnail_01.png を自動で切り出す)。
-- 投稿先: 横長はYouTube。縦長はYouTube・Instagram・TikTok。InstagramとTikTokは自作BGM版(shorts_original_bgm.mp4)を使う。
+- 投稿先: 横長はYouTube。縦長はYouTube・Instagram・TikTok。縦長は3つとも同じ動画(shorts.mp4、BGMはShake)で統一する(チャンネル主の指定)。

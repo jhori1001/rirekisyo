@@ -31,8 +31,7 @@ def run(pid):
     ck("YouTubeタイトル100字・概要欄5000バイト以内",len(mt["title"])<=100 and len(de.encode())<=5000 and "<" not in de and ">" not in de,len(de.encode())); ds=(o/"description_shorts.txt").read_text()
     ck("ショートの概要欄にもクレジット",ds.split("\n\n")[-2:]==de.split("\n\n")[-2:] and len(ds.encode())<=5000,len(ds.encode()))
     vis={x["asset"] for k in("main","shorts") for v in spec[k].values() for x in v if "asset" in x}; tn=[t["asset"] for t in mt["thumbnails"] if t["asset"] not in vis and library.short_credit(library.get(t["asset"]))]; ck("サムネの写真は動画内でも作者名を表示",not tn,tn)
-    ck("必須ファイル",all((o/f).exists() for f in "main.mp4 shorts.mp4 shorts_original_bgm.mp4 cover_shorts.png caption_sns.txt thumbnail_01.png thumbnail_02.png thumbnail_03.png title.txt description.txt hashtags.txt script.txt narration.wav subtitles.srt scenes.json references.json asset_licenses.json".split()))
-    p=probe(o/"shorts_original_bgm.mp4"); a=analyse(o/"shorts_original_bgm.mp4"); ck("SNS用の縦動画: 解像度・尺・音量",(p["w"],p["h"])==(1080,1920) and abs(p["dur"]-probe(o/"shorts.mp4")["dur"])<.1 and abs(a["lufs"]+14)<=1.5 and a["peak"]<=-.8,(p["dur"],a["lufs"],a["peak"]))
+    ck("必須ファイル",all((o/f).exists() for f in "main.mp4 shorts.mp4 cover_shorts.png caption_sns.txt thumbnail_01.png thumbnail_02.png thumbnail_03.png title.txt description.txt hashtags.txt script.txt narration.wav subtitles.srt scenes.json references.json asset_licenses.json".split()))
     vt={f:(o/f).read_text() for f in("subtitles.srt","subtitles_shorts.srt","title.txt","description.txt","description_shorts.txt","caption_sns.txt")}; nc=[f for f,t in vt.items() if cens(t)!=t]; ck("「死ぬ」は伏せ字(◯ぬ)",not nc,nc)
     rv=load(proj(pid)/"review.json"); sco=rv["scores"]; ck("AI審査の修正必須項目がゼロ",not rv.get("fatal"),rv.get("fatal")); tot=sum(sco.values()); hard=all(c["ok"] for c in C)
     verdict="機械検査に不合格。修正必須" if not hard else "人の確認待ち" if tot>=90 else f"人の判断待ち(AI評価{tot}点は基準の90点未満。80点台は改善、79点以下は再制作が目安)"

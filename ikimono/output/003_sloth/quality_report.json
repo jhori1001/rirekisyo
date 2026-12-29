@@ -230,11 +230,6 @@
    "detail": ""
   },
   {
-   "check": "SNS用の縦動画: 解像度・尺・音量",
-   "ok": true,
-   "detail": "(38.88, -14.4, -1.4)"
-  },
-  {
    "check": "「死ぬ」は伏せ字(◯ぬ)",
    "ok": true,
    "detail": "[]"
@@ -245,7 +240,7 @@
    "detail": "[]"
   }
  ],
- "human_approval": "2026-12-29 07:26",
+ "human_approval": "2026-12-29 07:48",
  "sfx_placeholder": [],
  "pending": []
 }

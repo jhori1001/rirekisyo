@@ -12,8 +12,8 @@
 |---|---|---|---|
 |-main|YouTube(横長)|main.mp4|title / description|
 |-shorts|YouTubeショート(縦長)|shorts.mp4|title / description|
-|-instagram|Instagramリール(縦長)|shorts_original_bgm.mp4|caption|
-|-tiktok|TikTok(縦長)|shorts_original_bgm.mp4|caption|
+|-instagram|Instagramリール(縦長)|shorts.mp4|caption|
+|-tiktok|TikTok(縦長)|shorts.mp4|caption|
 
 ## 手順
 1. 投稿の直前に post.json を読み直す。**`ready` が `true` でなければ投稿しない。** `blockers` の内容をチャンネル主に伝えて終了する。
@@ -26,6 +26,5 @@
 
 ## してはいけないこと
 - タイトル、説明文、キャプション(クレジットを含む)、動画を書き換える、省略する
-- InstagramとTikTokに `shorts.mp4` を使う(曲がYouTube向けのため)
 - `ready` や `blockers` を自分で変更する
 - 動画から音楽や効果音だけを取り出して配布する

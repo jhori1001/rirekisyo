@@ -118,8 +118,6 @@ def render(pid,kind):
     lst=wk/f"{name}.txt"; lst.write_text("".join(f"file '{p}'\n" for p in paths))
     sh("ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",lst,"-i",mixp,"-vf",f"ass={assp}:fontsdir={FONTS}","-c:v","libx264","-preset","medium","-crf","22","-maxrate","8M","-bufsize","16M","-pix_fmt","yuv420p","-r",FPS,"-c:a","aac","-b:a","192k","-t",f"{total:.3f}","-movflags","+faststart",wk/f"{name}.part.mp4")
     os.replace(wk/f"{name}.part.mp4",o/f"{name}.mp4")
-    if kind!="main" and library.bgm(pid):  # 外部BGMが使えない投稿先向けに、自作BGM版も書き出す
-        alt=build_audio(pid,kind,L,total,True)[0]; sh("ffmpeg","-y","-loglevel","error","-i",o/f"{name}.mp4","-i",alt,"-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-t",f"{total:.3f}","-movflags","+faststart",o/"shorts_original_bgm.mp4")
     scenes=[]
     for l in L:
         ss=[s for s in S if s["line"]==l["id"]]

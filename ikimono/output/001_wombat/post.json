@@ -2,7 +2,7 @@
  "pid": "001_wombat",
  "ready": true,
  "blockers": [],
- "approved_at": "2026-12-29 07:26",
+ "approved_at": "2026-12-29 07:48",
  "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
  "videos": [
   {
@@ -63,9 +63,9 @@
    "platform": "instagram",
    "type": "reel",
    "video": {
-    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/shorts_original_bgm.mp4",
-    "bytes": 18929463,
-    "sha256": "e28ebeecbdd0da5d1807492a3574720a80626032792d63c3d491b31ad0bb4ebc"
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/shorts.mp4",
+    "bytes": 18928182,
+    "sha256": "66c90f8493a1401236e423c9ccb7f1c223173309c14567a7ea35b198974b2d90"
    },
    "cover": {
     "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/cover_shorts.png",
@@ -73,17 +73,16 @@
     "sha256": "90aa6a96f07cad0ab8b3826f4f614fe65a394ad59dd9be8e38f684b331e395a5"
    },
    "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/caption_sns.txt",
-   "caption": "ウォンバットのフンが四角すぎる\n\n多い日は一晩に100個。\nサイコロみたいに四角いフンを出す動物、ウォンバットのお話です。\n\nVOICEVOX:青山龍星\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウォンバット #動物 #生き物 #雑学 #進化ミスってる\n",
-   "note": "必ずこの動画ファイルを使う。YouTube用の shorts.mp4 は曲の利用条件がYouTube向けなので使わない"
+   "caption": "ウォンバットのフンが四角すぎる\n\n多い日は一晩に100個。\nサイコロみたいに四角いフンを出す動物、ウォンバットのお話です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウォンバット #動物 #生き物 #雑学 #進化ミスってる\n"
   },
   {
    "id": "001_wombat-tiktok",
    "platform": "tiktok",
    "type": "vertical",
    "video": {
-    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/shorts_original_bgm.mp4",
-    "bytes": 18929463,
-    "sha256": "e28ebeecbdd0da5d1807492a3574720a80626032792d63c3d491b31ad0bb4ebc"
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/shorts.mp4",
+    "bytes": 18928182,
+    "sha256": "66c90f8493a1401236e423c9ccb7f1c223173309c14567a7ea35b198974b2d90"
    },
    "cover": {
     "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/cover_shorts.png",
@@ -91,8 +90,7 @@
     "sha256": "90aa6a96f07cad0ab8b3826f4f614fe65a394ad59dd9be8e38f684b331e395a5"
    },
    "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/caption_sns.txt",
-   "caption": "ウォンバットのフンが四角すぎる\n\n多い日は一晩に100個。\nサイコロみたいに四角いフンを出す動物、ウォンバットのお話です。\n\nVOICEVOX:青山龍星\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウォンバット #動物 #生き物 #雑学 #進化ミスってる\n",
-   "note": "必ずこの動画ファイルを使う。YouTube用の shorts.mp4 は曲の利用条件がYouTube向けなので使わない"
+   "caption": "ウォンバットのフンが四角すぎる\n\n多い日は一晩に100個。\nサイコロみたいに四角いフンを出す動物、ウォンバットのお話です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウォンバット #動物 #生き物 #雑学 #進化ミスってる\n"
   }
  ]
 }

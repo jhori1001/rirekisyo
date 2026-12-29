@@ -27,7 +27,7 @@ https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqny
 
 【守ること】
 ・タイトル、説明文、キャプション、クレジットは一文字も変えない。
-・動画は、それぞれの video.url のものを使う。InstagramとTikTokにYouTube用の shorts.mp4 を使わない(BGMがYouTube向けのため)。
+・動画は、それぞれの video.url のものを使う。
 ・同じ動画を二重に投稿しない。すでに同じタイトルの動画があれば、投稿せずに教える。
 ・「進化ミスってる」以外のアカウントには投稿しない。
 ```
