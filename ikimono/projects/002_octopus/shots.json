@@ -98,7 +98,7 @@
     "overlay": [
      {
       "type": "stamp",
-      "text": "設計ミス",
+      "text": "クソキモい",
       "at": 0.35,
       "x": 0.25,
       "y": 0.25,
@@ -532,10 +532,10 @@
     "overlay": [
      {
       "type": "impact",
-      "text": "ただのバカ",
+      "text": "家で大人しくしてろ",
       "x": 0.5,
       "y": 0.64,
-      "size": 210
+      "size": 186
      },
      {
       "type": "tag",
@@ -582,7 +582,7 @@
     "overlay": [
      {
       "type": "stamp",
-      "text": "役立たず",
+      "text": "ポンコツ",
       "at": 0.5,
       "x": 0.25,
       "y": 0.25,
@@ -606,11 +606,11 @@
     "overlay": [
      {
       "type": "stamp",
-      "text": "無駄死に",
+      "text": "役に立たない",
       "at": 1.5,
-      "x": 0.25,
+      "x": 0.29,
       "y": 0.25,
-      "size": 140
+      "size": 120
      }
     ]
    }
@@ -679,6 +679,33 @@
   "m20": [
    {
     "kind": "photo",
+    "asset": "oct_open",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.45,
+     0.45
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "oct_crawl",
+    "zoom": [
+     1.3,
+     1.45
+    ],
+    "focus": [
+     0.52,
+     0.4
+    ],
+    "at": 1
+   }
+  ],
+  "m21": [
+   {
+    "kind": "photo",
     "asset": "oct_slit",
     "zoom": [
      1.2,
@@ -693,25 +720,11 @@
     "overlay": [
      {
       "type": "impact",
-      "text": "家で大人しくしてろ",
+      "text": "タコです",
       "x": 0.5,
       "y": 0.62,
-      "size": 190
+      "size": 270
      }
-    ]
-   }
-  ],
-  "m19b": [
-   {
-    "kind": "photo",
-    "asset": "oct_open",
-    "zoom": [
-     1.05,
-     1.2
-    ],
-    "focus": [
-     0.45,
-     0.45
     ]
    }
   ]
@@ -899,6 +912,31 @@
       "x": 0.5,
       "y": 0.26,
       "size": 150
+     }
+    ]
+   }
+  ],
+  "s08": [
+   {
+    "kind": "photo",
+    "asset": "oct_redeyes",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.6,
+     0.45
+    ],
+    "vignette": 1.2,
+    "shake": 1,
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "タコです",
+      "x": 0.5,
+      "y": 0.5,
+      "size": 210
      }
     ]
    }
