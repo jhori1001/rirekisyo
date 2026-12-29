@@ -26,9 +26,9 @@ curl -s 127.0.0.1:50021/version
 
 ### 準備ができたかの確認
 ```
-python run.py run 008_giraffe     # 素材は自動で取り直される
-python tools/look.py 008_giraffe  # 先頭が「38 38」、main は約101秒
+tools/render.sh 008_giraffe     # 素材は自動で取り直される。work/render_008_giraffe.log を見る
 ```
+ログに「package 完了」があり、「38 38」、main が約102秒、最後が LOOK なら成功。**「失敗」と出た時の「38 38」は前回の古い結果なので信じない。**
 `work/look/` の画像を開き、保存済みの `output/008_giraffe/` の動画と見比べる。終わったら `git checkout -- output projects library` で元に戻す(確認用なので保存しない)。
 
 ## 3. 1本の作り方(本編とショートで1題材)
@@ -40,7 +40,7 @@ python tools/look.py 008_giraffe  # 先頭が「38 38」、main は約101秒
 5. **動く映像**: `tools/pixabay.py` で search → fetch → 中身を目で確認 → add。その動物がなければ他の動物で代用し、左上に「映像：コウノトリ」の札を付ける。目安は本編の3〜6割。
 6. **カット割り** `shots.json` と `meta.json`: 見本は `tools/examples/shots_008-012.py`(写真・図解・判子・特大テロップ)、`tools/examples/video_009-012.py`(動く映像への差し替えと札)。`plan.json` も同じ所で作る。
 7. **審査と尺**: `python tools/review.py <ID>` を `FATAL []` になるまで直してくり返す(台本・shots・meta を直したら必ずやり直す)。`python tools/timeline.py <ID>` で、本編90〜120秒、ショート40秒未満、各カット0.9〜4.6秒、読み間違いがないかを見る。
-8. **書き出し**: `tools/render.sh <ID>`(1本4〜7分。`work/render_<ID>.log` の最後が LOOK で終わり。同時に2本まで)。
+8. **書き出し**: `tools/render.sh <ID>`(1本4〜7分。`work/render_<ID>.log` の最後が LOOK で成功、「失敗」なら途中で止まっている。同時に2本まで)。
 9. **目視**: `work/look/<ID>_main.jpg`、`_shorts.jpg`、`_th.jpg` を開き、**全カットを自分の目で見る**。直したら8へ戻る。
 10. **見せる**: 動画をチャンネル主に見せて待つ。**「承認」と言われるまで承認も投稿もしない。** 承認されたら `python run.py approve <ID>` → コミット → `gaming-pc` にプッシュ → `MUSE_PROMPT.md` の「今回の動画」をそのIDの post.json のURLに替えて、全文をチャットに出す。
 
