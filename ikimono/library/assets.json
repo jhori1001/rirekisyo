@@ -7270,5 +7270,17 @@
   "species": "Suricata suricatta",
   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60135147/original.jpeg",
   "sha1": "fdae97c797b2b343c3a52f707814d42bf02a7737"
+ },
+ "ka_43": {
+  "file": "ka_43.jpeg",
+  "kind": "photo",
+  "author": "pimelea",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://www.inaturalist.org/observations/223029405",
+  "title": "Osphranter rufus obs 223029405",
+  "species": "Osphranter rufus",
+  "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395138912/original.jpeg",
+  "sha1": "79d9d37c28be73665b879d2d0e7082334ff0b6c9"
  }
 }
