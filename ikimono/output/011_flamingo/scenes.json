@@ -1,6 +1,6 @@
 {
  "main": {
-  "duration": 104.32,
+  "duration": 104.18,
   "width": 1920,
   "height": 1080,
   "fps": 30,
@@ -77,19 +77,20 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_201",
+      "kind": "video",
+      "asset": "gv_80024",
+      "ss": 0.3,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
-       0.6,
-       0.4
+       0.5,
+       0.5
       ],
       "start": 3.1666666666666665,
       "end": 4.366666666666666,
-      "source": "https://www.inaturalist.org/observations/371848901"
+      "source": "https://pixabay.com/videos/id-80024/"
      },
      {
       "kind": "photo",
@@ -116,11 +117,12 @@
       "source": "https://www.inaturalist.org/observations/321104806"
      },
      {
-      "kind": "photo",
-      "asset": "fl_12",
+      "kind": "video",
+      "asset": "gv_49458",
+      "ss": 8,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
        0.5,
@@ -129,7 +131,7 @@
       "at": 2.6,
       "start": 5.766666666666667,
       "end": 7.633333333333334,
-      "source": "https://www.inaturalist.org/observations/187061594"
+      "source": "https://pixabay.com/videos/id-49458/"
      }
     ]
    },
@@ -148,35 +150,37 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_239",
+      "kind": "video",
+      "asset": "gv_164825",
+      "ss": 1,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
        0.5,
-       0.4
+       0.5
       ],
       "start": 7.633333333333334,
       "end": 9.333333333333334,
-      "source": "https://www.inaturalist.org/observations/33617518"
+      "source": "https://pixabay.com/videos/id-164825/"
      },
      {
-      "kind": "photo",
-      "asset": "fl_195",
+      "kind": "video",
+      "asset": "gv_205280",
+      "ss": 8,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
        0.5,
-       0.4
+       0.5
       ],
       "at": 1.7,
       "start": 9.333333333333334,
       "end": 11.433333333333334,
-      "source": "https://www.inaturalist.org/observations/254621898"
+      "source": "https://pixabay.com/videos/id-205280/"
      },
      {
       "kind": "photo",
@@ -211,19 +215,20 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_130",
+      "kind": "video",
+      "asset": "gv_109178",
+      "ss": 2,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
-       0.55,
-       0.45
+       0.5,
+       0.5
       ],
       "start": 14.166666666666666,
       "end": 15.766666666666667,
-      "source": "https://www.inaturalist.org/observations/321104743"
+      "source": "https://pixabay.com/videos/id-109178/"
      },
      {
       "kind": "gfx",
@@ -251,20 +256,21 @@
       "source": "オリジナル図解(factory/graphics.html)"
      },
      {
-      "kind": "photo",
-      "asset": "fl_18",
+      "kind": "video",
+      "asset": "gv_176715",
+      "ss": 4,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
        0.5,
-       0.45
+       0.5
       ],
       "at": 4.2,
       "start": 18.366666666666667,
       "end": 19.8,
-      "source": "https://www.inaturalist.org/observations/321104803"
+      "source": "https://pixabay.com/videos/id-176715/"
      }
     ]
    },
@@ -283,11 +289,12 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_80",
+      "kind": "video",
+      "asset": "gv_26816",
+      "ss": 1,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
        0.5,
@@ -295,7 +302,7 @@
       ],
       "start": 19.8,
       "end": 21.6,
-      "source": "https://www.inaturalist.org/observations/243386199"
+      "source": "https://pixabay.com/videos/id-26816/"
      },
      {
       "kind": "gfx",
@@ -316,10 +323,10 @@
    {
     "id": "m06",
     "start": 24.247,
-    "end": 31.585,
-    "narration": "そんな、優雅で高性能な、フラミンゴですが、アフリカの、コフラミンゴという種類は、家選びの、センスが終わっています。",
-    "subtitle": "そんな優雅で高性能なフラミンゴですが、アフリカのコフラミンゴという種類は、家選びのセンスが終わっています。",
-    "kana": "ソンナ'、ユ'ウガデ/コオセ'エノオナ、フラミ'ンゴデ_スガ、アフリカノ'、コフラミ'ンゴト/イウ'/シュ'ルイワ、イエエ'ラビノ、セ'ンスガ/オワッテ'/イマ'_ス",
+    "end": 31.468,
+    "narration": "そんな、優雅で高性能な、フラミンゴですが、中でも、コフラミンゴという種類は、家選びの、センスが終わっています。",
+    "subtitle": "そんな優雅で高性能なフラミンゴですが、中でもコフラミンゴという種類は、家選びのセンスが終わっています。",
+    "kana": "ソンナ'、ユ'ウガデ/コオセ'エノオナ、フラミ'ンゴデ_スガ、ナ'カデモ、コフラミ'ンゴト/イウ'/シュ'ルイワ、イエエ'ラビノ、セ'ンスガ/オワッテ'/イマ'_ス",
     "purpose": "長所から短所へ",
     "references": [
      "smith"
@@ -328,35 +335,55 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_206",
+      "kind": "video",
+      "asset": "gv_304021",
+      "ss": 1,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
-       0.55,
-       0.45
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別種のフラミンゴ",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
       ],
       "start": 24.233333333333334,
       "end": 25.933333333333334,
-      "source": "https://www.inaturalist.org/observations/390802607"
+      "source": "https://pixabay.com/videos/id-304021/"
      },
      {
-      "kind": "photo",
-      "asset": "fl_218",
+      "kind": "video",
+      "asset": "gv_94445",
+      "ss": 2,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
        0.5,
        0.5
       ],
       "at": 1.7,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別種のフラミンゴ",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
       "start": 25.933333333333334,
       "end": 27.633333333333333,
-      "source": "https://www.inaturalist.org/observations/117136408"
+      "source": "https://pixabay.com/videos/id-94445/"
      },
      {
       "kind": "photo",
@@ -371,15 +398,15 @@
       ],
       "at": 3.4,
       "start": 27.633333333333333,
-      "end": 32.0,
+      "end": 31.866666666666667,
       "source": "https://www.inaturalist.org/observations/259524779"
      }
     ]
    },
    {
     "id": "m07",
-    "start": 31.985,
-    "end": 34.588,
+    "start": 31.868,
+    "end": 34.471,
     "narration": "肌が、焼ける湖で、子育て。",
     "subtitle": "肌が焼ける湖で子育て。",
     "kana": "ハ'ダガ、ヤケル'/ミズウ'ミデ、コソ'ダテ",
@@ -417,16 +444,16 @@
       ],
       "vignette": 1.4,
       "shake": 1,
-      "start": 32.0,
-      "end": 35.3,
+      "start": 31.866666666666667,
+      "end": 35.166666666666664,
       "source": "https://www.inaturalist.org/observations/131647553"
      }
     ]
    },
    {
     "id": "m08",
-    "start": 35.288,
-    "end": 42.509,
+    "start": 35.171,
+    "end": 42.392,
     "narration": "コフラミンゴが、子育てをする、タンザニアの、ナトロンこは、アルカリ性がとても強く、慣れない動物なら、肌が焼けるほどです。",
     "subtitle": "コフラミンゴが子育てをするタンザニアのナトロン湖は、アルカリ性がとても強く、慣れない動物なら肌が焼けるほどです。",
     "kana": "コフラミ'ンゴガ、コソ'ダテオ/スル'、タンザニアノ'、ナ'/トロ'ン/コ'ワ、アルカリセエガ'/トテモ'/ツヨ'ク、ナレ'ナイ/ドオブツナラ'、ハ'ダガ/ヤケルホドデ_ス'",
@@ -449,8 +476,8 @@
        0.5,
        0.5
       ],
-      "start": 35.3,
-      "end": 37.3,
+      "start": 35.166666666666664,
+      "end": 37.166666666666664,
       "source": "https://www.inaturalist.org/observations/63830408"
      },
      {
@@ -463,32 +490,42 @@
        "sub": "アンモニア水に近い強さ(最大)",
        "head": "ミス報告書"
       },
-      "start": 37.3,
-      "end": 39.7,
+      "start": 37.166666666666664,
+      "end": 39.56666666666667,
       "source": "オリジナル図解(factory/graphics.html)"
      },
      {
-      "kind": "photo",
-      "asset": "fl_212",
+      "kind": "video",
+      "asset": "gv_304021",
+      "ss": 8,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
        0.5,
        0.5
       ],
       "at": 4.4,
-      "start": 39.7,
-      "end": 42.7,
-      "source": "https://www.inaturalist.org/observations/272660533"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別種のフラミンゴ",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 39.56666666666667,
+      "end": 42.56666666666667,
+      "source": "https://pixabay.com/videos/id-304021/"
      }
     ]
    },
    {
     "id": "m09",
-    "start": 42.689,
-    "end": 47.127,
+    "start": 42.572,
+    "end": 47.009,
     "narration": "脚の皮膚が厚くて平気とはいえ、そこを選ぶ、危機感のなさは、異常です。",
     "subtitle": "脚の皮膚が厚くて平気とはいえ、そこを選ぶ危機感のなさは異常です。",
     "kana": "アシ'ノ/ヒ'フガ/ア_ツクテ'/ヘエ_キトワ'/イ'エ、ソコオ'/エラ'ブ、_キキ'カンノ/ナ'サワ、イジョオデ'_ス",
@@ -500,19 +537,29 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_251",
+      "kind": "video",
+      "asset": "gv_120394",
+      "ss": 2,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
-       0.6,
-       0.35
+       0.5,
+       0.5
       ],
-      "start": 42.7,
-      "end": 44.3,
-      "source": "https://www.inaturalist.org/observations/112727418"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別種のフラミンゴ",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 42.56666666666667,
+      "end": 44.166666666666664,
+      "source": "https://pixabay.com/videos/id-120394/"
      },
      {
       "kind": "photo",
@@ -536,16 +583,16 @@
         "size": 125
        }
       ],
-      "start": 44.3,
-      "end": 47.46666666666667,
+      "start": 44.166666666666664,
+      "end": 47.36666666666667,
       "source": "https://www.inaturalist.org/observations/371848901"
      }
     ]
    },
    {
     "id": "m10",
-    "start": 47.477,
-    "end": 50.997,
+    "start": 47.359,
+    "end": 50.879,
     "narration": "湖の、泥の温度は、最高で、50度にもなります。",
     "subtitle": "湖の泥の温度は最高で50度にもなります。",
     "kana": "ミズウ'ミノ、ドロ'ノ/オ'ンドワ、サイコオデ'、ゴジュウ'ドニモ/ナリマ'_ス",
@@ -565,16 +612,16 @@
        "sub": "",
        "head": "ミス報告書"
       },
-      "start": 47.46666666666667,
-      "end": 51.166666666666664,
+      "start": 47.36666666666667,
+      "end": 51.06666666666667,
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
    },
    {
     "id": "m11",
-    "start": 51.177,
-    "end": 54.387,
+    "start": 51.059,
+    "end": 54.27,
     "narration": "普通の風呂より熱い泥とは、罰ゲームにも、程があります。",
     "subtitle": "普通の風呂より熱い泥とは、罰ゲームにも程があります。",
     "kana": "_フツウノ'/フロ'ヨリ/アツ'イ/ドロ'トワ、バツゲ'エムニモ、ホドガ'/アリマ'_ス",
@@ -584,19 +631,29 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_198",
+      "kind": "video",
+      "asset": "gv_164288",
+      "ss": 0.5,
       "zoom": [
-       1,
-       1.1
+       1.4,
+       1.456
       ],
       "focus": [
-       0.6,
-       0.5
+       0.45,
+       0.6
       ],
-      "start": 51.166666666666664,
-      "end": 52.666666666666664,
-      "source": "https://www.inaturalist.org/observations/215645891"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別種のフラミンゴ",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 51.06666666666667,
+      "end": 52.56666666666667,
+      "source": "https://pixabay.com/videos/id-164288/"
      },
      {
       "kind": "photo",
@@ -620,16 +677,16 @@
         "size": 150
        }
       ],
-      "start": 52.666666666666664,
-      "end": 54.733333333333334,
+      "start": 52.56666666666667,
+      "end": 54.63333333333333,
       "source": "https://www.inaturalist.org/observations/215645891"
      }
     ]
    },
    {
     "id": "m12",
-    "start": 54.737,
-    "end": 59.921,
+    "start": 54.62,
+    "end": 59.804,
     "narration": "それなのに、世界の、コフラミンゴの、約75%が、この湖で生まれています。",
     "subtitle": "それなのに、世界のコフラミンゴの約75%が、この湖で生まれています。",
     "kana": "ソレナ'ノニ、セ'カイノ、コフラミ'ンゴノ、ヤ'ク/ナ'ナジュウ/ゴパアセ'ントガ、コノ'/ミズウ'ミデ/ウマレテ'/イマ'_ス",
@@ -651,8 +708,8 @@
        0.5,
        0.5
       ],
-      "start": 54.733333333333334,
-      "end": 55.93333333333333,
+      "start": 54.63333333333333,
+      "end": 55.833333333333336,
       "source": "https://www.inaturalist.org/observations/134339844"
      },
      {
@@ -669,16 +726,16 @@
        "sub": "が生まれる",
        "head": "ミス報告書"
       },
-      "start": 55.93333333333333,
-      "end": 60.1,
+      "start": 55.833333333333336,
+      "end": 60.0,
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
    },
    {
     "id": "m13",
-    "start": 60.101,
-    "end": 64.603,
+    "start": 59.984,
+    "end": 64.485,
     "narration": "人間なら、絶対に預けたくない、考えうる限り、最悪の保育園です。",
     "subtitle": "人間なら絶対に預けたくない、考えうる限り最悪の保育園です。",
     "kana": "ニンゲンナラ'、ゼッタイニ'/アズケタク'ナイ、カンガエウ'ル/カ'ギリ、サイアクノ'/ホイク'エンデ_ス",
@@ -698,8 +755,8 @@
        0.4,
        0.35
       ],
-      "start": 60.1,
-      "end": 61.5,
+      "start": 60.0,
+      "end": 61.4,
       "source": "https://www.inaturalist.org/observations/141773970"
      },
      {
@@ -724,16 +781,16 @@
         "size": 190
        }
       ],
-      "start": 61.5,
-      "end": 64.96666666666667,
+      "start": 61.4,
+      "end": 64.83333333333333,
       "source": "https://www.inaturalist.org/observations/141773970"
      }
     ]
    },
    {
     "id": "m14",
-    "start": 64.953,
-    "end": 70.243,
+    "start": 64.835,
+    "end": 70.126,
     "narration": "しかも、暑さをしのぐ方法のひとつは、自分の脚に、フンや尿をかけて、冷やすことです。",
     "subtitle": "しかも暑さをしのぐ方法の一つは、自分の脚にフンや尿をかけて冷やすことです。",
     "kana": "_シカ'モ、アツ'サオ/シノ'グ/ホオホオノ'/_ヒト'ツワ、ジブンノ'/アシ'ニ、フ'ンヤ/ニョ'オオ/カケ'テ、ヒヤ'_ス/コト'デ_ス",
@@ -745,19 +802,29 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_223",
+      "kind": "video",
+      "asset": "gv_135407",
+      "ss": 6,
       "zoom": [
-       1,
-       1.1
+       1.1,
+       1.144
       ],
       "focus": [
        0.5,
-       0.5
+       0.6
       ],
-      "start": 64.96666666666667,
-      "end": 66.66666666666667,
-      "source": "https://www.inaturalist.org/observations/32137518"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別種のフラミンゴ",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 64.83333333333333,
+      "end": 66.53333333333333,
+      "source": "https://pixabay.com/videos/id-135407/"
      },
      {
       "kind": "photo",
@@ -771,8 +838,8 @@
        0.8
       ],
       "at": 1.7,
-      "start": 66.66666666666667,
-      "end": 68.56666666666666,
+      "start": 66.53333333333333,
+      "end": 68.43333333333334,
       "source": "https://www.inaturalist.org/observations/371848901"
      },
      {
@@ -787,16 +854,16 @@
        0.5
       ],
       "at": 3.6,
-      "start": 68.56666666666666,
-      "end": 70.63333333333334,
+      "start": 68.43333333333334,
+      "end": 70.53333333333333,
       "source": "https://www.inaturalist.org/observations/371848901"
      }
     ]
    },
    {
     "id": "m15",
-    "start": 70.643,
-    "end": 72.254,
+    "start": 70.526,
+    "end": 72.137,
     "narration": "脚に、ウンコをかける。",
     "subtitle": "脚にウンコをかける。",
     "kana": "アシ'ニ、ウ'ンコオ/カケ'ル",
@@ -834,16 +901,16 @@
       ],
       "vignette": 1.4,
       "shake": 1,
-      "start": 70.63333333333334,
-      "end": 72.96666666666667,
+      "start": 70.53333333333333,
+      "end": 72.83333333333333,
       "source": "https://www.inaturalist.org/observations/371848901"
      }
     ]
    },
    {
     "id": "m15b",
-    "start": 72.954,
-    "end": 75.855,
+    "start": 72.837,
+    "end": 75.738,
     "narration": "いくら暑いとはいえ、やり方が、汚すぎます。",
     "subtitle": "いくら暑いとはいえ、やり方が汚すぎます。",
     "kana": "イ'クラ/アツ'イトワ/イ'エ、ヤリカタガ'、_キタナスギマ'_ス",
@@ -853,19 +920,29 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_193",
+      "kind": "video",
+      "asset": "gv_135407",
+      "ss": 9,
       "zoom": [
-       1,
-       1.1
+       1.3,
+       1.352
       ],
       "focus": [
-       0.6,
-       0.35
+       0.65,
+       0.6
       ],
-      "start": 72.96666666666667,
-      "end": 74.36666666666666,
-      "source": "https://www.inaturalist.org/observations/245376410"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別種のフラミンゴ",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 72.83333333333333,
+      "end": 74.23333333333333,
+      "source": "https://pixabay.com/videos/id-135407/"
      },
      {
       "kind": "photo",
@@ -889,16 +966,16 @@
         "size": 170
        }
       ],
-      "start": 74.36666666666666,
-      "end": 76.2,
+      "start": 74.23333333333333,
+      "end": 76.1,
       "source": "https://www.inaturalist.org/observations/245376410"
      }
     ]
    },
    {
     "id": "m16",
-    "start": 76.205,
-    "end": 81.315,
+    "start": 76.088,
+    "end": 81.197,
     "narration": "片足でも、完璧に立てるのに、コフラミンゴは、立つ場所を選ぶ頭が、空っぽです。",
     "subtitle": "片足でも完璧に立てるのに、コフラミンゴは、立つ場所を選ぶ頭が空っぽです。",
     "kana": "カタアシデモ'、カンペキニ'/タテ'ルノニ、コフラミ'ンゴワ、タ'ツ/バショオ'/エラ'ブ/アタマ'ガ、カラッポデ'_ス",
@@ -921,8 +998,8 @@
        0.5,
        0.35
       ],
-      "start": 76.2,
-      "end": 77.9,
+      "start": 76.1,
+      "end": 77.8,
       "source": "https://www.inaturalist.org/observations/33617518"
      },
      {
@@ -937,16 +1014,16 @@
        0.5
       ],
       "at": 1.7,
-      "start": 77.9,
-      "end": 81.5,
+      "start": 77.8,
+      "end": 81.4,
       "source": "https://www.inaturalist.org/observations/131647553"
      }
     ]
    },
    {
     "id": "m17",
-    "start": 81.515,
-    "end": 86.272,
+    "start": 81.397,
+    "end": 86.155,
     "narration": "体に、塩を捨てる器官はあっても、バカを捨てる器官は、付いていなかったようです。",
     "subtitle": "体に塩を捨てる器官はあっても、バカを捨てる器官は付いていなかったようです。",
     "kana": "カラダニ'、シオ'オ/_ステル'/キ'カンワ/ア'ッテモ、バ'カオ/_ステル'/キ'カンワ、ツ'イテ/イナカッタ'/ヨ'オデ_ス",
@@ -958,45 +1035,47 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_131",
+      "kind": "video",
+      "asset": "gv_176715",
+      "ss": 1,
       "zoom": [
        1,
-       1.1
-      ],
-      "focus": [
-       0.55,
-       0.45
-      ],
-      "start": 81.5,
-      "end": 83.2,
-      "source": "https://www.inaturalist.org/observations/321104743"
-     },
-     {
-      "kind": "photo",
-      "asset": "fl_242",
-      "zoom": [
-       1,
-       1.1
+       1.04
       ],
       "focus": [
        0.5,
-       0.45
+       0.5
+      ],
+      "start": 81.4,
+      "end": 83.1,
+      "source": "https://pixabay.com/videos/id-176715/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_109178",
+      "ss": 16,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
       ],
       "at": 1.7,
-      "start": 83.2,
-      "end": 86.46666666666667,
-      "source": "https://www.inaturalist.org/observations/68706930"
+      "start": 83.1,
+      "end": 86.36666666666666,
+      "source": "https://pixabay.com/videos/id-109178/"
      }
     ]
    },
    {
     "id": "m18",
-    "start": 86.472,
-    "end": 91.379,
-    "narration": "赤いミルクで大事に育てる場所が、よりによって、最高50度の、泥の湖です。",
-    "subtitle": "赤いミルクで大事に育てる場所が、よりによって最高50度の泥の湖です。",
-    "kana": "アカイ'/ミ'ルクデ/ダイジニ'/ソダテ'ル/バショガ'、ヨリ'ニヨッテ、サイコオ'/ゴジュウ'ドノ、ドロ'ノ/ミズウ'ミデ_ス",
+    "start": 86.355,
+    "end": 91.229,
+    "narration": "赤いミルクで大事に育てる場所が、よりによって、泥が、50度にもなる湖です。",
+    "subtitle": "赤いミルクで大事に育てる場所が、よりによって泥が50度にもなる湖です。",
+    "kana": "アカイ'/ミ'ルクデ/ダイジニ'/ソダテ'ル/バショガ'、ヨリ'ニヨッテ、ドロ'ガ、ゴジュウ'ドニモ/ナ'ル/ミズウ'ミデ_ス",
     "purpose": "たたみかけ3",
     "references": [
      "zoo10",
@@ -1017,8 +1096,8 @@
        0.45,
        0.4
       ],
-      "start": 86.46666666666667,
-      "end": 88.36666666666666,
+      "start": 86.36666666666666,
+      "end": 88.26666666666667,
       "source": "https://www.inaturalist.org/observations/141773970"
      },
      {
@@ -1033,16 +1112,16 @@
        0.55
       ],
       "at": 1.9,
-      "start": 88.36666666666666,
-      "end": 91.56666666666666,
+      "start": 88.26666666666667,
+      "end": 91.43333333333334,
       "source": "https://www.inaturalist.org/observations/63830408"
      }
     ]
    },
    {
     "id": "m19",
-    "start": 91.579,
-    "end": 95.963,
+    "start": 91.429,
+    "end": 95.813,
     "narration": "敵が近づきにくい湖ですが、誰だって、近づきたくないだけの話です。",
     "subtitle": "敵が近づきにくい湖ですが、誰だって近づきたくないだけの話です。",
     "kana": "テキガ'/_チカズキニク'イ/ミズウ'ミデ_スガ、ダ'レダッテ、_チカズ_キタク'ナイダケノ/ハナシ'デ_ス",
@@ -1054,42 +1133,62 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_214",
+      "kind": "video",
+      "asset": "gv_120394",
+      "ss": 10,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
        0.5,
-       0.45
+       0.5
       ],
-      "start": 91.56666666666666,
-      "end": 93.26666666666667,
-      "source": "https://www.inaturalist.org/observations/134339849"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別種のフラミンゴ",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 91.43333333333334,
+      "end": 93.13333333333334,
+      "source": "https://pixabay.com/videos/id-120394/"
      },
      {
-      "kind": "photo",
-      "asset": "fl_268",
+      "kind": "video",
+      "asset": "gv_49458",
+      "ss": 13,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
        0.5,
-       0.45
+       0.5
       ],
       "at": 1.7,
-      "start": 93.26666666666667,
-      "end": 96.4,
-      "source": "https://www.inaturalist.org/observations/193232760"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別種のフラミンゴ",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 93.13333333333334,
+      "end": 96.26666666666667,
+      "source": "https://pixabay.com/videos/id-49458/"
      }
     ]
    },
    {
     "id": "m20",
-    "start": 96.413,
-    "end": 101.522,
+    "start": 96.263,
+    "end": 101.373,
     "narration": "それが、敵も嫌がる湖に、大勢で押し寄せる、ド派手な、変人集団、",
     "subtitle": "それが、敵も嫌がる湖に大勢で押し寄せるド派手な変人集団、",
     "kana": "ソレガ'、テキモ'/イヤガ'ル/ミズウ'ミニ、オオゼ'エデ/オシヨセ'ル、ド'ハデナ、ヘンジンシュ'ウダン",
@@ -1099,42 +1198,62 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_226",
+      "kind": "video",
+      "asset": "gv_304021",
+      "ss": 14,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
-       0.6,
-       0.35
+       0.5,
+       0.5
       ],
-      "start": 96.4,
-      "end": 98.1,
-      "source": "https://www.inaturalist.org/observations/32137518"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別種のフラミンゴ",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 96.26666666666667,
+      "end": 97.96666666666667,
+      "source": "https://pixabay.com/videos/id-304021/"
      },
      {
-      "kind": "photo",
-      "asset": "fl_211",
+      "kind": "video",
+      "asset": "gv_94445",
+      "ss": 5,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
-       0.4,
-       0.45
+       0.5,
+       0.5
       ],
       "at": 1.7,
-      "start": 98.1,
-      "end": 101.93333333333334,
-      "source": "https://www.inaturalist.org/observations/272660901"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別種のフラミンゴ",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 97.96666666666667,
+      "end": 101.76666666666667,
+      "source": "https://pixabay.com/videos/id-94445/"
      }
     ]
    },
    {
     "id": "m21",
-    "start": 101.922,
-    "end": 102.925,
+    "start": 101.773,
+    "end": 102.775,
     "narration": "フラミンゴです。",
     "subtitle": "フラミンゴです。",
     "kana": "フラミ'ンゴデ_ス",
@@ -1170,8 +1289,8 @@
       ],
       "vignette": 1.4,
       "shake": 1,
-      "start": 101.93333333333334,
-      "end": 104.33333333333333,
+      "start": 101.76666666666667,
+      "end": 104.16666666666667,
       "source": "https://www.inaturalist.org/observations/254621898"
      }
     ]
@@ -1256,19 +1375,20 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_47",
+      "kind": "video",
+      "asset": "gv_80024",
+      "ss": 0.3,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
-       0.55,
-       0.45
+       0.35,
+       0.5
       ],
       "start": 3.1666666666666665,
       "end": 4.666666666666667,
-      "source": "https://www.inaturalist.org/observations/321104806"
+      "source": "https://pixabay.com/videos/id-80024/"
      },
      {
       "kind": "photo",
@@ -1342,20 +1462,21 @@
       "source": "https://www.inaturalist.org/observations/194434248"
      },
      {
-      "kind": "photo",
-      "asset": "fl_203",
+      "kind": "video",
+      "asset": "gv_205280",
+      "ss": 8,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
-       0.6,
-       0.35
+       0.42,
+       0.5
       ],
       "at": 1.8,
       "start": 10.366666666666667,
       "end": 14.166666666666666,
-      "source": "https://www.inaturalist.org/observations/371848901"
+      "source": "https://pixabay.com/videos/id-205280/"
      }
     ]
    },
@@ -1484,11 +1605,12 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_129",
+      "kind": "video",
+      "asset": "gv_176715",
+      "ss": 1,
       "zoom": [
-       1.2,
-       1.35
+       1,
+       1.04
       ],
       "focus": [
        0.45,
@@ -1496,7 +1618,7 @@
       ],
       "start": 21.6,
       "end": 22.9,
-      "source": "https://www.inaturalist.org/observations/403624067"
+      "source": "https://pixabay.com/videos/id-176715/"
      },
      {
       "kind": "photo",
@@ -1556,20 +1678,21 @@
       "source": "https://www.inaturalist.org/observations/132412662"
      },
      {
-      "kind": "photo",
-      "asset": "fl_268",
+      "kind": "video",
+      "asset": "gv_26816",
+      "ss": 6,
       "zoom": [
-       1.1,
-       1.25
+       1,
+       1.04
       ],
       "focus": [
-       0.5,
+       0.72,
        0.5
       ],
       "at": 1.8,
       "start": 26.966666666666665,
       "end": 30.833333333333332,
-      "source": "https://www.inaturalist.org/observations/193232760"
+      "source": "https://pixabay.com/videos/id-26816/"
      }
     ]
    },
@@ -1586,19 +1709,20 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "fl_48",
+      "kind": "video",
+      "asset": "gv_205280",
+      "ss": 17,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
-       0.42,
-       0.4
+       0.5,
+       0.5
       ],
       "start": 30.833333333333332,
       "end": 32.333333333333336,
-      "source": "https://www.inaturalist.org/observations/321104806"
+      "source": "https://pixabay.com/videos/id-205280/"
      },
      {
       "kind": "photo",

@@ -1,6 +1,6 @@
 {
  "main": {
-  "duration": 108.37,
+  "duration": 108.46,
   "width": 1920,
   "height": 1080,
   "fps": 30,
@@ -227,20 +227,30 @@
       "source": "https://www.inaturalist.org/observations/72041666"
      },
      {
-      "kind": "photo",
-      "asset": "pe_49",
+      "kind": "video",
+      "asset": "gv_185273",
+      "ss": 1,
       "zoom": [
-       1,
-       1.1
+       1.2,
+       1.248
       ],
       "focus": [
-       0.6,
-       0.5
+       0.4,
+       0.6
       ],
       "at": 2.0,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：コウテイペンギン",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
       "start": 16.833333333333332,
       "end": 18.433333333333334,
-      "source": "https://www.inaturalist.org/observations/244872409"
+      "source": "https://pixabay.com/videos/id-185273/"
      },
      {
       "kind": "photo",
@@ -290,36 +300,56 @@
       "source": "https://www.inaturalist.org/observations/420536345"
      },
      {
-      "kind": "photo",
-      "asset": "pe_97",
+      "kind": "video",
+      "asset": "gv_269913",
+      "ss": 18,
       "zoom": [
-       1,
-       1.1
+       1.3,
+       1.352
       ],
       "focus": [
-       0.5,
-       0.55
+       0.55,
+       0.6
       ],
       "at": 1.8,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ヒゲペンギン",
+        "size": 40,
+        "x": 0.135,
+        "y": 0.075
+       }
+      ],
       "start": 22.766666666666666,
       "end": 24.366666666666667,
-      "source": "https://www.inaturalist.org/observations/420536345"
+      "source": "https://pixabay.com/videos/id-269913/"
      },
      {
-      "kind": "photo",
-      "asset": "pe_0",
+      "kind": "video",
+      "asset": "gv_327101",
+      "ss": 8,
       "zoom": [
-       1,
-       1.1
+       1.5,
+       1.56
       ],
       "focus": [
-       0.5,
-       0.45
+       0.35,
+       0.6
       ],
       "at": 3.4,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ジェンツーペンギン",
+        "size": 40,
+        "x": 0.166,
+        "y": 0.075
+       }
+      ],
       "start": 24.366666666666667,
       "end": 25.966666666666665,
-      "source": "http://naturewatch.org.nz/observations/2606939"
+      "source": "https://pixabay.com/videos/id-327101/"
      }
     ]
    },
@@ -338,19 +368,29 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "pe_82",
+      "kind": "video",
+      "asset": "gv_327101",
+      "ss": 2,
       "zoom": [
-       1,
-       1.1
+       1.5,
+       1.56
       ],
       "focus": [
-       0.5,
-       0.5
+       0.25,
+       0.65
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ジェンツーペンギン",
+        "size": 40,
+        "x": 0.166,
+        "y": 0.075
+       }
       ],
       "start": 25.966666666666665,
       "end": 27.566666666666666,
-      "source": "https://www.inaturalist.org/observations/418070347"
+      "source": "https://pixabay.com/videos/id-327101/"
      },
      {
       "kind": "photo",
@@ -436,10 +476,10 @@
    {
     "id": "m08",
     "start": 34.701,
-    "end": 41.272,
-    "narration": "卵を、ゆきどけみずから守るため、小石を積んで、巣を作りますが、近所から取ってくるのが、当たり前になっています。",
-    "subtitle": "卵を雪解け水から守るため、小石を積んで巣を作りますが、近所から取ってくるのが当たり前になっています。",
-    "kana": "タマ'ゴオ、ユキドケ'/ミ'ズカラ/マモ'ル/タメ'、コイシオ'/ツンデ'、ス'オ/_ツクリマ'_スガ、キ'ンジョカラ/ト'ッテ/ク'ル/ノガ'、アタリマエニ'/ナ'ッテ/イマ'_ス",
+    "end": 41.368,
+    "narration": "卵を、ゆきどけみずから守るため、小石を積んで、巣を作りますが、近所の巣から取ってくるのも、珍しくありません。",
+    "subtitle": "卵を雪解け水から守るため、小石を積んで巣を作りますが、近所の巣から取ってくるのも珍しくありません。",
+    "kana": "タマ'ゴオ、ユキドケ'/ミ'ズカラ/マモ'ル/タメ'、コイシオ'/ツンデ'、ス'オ/_ツクリマ'_スガ、キ'ンジョノ/ス'カラ/ト'ッテ/ク'ル/ノモ'、メズラ_シクアリマセ'ン",
     "purpose": "短所1",
     "references": [
      "sun",
@@ -475,27 +515,37 @@
       "source": "オリジナル図解(factory/graphics.html)"
      },
      {
-      "kind": "photo",
-      "asset": "pe_98",
+      "kind": "video",
+      "asset": "gv_269913",
+      "ss": 9,
       "zoom": [
-       1,
-       1.1
+       1.2,
+       1.248
       ],
       "focus": [
-       0.5,
+       0.4,
        0.6
       ],
       "at": 5.0,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ヒゲペンギン",
+        "size": 40,
+        "x": 0.135,
+        "y": 0.075
+       }
+      ],
       "start": 39.7,
-      "end": 41.46666666666667,
-      "source": "https://www.inaturalist.org/observations/146135208"
+      "end": 41.53333333333333,
+      "source": "https://pixabay.com/videos/id-269913/"
      }
     ]
    },
    {
     "id": "m09",
-    "start": 41.452,
-    "end": 45.612,
+    "start": 41.548,
+    "end": 45.708,
     "narration": "人の家の壁をはがして、自分の家に使うような、手癖の悪すぎる鳥です。",
     "subtitle": "人の家の壁をはがして自分の家に使うような、手癖の悪すぎる鳥です。",
     "kana": "_ヒトノ'/イエ'ノ/カベオ'/ハガ'_シテ、ジブンノ'/イエ'ニ/_ツカウ'/ヨ'オナ、テ_クセ'ノ/ワルスギ'ル/トリデ'_ス",
@@ -505,19 +555,29 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "pe_48",
+      "kind": "video",
+      "asset": "gv_127477",
+      "ss": 2,
       "zoom": [
-       1,
-       1.1
+       1.2,
+       1.248
       ],
       "focus": [
-       0.55,
-       0.4
+       0.4,
+       0.6
       ],
-      "start": 41.46666666666667,
-      "end": 43.06666666666667,
-      "source": "https://www.inaturalist.org/observations/190178083"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ケープペンギン",
+        "size": 40,
+        "x": 0.146,
+        "y": 0.075
+       }
+      ],
+      "start": 41.53333333333333,
+      "end": 43.13333333333333,
+      "source": "https://pixabay.com/videos/id-127477/"
      },
      {
       "kind": "photo",
@@ -541,16 +601,16 @@
         "size": 130
        }
       ],
-      "start": 43.06666666666667,
-      "end": 45.96666666666667,
+      "start": 43.13333333333333,
+      "end": 46.06666666666667,
       "source": "https://www.inaturalist.org/observations/340201363"
      }
     ]
    },
    {
     "id": "m10",
-    "start": 45.962,
-    "end": 52.202,
+    "start": 46.058,
+    "end": 52.298,
     "narration": "見つかれば、つつかれ、追い回され、翼で、叩かれます。それでも、盗みは、日常風景です。",
     "subtitle": "見つかればつつかれ、追い回され、翼で叩かれます。それでも盗みは日常風景です。",
     "kana": "ミ_ツカレ'バ、_ツツ'カレ、オイマワ'サレ、ツバサデ'、タタカレマ'_ス、ソレデ'モ、ヌスミワ'、ニチジョオフ'ウケエデ_ス",
@@ -572,25 +632,35 @@
        0.5,
        0.45
       ],
-      "start": 45.96666666666667,
-      "end": 47.666666666666664,
+      "start": 46.06666666666667,
+      "end": 47.766666666666666,
       "source": "https://www.inaturalist.org/observations/140002570"
      },
      {
-      "kind": "photo",
-      "asset": "pe_51",
+      "kind": "video",
+      "asset": "gv_115178",
+      "ss": 9.5,
       "zoom": [
-       1,
-       1.1
+       1.2,
+       1.248
       ],
       "focus": [
        0.5,
-       0.5
+       0.4
       ],
       "at": 1.7,
-      "start": 47.666666666666664,
-      "end": 49.36666666666667,
-      "source": "https://www.inaturalist.org/observations/203019106"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：オウサマペンギン",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 47.766666666666666,
+      "end": 49.46666666666667,
+      "source": "https://pixabay.com/videos/id-115178/"
      },
      {
       "kind": "photo",
@@ -604,16 +674,16 @@
        0.5
       ],
       "at": 3.4,
-      "start": 49.36666666666667,
-      "end": 52.36666666666667,
+      "start": 49.46666666666667,
+      "end": 52.46666666666667,
       "source": "https://www.inaturalist.org/observations/110930019"
      }
     ]
    },
    {
     "id": "m11",
-    "start": 52.382,
-    "end": 55.369,
+    "start": 52.478,
+    "end": 55.465,
     "narration": "叩かれるのを覚悟で盗む、ふてぶてしい、こそどろです。",
     "subtitle": "叩かれるのを覚悟で盗む、ふてぶてしいこそ泥です。",
     "kana": "タタ'カレル/ノオ'/カ'クゴデ/ヌス'ム、_フテブテシ'イ、コ'ソ/ド'ロデ_ス",
@@ -623,19 +693,29 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "pe_45",
+      "kind": "video",
+      "asset": "gv_94457",
+      "ss": 1,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
        0.5,
-       0.45
+       0.5
       ],
-      "start": 52.36666666666667,
-      "end": 53.766666666666666,
-      "source": "https://www.inaturalist.org/observations/197015730"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ケープペンギン",
+        "size": 40,
+        "x": 0.146,
+        "y": 0.075
+       }
+      ],
+      "start": 52.46666666666667,
+      "end": 53.86666666666667,
+      "source": "https://pixabay.com/videos/id-94457/"
      },
      {
       "kind": "photo",
@@ -659,16 +739,16 @@
         "size": 140
        }
       ],
-      "start": 53.766666666666666,
-      "end": 55.733333333333334,
+      "start": 53.86666666666667,
+      "end": 55.8,
       "source": "https://www.inaturalist.org/observations/197015730"
      }
     ]
    },
    {
     "id": "m12",
-    "start": 55.719,
-    "end": 62.609,
+    "start": 55.815,
+    "end": 62.705,
     "narration": "2021年の研究では、群れの、外側にある巣が、より多く狙われ、盗みの成功率も高いと、分かりました。",
     "subtitle": "2021年の研究では、群れの外側にある巣がより多く狙われ、盗みの成功率も高いと分かりました。",
     "kana": "ニセ'ン/ニ'ジュウ/イチ'ネンノ/ケンキュウデワ'、ムレ'ノ、ソトガワニ'/ア'ル/ス'ガ、ヨリ'/オ'オク/ネラワレ'、ヌスミノ'/セエコオ'リツモ/タカ'イト、ワカリマ'_シタ",
@@ -691,16 +771,16 @@
        0.5,
        0.5
       ],
-      "start": 55.733333333333334,
-      "end": 57.53333333333333,
+      "start": 55.8,
+      "end": 57.6,
       "source": "http://www.inaturalist.org/observations/194722"
      },
      {
       "kind": "gfx",
       "name": "ring",
       "at": 1.8,
-      "start": 57.53333333333333,
-      "end": 60.13333333333333,
+      "start": 57.6,
+      "end": 60.2,
       "opt": {
        "head": "ミス報告書"
       },
@@ -718,16 +798,16 @@
        0.5
       ],
       "at": 4.4,
-      "start": 60.13333333333333,
-      "end": 62.8,
+      "start": 60.2,
+      "end": 62.9,
       "source": "https://www.inaturalist.org/observations/145825150"
      }
     ]
    },
    {
     "id": "m13",
-    "start": 62.789,
-    "end": 66.437,
+    "start": 62.885,
+    "end": 66.533,
     "narration": "盗みやすい外側ほど狙われるとは、やり口の、汚い世界です。",
     "subtitle": "盗みやすい外側ほど狙われるとは、やり口の汚い世界です。",
     "kana": "ヌスミヤス'イ/ソトガワホド'/ネラワレルトワ'、ヤリ_クチノ'、_キタナ'イ/セ'カイデ_ス",
@@ -739,19 +819,29 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "pe_7",
+      "kind": "video",
+      "asset": "gv_137574",
+      "ss": 1,
       "zoom": [
-       1,
-       1.1
+       1.4,
+       1.456
       ],
       "focus": [
-       0.5,
-       0.5
+       0.6,
+       0.7
       ],
-      "start": 62.8,
-      "end": 64.2,
-      "source": "https://www.inaturalist.org/observations/203282243"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ケープペンギン",
+        "size": 40,
+        "x": 0.146,
+        "y": 0.075
+       }
+      ],
+      "start": 62.9,
+      "end": 64.3,
+      "source": "https://pixabay.com/videos/id-137574/"
      },
      {
       "kind": "photo",
@@ -775,16 +865,16 @@
         "size": 130
        }
       ],
-      "start": 64.2,
-      "end": 66.8,
+      "start": 64.3,
+      "end": 66.86666666666666,
       "source": "http://naturewatch.org.nz/observations/391580"
      }
     ]
    },
    {
     "id": "m14",
-    "start": 66.787,
-    "end": 75.193,
+    "start": 66.883,
+    "end": 75.289,
     "narration": "さらに、1998年の研究では、一部のメスが、夫以外のオスと交尾し、その巣から、石を持ち帰る例が、報告されました。",
     "subtitle": "さらに1998年の研究では、一部のメスが夫以外のオスと交尾し、その巣から石を持ち帰る例が報告されました。",
     "kana": "サ'ラニ、セ'ン/キュ'ウヒャ_ク/キュ'ウジュウ/ハチ'ネンノ/ケンキュウデワ'、イチ'ブノ/メ'スガ、オットイ'ガイノ/オス'ト/コ'オビ/シ'、ソノ'/ス'カラ、イシ'オ/モ_チカ'エル/レ'エガ、ホオコ_ク'/サレマ'_シタ",
@@ -806,8 +896,8 @@
        0.5,
        0.55
       ],
-      "start": 66.8,
-      "end": 69.0,
+      "start": 66.86666666666666,
+      "end": 69.06666666666666,
       "source": "https://www.inaturalist.org/observations/31444037"
      },
      {
@@ -822,8 +912,8 @@
        0.5
       ],
       "at": 2.2,
-      "start": 69.0,
-      "end": 71.4,
+      "start": 69.06666666666666,
+      "end": 71.46666666666667,
       "source": "https://www.inaturalist.org/observations/110930019"
      },
      {
@@ -836,16 +926,16 @@
        "sub": "交尾の後に石を持ち帰ったメスがいた",
        "head": "ミス報告書"
       },
-      "start": 71.4,
-      "end": 75.6,
+      "start": 71.46666666666667,
+      "end": 75.7,
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
    },
    {
     "id": "m15",
-    "start": 75.593,
-    "end": 77.95,
+    "start": 75.689,
+    "end": 78.046,
     "narration": "浮気して、石を、持ち帰る。",
     "subtitle": "浮気して石を持ち帰る。",
     "kana": "ウワキ'/_シテ'、イシ'オ、モ_チカ'エル",
@@ -883,16 +973,16 @@
       ],
       "vignette": 1.4,
       "shake": 1,
-      "start": 75.6,
-      "end": 78.66666666666667,
+      "start": 75.7,
+      "end": 78.73333333333333,
       "source": "https://www.inaturalist.org/observations/418070347"
      }
     ]
    },
    {
     "id": "m15b",
-    "start": 78.65,
-    "end": 82.159,
+    "start": 78.746,
+    "end": 82.255,
     "narration": "浮気相手の石を、平気で持ち帰るとは、神経を疑います。",
     "subtitle": "浮気相手の石を平気で持ち帰るとは、神経を疑います。",
     "kana": "ウワキア'イテノ/イシ'オ、ヘエキデ'/モ_チカ'エルトワ、シ'ンケエオ/ウタガイマ'_ス",
@@ -914,8 +1004,8 @@
        0.75,
        0.45
       ],
-      "start": 78.66666666666667,
-      "end": 80.26666666666667,
+      "start": 78.73333333333333,
+      "end": 80.33333333333333,
       "source": "https://www.inaturalist.org/observations/31444037"
      },
      {
@@ -940,16 +1030,16 @@
         "size": 130
        }
       ],
-      "start": 80.26666666666667,
-      "end": 82.5,
+      "start": 80.33333333333333,
+      "end": 82.6,
       "source": "https://www.inaturalist.org/observations/199466069"
      }
     ]
    },
    {
     "id": "m16",
-    "start": 82.509,
-    "end": 86.563,
+    "start": 82.605,
+    "end": 86.659,
     "narration": "175メートルも潜れるのに、石は、隣の家からも盗みます。",
     "subtitle": "175メートルも潜れるのに、石は隣の家からも盗みます。",
     "kana": "ヒャク'/ナ'ナジュウ/ゴメ'エトルモ/モグレ'ルノニ、イシ'ワ、トナリノ'/イエ'カラモ/ヌスミマ'_ス",
@@ -972,32 +1062,42 @@
        0.35,
        0.5
       ],
-      "start": 82.5,
-      "end": 84.2,
+      "start": 82.6,
+      "end": 84.3,
       "source": "https://www.inaturalist.org/observations/8516359"
      },
      {
-      "kind": "photo",
-      "asset": "pe_118",
+      "kind": "video",
+      "asset": "gv_6641",
+      "ss": 5,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
        0.5,
-       0.65
+       0.5
       ],
       "at": 1.7,
-      "start": 84.2,
-      "end": 86.76666666666667,
-      "source": "https://www.inaturalist.org/observations/145825150"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：フンボルトペンギン",
+        "size": 40,
+        "x": 0.166,
+        "y": 0.075
+       }
+      ],
+      "start": 84.3,
+      "end": 86.86666666666666,
+      "source": "https://pixabay.com/videos/id-6641/"
      }
     ]
    },
    {
     "id": "m17",
-    "start": 86.763,
-    "end": 91.413,
+    "start": 86.859,
+    "end": 91.509,
     "narration": "50キロも歩ける脚があるのに、石泥棒の現場は、すぐそこの、ご近所です。",
     "subtitle": "50キロも歩ける脚があるのに、石泥棒の現場はすぐそこのご近所です。",
     "kana": "ゴジュッ'キロモ/アルケ'ル/アシ'ガ/ア'ルノニ、イシド'ロボオノ/ゲンバワ'、ス'グ/ソコノ'、ゴキ'ンジョデ_ス",
@@ -1010,19 +1110,29 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "pe_123",
+      "kind": "video",
+      "asset": "gv_327101",
+      "ss": 10,
       "zoom": [
-       1.3,
-       1.45
+       1.5,
+       1.56
       ],
       "focus": [
-       0.6,
-       0.55
+       0.5,
+       0.6
       ],
-      "start": 86.76666666666667,
-      "end": 88.56666666666666,
-      "source": "https://www.inaturalist.org/observations/72041666"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ジェンツーペンギン",
+        "size": 40,
+        "x": 0.166,
+        "y": 0.075
+       }
+      ],
+      "start": 86.86666666666666,
+      "end": 88.66666666666667,
+      "source": "https://pixabay.com/videos/id-327101/"
      },
      {
       "kind": "photo",
@@ -1036,16 +1146,16 @@
        0.5
       ],
       "at": 1.8,
-      "start": 88.56666666666666,
-      "end": 91.6,
+      "start": 88.66666666666667,
+      "end": 91.7,
       "source": "https://www.inaturalist.org/observations/414805937"
      }
     ]
    },
    {
     "id": "m18",
-    "start": 91.613,
-    "end": 96.456,
+    "start": 91.709,
+    "end": 96.552,
     "narration": "夫婦で力を合わせて、守っているその巣にも、盗品が、混ざっているかもしれません。",
     "subtitle": "夫婦で力を合わせて守っているその巣にも、盗品が混ざっているかもしれません。",
     "kana": "フ'ウフデ/_チカラ'オ/アワセ'テ、マモ'ッテ/イル'/ソノ'/ス'ニモ、トオヒンガ'、マザ'ッテ/イルカモ'/シレマセ'ン",
@@ -1068,8 +1178,8 @@
        0.55,
        0.6
       ],
-      "start": 91.6,
-      "end": 93.4,
+      "start": 91.7,
+      "end": 93.5,
       "source": "https://www.inaturalist.org/observations/420536345"
      },
      {
@@ -1094,16 +1204,16 @@
         "size": 160
        }
       ],
-      "start": 93.4,
-      "end": 96.66666666666667,
+      "start": 93.5,
+      "end": 96.76666666666667,
       "source": "https://www.inaturalist.org/observations/417146891"
      }
     ]
    },
    {
     "id": "m19",
-    "start": 96.656,
-    "end": 101.317,
+    "start": 96.752,
+    "end": 101.413,
     "narration": "よりによって、体は、白と黒なのに、やっていることは、真っ黒です。",
     "subtitle": "よりによって、体は白と黒なのに、やっていることは真っ黒です。",
     "kana": "ヨリ'ニヨッテ、カラダワ'、シ'ロト/ク'ロナノニ、ヤ'ッテ/イル'/コト'ワ、マック'ロデ_ス",
@@ -1125,8 +1235,8 @@
        0.65,
        0.4
       ],
-      "start": 96.66666666666667,
-      "end": 98.26666666666667,
+      "start": 96.76666666666667,
+      "end": 98.36666666666666,
       "source": "https://www.inaturalist.org/observations/199466069"
      },
      {
@@ -1151,16 +1261,16 @@
         "size": 170
        }
       ],
-      "start": 98.26666666666667,
-      "end": 101.76666666666667,
+      "start": 98.36666666666666,
+      "end": 101.86666666666666,
       "source": "https://www.inaturalist.org/observations/340201363"
      }
     ]
    },
    {
     "id": "m20",
-    "start": 101.767,
-    "end": 105.319,
+    "start": 101.863,
+    "end": 105.415,
     "narration": "それが、盗みに浮気に、なんでもありの、ふだつきのワル、",
     "subtitle": "それが、盗みに浮気に何でもありの札付きのワル、",
     "kana": "ソレガ'、ヌスミニ'/ウワキニ'、ナ'ンデモ/ア'リノ、フダ_ツキノ'/ワ'ル",
@@ -1170,19 +1280,29 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "pe_49",
+      "kind": "video",
+      "asset": "gv_115178",
+      "ss": 14,
       "zoom": [
-       1.3,
-       1.45
+       1.2,
+       1.248
       ],
       "focus": [
-       0.65,
-       0.5
+       0.55,
+       0.4
       ],
-      "start": 101.76666666666667,
-      "end": 103.46666666666667,
-      "source": "https://www.inaturalist.org/observations/244872409"
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：オウサマペンギン",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 101.86666666666666,
+      "end": 103.56666666666666,
+      "source": "https://pixabay.com/videos/id-115178/"
      },
      {
       "kind": "photo",
@@ -1196,16 +1316,16 @@
        0.45
       ],
       "at": 1.7,
-      "start": 103.46666666666667,
-      "end": 105.73333333333333,
+      "start": 103.56666666666666,
+      "end": 105.8,
       "source": "https://www.inaturalist.org/observations/140002570"
      }
     ]
    },
    {
     "id": "m21",
-    "start": 105.719,
-    "end": 106.967,
+    "start": 105.815,
+    "end": 107.063,
     "narration": "アデリーペンギンです。",
     "subtitle": "アデリーペンギンです。",
     "kana": "アデリイペ'ンギンデ_ス",
@@ -1241,8 +1361,8 @@
       ],
       "vignette": 1.4,
       "shake": 1,
-      "start": 105.73333333333333,
-      "end": 108.36666666666666,
+      "start": 105.8,
+      "end": 108.46666666666667,
       "source": "https://www.inaturalist.org/observations/340201363"
      }
     ]
@@ -1414,20 +1534,30 @@
       "source": "https://www.inaturalist.org/observations/420536345"
      },
      {
-      "kind": "photo",
-      "asset": "pe_97",
+      "kind": "video",
+      "asset": "gv_269913",
+      "ss": 20,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
        0.6,
        0.5
       ],
       "at": 1.6,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ヒゲペンギン",
+        "size": 40,
+        "x": 0.247,
+        "y": 0.185
+       }
+      ],
       "start": 9.933333333333334,
       "end": 11.333333333333334,
-      "source": "https://www.inaturalist.org/observations/420536345"
+      "source": "https://pixabay.com/videos/id-269913/"
      },
      {
       "kind": "photo",
@@ -1540,19 +1670,29 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "pe_61",
+      "kind": "video",
+      "asset": "gv_127477",
+      "ss": 2,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
-       0.5,
+       0.4,
        0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ケープペンギン",
+        "size": 40,
+        "x": 0.266,
+        "y": 0.185
+       }
       ],
       "start": 19.933333333333334,
       "end": 21.333333333333332,
-      "source": "https://www.inaturalist.org/observations/334103612"
+      "source": "https://pixabay.com/videos/id-127477/"
      },
      {
       "kind": "photo",
@@ -1613,20 +1753,30 @@
       "source": "オリジナル図解(factory/graphics.html)"
      },
      {
-      "kind": "photo",
-      "asset": "pe_119",
+      "kind": "video",
+      "asset": "gv_269913",
+      "ss": 3,
       "zoom": [
        1,
-       1.1
+       1.04
       ],
       "focus": [
-       0.2,
-       0.6
+       0.5,
+       0.5
       ],
       "at": 2.6,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ヒゲペンギン",
+        "size": 40,
+        "x": 0.247,
+        "y": 0.185
+       }
+      ],
       "start": 27.2,
       "end": 28.433333333333334,
-      "source": "https://www.inaturalist.org/observations/145825150"
+      "source": "https://pixabay.com/videos/id-269913/"
      }
     ]
    },
@@ -1658,20 +1808,30 @@
       "source": "https://www.inaturalist.org/observations/417146891"
      },
      {
-      "kind": "photo",
-      "asset": "pe_13",
+      "kind": "video",
+      "asset": "gv_327101",
+      "ss": 9,
       "zoom": [
-       1,
-       1.1
+       1.3,
+       1.352
       ],
       "focus": [
-       0.55,
-       0.5
+       0.31,
+       0.6
       ],
       "at": 1.3,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ジェンツーペンギン",
+        "size": 40,
+        "x": 0.303,
+        "y": 0.185
+       }
+      ],
       "start": 29.733333333333334,
       "end": 31.9,
-      "source": "https://www.inaturalist.org/observations/414805937"
+      "source": "https://pixabay.com/videos/id-327101/"
      }
     ]
    },
@@ -1688,19 +1848,29 @@
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "pe_74",
+      "kind": "video",
+      "asset": "gv_94457",
+      "ss": 2,
       "zoom": [
-       1.2,
-       1.35
+       1,
+       1.04
       ],
       "focus": [
-       0.5,
+       0.42,
        0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ケープペンギン",
+        "size": 40,
+        "x": 0.266,
+        "y": 0.185
+       }
       ],
       "start": 31.9,
       "end": 33.6,
-      "source": "https://www.inaturalist.org/observations/333591074"
+      "source": "https://pixabay.com/videos/id-94457/"
      },
      {
       "kind": "photo",

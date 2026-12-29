@@ -11,8 +11,8 @@ def run(pid):
     (o/"title.txt").write_text(m["title"]+"\n"); (o/"hashtags.txt").write_text(" ".join(m["hashtags"])+"\n")
     (o/"script.txt").write_text("【本編】\n"+"\n".join(map(tidy,sc["main"]))+"\n\n【ショート】\n"+"\n".join(map(tidy,sc["shorts"]))+"\n")
     # 概要欄は短くする(チャンネル主の指定)。文献は references.json、写真の作者名と許諾は動画の画面右上と asset_licenses.json に残す
-    b=library.bgm_info(pid); lic=sorted({a["license"].upper() for a in A.values() if library.short_credit(a)})
-    cr=[CFG["voice"]["credit"]]+([f'BGM:{b["title"]} / {b["author"]}'] if b else [])+([f'写真:iNaturalist({"・".join(lic)}、加工あり。作者名は画面右上に表示)'] if lic else [])
+    b=library.bgm_info(pid); px=any(a["license"].lower()=="pixabay" for a in A.values()); lic=sorted({a["license"].upper() for a in A.values() if library.short_credit(a) and a["license"].lower()!="pixabay"})
+    cr=[CFG["voice"]["credit"]]+([f'BGM:{b["title"]} / {b["author"]}'] if b else [])+([f'写真:iNaturalist({"・".join(lic)}、加工あり。作者名は画面右上に表示)'] if lic else [])+(["映像:Pixabay"] if px else [])
     # Instagram・TikTok用のキャプション
     (o/"caption_sns.txt").write_text(m["shorts_title"].replace("#Shorts","").strip()+"\n\n"+(m.get("shorts_description") or m["description"]).strip()+"\n\n"+"\n".join(cr)+"\n\n"+" ".join(m["hashtags"])+"\n")
     for name,head in(("description.txt",m["description"]),("description_shorts.txt",m.get("shorts_description") or m["description"])):

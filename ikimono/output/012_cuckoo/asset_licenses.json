@@ -48,18 +48,6 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554126598/original.jpg",
    "sha1": "4c42a98da84bd7a0f8af97676340be9a6a7e31db"
   },
-  "cu_124": {
-   "file": "cu_124.jpg",
-   "kind": "photo",
-   "author": "Олеся",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/306878334",
-   "title": "Cuculus canorus obs 306878334",
-   "species": "Cuculus canorus",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554126611/original.jpg",
-   "sha1": "c6462635c9cc4ec35f05fa5338ccfcd116d07ad1"
-  },
   "cu_137": {
    "file": "cu_137.jpg",
    "kind": "photo",
@@ -83,18 +71,6 @@
    "species": "Cuculus canorus",
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97796083/original.jpg",
    "sha1": "b2e834c5f5259c367a5716c581701f7303c073cb"
-  },
-  "cu_143": {
-   "file": "cu_143.jpeg",
-   "kind": "photo",
-   "author": "Christoph Moning",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/176242470",
-   "title": "Cuculus canorus obs 176242470",
-   "species": "Cuculus canorus",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306386140/original.jpeg",
-   "sha1": "e72eecd62d1b2708f4ed6f383ce6285286119041"
   },
   "cu_145": {
    "file": "cu_145.jpeg",
@@ -180,18 +156,6 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107515872/original.jpg",
    "sha1": "1e157b2cc7736fda0f155e0fc92fddc0902a6d16"
   },
-  "cu_2": {
-   "file": "cu_2.jpg",
-   "kind": "photo",
-   "author": "Ramnarayan K",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/85476479",
-   "title": "Cuculus canorus obs 85476479",
-   "species": "Cuculus canorus",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140638690/original.jpg",
-   "sha1": "9c643f38e918cbdf716daee0d6ba417b031ec2b2"
-  },
   "cu_37": {
    "file": "cu_37.jpeg",
    "kind": "photo",
@@ -264,18 +228,6 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74767265/original.jpg",
    "sha1": "cf8cefe134bfce3e9fb711f0bd21a2e9b2201328"
   },
-  "cu_50": {
-   "file": "cu_50.jpg",
-   "kind": "photo",
-   "author": "Вячеслав Юсупов",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/47145458",
-   "title": "Cuculus canorus obs 47145458",
-   "species": "Cuculus canorus",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74767312/original.jpg",
-   "sha1": "54e94ad71a7eed8bc1b9f27126db4ca53bdc8b75"
-  },
   "cu_52": {
    "file": "cu_52.jpg",
    "kind": "photo",
@@ -299,18 +251,6 @@
    "species": "Cuculus canorus",
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/79527037/original.jpg",
    "sha1": "b17770204976c582653ec92f14f3472551a53013"
-  },
-  "cu_59": {
-   "file": "cu_59.jpg",
-   "kind": "photo",
-   "author": "harry beaman",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/209495701",
-   "title": "Cuculus canorus obs 209495701",
-   "species": "Cuculus canorus",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/370720054/original.jpg",
-   "sha1": "99bdc9d7ab1f95f03fc34d69ef04908973fa9590"
   },
   "cu_64": {
    "file": "cu_64.jpg",
@@ -348,17 +288,125 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/510137726/original.jpg",
    "sha1": "15fb16f882e6c2f9a7d94fec9678ad341cc739c4"
   },
-  "cu_87": {
-   "file": "cu_87.jpg",
-   "kind": "photo",
-   "author": "Лариса Артемьева",
-   "license": "CC0",
-   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-   "source_url": "https://www.inaturalist.org/observations/116950794",
-   "title": "Cuculus canorus obs 116950794",
-   "species": "Cuculus canorus",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197459429/original.jpg",
-   "sha1": "af4cdaa76e46c2682bd3523e6d0ff5c52b74c5cf"
+  "gv_117992": {
+   "file": "gv_117992.mp4",
+   "kind": "video",
+   "author": "Meditation_hypnosis",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-117992/",
+   "title": "giraffe, wildlife, savanna",
+   "species": "Giraffa camelopardalis",
+   "download_url": "https://cdn.pixabay.com/video/2022/05/24/117992-713331266_large.mp4",
+   "sha1": "b9d6c1810e634b55e7ea976f341e5942122da913"
+  },
+  "gv_118648": {
+   "file": "gv_118648.mp4",
+   "kind": "video",
+   "author": "KIMDAEJEUNG",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-118648/",
+   "title": "chick, chicken, poultry",
+   "species": "ニワトリのヒナ",
+   "download_url": "https://cdn.pixabay.com/video/2022/05/29/118648-715427099_large.mp4",
+   "sha1": "55e75a2499d13f6133e4b2f5dc782c35f78a77ad"
+  },
+  "gv_139969": {
+   "file": "gv_139969.mp4",
+   "kind": "video",
+   "author": "Yonnyinn",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-139969/",
+   "title": "chick, chicken, hen",
+   "species": "ニワトリ",
+   "download_url": "https://cdn.pixabay.com/video/2022/11/22/139969-774032930_large.mp4",
+   "sha1": "530c06db6b8fbb7c19e5d053e04ae4dfe4b24d13"
+  },
+  "gv_180677": {
+   "file": "gv_180677.mp4",
+   "kind": "video",
+   "author": "tahagem_nin",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-180677/",
+   "title": "coot, coot chick, bird",
+   "species": "オオバン",
+   "download_url": "https://cdn.pixabay.com/video/2023/09/15/180677-864967671_large.mp4",
+   "sha1": "6c2b68759f3c72ab409bc442318bd0523dccfa0c"
+  },
+  "gv_212502": {
+   "file": "gv_212502.mp4",
+   "kind": "video",
+   "author": "dlabiebrzy",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-212502/",
+   "title": "bird, great reed warbler, reed",
+   "species": "ヨシキリの仲間",
+   "download_url": "https://cdn.pixabay.com/video/2024/05/18/212502_large.mp4",
+   "sha1": "fb773404d092bb03c39d280acb8d7d03ee75848d"
+  },
+  "gv_311755": {
+   "file": "gv_311755.mp4",
+   "kind": "video",
+   "author": "19168820",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-311755/",
+   "title": "nest, bird nest, abandoned",
+   "species": "鳥の巣",
+   "download_url": "https://cdn.pixabay.com/video/2025/10/24/311755_medium.mp4",
+   "sha1": "7b78d6c4ec4612b0db24a14ec60a00c76f990c07"
+  },
+  "gv_356654": {
+   "file": "gv_356654.mp4",
+   "kind": "video",
+   "author": "danydory",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-356654/",
+   "title": "stork, chick, nest",
+   "species": "コウノトリ",
+   "download_url": "https://cdn.pixabay.com/video/2026/06/04/356654_medium.mp4",
+   "sha1": "c6ff1cf7b74d9d0071ebbdd34b5033bb763108be"
+  },
+  "gv_39994": {
+   "file": "gv_39994.mp4",
+   "kind": "video",
+   "author": "RoyBuri",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-39994/",
+   "title": "stork, nest, birds",
+   "species": "コウノトリ",
+   "download_url": "https://cdn.pixabay.com/video/2020/05/24/39994-424360931_large.mp4",
+   "sha1": "015723050970b0136095ca6f78254fe104b4a42c"
+  },
+  "gv_79754": {
+   "file": "gv_79754.mp4",
+   "kind": "video",
+   "author": "NickyPe",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-79754/",
+   "title": "Eurasian coot, bird, waterbird",
+   "species": "オオバン",
+   "download_url": "https://cdn.pixabay.com/video/2021/07/01/79754-570129591_medium.mp4",
+   "sha1": "42c4820d8924378c6e86d3cce8da8c4640cfeed2"
+  },
+  "gv_80161": {
+   "file": "gv_80161.mp4",
+   "kind": "video",
+   "author": "mds524680",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-80161/",
+   "title": "hawk, raptor, bird",
+   "species": "タカの仲間",
+   "download_url": "https://cdn.pixabay.com/video/2021/07/04/80161-572853526_medium.mp4",
+   "sha1": "43ec2f9d851327c4ce75ad402eea9f1542673714"
   }
  },
  "audio": {

@@ -24,30 +24,6 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225485649/original.jpeg",
    "sha1": "e38bb180944e015e8b408a47d8fa4baa7709e768"
   },
-  "fl_12": {
-   "file": "fl_12.jpeg",
-   "kind": "photo",
-   "author": "Henggang Cui",
-   "license": "CC0",
-   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-   "source_url": "https://www.inaturalist.org/observations/187061594",
-   "title": "Phoenicopterus roseus obs 187061594",
-   "species": "Phoenicopterus roseus",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327050524/original.jpeg",
-   "sha1": "1e20f3f088f8ea57292e1b394bd36487e2ebfd82"
-  },
-  "fl_129": {
-   "file": "fl_129.jpg",
-   "kind": "photo",
-   "author": "Paolo Giampaoletti",
-   "license": "CC0",
-   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-   "source_url": "https://www.inaturalist.org/observations/403624067",
-   "title": "Phoenicopterus roseus obs 403624067",
-   "species": "Phoenicopterus roseus",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/741103121/original.jpg",
-   "sha1": "3cdcbba11565d641ed556af561d34fb3a4e5a986"
-  },
   "fl_13": {
    "file": "fl_13.jpg",
    "kind": "photo",
@@ -95,18 +71,6 @@
    "species": "Phoenicopterus roseus",
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580661101/original.jpg",
    "sha1": "4cc8397c7a396e537c04aff0eb9487f27cd5cbdb"
-  },
-  "fl_18": {
-   "file": "fl_18.jpg",
-   "kind": "photo",
-   "author": "Donald Davesne",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/321104803",
-   "title": "Phoenicopterus roseus obs 321104803",
-   "species": "Phoenicopterus roseus",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580667103/original.jpg",
-   "sha1": "b6827c3b894f0d5f9acd673837b09e2f91b19565"
   },
   "fl_193": {
    "file": "fl_193.jpeg",
@@ -216,66 +180,6 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/679430181/original.jpg",
    "sha1": "dc0e7986f6deaa8d773e793b1797c5e76ad24f54"
   },
-  "fl_206": {
-   "file": "fl_206.jpg",
-   "kind": "photo",
-   "author": "Tejas M",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/390802607",
-   "title": "Phoeniconaias minor obs 390802607",
-   "species": "Phoeniconaias minor",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716013023/original.jpg",
-   "sha1": "b2a5c29d7191d76040db20c55de001fe44dd29b9"
-  },
-  "fl_211": {
-   "file": "fl_211.jpeg",
-   "kind": "photo",
-   "author": "Tejas M",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/272660901",
-   "title": "Phoeniconaias minor obs 272660901",
-   "species": "Phoeniconaias minor",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490546707/original.jpeg",
-   "sha1": "066878019223fff0ced1ed4c66a9b23461517e2d"
-  },
-  "fl_212": {
-   "file": "fl_212.jpeg",
-   "kind": "photo",
-   "author": "Tejas M",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/272660533",
-   "title": "Phoeniconaias minor obs 272660533",
-   "species": "Phoeniconaias minor",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490545991/original.jpeg",
-   "sha1": "c76b4f465affd4506805bf2accf00363c90e58b6"
-  },
-  "fl_214": {
-   "file": "fl_214.jpg",
-   "kind": "photo",
-   "author": "Morten Ross",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/134339849",
-   "title": "Phoeniconaias minor obs 134339849",
-   "species": "Phoeniconaias minor",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228963476/original.jpg",
-   "sha1": "aac3266b65f924f8f990ee00f190a0b0842423ec"
-  },
-  "fl_218": {
-   "file": "fl_218.jpg",
-   "kind": "photo",
-   "author": "Marian Read",
-   "license": "CC0",
-   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-   "source_url": "https://www.inaturalist.org/observations/117136408",
-   "title": "Phoeniconaias minor obs 117136408",
-   "species": "Phoeniconaias minor",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197791113/original.jpg",
-   "sha1": "9421873639cccbd6dd56914c30e6a0ed84d826f8"
-  },
   "fl_221": {
    "file": "fl_221.jpg",
    "kind": "photo",
@@ -287,30 +191,6 @@
    "species": "Phoeniconaias minor",
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/224062638/original.jpg",
    "sha1": "0ad76221c60c2eca21dbba80652a5f875594f461"
-  },
-  "fl_223": {
-   "file": "fl_223.jpeg",
-   "kind": "photo",
-   "author": "Annika Lindqvist",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/32137518",
-   "title": "Phoeniconaias minor obs 32137518",
-   "species": "Phoeniconaias minor",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50376134/original.jpeg",
-   "sha1": "8029f574b91ffa9d8f4f2a5ddea24ca82336b93f"
-  },
-  "fl_226": {
-   "file": "fl_226.jpeg",
-   "kind": "photo",
-   "author": "Annika Lindqvist",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/32137518",
-   "title": "Phoeniconaias minor obs 32137518",
-   "species": "Phoeniconaias minor",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50376289/original.jpeg",
-   "sha1": "fff724d7ff8b8ad160ccd19fd78ed10e3c8835a2"
   },
   "fl_228": {
    "file": "fl_228.jpg",
@@ -336,30 +216,6 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52814687/original.jpg",
    "sha1": "e21f3ef0169530a615e99a9aa82e478d26855faf"
   },
-  "fl_242": {
-   "file": "fl_242.jpg",
-   "kind": "photo",
-   "author": "Morten Ross",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/68706930",
-   "title": "Phoeniconaias minor obs 68706930",
-   "species": "Phoeniconaias minor",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111317769/original.jpg",
-   "sha1": "85ef78ef606c8584b119fa80929cacd4a2fa3939"
-  },
-  "fl_251": {
-   "file": "fl_251.jpeg",
-   "kind": "photo",
-   "author": "Jan Ebr &amp; Ivana Ebrová",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/112727418",
-   "title": "Phoeniconaias minor obs 112727418",
-   "species": "Phoeniconaias minor",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190420459/original.jpeg",
-   "sha1": "0589a254b57cc2222c830b6fb9f1245b8faacbe5"
-  },
   "fl_260": {
    "file": "fl_260.jpeg",
    "kind": "photo",
@@ -383,18 +239,6 @@
    "species": "Phoeniconaias minor",
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465886377/original.jpeg",
    "sha1": "32b92b212bbb8be4f6563ce75ca55b6bce7d06eb"
-  },
-  "fl_268": {
-   "file": "fl_268.jpeg",
-   "kind": "photo",
-   "author": "Linda Lötjönen",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/193232760",
-   "title": "Phoeniconaias minor obs 193232760",
-   "species": "Phoeniconaias minor",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339409825/original.jpeg",
-   "sha1": "df346741902dc4b16cec94a524b40ad38f9b3468"
   },
   "fl_277": {
    "file": "fl_277.jpg",
@@ -420,18 +264,6 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580667366/original.jpg",
    "sha1": "6c232bcf4b45c5e5231f55ccfbdcf73081fa00f2"
   },
-  "fl_48": {
-   "file": "fl_48.jpg",
-   "kind": "photo",
-   "author": "Donald Davesne",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/321104806",
-   "title": "Phoenicopterus roseus obs 321104806",
-   "species": "Phoenicopterus roseus",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580667328/original.jpg",
-   "sha1": "d6cdf1f1999371e172e3393340db68bd50f47b1b"
-  },
   "fl_80": {
    "file": "fl_80.jpeg",
    "kind": "photo",
@@ -443,6 +275,150 @@
    "species": "Phoenicopterus roseus",
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433978152/original.jpeg",
    "sha1": "2515603d3222e39053742c08498f2e954aeea377"
+  },
+  "gv_109178": {
+   "file": "gv_109178.mp4",
+   "kind": "video",
+   "author": "NickyPe",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-109178/",
+   "title": "flamingo, bird, wading bird",
+   "species": "Phoenicopteridae",
+   "download_url": "https://cdn.pixabay.com/video/2022/03/01/109178-683572859_large.mp4",
+   "sha1": "a7e26fcd9bade6daadfaaa5e3fb2dcf8a1e05bc6"
+  },
+  "gv_120394": {
+   "file": "gv_120394.mp4",
+   "kind": "video",
+   "author": "NickyPe",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-120394/",
+   "title": "flamingo, bird, waterbird",
+   "species": "Phoenicopteridae",
+   "download_url": "https://cdn.pixabay.com/video/2022/06/15/120394-720880507_medium.mp4",
+   "sha1": "3ba8fdf51394ec100e52b17e7e0caf2a9b527f08"
+  },
+  "gv_135407": {
+   "file": "gv_135407.mp4",
+   "kind": "video",
+   "author": "oleg_golovin",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-135407/",
+   "title": "flamingo, pink, bird",
+   "species": "Phoenicopteridae",
+   "download_url": "https://cdn.pixabay.com/video/2022/10/18/135407-761676501_medium.mp4",
+   "sha1": "2f06590af4ec0b55ea8cb181bd097e9847823b51"
+  },
+  "gv_164288": {
+   "file": "gv_164288.mp4",
+   "kind": "video",
+   "author": "NickyPe",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-164288/",
+   "title": "flamingo, waterbird, wading bird",
+   "species": "Phoenicopteridae",
+   "download_url": "https://cdn.pixabay.com/video/2023/05/24/164288-830461059_large.mp4",
+   "sha1": "a67a0ee28c7858d7e8198297cf190a3cf7481656"
+  },
+  "gv_164825": {
+   "file": "gv_164825.mp4",
+   "kind": "video",
+   "author": "19168820",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-164825/",
+   "title": "flamingo, bird, wading-bird",
+   "species": "Phoenicopteridae",
+   "download_url": "https://cdn.pixabay.com/video/2023/05/28/164825-831084990_medium.mp4",
+   "sha1": "4b1f639a3991d2d90e83076c3a3a923013343746"
+  },
+  "gv_176715": {
+   "file": "gv_176715.mp4",
+   "kind": "video",
+   "author": "19168820",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-176715/",
+   "title": "flamingo, bird, beak",
+   "species": "Phoenicopteridae",
+   "download_url": "https://cdn.pixabay.com/video/2023/08/18/176715-856056313_medium.mp4",
+   "sha1": "fc2b93427afb6a2f81bd1dbcaf6220fd4bdf7be6"
+  },
+  "gv_205280": {
+   "file": "gv_205280.mp4",
+   "kind": "video",
+   "author": "McPix22",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-205280/",
+   "title": "flamingo, bird, pink",
+   "species": "Phoenicopteridae",
+   "download_url": "https://cdn.pixabay.com/video/2024/03/23/205280-926737043_medium.mp4",
+   "sha1": "a5837db1a4bac03af964325df0b66f34ab9814cd"
+  },
+  "gv_26816": {
+   "file": "gv_26816.mp4",
+   "kind": "video",
+   "author": "RoyBuri",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-26816/",
+   "title": "flamingo, bird, waterbird",
+   "species": "Phoenicopteridae",
+   "download_url": "https://cdn.pixabay.com/video/2019/09/12/26816-361092068_medium.mp4",
+   "sha1": "faf83138fd9b5d275dc8f5d24808a54c40c6eaed"
+  },
+  "gv_304021": {
+   "file": "gv_304021.mp4",
+   "kind": "video",
+   "author": "Leolo212",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-304021/",
+   "title": "flamingo, nature, bird",
+   "species": "Phoenicopteridae",
+   "download_url": "https://cdn.pixabay.com/video/2025/09/14/304021_large.mp4",
+   "sha1": "83aeb214df9bcab5ee56edb0ab545627f4c3454b"
+  },
+  "gv_49458": {
+   "file": "gv_49458.mp4",
+   "kind": "video",
+   "author": "NickyPe",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-49458/",
+   "title": "flamingo, birds, pink",
+   "species": "Phoenicopteridae",
+   "download_url": "https://cdn.pixabay.com/video/2020/09/09/49458-459459107_medium.mp4",
+   "sha1": "672d427eb392a37aa955034304e52971df9c6030"
+  },
+  "gv_80024": {
+   "file": "gv_80024.mp4",
+   "kind": "video",
+   "author": "md579",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-80024/",
+   "title": "flamingo, bird, wildlife",
+   "species": "Phoenicopteridae",
+   "download_url": "https://cdn.pixabay.com/video/2021/07/03/80024-572853488_medium.mp4",
+   "sha1": "8633de16435cd57e1bb73fc42fb74b5d2b841ba2"
+  },
+  "gv_94445": {
+   "file": "gv_94445.mp4",
+   "kind": "video",
+   "author": "RoyBuri",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-94445/",
+   "title": "flamingo, bird, flock",
+   "species": "Phoenicopteridae",
+   "download_url": "https://cdn.pixabay.com/video/2021/11/03/94445-643067804_medium.mp4",
+   "sha1": "81963e575bb0bb8048c6762a36aa76893be1b553"
   }
  },
  "audio": {
