@@ -1,0 +1,98 @@
+{
+ "pid": "013_elephant",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "013_elephant-main",
+   "type": "regularVideo",
+   "title": "ゾウの恋の季節が迷惑すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/013_elephant/main.mp4",
+    "bytes": 51706211,
+    "sha256": "3bec68b63fc2f9885cbf03eb383937e3e0fb26fc2df1f90b4f7ebe61bcdde584"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/013_elephant/thumbnail_01.png",
+    "bytes": 1694868,
+    "sha256": "b0b2140e491afd638277eb5087f1be327c4c32056208137bfab45768be9807a5"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/013_elephant/description.txt",
+   "description": "250キロを持ち上げる鼻と、陸で一番大きな脳を持つアフリカゾウ。\nところが大人のオスは、恋の季節になると別人のように荒れます。\n顔から汁、下からオシッコ、最後はサイに八つ当たり。迷惑すぎる恋の季節を解説しました。\n\n※恋の季節と呼んでいるのは「マスト」のことです。病気ではなく大人のオスに起こる自然な現象で、来る時期はオスごとに違います。サイの話は1990年代の南アフリカ・ピラネスバーグ国立公園の出来事で、年上のオスを入れると収まったと報告されています。体重とホルモンの量には個体差があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ゾウ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ゾウ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "013_elephant-shorts",
+   "type": "short",
+   "title": "ゾウの赤ちゃんが不器用すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/013_elephant/shorts.mp4",
+    "bytes": 19985911,
+    "sha256": "76f6684b1591f3539818092d904e2e22571828fece7f2aac348e4bfc8e2927a0"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/013_elephant/description_shorts.txt",
+   "description": "生まれた時から約100キロ。立派な鼻まで付いているのに、ゾウの赤ちゃんは鼻をまるで使いこなせません。\n\n※筋肉の数と子ゾウの話は、アメリカの動物園を取材した記事によるものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ゾウ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ゾウ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "013_elephant-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/013_elephant/shorts.mp4",
+    "bytes": 19985911,
+    "sha256": "76f6684b1591f3539818092d904e2e22571828fece7f2aac348e4bfc8e2927a0"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/013_elephant/cover_shorts.png",
+    "bytes": 3133427,
+    "sha256": "96161eca4f13adc3c6774b0120e7d70a8aea76f94353d68e12d9e89096ca5c86"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/013_elephant/caption_sns.txt",
+   "caption": "ゾウの赤ちゃんが不器用すぎる\n\n生まれた時から約100キロ。立派な鼻まで付いているのに、ゾウの赤ちゃんは鼻をまるで使いこなせません。\n\n※筋肉の数と子ゾウの話は、アメリカの動物園を取材した記事によるものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ゾウ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "013_elephant-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/013_elephant/shorts.mp4",
+    "bytes": 19985911,
+    "sha256": "76f6684b1591f3539818092d904e2e22571828fece7f2aac348e4bfc8e2927a0"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/013_elephant/cover_shorts.png",
+    "bytes": 3133427,
+    "sha256": "96161eca4f13adc3c6774b0120e7d70a8aea76f94353d68e12d9e89096ca5c86"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/013_elephant/caption_sns.txt",
+   "caption": "ゾウの赤ちゃんが不器用すぎる\n\n生まれた時から約100キロ。立派な鼻まで付いているのに、ゾウの赤ちゃんは鼻をまるで使いこなせません。\n\n※筋肉の数と子ゾウの話は、アメリカの動物園を取材した記事によるものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ゾウ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

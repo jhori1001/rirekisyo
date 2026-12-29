@@ -1,0 +1,1715 @@
+{
+ "main": {
+  "duration": 100.25,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.733,
+    "narration": "ゾウの、恋の季節が、迷惑すぎる。",
+    "subtitle": "ゾウの恋の季節が迷惑すぎる。",
+    "kana": "ゾ'オノ、コ'イノ/キ'セツガ、メ'エワ_ク/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_135",
+      "zoom": [
+       1.5,
+       1.6
+      ],
+      "focus": [
+       0.52,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ゾウの恋の季節が",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "迷惑すぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 220,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.6333333333333333,
+      "source": "https://www.inaturalist.org/observations/258857871"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.633,
+    "end": 9.223,
+    "narration": "この、鼻がやたら長い生き物は、アフリカゾウと言い、オスの体重は、ろくトンを超えることもあります。",
+    "subtitle": "この鼻がやたら長い生き物はアフリカゾウと言い、オスの体重は6トンを超えることもあります。",
+    "kana": "コノ'、ハナガ'/ヤタラ'/ナガ'イ/イキ'モノワ、アフリカ'ゾオト/イイ'、オス'ノ/タイジュウワ'、ロク'トンオ/コエル'/コト'モ/アリマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "born"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_31773",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：アフリカゾウ",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 3.6333333333333333,
+      "end": 6.033333333333333,
+      "source": "https://pixabay.com/videos/id-31773/"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_148",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "at": 2.4,
+      "start": 6.033333333333333,
+      "end": 7.633333333333334,
+      "source": "https://www.inaturalist.org/observations/146401798"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 4.0,
+      "opt": {
+       "top": "オスの体重",
+       "n": "6トン超",
+       "sub": "大きい個体の場合",
+       "head": "ミス報告書"
+      },
+      "start": 7.633333333333334,
+      "end": 9.4,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 9.403,
+    "end": 13.488,
+    "narration": "鼻の力はとても強く、250キロ以上の物を、持ち上げられます。",
+    "subtitle": "鼻の力はとても強く、250キロ以上の物を持ち上げられます。",
+    "kana": "ハナノ'/_チカラ'ワ/トテモ'/ツヨ'ク、ニヒャク'/ゴジュッ'キロ/イ'ジョオノ/モノ'オ、モチアゲラレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "san"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_217512",
+      "ss": 1,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.4,
+       0.6
+      ],
+      "start": 9.4,
+      "end": 11.6,
+      "source": "https://pixabay.com/videos/id-217512/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_131517",
+      "ss": 1.5,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "at": 2.2,
+      "start": 11.6,
+      "end": 13.666666666666666,
+      "source": "https://pixabay.com/videos/id-131517/"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 13.668,
+    "end": 19.759,
+    "narration": "匂いにも敏感で、嗅覚のための遺伝子は、約、二千個。人間の、約、ごばいです。",
+    "subtitle": "匂いにも敏感で、嗅覚のための遺伝子は約2000個。人間の約5倍です。",
+    "kana": "ニオ'イニモ/ビンカンデ'、キュウカクノ'/タメ'ノ/イデ'ンシワ、ヤ'ク、ニセ'ンコ、ニンゲンノ'、ヤ'ク、ゴ'バイデ_ス",
+    "purpose": "長所",
+    "references": [
+     "smell"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_47",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.3,
+       0.4
+      ],
+      "start": 13.666666666666666,
+      "end": 15.666666666666666,
+      "source": "https://www.inaturalist.org/observations/68413666"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 2.0,
+      "opt": {
+       "top": "匂いを感じる遺伝子",
+       "n": "約2000個",
+       "sub": "人間は約400個",
+       "head": "ミス報告書"
+      },
+      "start": 15.666666666666666,
+      "end": 17.966666666666665,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_126213",
+      "ss": 2,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 4.3,
+      "start": 17.966666666666665,
+      "end": 19.933333333333334,
+      "source": "https://pixabay.com/videos/id-126213/"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 19.939,
+    "end": 24.472,
+    "narration": "脳の重さは、4キロから6キロ。陸の動物の中で、一番の大きさです。",
+    "subtitle": "脳の重さは4キロから6キロ。陸の動物の中で一番の大きさです。",
+    "kana": "ノ'オノ/オモ'サワ、ヨン'キロカラ/ロッ'キロ、リクノ'/ドオブツノ'/ナ'カデ、イチ'バンノ/オオキ'サデ_ス",
+    "purpose": "長所",
+    "references": [
+     "san"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_91",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.35
+      ],
+      "start": 19.933333333333334,
+      "end": 22.333333333333332,
+      "source": "https://www.inaturalist.org/observations/383607203"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_180699",
+      "ss": 12,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.4,
+      "start": 22.333333333333332,
+      "end": 24.666666666666668,
+      "source": "https://pixabay.com/videos/id-180699/"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 24.652,
+    "end": 30.017,
+    "narration": "そんな、強くて賢いゾウですが、大人のオスは、恋の季節になると、別人のように荒れます。",
+    "subtitle": "そんな強くて賢いゾウですが、大人のオスは恋の季節になると、別人のように荒れます。",
+    "kana": "ソンナ'、ツヨ'_クテ/カ_シコ'イ/ゾ'オデ_スガ、オトナノ'/オス'ワ、コ'イノ/キ'セツニ/ナ'ルト、ベツジンノ'/ヨ'オニ/アレマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "musth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_244242",
+      "ss": 3,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 24.666666666666668,
+      "end": 27.066666666666666,
+      "source": "https://pixabay.com/videos/id-244242/"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_133",
+      "zoom": [
+       1.1,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.35
+      ],
+      "at": 2.4,
+      "start": 27.066666666666666,
+      "end": 28.866666666666667,
+      "source": "https://www.inaturalist.org/observations/242147074"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_129",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.65,
+       0.4
+      ],
+      "at": 4.2,
+      "start": 28.866666666666667,
+      "end": 30.433333333333334,
+      "source": "https://www.inaturalist.org/observations/161041325"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 30.417,
+    "end": 32.476,
+    "narration": "男性ホルモンが、60倍。",
+    "subtitle": "男性ホルモンが60倍。",
+    "kana": "ダンセエホ'ルモンガ、ロクジュウ'バイ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "musth"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_38",
+      "zoom": [
+       1,
+       1.06
+      ],
+      "focus": [
+       0.5,
+       0.37
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "男性ホルモンが60倍",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 190
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 30.433333333333334,
+      "end": 33.166666666666664,
+      "source": "https://www.inaturalist.org/observations/21940485"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 33.176,
+    "end": 39.811,
+    "narration": "この状態はマストと呼ばれ、来る時期は、オスごとにバラバラ。多い個体では、ホルモンが、百四十倍になるとされます。",
+    "subtitle": "この状態はマストと呼ばれ、来る時期はオスごとにバラバラ。多い個体では、ホルモンが140倍になるとされます。",
+    "kana": "コノ'/ジョオタイワ'/マ'_ストト/ヨバレ'、ク'ル/ジ'キワ、オスゴトニ'/バラバ'ラ、オ'オイ/コタイデワ'、ホ'ルモンガ、ヒャク'/ヨンジュウ'バイニ/ナ'ルト/サレマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "musth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_180699",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 33.166666666666664,
+      "end": 35.166666666666664,
+      "source": "https://pixabay.com/videos/id-180699/"
+     },
+     {
+      "kind": "gfx",
+      "name": "hbar",
+      "at": 2.0,
+      "opt": {
+       "top": "オスのゾウの男性ホルモン(平均)",
+       "n": "60倍",
+       "head": "ミス報告書"
+      },
+      "start": 35.166666666666664,
+      "end": 37.36666666666667,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_100",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 4.2,
+      "start": 37.36666666666667,
+      "end": 40.0,
+      "source": "https://www.inaturalist.org/observations/254313160"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 39.991,
+    "end": 42.444,
+    "narration": "こうなるともう、判断能力が壊滅的です。",
+    "subtitle": "こうなるともう、判断能力が壊滅的です。",
+    "kana": "コオ'/ナ'ルト/モ'オ、ハンダンノ'オリョクガ/カイメツ'テキデ_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_91",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.62,
+       0.35
+      ],
+      "start": 40.0,
+      "end": 41.7,
+      "source": "https://www.inaturalist.org/observations/383607203"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_91",
+      "zoom": [
+       1.7,
+       1.9
+      ],
+      "focus": [
+       0.62,
+       0.35
+      ],
+      "at": 1.7,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "乗っ取られ中",
+        "at": 0.4,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 120
+       }
+      ],
+      "start": 41.7,
+      "end": 42.8,
+      "source": "https://www.inaturalist.org/observations/383607203"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 42.794,
+    "end": 48.501,
+    "narration": "しかもこの時期は、目と耳のあいだから、匂いの強い、ドロドロの汁が流れ出て、顔をつたっていきます。",
+    "subtitle": "しかもこの時期は、目と耳の間から、匂いの強いドロドロの汁が流れ出て、顔をつたっていきます。",
+    "kana": "_シカ'モ/コノ'/ジ'キワ、メ'ト/ミミ'ノ/アイダカラ'、ニオ'イノ/ツヨ'イ、ドロ'ドロノ/シ'ルガ/ナガレデ'テ、カオオ'/_ツタッテ'/イキマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "temporal",
+     "wild"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_38",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.3
+      ],
+      "start": 42.8,
+      "end": 44.5,
+      "source": "https://www.inaturalist.org/observations/21940485"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_114",
+      "zoom": [
+       1,
+       1.25
+      ],
+      "focus": [
+       0.52,
+       0.5
+      ],
+      "at": 1.7,
+      "start": 44.5,
+      "end": 46.8,
+      "source": "https://www.inaturalist.org/observations/395056938"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_31773",
+      "ss": 5,
+      "zoom": [
+       1.5,
+       1.56
+      ],
+      "focus": [
+       0.65,
+       0.4
+      ],
+      "at": 4.0,
+      "start": 46.8,
+      "end": 48.666666666666664,
+      "source": "https://pixabay.com/videos/id-31773/"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 48.681,
+    "end": 52.307,
+    "narration": "恋をすると、顔から汁が出るとは、普通に、きしょくわるいです。",
+    "subtitle": "恋をすると顔から汁が出るとは、普通に気色悪いです。",
+    "kana": "コ'イオ/スルト'、カオカラ'/シ'ルガ/デ'ルトワ、_フツウニ'、_キショ'クワルイデ_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_114",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "start": 48.666666666666664,
+      "end": 50.56666666666667,
+      "source": "https://www.inaturalist.org/observations/395056938"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_27",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.35,
+       0.12
+      ],
+      "at": 1.9,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "気色悪い",
+        "at": 0.5,
+        "x": 0.78,
+        "y": 0.3,
+        "size": 150
+       }
+      ],
+      "start": 50.56666666666667,
+      "end": 52.666666666666664,
+      "source": "https://www.inaturalist.org/observations/207112716"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 52.657,
+    "end": 56.508,
+    "narration": "さらに、匂いのきついオシッコまで、ポタポタと、垂れ流しにします。",
+    "subtitle": "さらに、匂いのきついオシッコまで、ポタポタと垂れ流しにします。",
+    "kana": "サ'ラニ、ニオ'イノ/_キツイ'/オシ'ッコマデ、ポ'タポタト、タレナガシニ'/シマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "wild",
+     "poole"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_123027",
+      "ss": 3,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 52.666666666666664,
+      "end": 54.86666666666667,
+      "source": "https://pixabay.com/videos/id-123027/"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_72",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 2.2,
+      "start": 54.86666666666667,
+      "end": 56.7,
+      "source": "https://www.inaturalist.org/observations/234243850"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 56.688,
+    "end": 59.717,
+    "narration": "好きな相手に会いに行くのに、清潔感が、ゼロです。",
+    "subtitle": "好きな相手に会いに行くのに、清潔感がゼロです。",
+    "kana": "_スキ'ナ/アイテ'ニ/アイニ'/イク'ノニ、セエケツ'カンガ、ゼ'ロデ_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_180699",
+      "ss": 18,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 56.7,
+      "end": 58.3,
+      "source": "https://pixabay.com/videos/id-180699/"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_100",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.6,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "清潔感ゼロ",
+        "at": 0.4,
+        "x": 0.24,
+        "y": 0.3,
+        "size": 140
+       }
+      ],
+      "start": 58.3,
+      "end": 60.06666666666667,
+      "source": "https://www.inaturalist.org/observations/254313160"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 60.067,
+    "end": 68.633,
+    "narration": "年上のオスがいない、南アフリカの公園では、早くにマストに入った若いオスたちが、五年で、サイを、よんじゅっとう以上も、死なせてしまいました。",
+    "subtitle": "年上のオスがいない南アフリカの公園では、早くにマストに入った若いオスたちが、5年でサイを40頭以上も◯なせてしまいました。",
+    "kana": "トシウエノ'/オス'ガ/イナイ'、ミナミア'フリカノ/コオエンデワ'、ハ'ヤクニ/マ'_ストニ/ハ'イッタ/ワカ'イ/オス'タチガ、ゴ'ネンデ、サ'イオ、ヨン'/ジュ'ッ/ト'ウ/イ'ジョオモ、シナセテ'/シマイマ'_シタ",
+    "purpose": "短所4",
+    "references": [
+     "rhino",
+     "early"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_22",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 60.06666666666667,
+      "end": 62.46666666666667,
+      "source": "https://www.inaturalist.org/observations/14133261"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_129",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.65,
+       0.45
+      ],
+      "at": 2.4,
+      "start": 62.46666666666667,
+      "end": 64.46666666666667,
+      "source": "https://www.inaturalist.org/observations/161041325"
+     },
+     {
+      "kind": "photo",
+      "asset": "sa_12",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.4,
+      "start": 64.46666666666667,
+      "end": 66.46666666666667,
+      "source": "https://www.inaturalist.org/observations/264715933"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 6.4,
+      "opt": {
+       "top": "命を落としたサイ",
+       "n": "40頭以上",
+       "sub": "1990年代・南アフリカの公園",
+       "head": "ミス報告書"
+      },
+      "start": 66.46666666666667,
+      "end": 69.03333333333333,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 69.033,
+    "end": 70.558,
+    "narration": "サイに、やつあたり。",
+    "subtitle": "サイに八つ当たり。",
+    "kana": "サ'イニ、ヤツアタリ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "rhino",
+     "early"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sa_8",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "サイに八つ当たり",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 210
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 69.03333333333333,
+      "end": 71.26666666666667,
+      "source": "https://www.inaturalist.org/observations/330772156"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 71.258,
+    "end": 74.447,
+    "narration": "何の関係もないサイを巻き込むとは、自分勝手の極みです。",
+    "subtitle": "何の関係もないサイを巻き込むとは、自分勝手の極みです。",
+    "kana": "ナ'ニノ/カンケエモ'/ナ'イ/サ'イオ/マ_キコ'ムトワ、ジブンカ'ッテノ/キワミ'デ_ス",
+    "purpose": "悪口4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sa_55",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 71.26666666666667,
+      "end": 73.16666666666667,
+      "source": "https://www.inaturalist.org/observations/334761178"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_130",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 1.9,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "迷惑",
+        "at": 0.4,
+        "x": 0.82,
+        "y": 0.25,
+        "size": 170
+       }
+      ],
+      "start": 73.16666666666667,
+      "end": 74.8,
+      "source": "https://www.inaturalist.org/observations/161041325"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 74.797,
+    "end": 79.0,
+    "narration": "二百五十キロを持ち上げる鼻があっても、自分のオシッコは垂らしっぱなしです。",
+    "subtitle": "250キロを持ち上げる鼻があっても、自分のオシッコは垂らしっぱなしです。",
+    "kana": "ニヒャク'/ゴジュッ'キロオ/モチアゲル'/ハナガ'/ア'ッテモ、ジブンノ'/オシ'ッコワ/タラシッパ'ナシデ_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "san",
+     "wild"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_217512",
+      "ss": 11,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.4,
+       0.6
+      ],
+      "start": 74.8,
+      "end": 76.9,
+      "source": "https://pixabay.com/videos/id-217512/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_123027",
+      "ss": 14,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.1,
+      "start": 76.9,
+      "end": 79.2,
+      "source": "https://pixabay.com/videos/id-123027/"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 79.2,
+    "end": 83.104,
+    "narration": "匂いの遺伝子が人間のごばいもあるのに、自分の臭さには知らん顔です。",
+    "subtitle": "匂いの遺伝子が人間の5倍もあるのに、自分の臭さには知らん顔です。",
+    "kana": "ニオ'イノ/イデ'ンシガ/ニンゲンノ'/ゴ'バイモ/ア'ルノニ、ジブンノ'/_クサ'サニワ/シラ'ンカオデ_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "smell",
+     "wild"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_47",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.3,
+       0.35
+      ],
+      "start": 79.2,
+      "end": 81.7,
+      "source": "https://www.inaturalist.org/observations/68413666"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_81760",
+      "ss": 2,
+      "zoom": [
+       1.4,
+       1.456
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.5,
+      "start": 81.7,
+      "end": 83.3,
+      "source": "https://pixabay.com/videos/id-81760/"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 83.304,
+    "end": 87.133,
+    "narration": "りくで一番大きな脳みそも、この時期ばかりは、仕事をしていません。",
+    "subtitle": "陸で一番大きな脳みそも、この時期ばかりは仕事をしていません。",
+    "kana": "リク'デ/イチ'バン/オ'オキナ/ノオミ'ソモ、コノ'/ジ'キバカリワ、シゴトオ'/_シテ'/イマセ'ン",
+    "purpose": "たたみかけ3",
+    "references": [
+     "san"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_135",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.52,
+       0.4
+      ],
+      "start": 83.3,
+      "end": 85.3,
+      "source": "https://www.inaturalist.org/observations/258857871"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_126213",
+      "ss": 7,
+      "zoom": [
+       1.5,
+       1.56
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.0,
+      "start": 85.3,
+      "end": 87.33333333333333,
+      "source": "https://pixabay.com/videos/id-126213/"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 87.333,
+    "end": 91.931,
+    "narration": "よりによって、ろくトンの巨体で荒れるので、ご近所は、たまったものではありません。",
+    "subtitle": "よりによって6トンの巨体で荒れるので、ご近所はたまったものではありません。",
+    "kana": "ヨリ'ニヨッテ、ロク'トンノ/キョタイデ'/アレル'ノデ、ゴキ'ンジョワ、タマッタ'/モノデワアリマセ'ン",
+    "purpose": "たたみかけ4",
+    "references": [
+     "born",
+     "rhino"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_27",
+      "zoom": [
+       1.25,
+       1.35
+      ],
+      "focus": [
+       0.4,
+       0.12
+      ],
+      "start": 87.33333333333333,
+      "end": 89.73333333333333,
+      "source": "https://www.inaturalist.org/observations/207112716"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_38",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.28
+      ],
+      "at": 2.4,
+      "start": 89.73333333333333,
+      "end": 92.36666666666666,
+      "source": "https://www.inaturalist.org/observations/21940485"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 92.381,
+    "end": 97.33,
+    "narration": "それが、顔からも下からも、色々漏らして歩く、恋にのぼせた、暴れん坊、",
+    "subtitle": "それが、顔からも下からも色々漏らして歩く恋にのぼせた暴れん坊、",
+    "kana": "ソレガ'、カオカラモ'/_シタカラモ'、イロイロ'/モラ'_シテ/アル'ク、コ'イニ/ノボセタ'、アバレンボオ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_31773",
+      "ss": 8,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 92.36666666666666,
+      "end": 94.96666666666667,
+      "source": "https://pixabay.com/videos/id-31773/"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_133",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.56,
+       0.35
+      ],
+      "at": 2.6,
+      "start": 94.96666666666667,
+      "end": 97.73333333333333,
+      "source": "https://www.inaturalist.org/observations/242147074"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 97.73,
+    "end": 98.85,
+    "narration": "アフリカゾウです。",
+    "subtitle": "アフリカゾウです。",
+    "kana": "アフリカ'ゾオデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_135",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.52,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "アフリカゾウです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 210
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 97.73333333333333,
+      "end": 100.26666666666667,
+      "source": "https://www.inaturalist.org/observations/258857871"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.2,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.083,
+    "narration": "ゾウの赤ちゃんが、不器用すぎる。",
+    "subtitle": "ゾウの赤ちゃんが不器用すぎる。",
+    "kana": "ゾ'オノ/ア'カチャンガ、ブキ'ヨオ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_53",
+      "zoom": [
+       1.35,
+       1.42
+      ],
+      "focus": [
+       0.52,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ゾウの赤ちゃんが",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "不器用すぎる",
+        "x": 0.5,
+        "y": 0.8099999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.966666666666667,
+      "source": "https://www.inaturalist.org/observations/138520307"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.983,
+    "end": 8.615,
+    "narration": "この、鼻をぶら下げた生き物は、ゾウの赤ちゃんで、生まれた時から、約、ひゃっきろもあります。",
+    "subtitle": "この鼻をぶら下げた生き物はゾウの赤ちゃんで、生まれた時から約100キロもあります。",
+    "kana": "コノ'、ハナオ'/ブラサゲタ'/イキ'モノワ、ゾ'オノ/ア'カチャンデ、ウマレタ'/トキ'カラ、ヤ'ク、ヒャッ'/キ'ロモ/アリマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "calfw"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_154",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.52,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ゾウの赤ちゃん",
+        "x": 0.3,
+        "y": 0.2
+       }
+      ],
+      "start": 2.966666666666667,
+      "end": 4.566666666666666,
+      "source": "https://www.inaturalist.org/observations/68263125"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_363512",
+      "ss": 1.5,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.42,
+       0.6
+      ],
+      "at": 1.6,
+      "start": 4.566666666666666,
+      "end": 6.166666666666667,
+      "source": "https://pixabay.com/videos/id-363512/"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 3.2,
+      "opt": {
+       "top": "生まれた時の体重",
+       "n": "約100キロ",
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 6.166666666666667,
+      "end": 8.8,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.795,
+    "end": 13.083,
+    "narration": "そんな、立派な体で生まれますが、自慢の鼻を、まるで使いこなせません。",
+    "subtitle": "そんな立派な体で生まれますが、自慢の鼻をまるで使いこなせません。",
+    "kana": "ソンナ'、リッパナ'/カラダデ'/ウマレマ'_スガ、ジマンノ'/ハナオ'、マルデ'/_ツカイコナセマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "calf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_361057",
+      "ss": 4,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.42,
+       0.6
+      ],
+      "start": 8.8,
+      "end": 11.2,
+      "source": "https://pixabay.com/videos/id-361057/"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_47",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "at": 2.4,
+      "start": 11.2,
+      "end": 13.466666666666667,
+      "source": "https://www.inaturalist.org/observations/68413666"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 13.483,
+    "end": 15.328,
+    "narration": "鼻が、ただの、かざり。",
+    "subtitle": "鼻がただの飾り。",
+    "kana": "ハナガ'、タ'ダノ、カザリ'",
+    "purpose": "特大テロップ",
+    "references": [
+     "calf"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_55",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.72,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "鼻がただの",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 170
+       },
+       {
+        "type": "impact",
+        "text": "飾り",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 240
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 13.466666666666667,
+      "end": 16.033333333333335,
+      "source": "https://www.inaturalist.org/observations/249854665"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 16.028,
+    "end": 21.745,
+    "narration": "ゾウの鼻には、約、四万もの筋肉があるとされ、動かし方は、いちから覚えるしかありません。",
+    "subtitle": "ゾウの鼻には約4万もの筋肉があるとされ、動かし方は一から覚えるしかありません。",
+    "kana": "ゾ'オノ/ハナニワ'、ヤ'ク、ヨンマ'ンモノ/キ'ンニクガ/ア'ルト/サレ'、ウゴカシ'カタワ、イ'_チカラ/オボエ'ル_シカ/アリマセ'ン",
+    "purpose": "短所1",
+    "references": [
+     "calf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "num",
+      "opt": {
+       "top": "ゾウの鼻の筋肉",
+       "n": "約4万",
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 16.033333333333335,
+      "end": 17.933333333333334,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_90",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 1.9,
+      "start": 17.933333333333334,
+      "end": 19.933333333333334,
+      "source": "https://www.inaturalist.org/observations/383607203"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_363512",
+      "ss": 12,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.48,
+       0.6
+      ],
+      "at": 3.9,
+      "start": 19.933333333333334,
+      "end": 21.933333333333334,
+      "source": "https://pixabay.com/videos/id-363512/"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 21.925,
+    "end": 25.669,
+    "narration": "生まれつき付いているのに、練習が必要とは、先が思いやられます。",
+    "subtitle": "生まれつき付いているのに練習が必要とは、先が思いやられます。",
+    "kana": "ウマレ_ツキ'/ツ'イテ/イル'ノニ、レンシュウガ'/_ヒツヨオトワ'、サキガ'/オモイヤラレマ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_154",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 21.933333333333334,
+      "end": 23.833333333333332,
+      "source": "https://www.inaturalist.org/observations/68263125"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_55",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.75,
+       0.35
+      ],
+      "at": 1.9,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "先が不安",
+        "at": 0.4,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 150
+       }
+      ],
+      "start": 23.833333333333332,
+      "end": 25.966666666666665,
+      "source": "https://www.inaturalist.org/observations/249854665"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 25.969,
+    "end": 30.929,
+    "narration": "アメリカの動物園の子ゾウは、鼻がフニャフニャのまま、エサに、顔から突っ込みました。",
+    "subtitle": "アメリカの動物園の子ゾウは、鼻がフニャフニャのまま、エサに顔から突っ込みました。",
+    "kana": "アメリカノ'/ドオブツ'エンノ/コ'ゾオワ、ハナガ'/フニャフニャノ'/ママ'、エサ'ニ、カオカラ'/ツッコミマ'_シタ",
+    "purpose": "短所2",
+    "references": [
+     "calf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_53",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 25.966666666666665,
+      "end": 28.466666666666665,
+      "source": "https://www.inaturalist.org/observations/138520307"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_363512",
+      "ss": 8.5,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.42,
+       0.6
+      ],
+      "at": 2.5,
+      "start": 28.466666666666665,
+      "end": 31.233333333333334,
+      "source": "https://pixabay.com/videos/id-363512/"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 31.229,
+    "end": 36.189,
+    "narration": "それが、長い鼻をぶら下げて、使い方を知らない、筋金入りの、ドジっこ、",
+    "subtitle": "それが、長い鼻をぶら下げて使い方を知らない筋金入りのドジっ子、",
+    "kana": "ソレガ'、ナガ'イ/ハナオ'/ブラサゲテ'、_ツカイカタオ'/シラナイ'、スジガネイリノ'、ドジッコ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_361057",
+      "ss": 14,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.48,
+       0.6
+      ],
+      "start": 31.233333333333334,
+      "end": 33.833333333333336,
+      "source": "https://pixabay.com/videos/id-361057/"
+     },
+     {
+      "kind": "photo",
+      "asset": "zo_90",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.6,
+       0.35
+      ],
+      "at": 2.6,
+      "start": 33.833333333333336,
+      "end": 36.5,
+      "source": "https://www.inaturalist.org/observations/383607203"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 36.489,
+    "end": 38.004,
+    "narration": "ゾウの、赤ちゃんです。",
+    "subtitle": "ゾウの赤ちゃんです。",
+    "kana": "ゾ'オノ、ア'カチャンデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "zo_53",
+      "zoom": [
+       1.45,
+       1.6
+      ],
+      "focus": [
+       0.52,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ゾウの",
+        "x": 0.5,
+        "y": 0.66,
+        "size": 190
+       },
+       {
+        "type": "impact",
+        "text": "赤ちゃんです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 170
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 36.5,
+      "end": 39.2,
+      "source": "https://www.inaturalist.org/observations/138520307"
+     }
+    ]
+   }
+  ]
+ }
+}

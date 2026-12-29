@@ -1,0 +1,98 @@
+{
+ "pid": "017_peacock",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "017_peacock-main",
+   "type": "regularVideo",
+   "title": "クジャクのナンパがズルすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/017_peacock/main.mp4",
+    "bytes": 62146985,
+    "sha256": "f4a8cc9564ea8650dd65cabc32c0416ef26f13aba34c72a1a6ab2ee249f80ed9"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/017_peacock/thumbnail_01.png",
+    "bytes": 1832441,
+    "sha256": "a527d5699b025d31bea76b88104b6260ce9cdbc8afce078c2dc443aa43678030"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/017_peacock/description.txt",
+   "description": "1.5メートルの飾り羽を広げる、鳥の世界でも有名な美形、クジャク。\nところが、近くにメスがいないのに、交尾の時の大声を出すオスがいます。\nしかも、その嘘が効いてしまうという、ズルすぎるナンパを解説しました。\n\n※約14%という数字は、本物と嘘を合わせた全ての大声で、出す前と後を比べたものです。飾り羽の数は資料によって差があります。目線の研究は、メスが近くにいる時の話です。羽の上のほうは、遠くからの目印に役立つと考えられています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#クジャク #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "クジャク",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "017_peacock-shorts",
+   "type": "short",
+   "title": "クジャクのケンカ相手がおかしすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/017_peacock/shorts.mp4",
+    "bytes": 13187478,
+    "sha256": "25a4f6cbff7bc54ee4e9968365e088607bffda0d067ba25829461b5deb589305"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/017_peacock/description_shorts.txt",
+   "description": "ナワバリに入ったライバルを追い払う、勇ましいクジャクのオス。\nところがカナダの住宅街では、車に映った自分と戦っていました。\n\n※車に映った自分をライバルと勘違いしたというのは、住民や報道の見方です。被害額は海外の報道によるものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#クジャク #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "クジャク",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "017_peacock-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/017_peacock/shorts.mp4",
+    "bytes": 13187478,
+    "sha256": "25a4f6cbff7bc54ee4e9968365e088607bffda0d067ba25829461b5deb589305"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/017_peacock/cover_shorts.png",
+    "bytes": 2566001,
+    "sha256": "4111bcca0f4fccf907de0225215abd9e86682abeb4a85f543fb4ce02baa79a31"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/017_peacock/caption_sns.txt",
+   "caption": "クジャクのケンカ相手がおかしすぎる\n\nナワバリに入ったライバルを追い払う、勇ましいクジャクのオス。\nところがカナダの住宅街では、車に映った自分と戦っていました。\n\n※車に映った自分をライバルと勘違いしたというのは、住民や報道の見方です。被害額は海外の報道によるものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#クジャク #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "017_peacock-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/017_peacock/shorts.mp4",
+    "bytes": 13187478,
+    "sha256": "25a4f6cbff7bc54ee4e9968365e088607bffda0d067ba25829461b5deb589305"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/017_peacock/cover_shorts.png",
+    "bytes": 2566001,
+    "sha256": "4111bcca0f4fccf907de0225215abd9e86682abeb4a85f543fb4ce02baa79a31"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/017_peacock/caption_sns.txt",
+   "caption": "クジャクのケンカ相手がおかしすぎる\n\nナワバリに入ったライバルを追い払う、勇ましいクジャクのオス。\nところがカナダの住宅街では、車に映った自分と戦っていました。\n\n※車に映った自分をライバルと勘違いしたというのは、住民や報道の見方です。被害額は海外の報道によるものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#クジャク #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

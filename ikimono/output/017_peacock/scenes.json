@@ -1,0 +1,1619 @@
+{
+ "main": {
+  "duration": 103.52,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 1.933,
+    "narration": "クジャクのナンパが、ズルすぎる。",
+    "subtitle": "クジャクのナンパがズルすぎる。",
+    "kana": "クジャクノ'/ナンパガ'、ズルスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ku_2",
+      "zoom": [
+       1.3,
+       1.36
+      ],
+      "focus": [
+       0.53,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "クジャクのナンパが",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "ズルすぎる",
+        "x": 0.5,
+        "y": 0.87,
+        "size": 220,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.8333333333333335,
+      "source": "https://www.inaturalist.org/observations/226862836"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.833,
+    "end": 8.583,
+    "narration": "この、着飾りすぎた生き物は、クジャクと言い、オスの飾り羽の長さは、約、1.5メートルです。",
+    "subtitle": "この着飾りすぎた生き物はクジャクと言い、オスの飾り羽の長さは約1.5メートルです。",
+    "kana": "コノ'、_キカザ'リスギタ/イキ'モノワ、クジャ_クト'/イイ'、オス'ノ/カザリ'ワノ/ナガ'サワ、ヤ'ク、イ'ッテン/ゴメ'エトルデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "pbs"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_112877",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：クジャク",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 2.8333333333333335,
+      "end": 5.033333333333333,
+      "source": "https://pixabay.com/videos/id-112877/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_71",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 2.2,
+      "start": 5.033333333333333,
+      "end": 6.933333333333334,
+      "source": "https://www.inaturalist.org/observations/118284246"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 4.1,
+      "opt": {
+       "top": "オスの飾り羽の長さ",
+       "n": "約1.5メートル",
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 6.933333333333334,
+      "end": 8.766666666666667,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 8.763,
+    "end": 13.637,
+    "narration": "その数は、200本以上とも言われ、広げると、目玉模様が、ずらりと並びます。",
+    "subtitle": "その数は200本以上とも言われ、広げると、目玉模様がずらりと並びます。",
+    "kana": "ソノ'/カ'ズワ、ニヒャッ'ポン/イ'ジョオトモ/イワレ'、ヒロゲルト'、メダマモ'ヨオガ、ズラ'リト/ナラビマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "azk"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "num",
+      "opt": {
+       "top": "飾り羽の数",
+       "n": "200本以上",
+       "sub": "数え方で差があります",
+       "head": "ミス報告書"
+      },
+      "start": 8.766666666666667,
+      "end": 10.966666666666667,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_77790",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.2,
+      "start": 10.966666666666667,
+      "end": 13.833333333333334,
+      "source": "https://pixabay.com/videos/id-77790/"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 13.817,
+    "end": 19.321,
+    "narration": "しかも飾り羽は、毎年、はえかわります。毎年、新しい衣装に、着替えているのです。",
+    "subtitle": "しかも飾り羽は毎年生え替わります。毎年、新しい衣装に着替えているのです。",
+    "kana": "_シカ'モ/カザリ'ワワ、マイトシ'、ハ'エ/カワリマ'_ス、マイトシ'、アタラシ'イ/イ'ショオニ、キガエテ'/イル'/ノデ'_ス",
+    "purpose": "長所",
+    "references": [
+     "molt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_120285",
+      "ss": 9,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 13.833333333333334,
+      "end": 16.833333333333332,
+      "source": "https://pixabay.com/videos/id-120285/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_57",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "at": 3.0,
+      "start": 16.833333333333332,
+      "end": 19.5,
+      "source": "https://www.inaturalist.org/observations/104697658"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 19.501,
+    "end": 24.952,
+    "narration": "その羽を大きく広げて、小刻みに震わせる求愛は、鳥の世界でも、有名な美しさです。",
+    "subtitle": "その羽を大きく広げて小刻みに震わせる求愛は、鳥の世界でも有名な美しさです。",
+    "kana": "ソノ'/ハネオ'/オ'オ_キクヒロゲテ、コキ'ザミニ/フルワセル'/キュウアイワ'、トリノ'/セ'カイデモ、ユウメエナ'/ウ_ツクシ'サデ_ス",
+    "purpose": "長所",
+    "references": [
+     "eye"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_86001",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.4,
+       0.6
+      ],
+      "start": 19.5,
+      "end": 22.3,
+      "source": "https://pixabay.com/videos/id-86001/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_112877",
+      "ss": 7,
+      "zoom": [
+       1.4,
+       1.456
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 2.8,
+      "start": 22.3,
+      "end": 25.133333333333333,
+      "source": "https://pixabay.com/videos/id-112877/"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 25.132,
+    "end": 29.751,
+    "narration": "そんな、誰もが認める美しさのクジャクですが、メスの誘い方が、反則です。",
+    "subtitle": "そんな誰もが認める美しさのクジャクですが、メスの誘い方が反則です。",
+    "kana": "ソンナ'、ダ'レモガ/ミトメル'/ウ_ツクシ'サノ/クジャクデ'_スガ、メ'スノ/サソイ'カタガ、ハンソクデ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "fake"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ku_52",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 25.133333333333333,
+      "end": 27.933333333333334,
+      "source": "https://www.inaturalist.org/observations/33310849"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_205373",
+      "ss": 2.6,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.8,
+      "start": 27.933333333333334,
+      "end": 30.166666666666668,
+      "source": "https://pixabay.com/videos/id-205373/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 30.151,
+    "end": 31.452,
+    "narration": "モテている、ふり。",
+    "subtitle": "モテているふり。",
+    "kana": "モテ'テ/イル'、フリ'",
+    "purpose": "特大テロップ1",
+    "references": [
+     "fake"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ku_98",
+      "zoom": [
+       1,
+       1.06
+      ],
+      "focus": [
+       0.42,
+       0.66
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "モテているふり",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 220
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 30.166666666666668,
+      "end": 32.166666666666664,
+      "source": "https://www.inaturalist.org/observations/106844036"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 32.152,
+    "end": 39.363,
+    "narration": "オスは、交尾をする時に、特別な大声を出します。ところが、近くにメスがいないのに、同じ声を出すオスが、いるのです。",
+    "subtitle": "オスは交尾をする時に特別な大声を出します。ところが、近くにメスがいないのに同じ声を出すオスがいるのです。",
+    "kana": "オス'ワ、コ'オビオ/スル'/トキ'ニ、トクベツナ'/オオゴ'エオ/ダシマ'_ス、トコロ'ガ、チ'カクニ/メ'スガ/イナイ'ノニ、オナジ'/コ'エオ/ダ'ス/オス'ガ、イル'/ノデ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "fake"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_80687",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 32.166666666666664,
+      "end": 34.666666666666664,
+      "source": "https://pixabay.com/videos/id-80687/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_98",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.5,
+      "start": 34.666666666666664,
+      "end": 36.96666666666667,
+      "source": "https://www.inaturalist.org/observations/106844036"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_210837",
+      "ss": 3,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.65,
+       0.4
+      ],
+      "at": 4.8,
+      "start": 36.96666666666667,
+      "end": 39.53333333333333,
+      "source": "https://pixabay.com/videos/id-210837/"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 39.543,
+    "end": 43.713,
+    "narration": "ありもしない恋の話を、大声で言いふらす、見栄っ張りの、嘘つきです。",
+    "subtitle": "ありもしない恋の話を大声で言いふらす、見栄っ張りの嘘つきです。",
+    "kana": "ア'リモ/シナイ'/コ'イノ/ハナシ'オ、オオゴ'エデ/イイフラ'ス、ミエッパリ'ノ、ウソ'_ツキデ_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_80687",
+      "ss": 18,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 39.53333333333333,
+      "end": 41.733333333333334,
+      "source": "https://pixabay.com/videos/id-80687/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_137",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 2.2,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "嘘つき",
+        "at": 0.4,
+        "x": 0.78,
+        "y": 0.3,
+        "size": 180
+       }
+      ],
+      "start": 41.733333333333334,
+      "end": 44.06666666666667,
+      "source": "https://www.inaturalist.org/observations/287749990"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 44.063,
+    "end": 49.781,
+    "narration": "二千十四年の研究では、記録された交尾の声の約、さんぶんのいちが、相手のいない嘘の声でした。",
+    "subtitle": "2014年の研究では、記録された交尾の声の約3分の1が、相手のいない嘘の声でした。",
+    "kana": "ニセン'ジュウ/ヨ'ネンノ/ケンキュウデワ'、キロ_ク'/サレタ'/コ'オビノ/コ'エノ/ヤ'ク、サンブンノ'/イ'チガ、アイテ'ノ/イナイ'/ウ'ソノ/コ'エデ_シタ",
+    "purpose": "短所2",
+    "references": [
+     "fake"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_210837",
+      "ss": 16,
+      "zoom": [
+       1.4,
+       1.456
+      ],
+      "focus": [
+       0.65,
+       0.4
+      ],
+      "start": 44.06666666666667,
+      "end": 46.46666666666667,
+      "source": "https://pixabay.com/videos/id-210837/"
+     },
+     {
+      "kind": "gfx",
+      "name": "pie",
+      "at": 2.4,
+      "opt": {
+       "top": "記録された交尾の声(2014年の研究)",
+       "k": 0.333,
+       "a": "嘘",
+       "n": "約1/3",
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 46.46666666666667,
+      "end": 49.96666666666667,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 49.961,
+    "end": 52.275,
+    "narration": "ここまで来ると、信用のかけらもありません。",
+    "subtitle": "ここまで来ると、信用のかけらもありません。",
+    "kana": "ココマ'デ/ク'ルト、シンヨオノ'/カケラモアリマセ'ン",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_103365",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 49.96666666666667,
+      "end": 51.766666666666666,
+      "source": "https://pixabay.com/videos/id-103365/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_90",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 1.8,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "信用ゼロ",
+        "at": 0.4,
+        "x": 0.25,
+        "y": 0.3,
+        "size": 160
+       }
+      ],
+      "start": 51.766666666666666,
+      "end": 52.63333333333333,
+      "source": "https://www.inaturalist.org/observations/193382684"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 52.625,
+    "end": 60.199,
+    "narration": "腹が立つことに、嘘も混じったこの大声は、効きます。鳴いたあとは、メスが来る確率が、約、14パーセント高くなりました。",
+    "subtitle": "腹が立つことに、嘘も混じったこの大声は効きます。鳴いた後は、メスが来る確率が約14%高くなりました。",
+    "kana": "ハラ'ガ/タ'_ツ/コト'ニ、ウ'ソモ/マジ'ッタ/コノ'/オオゴ'エワ、_キキマ'_ス、ナイタ'/ア'トワ、メ'スガ/ク'ル/カクリツガ'、ヤ'ク、ジュウ'/ヨンパアセ'ント/タカクナリマ'_シタ",
+    "purpose": "短所3",
+    "references": [
+     "fakenews"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ku_62",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 52.63333333333333,
+      "end": 54.833333333333336,
+      "source": "https://www.inaturalist.org/observations/145968317"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_129",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.3
+      ],
+      "at": 2.2,
+      "start": 54.833333333333336,
+      "end": 56.93333333333333,
+      "source": "https://www.inaturalist.org/observations/184481985"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 4.3,
+      "opt": {
+       "top": "大声の後にメスが来る確率",
+       "n": "約14%アップ",
+       "sub": "本物と嘘の声を合わせた結果",
+       "head": "ミス報告書"
+      },
+      "start": 56.93333333333333,
+      "end": 60.36666666666667,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 60.379,
+    "end": 63.291,
+    "narration": "嘘で客を呼び込む、たちの悪い、詐欺師です。",
+    "subtitle": "嘘で客を呼び込む、たちの悪い詐欺師です。",
+    "kana": "ウ'ソデ/キャクオ'/ヨビコ'ム、タ'チノ/ワル'イ、サギ'シデ_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ku_114",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.35,
+       0.35
+      ],
+      "start": 60.36666666666667,
+      "end": 62.06666666666667,
+      "source": "https://www.inaturalist.org/observations/69858764"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_137",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "at": 1.7,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "詐欺師",
+        "at": 0.3,
+        "x": 0.78,
+        "y": 0.3,
+        "size": 170
+       }
+      ],
+      "start": 62.06666666666667,
+      "end": 63.63333333333333,
+      "source": "https://www.inaturalist.org/observations/287749990"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 63.641,
+    "end": 70.83,
+    "narration": "では、自慢の羽はどうか。近くのメスの目線を調べると、主に見ていたのは羽の下のほう。上は、ほとんど見ていませんでした。",
+    "subtitle": "では、自慢の羽はどうか。近くのメスの目線を調べると、主に見ていたのは羽の下のほう。上はほとんど見ていませんでした。",
+    "kana": "デ'ワ、ジマンノ'/ハネワ'/ド'オカ、チ'カクノ/メ'スノ/メセンオ'/シラベ'ルト、オ'モニ/ミ'テ/イタ'/ノワ'/ハネノ'/_シタノ'/ホ'オ、ウエワ'、ホト'ンド/ミ'テ/イマセ'ンデ_シタ",
+    "purpose": "短所4",
+    "references": [
+     "eye"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_205373",
+      "ss": 0.8,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 63.63333333333333,
+      "end": 67.03333333333333,
+      "source": "https://pixabay.com/videos/id-205373/"
+     },
+     {
+      "kind": "gfx",
+      "name": "gaze",
+      "at": 3.4,
+      "start": 67.03333333333333,
+      "end": 71.23333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 71.23,
+    "end": 73.577,
+    "narration": "近くでは、上を、ほぼ見ない。",
+    "subtitle": "近くでは上をほぼ見ない。",
+    "kana": "チ'カクデワ、ウエオ'、ホ'ボ/ミ'ナイ",
+    "purpose": "特大テロップ2",
+    "references": [
+     "eye"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ku_52",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "近くでは上をほぼ見ない",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 160
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 71.23333333333333,
+      "end": 74.26666666666667,
+      "source": "https://www.inaturalist.org/observations/33310849"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 74.277,
+    "end": 78.117,
+    "narration": "近くのメスに、羽の上のほうを素通りされる、残念すぎる男です。",
+    "subtitle": "近くのメスに羽の上のほうを素通りされる、残念すぎる男です。",
+    "kana": "チ'カクノ/メ'スニ、ハネノ'/ウエノ'/ホ'オオ/スドオリ'/サレル'、ザンネ'ン/スギ'ル/オトコ'デ_ス",
+    "purpose": "悪口4",
+    "references": [
+     "eye"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_112877",
+      "ss": 9.5,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 74.26666666666667,
+      "end": 76.46666666666667,
+      "source": "https://pixabay.com/videos/id-112877/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_23",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.2,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "残念な男",
+        "at": 0.4,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 160
+       }
+      ],
+      "start": 76.46666666666667,
+      "end": 78.46666666666667,
+      "source": "https://www.inaturalist.org/observations/184401253"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 78.467,
+    "end": 82.573,
+    "narration": "いってんごメートルの飾り羽があるのに、嘘の大声まで出す欲張りなオスがいます。",
+    "subtitle": "1.5メートルの飾り羽があるのに、嘘の大声まで出す欲張りなオスがいます。",
+    "kana": "イッテン'/ゴメ'エトルノ/カザリ'ワガ/ア'ルノニ、ウ'ソノ/オオゴ'エマデ/ダ'ス/ヨクバ'リナ/オス'ガ/イマ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "pbs",
+     "fake"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ku_136",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 78.46666666666667,
+      "end": 80.66666666666667,
+      "source": "https://www.inaturalist.org/observations/287749990"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_80687",
+      "ss": 12,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 2.2,
+      "start": 80.66666666666667,
+      "end": 82.76666666666667,
+      "source": "https://pixabay.com/videos/id-80687/"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 82.773,
+    "end": 86.667,
+    "narration": "200本以上の羽を広げても、中身の薄っぺらさは、隠せません。",
+    "subtitle": "200本以上の羽を広げても、中身の薄っぺらさは隠せません。",
+    "kana": "ニヒャッ'ポン/イ'ジョオノ/ハネオ'/ヒロゲテモ'、ナカ'ミノ/ウスッペラ'サワ、カ_クセマセ'ン",
+    "purpose": "たたみかけ2",
+    "references": [
+     "azk"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_77790",
+      "ss": 4.5,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 82.76666666666667,
+      "end": 85.06666666666666,
+      "source": "https://pixabay.com/videos/id-77790/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_117",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.3,
+      "start": 85.06666666666666,
+      "end": 86.86666666666666,
+      "source": "https://www.inaturalist.org/observations/254716699"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 86.867,
+    "end": 90.995,
+    "narration": "毎年新しくなるのは羽だけで、ねじ曲がった根性は、はえかわりません。",
+    "subtitle": "毎年新しくなるのは羽だけで、ねじ曲がった根性は生え替わりません。",
+    "kana": "マイトシ'/アタラシ'クナル/ノワ'/ハネダケデ'、ネ'ジ/マガ'ッタ/コ'ンジョオワ、ハ'エ/カワリマセ'ン",
+    "purpose": "たたみかけ3",
+    "references": [
+     "molt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_120285",
+      "ss": 2,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 86.86666666666666,
+      "end": 89.16666666666667,
+      "source": "https://pixabay.com/videos/id-120285/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_113",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.35,
+       0.35
+      ],
+      "at": 2.3,
+      "start": 89.16666666666667,
+      "end": 91.2,
+      "source": "https://www.inaturalist.org/observations/69858764"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 91.195,
+    "end": 95.781,
+    "narration": "よりによって、鳥の世界でも有名な美形が、モテる芝居を、しているのです。",
+    "subtitle": "よりによって、鳥の世界でも有名な美形が、モテる芝居をしているのです。",
+    "kana": "ヨリ'ニヨッテ、トリノ'/セ'カイデモ/ユウメエナ'/ビケエガ'、モテ'ル/シバイオ'、_シテ'/イル'/ノデ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "fake"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ku_52",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 91.2,
+      "end": 94.0,
+      "source": "https://www.inaturalist.org/observations/33310849"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_103365",
+      "ss": 7,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.8,
+      "start": 94.0,
+      "end": 96.23333333333333,
+      "source": "https://pixabay.com/videos/id-103365/"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 96.231,
+    "end": 100.978,
+    "narration": "それが、一人で叫んで、モテ男を気取る、見かけ倒しの、ナルシスト、",
+    "subtitle": "それが、一人で叫んでモテ男を気取る見かけ倒しのナルシスト、",
+    "kana": "ソレガ'、_ヒト'リデ/サケ'ンデ、モテオ'トコオ/キドル'、ミカケダオ'シノ、ナルシ'_スト",
+    "purpose": "締め",
+    "references": [
+     "fake"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_210837",
+      "ss": 24,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.62,
+       0.4
+      ],
+      "start": 96.23333333333333,
+      "end": 98.63333333333334,
+      "source": "https://pixabay.com/videos/id-210837/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_2",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.53,
+       0.45
+      ],
+      "at": 2.4,
+      "start": 98.63333333333334,
+      "end": 101.36666666666666,
+      "source": "https://www.inaturalist.org/observations/226862836"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 101.378,
+    "end": 102.125,
+    "narration": "クジャクです。",
+    "subtitle": "クジャクです。",
+    "kana": "クジャクデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ku_2",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.53,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "クジャクです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 240
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 101.36666666666666,
+      "end": 103.53333333333333,
+      "source": "https://www.inaturalist.org/observations/226862836"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.15,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.221,
+    "narration": "クジャクのケンカ相手が、おかしすぎる。",
+    "subtitle": "クジャクのケンカ相手がおかしすぎる。",
+    "kana": "クジャクノ'/ケンカア'イテガ、オカ_シスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ku_90",
+      "zoom": [
+       1.05,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "クジャクの",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 130,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "ケンカ相手が",
+        "x": 0.5,
+        "y": 0.755,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "おかしすぎる",
+        "x": 0.5,
+        "y": 0.84,
+        "size": 170,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.1333333333333333,
+      "source": "https://www.inaturalist.org/observations/193382684"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.121,
+    "end": 8.796,
+    "narration": "この、全身キラキラの生き物は、クジャクと言い、オスは、ナワバリに入ったライバルを、追い払います。",
+    "subtitle": "この全身キラキラの生き物はクジャクと言い、オスはナワバリに入ったライバルを追い払います。",
+    "kana": "コノ'、ゼンシンキラ'キラノ/イキ'モノワ、クジャ_クト'/イイ'、オス'ワ、ナワバリニ'/ハ'イッタ/ラ'イバルオ、オイハライマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "terr"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_77790",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：クジャク",
+        "x": 0.3,
+        "y": 0.2
+       }
+      ],
+      "start": 3.1333333333333333,
+      "end": 5.733333333333333,
+      "source": "https://pixabay.com/videos/id-77790/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_3",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 2.6,
+      "start": 5.733333333333333,
+      "end": 8.966666666666667,
+      "source": "https://www.inaturalist.org/observations/182017396"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.976,
+    "end": 12.891,
+    "narration": "そんな、勇ましいクジャクですが、戦う相手を、大きく間違えます。",
+    "subtitle": "そんな勇ましいクジャクですが、戦う相手を大きく間違えます。",
+    "kana": "ソンナ'、イサマシ'イ/クジャクデ'_スガ、タタカウ'/アイテ'オ、オオ_キクマチガエマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "car"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ku_5",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 8.966666666666667,
+      "end": 11.266666666666667,
+      "source": "https://www.inaturalist.org/observations/182017396"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_137",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "at": 2.3,
+      "start": 11.266666666666667,
+      "end": 13.3,
+      "source": "https://www.inaturalist.org/observations/287749990"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 13.291,
+    "end": 15.051,
+    "narration": "車に映った、自分。",
+    "subtitle": "車に映った自分。",
+    "kana": "クルマニ'/ウツ'ッタ、ジブン'",
+    "purpose": "特大テロップ",
+    "references": [
+     "car"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ku_74",
+      "zoom": [
+       1.15,
+       1.28
+      ],
+      "focus": [
+       0.47,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "車に映った",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 160
+       },
+       {
+        "type": "impact",
+        "text": "自分",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 240
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 13.3,
+      "end": 15.766666666666667,
+      "source": "https://www.inaturalist.org/observations/197620736"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 15.751,
+    "end": 21.532,
+    "narration": "カナダの住宅街では、ピカピカの車に映った姿をライバルと勘違いしたらしく、くちばしと爪で襲いました。",
+    "subtitle": "カナダの住宅街では、ピカピカの車に映った姿をライバルと勘違いしたらしく、くちばしと爪で襲いました。",
+    "kana": "カ'ナダノ/ジュウタク'ガイデワ、_ピカ'_ピカノ/クルマニ'/ウツ'ッタ/ス'ガタオ/ラ'イバルト/カンチ'ガイ/_シタラシ'ク、_クチバ_シト'/ツメデ'/オソイマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "car"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "kcar",
+      "start": 15.766666666666667,
+      "end": 19.966666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_90",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 4.2,
+      "start": 19.966666666666665,
+      "end": 21.7,
+      "source": "https://www.inaturalist.org/observations/193382684"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 21.712,
+    "end": 25.808,
+    "narration": "あれだけ着飾っておいて、自分の顔も知らないとは、救いようがありません。",
+    "subtitle": "あれだけ着飾っておいて自分の顔も知らないとは、救いようがありません。",
+    "kana": "アレダケ'/_キカザ'ッテ/オ'イテ、ジブンノ'/カオモ'/シラナイトワ'、_スクイヨオガ'/アリマセ'ン",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_80687",
+      "ss": 3,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.62,
+       0.5
+      ],
+      "start": 21.7,
+      "end": 23.7,
+      "source": "https://pixabay.com/videos/id-80687/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_137",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.36,
+       0.4
+      ],
+      "at": 2.0,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "救いなし",
+        "at": 0.4,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 160
+       }
+      ],
+      "start": 23.7,
+      "end": 26.1,
+      "source": "https://www.inaturalist.org/observations/287749990"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 26.108,
+    "end": 32.263,
+    "narration": "あるクジャクは、一羽で、高級車一台に、約、三千ポンドの傷を付けたと、報じられました。",
+    "subtitle": "あるクジャクは、1羽で高級車1台に約3000ポンドの傷を付けたと報じられました。",
+    "kana": "ア'ル/クジャクワ'、イチ'ワデ、コオキュウ'/クルマ'/イチ'ダイニ、ヤ'ク、サンゼンポ'ンドノ/キズオ'/_ツケ'タト、ホオジラレマ'_シタ",
+    "purpose": "短所2",
+    "references": [
+     "nz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ku_136",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 26.1,
+      "end": 28.7,
+      "source": "https://www.inaturalist.org/observations/287749990"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 2.6,
+      "opt": {
+       "top": "高級車1台の傷の被害(約)",
+       "n": "3000ポンド",
+       "sub": "海外の報道",
+       "head": "ミス報告書"
+      },
+      "start": 28.7,
+      "end": 32.56666666666667,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 32.563,
+    "end": 36.904,
+    "narration": "それが、自分に腹を立てて他人の車を傷だらけにするはた迷惑なおバカ、",
+    "subtitle": "それが、自分に腹を立てて他人の車を傷だらけにするはた迷惑なおバカ、",
+    "kana": "ソレガ'、ジブンニ'/ハラ'オ/タテ'テ/タニンノ'/クルマオ'/キズダ'ラケニ/スル'/ハタメ'エワクナ/オ'バカ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_103365",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.33,
+       0.5
+      ],
+      "start": 32.56666666666667,
+      "end": 35.166666666666664,
+      "source": "https://pixabay.com/videos/id-103365/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ku_113",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.3,
+       0.4
+      ],
+      "at": 2.6,
+      "start": 35.166666666666664,
+      "end": 37.2,
+      "source": "https://www.inaturalist.org/observations/69858764"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 37.204,
+    "end": 37.951,
+    "narration": "クジャクです。",
+    "subtitle": "クジャクです。",
+    "kana": "クジャクデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ku_90",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.56,
+       0.48
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "クジャクです",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 185
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 37.2,
+      "end": 39.166666666666664,
+      "source": "https://www.inaturalist.org/observations/193382684"
+     }
+    ]
+   }
+  ]
+ }
+}

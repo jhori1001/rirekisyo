@@ -1,0 +1,66 @@
+{
+ "cornell": {
+  "title": "Rock Pigeon Life History",
+  "url": "https://www.allaboutbirds.org/guide/Rock_Pigeon/lifehistory",
+  "publisher": "Cornell Lab of Ornithology",
+  "facts": [
+   "オスが材料を1本ずつ運び、メスが自分の下に敷いて薄い台にする",
+   "同じ巣を何度も使う。ヒナのフンを運び出さないので、巣はだんだん頑丈で重くなる",
+   "建物の棚や窓辺に巣を作る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "race": {
+  "title": "Homing pigeon / Pigeon racing",
+  "url": "https://en.wikipedia.org/wiki/Homing_pigeon",
+  "publisher": "Wikipedia",
+  "facts": [
+   "レースの距離は100〜1000km",
+   "965kmほどの距離で平均時速約97km"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "art": {
+  "title": "Pigeons' discrimination of paintings by Monet and Picasso",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1334394/",
+  "publisher": "Journal of the Experimental Analysis of Behavior (1995)",
+  "facts": [
+   "訓練したハトがモネとピカソの絵を見分けた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "cement": {
+  "title": "Why do pigeon nests look so shitty? An investigation",
+  "url": "https://defector.com/why-do-pigeon-nests-look-so-shitty-an-investigation",
+  "publisher": "Defector",
+  "facts": [
+   "フンがセメントのように巣を固める"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "tn": {
+  "title": "Rock Pigeon",
+  "url": "https://www.tn.gov/twra/wildlife/birds/grassland-and-shrub-birds/rock-pigeon.html",
+  "publisher": "Tennessee Wildlife Resources Agency",
+  "facts": [
+   "古い巣の上に新しい巣を重ねる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "bob": {
+  "title": "Why do pigeons bob their heads?",
+  "url": "https://www.livescience.com/why-pigeons-bob-heads.html",
+  "publisher": "Live Science",
+  "facts": [
+   "頭を前へ出し、体が追いつくまで止めて景色のブレを減らす",
+   "1978年の実験で、ルームランナーの上では首を振らなくなった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

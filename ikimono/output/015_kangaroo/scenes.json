@@ -1,0 +1,1694 @@
+{
+ "main": {
+  "duration": 96.38,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.221,
+    "narration": "カンガルーの袋が、汚すぎる。",
+    "subtitle": "カンガルーの袋が汚すぎる。",
+    "kana": "カンガ'ルウノ/_フクロ'ガ、_キタナスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_7",
+      "zoom": [
+       1.5,
+       1.56
+      ],
+      "focus": [
+       0.48,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カンガルーの袋が",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "汚すぎる",
+        "x": 0.5,
+        "y": 0.87,
+        "size": 240,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.1333333333333333,
+      "source": "https://www.inaturalist.org/observations/194620184"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.121,
+    "end": 8.764,
+    "narration": "この、跳ぶことしか頭になさそうな生き物は、カンガルーと言い、大きいオスは、90キロになります。",
+    "subtitle": "この跳ぶことしか頭になさそうな生き物はカンガルーと言い、大きいオスは90キロになります。",
+    "kana": "コノ'、トブ'/コト'_シカ/アタマ'ニ/ナサ'ソオナ/イキ'モノワ、カンガ'ルウト/イイ'、オオキ'イ/オス'ワ、キュウジュッ'キロニ/ナリマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "wildk"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_205299",
+      "ss": 2,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：カンガルー",
+        "x": 0.115,
+        "y": 0.1
+       }
+      ],
+      "start": 3.1333333333333333,
+      "end": 5.333333333333333,
+      "source": "https://pixabay.com/videos/id-205299/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_302061",
+      "ss": 8,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.2,
+      "start": 5.333333333333333,
+      "end": 7.333333333333333,
+      "source": "https://pixabay.com/videos/id-302061/"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 4.2,
+      "opt": {
+       "top": "大きいオスの体重",
+       "n": "90キロ",
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 7.333333333333333,
+      "end": 8.933333333333334,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 8.944,
+    "end": 14.245,
+    "narration": "ひとっとびで、約、9メートル。最高、時速、60キロで、移動します。",
+    "subtitle": "ひと跳びで約9メートル。最高時速60キロで移動します。",
+    "kana": "_ヒト'ットビデ、ヤ'ク、キュウメ'エトル、サイコオ'、ジソク'、ロクジュッ'キロデ、イドオ'/シマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ngk",
+     "wildk"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_16",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 8.933333333333334,
+      "end": 10.833333333333334,
+      "source": "https://www.inaturalist.org/observations/74218519"
+     },
+     {
+      "kind": "photo",
+      "asset": "ka_36",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.9,
+      "start": 10.833333333333334,
+      "end": 12.533333333333333,
+      "source": "https://www.inaturalist.org/observations/20286737"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 3.6,
+      "opt": {
+       "top": "最高の速さ",
+       "n": "時速60キロ",
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 12.533333333333333,
+      "end": 14.433333333333334,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 14.425,
+    "end": 21.092,
+    "narration": "そしてメスのお腹には、子育て用の袋があります。約、2.5センチで生まれた子供は、この中で大きく育ちます。",
+    "subtitle": "そしてメスのお腹には子育て用の袋があります。約2.5センチで生まれた子供は、この中で大きく育ちます。",
+    "kana": "ソ_シテ'/メ'スノ/オナカニワ'、コソダテ'ヨオノ/_フクロ'ガ/アリマ'_ス、ヤ'ク、ニ'イテン/ゴセ'ンチデ/ウマレタ'/コドモワ'、コノ'/ナ'カデ/オオ_キクソダチマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ngk"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_201309",
+      "ss": 2,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.4,
+       0.65
+      ],
+      "start": 14.433333333333334,
+      "end": 17.033333333333335,
+      "source": "https://pixabay.com/videos/id-201309/"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 2.6,
+      "opt": {
+       "top": "生まれた時の大きさ",
+       "n": "約2.5センチ",
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 17.033333333333335,
+      "end": 19.033333333333335,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_283976",
+      "ss": 3.5,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 4.6,
+      "start": 19.033333333333335,
+      "end": 21.266666666666666,
+      "source": "https://pixabay.com/videos/id-283976/"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 21.272,
+    "end": 25.571,
+    "narration": "袋の口には筋肉があり、キュッと締めて、子供を守れる、すぐれものです。",
+    "subtitle": "袋の口には筋肉があり、キュッと締めて子供を守れる優れものです。",
+    "kana": "_フクロ'ノ/_クチニワ'/キ'ンニクガ/ア'リ、キュ'ット/シメ'テ、コドモオ'/マモレ'ル、スグ'レ/モノ'デ_ス",
+    "purpose": "長所",
+    "references": [
+     "anu"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_201309",
+      "ss": 20,
+      "zoom": [
+       1.8,
+       1.872
+      ],
+      "focus": [
+       0.42,
+       0.75
+      ],
+      "start": 21.266666666666666,
+      "end": 23.566666666666666,
+      "source": "https://pixabay.com/videos/id-201309/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ka_106",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 2.3,
+      "start": 23.566666666666666,
+      "end": 25.766666666666666,
+      "source": "https://www.inaturalist.org/observations/22990597"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 25.751,
+    "end": 30.455,
+    "narration": "そんな、よくできた袋を持つカンガルーですが、中の衛生状態が、最悪です。",
+    "subtitle": "そんなよくできた袋を持つカンガルーですが、中の衛生状態が最悪です。",
+    "kana": "ソンナ'、ヨ'ク/デキ'タ/_フクロ'オ/モ'_ツ/カンガ'ルウデ_スガ、ナ'カノ/エエセエジョ'オタイガ、サイアクデ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "pouch"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_267194",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 25.766666666666666,
+      "end": 28.466666666666665,
+      "source": "https://pixabay.com/videos/id-267194/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_187247",
+      "ss": 44,
+      "zoom": [
+       1.4,
+       1.456
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 2.7,
+      "start": 28.466666666666665,
+      "end": 30.866666666666667,
+      "source": "https://pixabay.com/videos/id-187247/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 30.855,
+    "end": 32.465,
+    "narration": "袋の中が、トイレ。",
+    "subtitle": "袋の中がトイレ。",
+    "kana": "_フクロ'ノ/ナ'カガ、ト'イレ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "pouch"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_106",
+      "zoom": [
+       1.6,
+       1.8
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "袋の中がトイレ",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 220
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 30.866666666666667,
+      "end": 33.166666666666664,
+      "source": "https://www.inaturalist.org/observations/22990597"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 33.165,
+    "end": 37.965,
+    "narration": "小さな子供は、ずっと袋の中で暮らすので、オシッコもウンコも、その場で済ませます。",
+    "subtitle": "小さな子供は、ずっと袋の中で暮らすので、オシッコもウンコもその場で済ませます。",
+    "kana": "チ'イサナ/コドモワ'、ズット'/_フクロ'ノ/ナ'カデ/クラス'ノデ、オシ'ッコモ/ウ'ンコモ、ソノ'/バデ'/スマセマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "pouch"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_187247",
+      "ss": 40,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.45,
+       0.6
+      ],
+      "start": 33.166666666666664,
+      "end": 35.666666666666664,
+      "source": "https://pixabay.com/videos/id-187247/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_201309",
+      "ss": 42,
+      "zoom": [
+       2,
+       2.08
+      ],
+      "focus": [
+       0.42,
+       0.78
+      ],
+      "at": 2.5,
+      "start": 35.666666666666664,
+      "end": 38.13333333333333,
+      "source": "https://pixabay.com/videos/id-201309/"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 38.145,
+    "end": 41.036,
+    "narration": "ベッドとトイレが同じとは、間取りが、終わっています。",
+    "subtitle": "ベッドとトイレが同じとは、間取りが終わっています。",
+    "kana": "ベ'ッドト/ト'イレガ/オナジトワ'、マドリガ'、オワッテ'/イマ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_302061",
+      "ss": 20,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.45,
+       0.3
+      ],
+      "start": 38.13333333333333,
+      "end": 39.63333333333333,
+      "source": "https://pixabay.com/videos/id-302061/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ka_43",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "at": 1.5,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "間取り崩壊",
+        "at": 0.4,
+        "x": 0.78,
+        "y": 0.22,
+        "size": 130
+       }
+      ],
+      "start": 39.63333333333333,
+      "end": 41.4,
+      "source": "https://www.inaturalist.org/observations/223029405"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 41.386,
+    "end": 47.114,
+    "narration": "では、誰が掃除するのか。母親が、袋に顔を突っ込んで、汚れを、舌でなめ取るのです。",
+    "subtitle": "では、誰が掃除するのか。母親が袋に顔を突っ込んで、汚れを舌でなめ取るのです。",
+    "kana": "デ'ワ、ダ'レガ/ソオジ'/スル'/ノカ'、ハハオヤガ'、_フクロ'ニ/カオオ'/ツッコ'ンデ、ヨゴレ'オ、_シタ'デ/ナ'メトル/ノデ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "pouch",
+     "sf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_301948",
+      "ss": 2,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "start": 41.4,
+      "end": 43.8,
+      "source": "https://pixabay.com/videos/id-301948/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_301948",
+      "ss": 26,
+      "zoom": [
+       1.4,
+       1.456
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "at": 2.4,
+      "start": 43.8,
+      "end": 45.6,
+      "source": "https://pixabay.com/videos/id-301948/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_301948",
+      "ss": 31,
+      "zoom": [
+       1.8,
+       1.872
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "at": 4.2,
+      "start": 45.6,
+      "end": 47.3,
+      "source": "https://pixabay.com/videos/id-301948/"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 47.294,
+    "end": 50.259,
+    "narration": "雑巾の代わりが舌とは、清潔感がゼロの掃除です。",
+    "subtitle": "雑巾の代わりが舌とは、清潔感がゼロの掃除です。",
+    "kana": "ゾオキンノ'/カワリガ'/_シタ'トワ、セエケツ'カンガ/ゼ'ロノ/ソオジデ'_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_121",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "start": 47.3,
+      "end": 49.1,
+      "source": "https://www.inaturalist.org/observations/71683292"
+     },
+     {
+      "kind": "photo",
+      "asset": "ka_121",
+      "zoom": [
+       1.7,
+       1.9
+      ],
+      "focus": [
+       0.46,
+       0.35
+      ],
+      "at": 1.8,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "清潔感ゼロ",
+        "at": 0.4,
+        "x": 0.78,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 49.1,
+      "end": 50.6,
+      "source": "https://www.inaturalist.org/observations/71683292"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 50.609,
+    "end": 56.209,
+    "narration": "オオカンガルーの子供が、袋を完全に卒業するのは、生まれて、約、11カ月後です。",
+    "subtitle": "オオカンガルーの子供が袋を完全に卒業するのは、生まれて約11カ月後です。",
+    "kana": "オオカンガ'ルウノ/コドモガ'、_フクロ'オ/カンゼンニ'/ソツギョオ'/スル'/ノワ'、ウマレテ'、ヤ'ク、ジュウ'/イッカゲツ'ゴデ_ス",
+    "purpose": "短所3",
+    "references": [
+     "colum"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_267194",
+      "ss": 5,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 50.6,
+      "end": 53.2,
+      "source": "https://pixabay.com/videos/id-267194/"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 2.6,
+      "opt": {
+       "top": "袋を完全に卒業",
+       "n": "約11カ月",
+       "sub": "オオカンガルーの場合",
+       "head": "ミス報告書"
+      },
+      "start": 53.2,
+      "end": 55.0,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_283976",
+      "ss": 0.3,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 4.4,
+      "start": 55.0,
+      "end": 56.4,
+      "source": "https://pixabay.com/videos/id-283976/"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 56.389,
+    "end": 59.728,
+    "narration": "そこまで長く袋に居座るとは、図々しいにも程があります。",
+    "subtitle": "そこまで長く袋に居座るとは、図々しいにも程があります。",
+    "kana": "ソコマ'デ/ナガ'_ク/フクロ'ニ/イスワ'ルトワ、ズウズウシ'イニモ/ホドガ'/アリマ'_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_243896",
+      "ss": 3,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "start": 56.4,
+      "end": 58.1,
+      "source": "https://pixabay.com/videos/id-243896/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ka_89",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 1.7,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "図々しい",
+        "at": 0.4,
+        "x": 0.2,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 58.1,
+      "end": 60.06666666666667,
+      "source": "https://www.inaturalist.org/observations/152792241"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 60.078,
+    "end": 65.294,
+    "narration": "しかも、驚いた母親が、急に走り出すと、子供が袋から、こぼれ落ちることもあります。",
+    "subtitle": "しかも、驚いた母親が急に走り出すと、子供が袋からこぼれ落ちることもあります。",
+    "kana": "_シカ'モ、オドロ'イタ/ハハオヤガ'、キュウニ'/ハシリダ'_スト、コドモガ'/_フクロ'カラ、コボレオチ'ル/コト'モ/アリマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "fall"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_65",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.48,
+       0.6
+      ],
+      "start": 60.06666666666667,
+      "end": 61.96666666666667,
+      "source": "https://www.inaturalist.org/observations/132393886"
+     },
+     {
+      "kind": "photo",
+      "asset": "ka_20",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "at": 1.9,
+      "start": 61.96666666666667,
+      "end": 63.666666666666664,
+      "source": "https://www.inaturalist.org/observations/240092624"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_283976",
+      "ss": 5.5,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.4,
+       0.6
+      ],
+      "at": 3.6,
+      "start": 63.666666666666664,
+      "end": 65.7,
+      "source": "https://pixabay.com/videos/id-283976/"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 65.694,
+    "end": 67.038,
+    "narration": "慌てると子供を落とす。",
+    "subtitle": "慌てると子供を落とす。",
+    "kana": "アワテルト'/コドモオ'/オト'ス",
+    "purpose": "特大テロップ2",
+    "references": [
+     "fall"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_16",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "慌てると子供を落とす",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 185
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 65.7,
+      "end": 67.73333333333333,
+      "source": "https://www.inaturalist.org/observations/74218519"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 67.738,
+    "end": 71.546,
+    "narration": "部屋としては不潔で、抱っこひもとしては、とんだ欠陥品です。",
+    "subtitle": "部屋としては不潔で、抱っこひもとしてはとんだ欠陥品です。",
+    "kana": "ヘヤ'ト/_シテワ'/_フケツデ'、ダッコ'ヒモト/_シテワ'、トンダ'/ケッカン'ヒンデ_ス",
+    "purpose": "悪口4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_186100",
+      "ss": 5,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "start": 67.73333333333333,
+      "end": 69.63333333333334,
+      "source": "https://pixabay.com/videos/id-186100/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ka_10",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.3,
+       0.5
+      ],
+      "at": 1.9,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "欠陥品",
+        "at": 0.5,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 180
+       }
+      ],
+      "start": 69.63333333333334,
+      "end": 71.9,
+      "source": "https://www.inaturalist.org/observations/390490265"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 71.896,
+    "end": 75.928,
+    "narration": "9メートルも跳べる脚があって、子供をトイレに、連れて行く気はありません。",
+    "subtitle": "9メートルも跳べる脚があって、子供をトイレに連れて行く気はありません。",
+    "kana": "キュウメ'エトルモ/トベル'/アシ'ガ/ア'ッテ、コドモオ'/ト'イレニ、ツレテ'/イ_ク'/キワアリマセ'ン",
+    "purpose": "たたみかけ1",
+    "references": [
+     "ngk",
+     "pouch"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_36",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 71.9,
+      "end": 73.9,
+      "source": "https://www.inaturalist.org/observations/20286737"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_302061",
+      "ss": 30,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.0,
+      "start": 73.9,
+      "end": 76.13333333333334,
+      "source": "https://pixabay.com/videos/id-302061/"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 76.128,
+    "end": 79.424,
+    "narration": "キュッと締まる袋の口があっても、中がトイレでは台無しです。",
+    "subtitle": "キュッと締まる袋の口があっても、中がトイレでは台無しです。",
+    "kana": "キュ'ット/シマ'ル/_フクロ'ノ/_クチガ'/ア'ッテモ、ナ'カガ/ト'イレデワ/ダイナシデ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "anu",
+     "pouch"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_243896",
+      "ss": 30,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "start": 76.13333333333334,
+      "end": 78.13333333333334,
+      "source": "https://pixabay.com/videos/id-243896/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ka_106",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.0,
+      "start": 78.13333333333334,
+      "end": 79.63333333333334,
+      "source": "https://www.inaturalist.org/observations/22990597"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 79.624,
+    "end": 83.965,
+    "narration": "袋のないオスは、きゅうじゅっきろの大きな体をして、子育てには知らんぷりです。",
+    "subtitle": "袋のないオスは、90キロの大きな体をして、子育てには知らんぷりです。",
+    "kana": "_フクロ'ノ/ナ'イ/オス'ワ、キュウ'/ジュ'ッ/キ'ロノ/オ'オキナ/カラダオ'/_シテ'、コソ'ダテニワ/シラ'ンプリデ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "wildk",
+     "wiki",
+     "dad"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_29",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.47,
+       0.35
+      ],
+      "start": 79.63333333333334,
+      "end": 81.63333333333334,
+      "source": "https://www.inaturalist.org/observations/205024192"
+     },
+     {
+      "kind": "photo",
+      "asset": "ka_81",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.7,
+       0.4
+      ],
+      "at": 2.0,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "知らんぷり",
+        "at": 0.3,
+        "x": 0.22,
+        "y": 0.25,
+        "size": 130
+       }
+      ],
+      "start": 81.63333333333334,
+      "end": 84.16666666666667,
+      "source": "https://www.inaturalist.org/observations/15993151"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 84.165,
+    "end": 89.285,
+    "narration": "よりによって、暑い日は、その舌で、自分の腕もなめて、体を冷やしています。",
+    "subtitle": "よりによって、暑い日はその舌で自分の腕もなめて、体を冷やしています。",
+    "kana": "ヨリ'ニヨッテ、アツ'イ/ヒワ'、ソノ'/_シタ'デ、ジブンノ'/ウデ'モ/ナ'メテ、カラダオ'/ヒヤ'_シテ/イマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "lick"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_187247",
+      "ss": 6,
+      "zoom": [
+       1.4,
+       1.456
+      ],
+      "focus": [
+       0.45,
+       0.6
+      ],
+      "start": 84.16666666666667,
+      "end": 86.86666666666666,
+      "source": "https://pixabay.com/videos/id-187247/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ka_7",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "at": 2.7,
+      "start": 86.86666666666666,
+      "end": 89.73333333333333,
+      "source": "https://www.inaturalist.org/observations/194620184"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 89.735,
+    "end": 93.65,
+    "narration": "それが、トイレ付きの袋に我が子を入れて跳び回る不潔すぎる運び屋、",
+    "subtitle": "それが、トイレ付きの袋に我が子を入れて跳び回る不潔すぎる運び屋、",
+    "kana": "ソレガ'、トイレ_ツキノ'/_フクロ'ニ/ワガコオ'/イレテ'/トビマワ'ル/_フケ_ツ'/スギ'ル/ハコビヤ'",
+    "purpose": "締め",
+    "references": [
+     "pouch"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_267194",
+      "ss": 8,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 89.73333333333333,
+      "end": 92.53333333333333,
+      "source": "https://pixabay.com/videos/id-267194/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ka_16",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 2.8,
+      "start": 92.53333333333333,
+      "end": 94.06666666666666,
+      "source": "https://www.inaturalist.org/observations/74218519"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 94.05,
+    "end": 94.978,
+    "narration": "カンガルーです。",
+    "subtitle": "カンガルーです。",
+    "kana": "カンガ'ルウデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_7",
+      "zoom": [
+       1.5,
+       1.62
+      ],
+      "focus": [
+       0.48,
+       0.38
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カンガルーです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 230
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 94.06666666666666,
+      "end": 96.36666666666666,
+      "source": "https://www.inaturalist.org/observations/194620184"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 37.8,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.317,
+    "narration": "カンガルーの歩き方が、変すぎる。",
+    "subtitle": "カンガルーの歩き方が変すぎる。",
+    "kana": "カンガ'ルウノ/アルキ'カタガ、ヘ'ン/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_121",
+      "zoom": [
+       1.3,
+       1.36
+      ],
+      "focus": [
+       0.47,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カンガルーの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "歩き方が変すぎる",
+        "x": 0.5,
+        "y": 0.8099999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.2333333333333334,
+      "source": "https://www.inaturalist.org/observations/71683292"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.217,
+    "end": 9.073,
+    "narration": "この、筋肉自慢の生き物は、カンガルーと言い、最高、時速、60キロで、移動します。",
+    "subtitle": "この筋肉自慢の生き物はカンガルーと言い、最高時速60キロで移動します。",
+    "kana": "コノ'、キンニクジ'マンノ/イキ'モノワ、カンガ'ルウト/イイ'、サイコオ'、ジソク'、ロクジュッ'キロデ、イドオ'/シマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "wildk"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_29",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.47,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：カンガルー",
+        "x": 0.3,
+        "y": 0.45
+       }
+      ],
+      "start": 3.2333333333333334,
+      "end": 5.433333333333334,
+      "source": "https://www.inaturalist.org/observations/205024192"
+     },
+     {
+      "kind": "photo",
+      "asset": "ka_16",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 2.2,
+      "start": 5.433333333333334,
+      "end": 7.133333333333334,
+      "source": "https://www.inaturalist.org/observations/74218519"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 3.9,
+      "opt": {
+       "top": "最高の速さ",
+       "n": "時速60キロ",
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 7.133333333333334,
+      "end": 9.266666666666667,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 9.253,
+    "end": 13.659,
+    "narration": "そんな、俊足のカンガルーですが、ゆっくり歩くのは、致命的に下手くそです。",
+    "subtitle": "そんな俊足のカンガルーですが、ゆっくり歩くのは致命的に下手くそです。",
+    "kana": "ソンナ'、シュンソクノ'/カンガ'ルウデ_スガ、ユック'リ/アル'ク/ノワ'、チメエ'テキニ/ヘタ_クソ'デ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "tail"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_36",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.48,
+       0.5
+      ],
+      "start": 9.266666666666667,
+      "end": 11.266666666666667,
+      "source": "https://www.inaturalist.org/observations/20286737"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_277210",
+      "ss": 2,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.42,
+       0.5
+      ],
+      "at": 2.0,
+      "start": 11.266666666666667,
+      "end": 14.066666666666666,
+      "source": "https://pixabay.com/videos/id-277210/"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 14.059,
+    "end": 15.861,
+    "narration": "しっぽが、ごほんめの足。",
+    "subtitle": "しっぽが5本目の足。",
+    "kana": "シッポ'ガ、ゴホ'ン/メ'ノ/アシ'",
+    "purpose": "特大テロップ",
+    "references": [
+     "tail"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_35",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.31,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "しっぽが",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 160
+       },
+       {
+        "type": "impact",
+        "text": "5本目の足",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 200
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 14.066666666666666,
+      "end": 16.566666666666666,
+      "source": "https://www.inaturalist.org/observations/20286737"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 16.561,
+    "end": 22.311,
+    "narration": "うしろあしは、左右そろえて動かすので、そのあいだは、しっぽで地面を突いて、体を押し出しています。",
+    "subtitle": "後ろ足は左右そろえて動かすので、その間はしっぽで地面を突いて体を押し出しています。",
+    "kana": "ウシロ'アシワ、サ'ユウ/ソロエ'テ/ウゴカ'スノデ、ソノ'/アイダワ'、シッポ'デ/ジ'メンオ/ツイテ'、カラダオ'/オシダ_シテ'/イマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "tail",
+     "gait"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "ktail",
+      "start": 16.566666666666666,
+      "end": 20.566666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_277210",
+      "ss": 7,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.68,
+       0.5
+      ],
+      "at": 4.0,
+      "start": 20.566666666666666,
+      "end": 22.5,
+      "source": "https://pixabay.com/videos/id-277210/"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 22.491,
+    "end": 26.373,
+    "narration": "ただ歩くだけで、しっぽまで総動員とは、大げさにも程があります。",
+    "subtitle": "ただ歩くだけでしっぽまで総動員とは、大げさにも程があります。",
+    "kana": "タ'ダ/アル'クダケデ、シッポ'マデ/ソオド'オイントワ、オオゲサニモ'/ホドガ'/アリマ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_42",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 22.5,
+      "end": 24.4,
+      "source": "https://www.inaturalist.org/observations/223029405"
+     },
+     {
+      "kind": "photo",
+      "asset": "ka_3",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.74,
+       0.5
+      ],
+      "at": 1.9,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "大げさ",
+        "at": 0.4,
+        "x": 0.5,
+        "y": 0.2,
+        "size": 170
+       }
+      ],
+      "start": 24.4,
+      "end": 26.666666666666668,
+      "source": "https://www.inaturalist.org/observations/17399455"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 26.673,
+    "end": 31.388,
+    "narration": "しかも、大きな足と太いしっぽが邪魔をして、うしろむきには、ほとんど進めません。",
+    "subtitle": "しかも、大きな足と太いしっぽが邪魔をして、後ろ向きにはほとんど進めません。",
+    "kana": "_シカ'モ、オ'オキナ/アシ'ト/_フト'イ/シッポ'ガ/ジャマオ'/_シテ'、ウシロムキニワ'、ホト'ンド/ススメマセ'ン",
+    "purpose": "短所2",
+    "references": [
+     "back",
+     "gait"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_302061",
+      "ss": 37,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.42,
+       0.5
+      ],
+      "start": 26.666666666666668,
+      "end": 28.966666666666665,
+      "source": "https://pixabay.com/videos/id-302061/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ka_116",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.38,
+       0.5
+      ],
+      "at": 2.3,
+      "start": 28.966666666666665,
+      "end": 31.7,
+      "source": "https://www.inaturalist.org/observations/190774641"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 31.688,
+    "end": 35.368,
+    "narration": "それが、散歩のたびにしっぽまで働かせるバック禁止のポンコツ、",
+    "subtitle": "それが、散歩のたびにしっぽまで働かせるバック禁止のポンコツ、",
+    "kana": "ソレガ'、サンポノ'/タビ'ニ/シッポ'マデ/ハタラカセル'/バッ_クキ'ンシノ/ポンコツ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_205299",
+      "ss": 20,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.36,
+       0.5
+      ],
+      "start": 31.7,
+      "end": 33.9,
+      "source": "https://pixabay.com/videos/id-205299/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_302061",
+      "ss": 2,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.46,
+       0.5
+      ],
+      "at": 2.2,
+      "start": 33.9,
+      "end": 35.666666666666664,
+      "source": "https://pixabay.com/videos/id-302061/"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 35.668,
+    "end": 36.596,
+    "narration": "カンガルーです。",
+    "subtitle": "カンガルーです。",
+    "kana": "カンガ'ルウデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ka_121",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.47,
+       0.38
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カンガルーです",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 170
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 35.666666666666664,
+      "end": 37.8,
+      "source": "https://www.inaturalist.org/observations/71683292"
+     }
+    ]
+   }
+  ]
+ }
+}

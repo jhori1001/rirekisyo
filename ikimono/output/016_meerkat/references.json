@@ -1,0 +1,113 @@
+{
+ "sdz": {
+  "title": "Meerkat",
+  "url": "https://zoo.sandiegozoo.org/animals/meerkat",
+  "publisher": "San Diego Zoo",
+  "facts": [
+   "体重は620〜969g"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ngm": {
+  "title": "Meerkat",
+  "url": "https://kids.nationalgeographic.com/animals/mammals/meerkat/",
+  "publisher": "National Geographic Kids",
+  "facts": [
+   "群れは最大40頭"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sentry": {
+  "title": "Mob mentality",
+  "url": "https://education.nationalgeographic.org/resource/mob-mentality/",
+  "publisher": "National Geographic Society",
+  "facts": [
+   "見張り役が立ち、鳴き声で敵の種類を伝える"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "venom": {
+  "title": "Meerkats",
+  "url": "https://livescience.com/27406-meerkats.html",
+  "publisher": "Live Science",
+  "facts": [
+   "サソリも食べ、毒にある程度の耐性がある"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "gomez": {
+  "title": "What meerkat murder tells us about human violence",
+  "url": "https://npr.org/sections/thetwo-way/2016/09/28/495798448/what-meerkat-murder-tells-us-about-human-violence",
+  "publisher": "NPR",
+  "facts": [
+   "哺乳類1024種の調査で、同じ種の仲間に殺される割合が最も高いのはミーアキャット"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "csm": {
+  "title": "Mammal study suggests man may not be cruelest animal after all",
+  "url": "https://csmonitor.com/Science/2016/1002/Mammal-study-suggests-man-may-not-be-cruelest-animal-after-all",
+  "publisher": "The Christian Science Monitor",
+  "facts": [
+   "ほぼ5頭に1頭が仲間に殺される。大半は子供"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ngboss": {
+  "title": "Meerkats' alpha female matriarch",
+  "url": "https://www.nationalgeographic.com/animals/article/meerkats-alpha-female-matriarch",
+  "publisher": "National Geographic",
+  "facts": [
+   "頂点のメスが群れを支配し、他のメスの子を殺すことがある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "cam": {
+  "title": "Infanticide linked to wet-nursing in meerkats",
+  "url": "https://cam.ac.uk/node/105072",
+  "publisher": "University of Cambridge",
+  "facts": [
+   "追放された後に戻ったメスほど、ボスの子に授乳する",
+   "研究者は群れに戻るための家賃のようだと説明"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nat06": {
+  "title": "Meerkat eviction",
+  "url": "https://www.nature.com/news/2006/060807/full/news060807-4.html",
+  "publisher": "Nature News (2006)",
+  "facts": [
+   "ボスは出産の前に、妊娠した他のメスを最長3週間追放する"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "teach": {
+  "title": "Wild meerkats school their young",
+  "url": "https://www.cam.ac.uk/news/wild-meerkats-school-their-young",
+  "publisher": "University of Cambridge",
+  "facts": [
+   "子の成長に合わせ、息のないサソリ、針を取ったサソリ、生きたサソリの順に渡す"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "test": {
+  "title": "Meerkats teaching",
+  "url": "https://www.sciencenews.org/?p=941",
+  "publisher": "Science News",
+  "facts": [
+   "生きたサソリで練習せずゆで卵をもらった子は、3分の2が本物のサソリに逃げられた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

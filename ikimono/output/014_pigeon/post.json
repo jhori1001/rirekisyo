@@ -1,0 +1,98 @@
+{
+ "pid": "014_pigeon",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "014_pigeon-main",
+   "type": "regularVideo",
+   "title": "ハトの巣が雑すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/014_pigeon/main.mp4",
+    "bytes": 40396131,
+    "sha256": "7013fe2e64793edd74d529eb8cee9aefaa20b4502488ad5d11e02ab9f858e943"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/014_pigeon/thumbnail_01.png",
+    "bytes": 1571056,
+    "sha256": "ed8387ca4db7f8cfcfaef3dafbfaf298caa5a9b077beb64372cd7bcf6cae2cc3"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/014_pigeon/description.txt",
+   "description": "1000キロ先から家に帰り、名画まで見分ける、才能だらけの鳥、ハト。\nところが、肝心の家は枝を敷いただけ。\nしかも、たまったフンが枝を固めて頑丈になっていきます。雑すぎる巣の作り方を解説しました。\n\n※レースの距離は最長クラス、速さは965キロほどの距離の例です。名画の研究は、訓練したハトの話です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ハト #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ハト",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "014_pigeon-shorts",
+   "type": "short",
+   "title": "ハトの首が動きすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/014_pigeon/shorts.mp4",
+    "bytes": 14783318,
+    "sha256": "0bf468c2615bb9f057a260f56caea64adb3b9b2cfb8c8446131f262a9b66e299"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/014_pigeon/description_shorts.txt",
+   "description": "ハトは歩くたびに首を振っているように見えて、本当は頭を止めようとしています。\n\n※1978年に行われた実験の話です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ハト #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ハト",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "014_pigeon-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/014_pigeon/shorts.mp4",
+    "bytes": 14783318,
+    "sha256": "0bf468c2615bb9f057a260f56caea64adb3b9b2cfb8c8446131f262a9b66e299"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/014_pigeon/cover_shorts.png",
+    "bytes": 3129167,
+    "sha256": "60b661b1759b4914cf3655472117cc3dcd612e4fb33178936ef065f2c5614b30"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/014_pigeon/caption_sns.txt",
+   "caption": "ハトの首が動きすぎる\n\nハトは歩くたびに首を振っているように見えて、本当は頭を止めようとしています。\n\n※1978年に行われた実験の話です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ハト #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "014_pigeon-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/014_pigeon/shorts.mp4",
+    "bytes": 14783318,
+    "sha256": "0bf468c2615bb9f057a260f56caea64adb3b9b2cfb8c8446131f262a9b66e299"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/014_pigeon/cover_shorts.png",
+    "bytes": 3129167,
+    "sha256": "60b661b1759b4914cf3655472117cc3dcd612e4fb33178936ef065f2c5614b30"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/014_pigeon/caption_sns.txt",
+   "caption": "ハトの首が動きすぎる\n\nハトは歩くたびに首を振っているように見えて、本当は頭を止めようとしています。\n\n※1978年に行われた実験の話です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ハト #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

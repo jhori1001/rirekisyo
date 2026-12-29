@@ -1,0 +1,1678 @@
+{
+ "main": {
+  "duration": 101.07,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.317,
+    "narration": "ミーアキャットの家族が、怖すぎる。",
+    "subtitle": "ミーアキャットの家族が怖すぎる。",
+    "kana": "ミイアキャ'ットノ/カ'ゾクガ、コワスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_72",
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.53,
+       0.68
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ミーアキャットの家族が",
+        "x": 0.5,
+        "y": 0.77,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "怖すぎる",
+        "x": 0.5,
+        "y": 0.905,
+        "size": 200,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.2333333333333334,
+      "source": "https://www.inaturalist.org/observations/390918337"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.217,
+    "end": 8.22,
+    "narration": "この、棒立ちで有名な生き物は、ミーアキャットと言い、体重は、いっキロもありません。",
+    "subtitle": "この棒立ちで有名な生き物はミーアキャットと言い、体重は1キロもありません。",
+    "kana": "コノ'、ボオダチデ'/ユウメエナ'/イキ'モノワ、ミイアキャ'ットト/イイ'、タイジュウワ'、イッ'/キロモアリマセ'ン",
+    "purpose": "特徴",
+    "references": [
+     "sdz"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_205283",
+      "ss": 1,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ミーアキャット",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 3.2333333333333334,
+      "end": 5.233333333333333,
+      "source": "https://pixabay.com/videos/id-205283/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_114894",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.0,
+      "start": 5.233333333333333,
+      "end": 6.933333333333334,
+      "source": "https://pixabay.com/videos/id-114894/"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 3.7,
+      "opt": {
+       "top": "体重",
+       "n": "1キロ未満",
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 6.933333333333334,
+      "end": 8.4,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 8.4,
+    "end": 12.869,
+    "narration": "大きな群れでは、よんじゅっとうにもなり、みんなで仲良く、暮らしているように見えます。",
+    "subtitle": "大きな群れでは40頭にもなり、みんなで仲良く暮らしているように見えます。",
+    "kana": "オ'オキナ/ムレ'デワ、ヨン'/ジュ'ット/ウ'ニモ/ナ'リ、ミンナ'デ/ナ'カヨク、クラ_シテ'/イル'/ヨ'オニ/ミエマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ngm"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_44",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 8.4,
+      "end": 10.5,
+      "source": "https://www.inaturalist.org/observations/46526421"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_26815",
+      "ss": 3,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.1,
+      "start": 10.5,
+      "end": 13.033333333333333,
+      "source": "https://pixabay.com/videos/id-26815/"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 13.049,
+    "end": 17.796,
+    "narration": "食事のあいだは、見張り役が立ち、敵が来ると、種類まで、鳴き声で伝えます。",
+    "subtitle": "食事の間は見張り役が立ち、敵が来ると、種類まで鳴き声で伝えます。",
+    "kana": "ショクジノ'/アイダワ'、ミハリ'ヤクガ/タチ'、テキガ'/ク'ルト、シュ'ルイマデ、ナキゴ'エデ/_ツタエマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "sentry"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_286919",
+      "ss": 2,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "start": 13.033333333333333,
+      "end": 15.433333333333334,
+      "source": "https://pixabay.com/videos/id-286919/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_205283",
+      "ss": 8,
+      "zoom": [
+       1.6,
+       1.664
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 2.4,
+      "start": 15.433333333333334,
+      "end": 17.966666666666665,
+      "source": "https://pixabay.com/videos/id-205283/"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 17.976,
+    "end": 21.699,
+    "narration": "サソリの毒にも、ある程度は強く、バリバリ、食べてしまいます。",
+    "subtitle": "サソリの毒にもある程度は強く、バリバリ食べてしまいます。",
+    "kana": "サソリノ'/ドク'ニモ、ア'ルテエドワ/ツヨ'ク、バ'リバリ、タベ'テ/シマイマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "venom"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_9",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 17.966666666666665,
+      "end": 19.966666666666665,
+      "source": "https://www.inaturalist.org/observations/311141612"
+     },
+     {
+      "kind": "photo",
+      "asset": "me_11",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 2.0,
+      "start": 19.966666666666665,
+      "end": 21.866666666666667,
+      "source": "https://www.inaturalist.org/observations/311141612"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 21.879,
+    "end": 26.572,
+    "narration": "そんな、チームワーク抜群のミーアキャットですが、家の中は、とても物騒です。",
+    "subtitle": "そんなチームワーク抜群のミーアキャットですが、家の中はとても物騒です。",
+    "kana": "ソンナ'、チイムワアクバ'ツグンノ/ミイアキャ'ットデ_スガ、イエ'ノ/ナ'カワ、トテモ'/ブッソ'オデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "gomez"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_133592",
+      "ss": 6.5,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "start": 21.866666666666667,
+      "end": 24.366666666666667,
+      "source": "https://pixabay.com/videos/id-133592/"
+     },
+     {
+      "kind": "photo",
+      "asset": "me_46",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.62,
+       0.45
+      ],
+      "at": 2.5,
+      "start": 24.366666666666667,
+      "end": 26.966666666666665,
+      "source": "https://www.inaturalist.org/observations/46526421"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 26.972,
+    "end": 28.145,
+    "narration": "身内が危険すぎる。",
+    "subtitle": "身内が危険すぎる。",
+    "kana": "ミウチガ'/_キケン'/スギ'ル",
+    "purpose": "特大テロップ1",
+    "references": [
+     "gomez"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_46",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.62,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "身内が危険すぎる",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 210
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 26.966666666666665,
+      "end": 28.833333333333332,
+      "source": "https://www.inaturalist.org/observations/46526421"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 28.845,
+    "end": 37.464,
+    "narration": "哺乳類、せん24種を調べた研究で、仲間に命を奪われる割合が、一番高いのは、この動物。およそ、ごとうに、いっとうでした。",
+    "subtitle": "哺乳類1024種を調べた研究で、仲間に命を奪われる割合が一番高いのは、この動物。およそ5頭に1頭でした。",
+    "kana": "ホニュ'ウルイ、セン'/ニ'ジュウ/ヨン'シュオ/シラベ'タ/ケンキュウデ'、ナカマ'ニ/イ'ノチオ/ウバ'ワレル/ワリアイガ'、イチ'バン/タカ'イ/ノワ'、コノ'/ドオブツ'、オヨソ'、ゴトオニ'、イットオデ_シタ'",
+    "purpose": "短所1",
+    "references": [
+     "gomez",
+     "csm"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_34",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 28.833333333333332,
+      "end": 31.033333333333335,
+      "source": "https://www.inaturalist.org/observations/36640748"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 2.2,
+      "opt": {
+       "top": "仲間に命を奪われる割合",
+       "n": "哺乳類で1位",
+       "sub": "1024種を調べた研究",
+       "head": "ミス報告書"
+      },
+      "start": 31.033333333333335,
+      "end": 33.733333333333334,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_133592",
+      "ss": 3,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 4.9,
+      "start": 33.733333333333334,
+      "end": 35.43333333333333,
+      "source": "https://pixabay.com/videos/id-133592/"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 6.6,
+      "opt": {
+       "top": "仲間が原因の割合",
+       "n": "5頭に1頭",
+       "sub": "被害の大半は子供",
+       "head": "ミス報告書"
+      },
+      "start": 35.43333333333333,
+      "end": 37.63333333333333,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 37.644,
+    "end": 40.279,
+    "narration": "かわいい顔をして、性格が、終わっています。",
+    "subtitle": "かわいい顔をして、性格が終わっています。",
+    "kana": "カワイ'イ/カオオ'/_シテ'、セエカクガ'、オワッテ'/イマ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_85658",
+      "ss": 4.6,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "性格最悪",
+        "at": 0.7,
+        "x": 0.78,
+        "y": 0.25,
+        "size": 160
+       }
+      ],
+      "start": 37.63333333333333,
+      "end": 40.63333333333333,
+      "source": "https://pixabay.com/videos/id-85658/"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 40.629,
+    "end": 46.239,
+    "narration": "群れの頂点にいるのは、いっとうのメスで、ほかのメスが子供を産むと、その子を、手にかけることがあります。",
+    "subtitle": "群れの頂点にいるのは1頭のメスで、ほかのメスが子供を産むと、その子を手にかけることがあります。",
+    "kana": "ムレ'ノ/チョ'オテンニ/イル'/ノワ'、イットオノ'/メ'スデ、ホカノ'/メ'スガ/コドモオ'/ウムト'、ソノ'/コオ'、テ'ニ/カケ'ル/コト'ガ/アリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "ngboss",
+     "cam"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_174533",
+      "ss": 3,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 40.63333333333333,
+      "end": 43.233333333333334,
+      "source": "https://pixabay.com/videos/id-174533/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_91414",
+      "ss": 16,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.45,
+       0.6
+      ],
+      "at": 2.6,
+      "start": 43.233333333333334,
+      "end": 46.43333333333333,
+      "source": "https://pixabay.com/videos/id-91414/"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 46.419,
+    "end": 49.801,
+    "narration": "自分の子だけを優先する、協調性ゼロの、女ボスです。",
+    "subtitle": "自分の子だけを優先する、協調性ゼロの女ボスです。",
+    "kana": "ジブンノ'/コダケオ'/ユウセン'/スル'、キョオチョオセエ'/ゼ'ロノ、オンナ'ボスデ_ス",
+    "purpose": "悪口2",
+    "references": [
+     "cam"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_174533",
+      "ss": 8,
+      "zoom": [
+       1.4,
+       1.456
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 46.43333333333333,
+      "end": 48.03333333333333,
+      "source": "https://pixabay.com/videos/id-174533/"
+     },
+     {
+      "kind": "photo",
+      "asset": "me_132",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.28,
+       0.35
+      ],
+      "at": 1.6,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "協調性ゼロ",
+        "at": 0.4,
+        "x": 0.74,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 48.03333333333333,
+      "end": 50.166666666666664,
+      "source": "https://www.inaturalist.org/observations/37890311"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 50.151,
+    "end": 56.753,
+    "narration": "さらに、自分の出産が近づくと、妊娠したほかのメスを、最長、三週間ほど、群れから、追い出します。",
+    "subtitle": "さらに、自分の出産が近づくと、妊娠したほかのメスを、最長3週間ほど群れから追い出します。",
+    "kana": "サ'ラニ、ジブンノ'/シュッサンガ'/_チカズ'_クト、ニンシン'/_シタ'/ホカノ'/メ'スオ、サイチョオ'、サンシュウカンホド'、ムレ'カラ、オイダシマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "nat06"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_5",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 50.166666666666664,
+      "end": 52.666666666666664,
+      "source": "https://www.inaturalist.org/observations/46520396"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_133592",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.5,
+      "start": 52.666666666666664,
+      "end": 54.86666666666667,
+      "source": "https://pixabay.com/videos/id-133592/"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 4.7,
+      "opt": {
+       "top": "群れから追い出す期間",
+       "n": "最長3週間",
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 54.86666666666667,
+      "end": 56.93333333333333,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 56.933,
+    "end": 60.379,
+    "narration": "お腹に子供がいる仲間を外に放り出す、とんでもない暴君です。",
+    "subtitle": "お腹に子供がいる仲間を外に放り出す、とんでもない暴君です。",
+    "kana": "オナカニ'/コドモガ'/イル'/ナカマ'オ/ソ'トニ/ホオリダ'ス、トンデモナイ'/ボ'オクンデ_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_99",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "start": 56.93333333333333,
+      "end": 58.93333333333333,
+      "source": "https://www.inaturalist.org/observations/222846448"
+     },
+     {
+      "kind": "photo",
+      "asset": "me_75",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.48,
+       0.65
+      ],
+      "at": 2.0,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "暴君",
+        "at": 0.4,
+        "x": 0.78,
+        "y": 0.25,
+        "size": 190
+       }
+      ],
+      "start": 58.93333333333333,
+      "end": 60.733333333333334,
+      "source": "https://www.inaturalist.org/observations/254789317"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 60.729,
+    "end": 67.758,
+    "narration": "追い出されて戻ったメスは、ボスの子供にお乳をあげることが多くなります。研究者によると、これは群れに戻るための家賃のようなものです。",
+    "subtitle": "追い出されて戻ったメスは、ボスの子供にお乳をあげることが多くなります。研究者によると、これは群れに戻るための家賃のようなものです。",
+    "kana": "オイダ'サレテ/モド'ッタ/メ'スワ、ボ'スノ/コドモニ'/オ'_チチオ/アゲル'/コト'ガ/オオクナリマ'_ス、ケンキュウシャニ'/ヨルト'、コレワ'/ムレ'ニ/モド'ル/タメ'ノ/ヤ'チンノ/ヨ'オナ/モノ'デ_ス",
+    "purpose": "短所4",
+    "references": [
+     "cam"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_88",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "start": 60.733333333333334,
+      "end": 62.93333333333333,
+      "source": "https://www.inaturalist.org/observations/111921824"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_91416",
+      "ss": 8,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "at": 2.2,
+      "start": 62.93333333333333,
+      "end": 65.13333333333334,
+      "source": "https://pixabay.com/videos/id-91416/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_91415",
+      "ss": 16,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.5,
+       0.65
+      ],
+      "at": 4.4,
+      "start": 65.13333333333334,
+      "end": 67.03333333333333,
+      "source": "https://pixabay.com/videos/id-91415/"
+     },
+     {
+      "kind": "photo",
+      "asset": "me_76",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 6.3,
+      "start": 67.03333333333333,
+      "end": 68.16666666666667,
+      "source": "https://www.inaturalist.org/observations/254789317"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 68.158,
+    "end": 69.907,
+    "narration": "家賃は、母乳で払う。",
+    "subtitle": "家賃は母乳で払う。",
+    "kana": "ヤ'チンワ、ボニュウデ'/ハラ'ウ",
+    "purpose": "特大テロップ2",
+    "references": [
+     "cam"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_91416",
+      "ss": 20,
+      "zoom": [
+       1.5,
+       1.56
+      ],
+      "focus": [
+       0.35,
+       0.6
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "家賃は母乳で払う",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 210
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 68.16666666666667,
+      "end": 70.6,
+      "source": "https://pixabay.com/videos/id-91416/"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 70.607,
+    "end": 74.629,
+    "narration": "追い出した相手に、我が子の世話をさせるとは、やることが、えげつないです。",
+    "subtitle": "追い出した相手に我が子の世話をさせるとは、やることがえげつないです。",
+    "kana": "オイダ_シタ'/アイテ'ニ、ワガコノ'/セワ'オ/サセルトワ'、ヤル'/コト'ガ、エゲツナ'イデ_ス",
+    "purpose": "悪口4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_87",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.42
+      ],
+      "start": 70.6,
+      "end": 72.6,
+      "source": "https://www.inaturalist.org/observations/48528308"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_85658",
+      "ss": 1,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 2.0,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "えげつない",
+        "at": 0.5,
+        "x": 0.2,
+        "y": 0.22,
+        "size": 115
+       }
+      ],
+      "start": 72.6,
+      "end": 74.96666666666667,
+      "source": "https://pixabay.com/videos/id-85658/"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 74.979,
+    "end": 79.363,
+    "narration": "鳴き声で、敵の種類まで教え合うのに、身内の危険は、防げていません。",
+    "subtitle": "鳴き声で敵の種類まで教え合うのに、身内の危険は防げていません。",
+    "kana": "ナキゴ'エデ、テキノ'/シュ'ルイマデ/オシエア'ウノニ、ミウチノ'/_キケンワ'、_フセゲ'テ/イマセ'ン",
+    "purpose": "たたみかけ1",
+    "references": [
+     "sentry",
+     "gomez"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_286919",
+      "ss": 12,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "start": 74.96666666666667,
+      "end": 77.26666666666667,
+      "source": "https://pixabay.com/videos/id-286919/"
+     },
+     {
+      "kind": "photo",
+      "asset": "me_19",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.5,
+       0.25
+      ],
+      "at": 2.3,
+      "start": 77.26666666666667,
+      "end": 79.56666666666666,
+      "source": "https://www.inaturalist.org/observations/257225579"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 79.563,
+    "end": 83.168,
+    "narration": "サソリの毒には強くても、ボスの機嫌には、手も足も出ません。",
+    "subtitle": "サソリの毒には強くても、ボスの機嫌には手も足も出ません。",
+    "kana": "サソリノ'/ドク'ニワ/ツヨ'_クテモ、ボ'スノ/キゲンニワ'、テ'モ/アシ'モ/デマセ'ン",
+    "purpose": "たたみかけ2",
+    "references": [
+     "venom",
+     "ngboss"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_10",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 79.56666666666666,
+      "end": 81.46666666666667,
+      "source": "https://www.inaturalist.org/observations/311141612"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_174533",
+      "ss": 1,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 1.9,
+      "start": 81.46666666666667,
+      "end": 83.36666666666666,
+      "source": "https://pixabay.com/videos/id-174533/"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 83.368,
+    "end": 87.432,
+    "narration": "いっキロもない小さな体に、どす黒い嫉妬が、ぎっしり詰まっています。",
+    "subtitle": "1キロもない小さな体に、どす黒い嫉妬がぎっしり詰まっています。",
+    "kana": "イッ'キロモナイ/チ'イサナ/カラダニ'、ドスグロ'イ/シットガ'、ギッシ'リ/ツマ'ッテ/イマ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "sdz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_114894",
+      "ss": 18,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "start": 83.36666666666666,
+      "end": 85.56666666666666,
+      "source": "https://pixabay.com/videos/id-114894/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_85658",
+      "ss": 5.8,
+      "zoom": [
+       1.5,
+       1.56
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 2.2,
+      "start": 85.56666666666666,
+      "end": 87.63333333333334,
+      "source": "https://pixabay.com/videos/id-85658/"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 87.632,
+    "end": 92.784,
+    "narration": "多ければ、よんじゅっとうで、身を寄せ合う我が家なのに、まったく、油断できないのです。",
+    "subtitle": "多ければ40頭で身を寄せ合う我が家なのに、まったく油断できないのです。",
+    "kana": "オ'オケレバ、ヨン'/ジュ'ット/ウデ'、ミオ'/ヨセア'ウ/ワ'ガヤナノニ、マッタク'、ユダン'/デキ'ナイ/ノデ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "ngm",
+     "gomez"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_26815",
+      "ss": 12,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 87.63333333333334,
+      "end": 90.43333333333334,
+      "source": "https://pixabay.com/videos/id-26815/"
+     },
+     {
+      "kind": "photo",
+      "asset": "me_45",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 2.8,
+      "start": 90.43333333333334,
+      "end": 93.23333333333333,
+      "source": "https://www.inaturalist.org/observations/46526421"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 93.234,
+    "end": 98.205,
+    "narration": "それが、つぶらな瞳で、身内を蹴落とす、ぬいぐるみの皮をかぶった、悪魔、",
+    "subtitle": "それが、つぶらな瞳で身内を蹴落とすぬいぐるみの皮をかぶった悪魔、",
+    "kana": "ソレガ'、ツブラナ'/_ヒトミデ'、ミウチオ'/ケオト'ス、ヌイグルミノ'/カワ'オ/カブ'ッタ、ア'クマ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_72",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.53,
+       0.5
+      ],
+      "start": 93.23333333333333,
+      "end": 95.83333333333333,
+      "source": "https://www.inaturalist.org/observations/390918337"
+     },
+     {
+      "kind": "photo",
+      "asset": "me_46",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.62,
+       0.45
+      ],
+      "at": 2.6,
+      "start": 95.83333333333333,
+      "end": 98.6,
+      "source": "https://www.inaturalist.org/observations/46526421"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 98.605,
+    "end": 99.671,
+    "narration": "ミーアキャットです。",
+    "subtitle": "ミーアキャットです。",
+    "kana": "ミイアキャ'ットデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_72",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.53,
+       0.68
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ミーアキャットです",
+        "x": 0.5,
+        "y": 0.84,
+        "size": 190
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 98.6,
+      "end": 101.06666666666666,
+      "source": "https://www.inaturalist.org/observations/390918337"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.26,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.328,
+    "narration": "ミーアキャットの授業が、危険すぎる。",
+    "subtitle": "ミーアキャットの授業が危険すぎる。",
+    "kana": "ミイアキャ'ットノ/ジュ'ギョオガ、_キケン'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_10",
+      "zoom": [
+       1.02,
+       1.07
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ミーアキャットの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "授業が危険すぎる",
+        "x": 0.5,
+        "y": 0.8099999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.2333333333333334,
+      "source": "https://www.inaturalist.org/observations/311141612"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.228,
+    "end": 8.188,
+    "narration": "この、目の周りが真っ黒な生き物は、ミーアキャットと言い、サソリも食べる、狩人です。",
+    "subtitle": "この目の周りが真っ黒な生き物はミーアキャットと言い、サソリも食べる狩人です。",
+    "kana": "コノ'、メ'ノ/マワリガ'/マック'ロナ/イキ'モノワ、ミイアキャ'ットト/イイ'、サソリモ'/タベ'ル、カリュ'ウドデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "venom"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_85658",
+      "ss": 4.6,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ミーアキャット",
+        "x": 0.32,
+        "y": 0.45
+       }
+      ],
+      "start": 3.2333333333333334,
+      "end": 5.933333333333334,
+      "source": "https://pixabay.com/videos/id-85658/"
+     },
+     {
+      "kind": "photo",
+      "asset": "me_9",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.7,
+      "start": 5.933333333333334,
+      "end": 8.366666666666667,
+      "source": "https://www.inaturalist.org/observations/311141612"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.368,
+    "end": 12.475,
+    "narration": "そんな狩りの腕前を、子供にも教えるのですが、教材が、おかしいです。",
+    "subtitle": "そんな狩りの腕前を子供にも教えるのですが、教材がおかしいです。",
+    "kana": "ソンナ'/カ'リノ/ウデマエオ'、コドモニモ'/オシエル'/ノデ'_スガ、キョオザイガ'、オカシ'イデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "teach"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_87",
+      "zoom": [
+       1.25,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 8.366666666666667,
+      "end": 10.766666666666667,
+      "source": "https://www.inaturalist.org/observations/48528308"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_91416",
+      "ss": 8,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.42,
+       0.55
+      ],
+      "at": 2.4,
+      "start": 10.766666666666667,
+      "end": 12.866666666666667,
+      "source": "https://pixabay.com/videos/id-91416/"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 12.875,
+    "end": 14.485,
+    "narration": "教材が、毒サソリ。",
+    "subtitle": "教材が毒サソリ。",
+    "kana": "キョオザイガ'、ド_クサ'ソリ",
+    "purpose": "特大テロップ",
+    "references": [
+     "teach"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sc_78",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "教材が",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 160
+       },
+       {
+        "type": "impact",
+        "text": "毒サソリ",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 220
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 12.866666666666667,
+      "end": 15.2,
+      "source": "https://www.inaturalist.org/observations/153157690"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 15.185,
+    "end": 20.636,
+    "narration": "成長に合わせて、最初は息のないサソリ、次は針を抜いたサソリ、最後は針付きのまま渡します。",
+    "subtitle": "成長に合わせて、最初は息のないサソリ、次は針を抜いたサソリ、最後は針付きのまま渡します。",
+    "kana": "セエチョオニ'/アワセ'テ、サイショワ'/イ'キノ/ナ'イ/サソリ'、ツギ'ワ/ハ'リオ/ヌイタ'/サソリ'、サ'イゴワ/ハリ_ツキノ'/ママ'/ワタシマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "teach"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "flow",
+      "opt": {
+       "top": "サソリの授業",
+       "items": [
+        [
+         "息なし",
+         "#fff"
+        ],
+        [
+         "針なし",
+         "#CFE6F2"
+        ],
+        [
+         "針付き",
+         "#FFD91A"
+        ]
+       ],
+       "sub": "",
+       "head": "ミス報告書"
+      },
+      "start": 15.2,
+      "end": 18.1,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sc_63",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.32,
+       0.5
+      ],
+      "at": 2.9,
+      "start": 18.1,
+      "end": 19.7,
+      "source": "https://www.inaturalist.org/observations/258028537"
+     },
+     {
+      "kind": "photo",
+      "asset": "me_3",
+      "zoom": [
+       1.8,
+       2
+      ],
+      "focus": [
+       0.66,
+       0.42
+      ],
+      "at": 4.5,
+      "start": 19.7,
+      "end": 20.8,
+      "source": "https://www.inaturalist.org/observations/149149299"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 20.816,
+    "end": 24.784,
+    "narration": "群れの子供に、毒虫を握らせるとは、教育方針が乱暴です。",
+    "subtitle": "群れの子供に毒虫を握らせるとは、教育方針が乱暴です。",
+    "kana": "ムレ'ノ/コドモニ'、ドク'ムシオ/ニギラセルトワ'、キョオイ_クホ'オシンガ/ランボオデ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_0",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 20.8,
+      "end": 22.5,
+      "source": "https://www.inaturalist.org/observations/8251850"
+     },
+     {
+      "kind": "photo",
+      "asset": "sc_0",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.7,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "乱暴",
+        "at": 0.5,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 200
+       }
+      ],
+      "start": 22.5,
+      "end": 25.1,
+      "source": "https://www.inaturalist.org/observations/133928594"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 25.084,
+    "end": 31.655,
+    "narration": "しかも、この授業は効きます。ゆで卵で練習した子は、さんびきに、にひきが、本物に、逃げられました。",
+    "subtitle": "しかも、この授業は効きます。ゆで卵で練習した子は、3匹に2匹が本物に逃げられました。",
+    "kana": "_シカ'モ、コノ'/ジュ'ギョオワ/_キキマ'_ス、ユデ'/タマ'ゴデ/レンシュウ'/_シタ'/コワ'、サン'ビキニ、ニ'/ヒ'キガ、ホンモノニ'、ニゲラレマ'_シタ",
+    "purpose": "短所2",
+    "references": [
+     "test"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sc_10",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "start": 25.1,
+      "end": 28.1,
+      "source": "https://www.inaturalist.org/observations/69518048"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 3.0,
+      "opt": {
+       "top": "本物に逃げられた子",
+       "n": "3匹に2匹",
+       "sub": "練習でゆで卵をもらった子の場合",
+       "head": "ミス報告書"
+      },
+      "start": 28.1,
+      "end": 31.966666666666665,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 31.955,
+    "end": 36.691,
+    "narration": "それが、子供の給食に、サソリを出す、容赦のない、スパルタ教師、",
+    "subtitle": "それが、子供の給食にサソリを出す容赦のないスパルタ教師、",
+    "kana": "ソレガ'、コドモノ'/キュウショクニ'、サソリオ'/ダ'ス、ヨ'オシャノ/ナ'イ、_スパルタキョ'オシ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_91414",
+      "ss": 21,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.6,
+       0.65
+      ],
+      "start": 31.966666666666665,
+      "end": 34.166666666666664,
+      "source": "https://pixabay.com/videos/id-91414/"
+     },
+     {
+      "kind": "photo",
+      "asset": "me_11",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 2.2,
+      "start": 34.166666666666664,
+      "end": 37.0,
+      "source": "https://www.inaturalist.org/observations/311141612"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 36.991,
+    "end": 38.057,
+    "narration": "ミーアキャットです。",
+    "subtitle": "ミーアキャットです。",
+    "kana": "ミイアキャ'ットデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "me_10",
+      "zoom": [
+       1.1,
+       1.22
+      ],
+      "focus": [
+       0.52,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ミーアキャットです",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 37.0,
+      "end": 39.266666666666666,
+      "source": "https://www.inaturalist.org/observations/311141612"
+     }
+    ]
+   }
+  ]
+ }
+}

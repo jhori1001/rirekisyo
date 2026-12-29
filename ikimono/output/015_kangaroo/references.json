@@ -1,0 +1,136 @@
+{
+ "wildk": {
+  "title": "Kangaroo facts",
+  "url": "https://www.discoverwildlife.com/mammals/kangaroo-facts",
+  "publisher": "BBC Wildlife",
+  "facts": [
+   "大きいオスは約90kg",
+   "最高時速は60km"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ngk": {
+  "title": "Kangaroo",
+  "url": "https://kids.nationalgeographic.com/animals/kangaroo/",
+  "publisher": "National Geographic Kids",
+  "facts": [
+   "ひと跳びで約9m",
+   "生まれた時は約2.5cm"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "anu": {
+  "title": "Kangaroo joey emergence",
+  "url": "http://artserve.anu.edu.au/raid1/student_projects/kangaroos/emergence.html",
+  "publisher": "Australian National University",
+  "facts": [
+   "袋の口には筋肉があり、締めて子供を守れる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "pouch": {
+  "title": "What's it like inside a kangaroo pouch?",
+  "url": "https://www.livescience.com/whats-it-like-inside-a-kangaroo-pouch",
+  "publisher": "Live Science",
+  "facts": [
+   "子供は袋の中で排泄し、母親が顔を入れてなめて掃除する"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sf": {
+  "title": "What's the inside of a kangaroo's pouch like?",
+  "url": "https://www.sciencefocus.com/nature/whats-the-inside-of-a-kangaroos-pouch-like",
+  "publisher": "BBC Science Focus",
+  "facts": [
+   "母親が土やフン、尿をなめ取る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "colum": {
+  "title": "Eastern Grey Kangaroo",
+  "url": "https://www.columbuszoo.org/animals/eastern-grey-kangaroo",
+  "publisher": "Columbus Zoo",
+  "facts": [
+   "オオカンガルーの子は約11カ月で袋から完全に出る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "fall": {
+  "title": "Kangaroo joey facts",
+  "url": "https://echidnawalkabout.com.au/kangaroo-joey-facts/",
+  "publisher": "Echidna Walkabout",
+  "facts": [
+   "母親が驚いて走ると、子が袋から落ちることは珍しくない",
+   "母親は迎えに戻る"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "wiki": {
+  "title": "Pouch (marsupial)",
+  "url": "https://en.wikipedia.org/wiki/Pouch_(marsupial)",
+  "publisher": "Wikipedia",
+  "facts": [
+   "カンガルーの袋はメスにだけある"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "dad": {
+  "title": "Animal Sex: How Kangaroos Do It ほか",
+  "url": "https://www.livescience.com/40111-animal-sex-kangaroos.html",
+  "publisher": "Live Science",
+  "facts": [
+   "子育てはほぼメスだけが行い、オスは交尾の後に去る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "lick": {
+  "title": "How to stay cool, Aussie animal style",
+  "url": "https://www.csiro.au/en/news/all/articles/2024/january/how-to-stay-cool-aussie-animal-style",
+  "publisher": "CSIRO",
+  "facts": [
+   "腕をなめ、唾が乾く時の熱で体を冷やす"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "tail": {
+  "title": "The kangaroo's tail propels and powers pentapedal locomotion",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4126630",
+  "publisher": "Biology Letters (2014)",
+  "facts": [
+   "ゆっくり歩く時、尻尾が5本目の足として体を前へ押す"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "gait": {
+  "title": "Can kangaroos walk backwards?",
+  "url": "https://www.discoverwildlife.com/animal-facts/can-kangaroos-walk-backwards",
+  "publisher": "BBC Wildlife",
+  "facts": [
+   "後ろ足は左右そろえて動かす",
+   "争う時などに小さく後ろへ下がることはできる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "back": {
+  "title": "Kangaroo interesting facts",
+  "url": "https://www.australia.com/en-us/things-to-do/wildlife/kangaroo-interesting-facts.html",
+  "publisher": "Tourism Australia",
+  "facts": [
+   "大きな足と尻尾のせいで後ろ向きに進めない"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}
