@@ -39,5 +39,22 @@
    "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)"
   }
  },
- "publish_base": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output"
+ "publish_base": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output",
+ "reading": {
+  "気色悪": "きしょくわる",
+  "気色": "きしょく"
+ },
+ "ng_kana": [
+  "ケシキワル",
+  "トオッテイタソオ"
+ ],
+ "ng_words": [
+  "ゴミ",
+  "クズ",
+  "カス",
+  "クソガキ",
+  "クソバカ",
+  "ドブ",
+  "死ね"
+ ]
 }

@@ -19,6 +19,7 @@ def _count(t):
     q=json.loads(_post("/audio_query",{"text":t,"speaker":V["speaker"]})); return sum(len(a["moras"]) for a in q["accent_phrases"])
 def line(l, cache):
     sp=l.get("speed") or V["speed"]; it=l.get("into") or V["intonation"]; text=l.get("read") or plain(l["text"])
+    for a,b in CFG.get("reading",{}).items(): text=text.replace(a,b)  # 誤読する語の固定辞書
     key=hashlib.sha1(json.dumps([text,l["text"],sp,it,V],ensure_ascii=False).encode()).hexdigest()[:16]
     w,j=cache/f"{key}.wav",cache/f"{key}.json"
     if not (w.exists() and j.exists()):

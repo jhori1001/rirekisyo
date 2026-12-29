@@ -21,6 +21,8 @@ def run(pid):
         ck(f"{k}: 字幕表示0.55秒以上・毎秒13字以下",min(du)>=.55 and max(cps)<=13,f"最短{min(du):.2f}s 最大{max(cps):.1f}字/s")
         ck(f"{k}: 出典IDがすべて実在",all(r in refs for l in sc[k] for r in l["refs"])); L=[x["end"]-x["start"] for s in scenes[k]["scenes"] for x in s["shots"]]; ck(f"{k}: カット平均1.5〜5秒",1.5<=sum(L)/len(L)<=5,f"平均{sum(L)/len(L):.1f}s 最長{max(L):.1f}s / {len(L)}カット")
         cnt=Counter(x["asset"] for v in spec[k].values() for x in v if "asset" in x); ck(f"{k}: 同じ素材は3回まで",not cnt or max(cnt.values())<=3,cnt.most_common(3))
+    tx=json.dumps([sc,spec,mt],ensure_ascii=False); ng=[w for w in CFG.get("ng_words",[]) if w in tx]; ck("使わない言葉が入っていない",not ng,ng)
+    kn=[s["id"] for k in("main","shorts") for s in scenes[k]["scenes"] if any(w in re.sub(r"['/_、]","",s["kana"]) for w in CFG.get("ng_kana",[]))]; ck("既知の誤読なし",not kn,kn)
     A=[library.get(a) for a in meta.used(pid)]; ck("素材の許諾(商用可・改変可・出典あり)",all(library.ok(a["license"]) and a["source_url"] and a["author"] for a in A),f"{len(A)}点")
     de=(o/"description.txt").read_text(); ck("概要欄にクレジットと文献",CFG["voice"]["credit"] in de and all(r["url"] in de for r in refs.values()) and all(a["source_url"] in de for a in A if library.short_credit(a)))
     ck("YouTubeタイトル100字・概要欄5000バイト以内",len(mt["title"])<=100 and len(de.encode())<=5000 and "<" not in de and ">" not in de,len(de.encode())); ck("必須ファイル",all((o/f).exists() for f in "main.mp4 shorts.mp4 thumbnail_01.png thumbnail_02.png thumbnail_03.png title.txt description.txt hashtags.txt script.txt narration.wav subtitles.srt scenes.json references.json asset_licenses.json".split()))
