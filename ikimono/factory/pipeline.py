@@ -1,5 +1,5 @@
 import time, json, traceback, argparse, sys, shutil
-from . import db, library, render, thumbs, meta, qc, llm, voice
+from . import db, library, render, thumbs, meta, qc, llm, voice, post
 from .common import *
 def need(*f):
     def g(pid):
@@ -31,7 +31,7 @@ def st_assets(pid):
         raise RuntimeError("素材候補を candidates.json に用意した。動物の写り・種の同定を目視し、shots.json を作る(管理画面の「素材」で確認可)")
     for a in meta.used(pid): library.ensure(a)
 def st_meta(pid): meta.run(pid)
-def st_pack(pid): db.log(pid,"pack","info","投稿待機。人の承認待ち")
+def st_pack(pid): post.build(pid); db.log(pid,"pack","info","投稿待機。人の承認待ち")
 # (工程, 関数, 画面上のステータス)
 STAGES=[("plan",st_plan,"企画中"),("research",st_research,"調査中"),("script",st_script,"台本制作中"),("factcheck",st_fact,"ファクトチェック中"),("voice",st_voice,"音声生成中"),("assets",st_assets,"素材制作中"),("main",lambda p:render.render(p,"main"),"レンダリング中"),("shorts",lambda p:render.render(p,"shorts"),"レンダリング中"),("thumbnails",thumbs.run,"編集中"),("metadata",st_meta,"編集中"),("qc",qc.run,"確認待ち"),("package",st_pack,"確認待ち")]
 def register(pid):
@@ -53,8 +53,9 @@ def run(pid,frm=None):
 def new(subject,sci,title,hook):
     n=max([int(p.name[:3]) for p in PROJECTS.iterdir() if p.name[:3].isdigit()]+[0])+1; pid=f"{n:03}_{sci.split()[0].lower()}"; save(proj(pid)/"plan.json",dict(subject=subject,scientific=sci,title=title,hook=hook)); register(pid); return pid
 def main():
-    a=argparse.ArgumentParser(); s=a.add_subparsers(dest="c",required=True); r=s.add_parser("run"); r.add_argument("pid"); r.add_argument("--from",dest="frm"); n=s.add_parser("new"); [n.add_argument(x) for x in("subject","scientific","title","hook")]; s.add_parser("status"); b=s.add_parser("build-script"); b.add_argument("pid"); g=a.parse_args()
+    a=argparse.ArgumentParser(); s=a.add_subparsers(dest="c",required=True); r=s.add_parser("run"); r.add_argument("pid"); r.add_argument("--from",dest="frm"); n=s.add_parser("new"); [n.add_argument(x) for x in("subject","scientific","title","hook")]; s.add_parser("status"); b=s.add_parser("build-script"); b.add_argument("pid"); s.add_parser("approve").add_argument("pid"); g=a.parse_args()
     if g.c=="run": sys.exit(0 if run(g.pid,g.frm) else 1)
+    if g.c=="approve": post.approve(g.pid); print("承認しました。コミットしてプッシュすると、投稿係が読めます")
     if g.c=="new": print(new(g.subject,g.scientific,g.title,g.hook))
     if g.c=="status":
         for p in db.q("SELECT * FROM projects"): print(p["pid"],p["status"],p["title"])

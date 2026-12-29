@@ -198,9 +198,9 @@
    "detail": ""
   },
   {
-   "check": "YouTubeタイトル100字・概要欄5000字以内",
+   "check": "YouTubeタイトル100字・概要欄5000バイト以内",
    "ok": true,
-   "detail": "4939"
+   "detail": "3989"
   },
   {
    "check": "必須ファイル",

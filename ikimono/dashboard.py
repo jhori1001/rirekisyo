@@ -2,7 +2,7 @@
 """制作ダッシュボード: python dashboard.py → http://127.0.0.1:8080 (手元専用。外部公開しない)"""
 import json, threading, time, re, csv, secrets
 from flask import Flask, request, render_template, send_from_directory, redirect, abort, url_for, session
-from factory import db, pipeline, library
+from factory import post, db, pipeline, library
 from factory.common import *
 app=Flask(__name__,template_folder=str(ROOT/"factory/templates")); app.secret_key=secrets.token_hex(16); BUSY=set(); LOCK=threading.Lock()
 def pid_ok(p):
@@ -57,10 +57,9 @@ def script(pid):
 def shots(pid): save(proj(pid_ok(pid))/"shots.json",json.loads(request.form["shots"])); [db.stage(pid,n,"todo") for n in("assets","main","shorts","metadata","qc","package")]; return redirect(url_for("page",pid=pid))
 @app.post("/p/<pid>/approve")
 def approve(pid):
-    o=out(pid_ok(pid))/"quality_report.json"; q=load(o)
-    if not q["hard_checks_passed"] or any(s["state"]!="done" for s in info(pid)["stages"]): abort(409,"未完了の工程か、不合格の検査がある")
-    if q.get("pending"): abort(409,"承認前に解決が必要: "+" / ".join(q["pending"]))
-    q["human_approval"]=time.strftime("%Y-%m-%d %H:%M"); q["verdict"]="完成(人が承認)"; save(o,q); db.status(pid,"完成"); return redirect(url_for("page",pid=pid))
+    try: post.approve(pid_ok(pid))
+    except RuntimeError as e: abort(409,str(e))
+    return redirect(url_for("page",pid=pid))
 @app.post("/p/<pid>/uploaded")
 def uploaded(pid):
     if info(pid_ok(pid))["status"] not in("完成","投稿済み"): abort(409,"先に承認が必要")

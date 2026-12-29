@@ -10,7 +10,10 @@ def run(pid):
     tidy=lambda l:"".join(l["text"].replace("/","").replace("|","").replace("*","").replace("!",""))
     (o/"title.txt").write_text(m["title"]+"\n"); (o/"hashtags.txt").write_text(" ".join(m["hashtags"])+"\n")
     (o/"script.txt").write_text("【本編】\n"+"\n".join(map(tidy,sc["main"]))+"\n\n【ショート】\n"+"\n".join(map(tidy,sc["shorts"]))+"\n")
-    cr="\n".join(f'・{a["title"]} — {a["author"]} ({a["license"]}) {a["source_url"]}' for a in A.values() if library.short_credit(a))
+    g={}  # 許諾ごとにまとめ、同じ出典は1回だけ書く(概要欄は5000バイトまで)
+    for a in A.values():
+        if library.short_credit(a): g.setdefault((a["license"],a.get("license_url") or ""),{})[f'・{a["author"]} {a["source_url"]}']=1
+    cr="\n".join(f"[{l}] {u}".strip()+"\n"+"\n".join(v) for (l,u),v in g.items())
     b=library.bgm_info(pid); bg=f'▼BGM\n{b["title"]} / {b["author"]} {b["source_url"]}\n\n' if b else ""
     (o/"description.txt").write_text(f'''{m["description"].strip()}
 

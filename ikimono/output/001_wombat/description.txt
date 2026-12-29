@@ -29,27 +29,24 @@ Shake / Anno Domini Beats https://www.youtube.com/watch?v=y-kREhscl-I
 ・Scientists Have Solved the Mystery of How Wombats Poop Cubes https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/
 
 ▼使用素材（トリミング・拡大・色調整などの加工をしています）
-・iNaturalist Lasiorhinus latifrons obs 311435513 — Alan Bell (CC BY 4.0) https://www.inaturalist.org/observations/311435513
-・iNaturalist Vombatus ursinus obs 252143969 — Tim (CC BY 4.0) https://www.inaturalist.org/observations/252143969
-・iNaturalist Vombatus ursinus tasmaniensis obs 261819963 — Paul Dufour (CC BY 4.0) https://www.inaturalist.org/observations/261819963
-・iNaturalist Vombatus ursinus tasmaniensis obs 342037923 — Timo Walcher (CC BY 4.0) https://www.inaturalist.org/observations/342037923
-・iNaturalist Vombatus ursinus tasmaniensis obs 306039708 — Caleb Catto (CC BY 4.0) https://www.inaturalist.org/observations/306039708
-・iNaturalist Vombatus ursinus obs 38679878 — Kai Squires (CC BY 4.0) https://www.inaturalist.org/observations/38679878
-・iNaturalist Vombatus ursinus obs 40861642 — Kai Squires (CC BY 4.0) https://www.inaturalist.org/observations/40861642
-・iNaturalist Lasiorhinus latifrons obs 16426708 — Donald Hobern (CC BY 4.0) https://www.inaturalist.org/observations/16426708
-・iNaturalist Lasiorhinus latifrons obs 49394696 — Kym Nicolson (CC BY 4.0) https://www.inaturalist.org/observations/49394696
-・iNaturalist Vombatus ursinus ursinus obs 416054731 — Slunky (CC BY 4.0) https://www.inaturalist.org/observations/416054731
-・iNaturalist Vombatus ursinus ursinus obs 416054731 — Slunky (CC BY 4.0) https://www.inaturalist.org/observations/416054731
-・iNaturalist Vombatus ursinus ursinus obs 240041116 — pittafisher (CC BY 4.0) https://www.inaturalist.org/observations/240041116
-・iNaturalist Vombatus ursinus ursinus obs 240041116 — pittafisher (CC BY 4.0) https://www.inaturalist.org/observations/240041116
-・iNaturalist Vombatus ursinus ursinus obs 416054731 — Slunky (CC BY 4.0) https://www.inaturalist.org/observations/416054731
-・iNaturalist Vombatus ursinus tasmaniensis obs 342037923 — Timo Walcher (CC BY 4.0) https://www.inaturalist.org/observations/342037923
-・iNaturalist Vombatus ursinus obs 190524663 — Nicole Kearney (CC BY 4.0) https://www.inaturalist.org/observations/190524663
-・iNaturalist Vombatus ursinus obs 408437175 — SNSSO (CC BY 4.0) https://www.inaturalist.org/observations/408437175
-・iNaturalist Vombatus ursinus tasmaniensis obs 381755705 — Barry Stewart (CC BY 4.0) https://www.inaturalist.org/observations/381755705
-・iNaturalist Vombatus ursinus obs 55038059 — Nathan Ruser (CC BY 4.0) https://www.inaturalist.org/observations/55038059
-・iNaturalist Vombatus ursinus tasmaniensis obs 256358476 — Maria Duynisveld (CC BY 4.0) https://www.inaturalist.org/observations/256358476
-・iNaturalist Vombatus ursinus hirsutus obs 324041192 — Dean Hester (CC BY 4.0) https://www.inaturalist.org/observations/324041192
+[CC BY 4.0] https://creativecommons.org/licenses/by/4.0/
+・Alan Bell https://www.inaturalist.org/observations/311435513
+・Tim https://www.inaturalist.org/observations/252143969
+・Paul Dufour https://www.inaturalist.org/observations/261819963
+・Timo Walcher https://www.inaturalist.org/observations/342037923
+・Caleb Catto https://www.inaturalist.org/observations/306039708
+・Kai Squires https://www.inaturalist.org/observations/38679878
+・Kai Squires https://www.inaturalist.org/observations/40861642
+・Donald Hobern https://www.inaturalist.org/observations/16426708
+・Kym Nicolson https://www.inaturalist.org/observations/49394696
+・Slunky https://www.inaturalist.org/observations/416054731
+・pittafisher https://www.inaturalist.org/observations/240041116
+・Nicole Kearney https://www.inaturalist.org/observations/190524663
+・SNSSO https://www.inaturalist.org/observations/408437175
+・Barry Stewart https://www.inaturalist.org/observations/381755705
+・Nathan Ruser https://www.inaturalist.org/observations/55038059
+・Maria Duynisveld https://www.inaturalist.org/observations/256358476
+・Dean Hester https://www.inaturalist.org/observations/324041192
 
 ▼制作について
 音声は合成音声です。図解はイメージ・模式図を含みます。生き物への悪口は、すべて敬意の裏返しです。

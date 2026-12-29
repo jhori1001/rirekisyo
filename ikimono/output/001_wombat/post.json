@@ -1,0 +1,65 @@
+{
+ "pid": "001_wombat",
+ "ready": false,
+ "blockers": [
+  "効果音「衝撃音(ユーザー提供)」の入手元と利用条件が未記入(config.json の sfx)",
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "001_wombat-main",
+   "type": "regularVideo",
+   "title": "ウォンバットのケツが多機能すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/main.mp4",
+    "bytes": 46481284,
+    "sha256": "6b428b2fe18f30d992eb3c09395a9b09aff5ab770078293a8fbd93611b8e0c94"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/thumbnail_01.png",
+    "bytes": 1113049,
+    "sha256": "d98458e8c66ae663e30d65be0a985b5f077d2ce1286e25e7397e7ce68eac0fba"
+   },
+   "platform": "youtube",
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/description.txt",
+   "description": "守りも、名刺も、子育ても、親戚の恋まで、全部うしろ。\nオーストラリアの草食動物ウォンバットのケツを、無駄に真面目に査定しました。\n\n※主役はヒメウォンバット(Vombatus ursinus)です。ケツを噛む習性は近縁のミナミケバナウォンバットの研究で、一部の巣穴・後ろ姿にも近縁種の写真を使っています。\n\n▼ナレーション\nVOICEVOX:青山龍星\n\n▼BGM\nShake / Anno Domini Beats https://www.youtube.com/watch?v=y-kREhscl-I\n\n▼参考文献\n・Intestines of non-uniform stiffness mold the corners of wombat feces https://pubs.rsc.org/en/content/articlelanding/2021/sm/d0sm01230k\n・Why do wombats do cube-shaped poo? https://www.sbs.com.au/news/why-do-wombats-do-cube-shaped-poo\n・Studying Wombats' Cubic Poop https://qbios.gatech.edu/node/312\n・Kudos for cracking cubed poo code https://www.utas.edu.au/about/news-and-stories/articles/2019/923-kudos-for-cracking-cubed-poo-code\n・Daft but brilliant science honoured https://www.bps.org.uk/psychologist/daft-brilliant-science-honoured\n・Why do wombats have square poop? https://news.uga.edu/why-do-wombats-have-square-poop/\n・New UGA study finds square-shaped poop might help wombats communicate https://www.wabe.org/new-uga-study-finds-square-shaped-poop-might-help-wombats-communicate/\n・Breeding benefits when love bites wombats on the butt https://news.uq.edu.au/2018-05-10-breeding-benefits-when-love-bites-wombats-butt\n・Bare-nosed Wombat https://nre.tas.gov.au/wildlife-management/fauna-of-tasmania/mammals/possums-kangaroos-and-wombats/wombat\n・Bare-nosed Wombat https://australian.museum/learn/animals/mammals/bare-nosed-wombat/\n・Bare-nosed wombat https://www.nationalparks.nsw.gov.au/plants-and-animals/bare-nosed-wombat\n・Wombats https://www.environment.nsw.gov.au/topics/animals-and-plants/native-animals/native-animal-facts/wombats\n・Common wombat https://www.nationalgeographic.com/animals/mammals/facts/common-wombat\n・Wombats Have the Most Bizarre Defense Mechanism in Nature https://www.aol.com/articles/wombats-most-bizarre-defense-mechanism-160227244.html\n・Wombats use bums https://www.natureworldnews.com/articles/44678/20201105/wombats-use-bums.htm\n・Wombat butts kill https://popsci.com/environment/wombat-butts-kill\n・Scientists Have Solved the Mystery of How Wombats Poop Cubes https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/\n\n▼使用素材（トリミング・拡大・色調整などの加工をしています）\n[CC BY 4.0] https://creativecommons.org/licenses/by/4.0/\n・Alan Bell https://www.inaturalist.org/observations/311435513\n・Tim https://www.inaturalist.org/observations/252143969\n・Paul Dufour https://www.inaturalist.org/observations/261819963\n・Timo Walcher https://www.inaturalist.org/observations/342037923\n・Caleb Catto https://www.inaturalist.org/observations/306039708\n・Kai Squires https://www.inaturalist.org/observations/38679878\n・Kai Squires https://www.inaturalist.org/observations/40861642\n・Donald Hobern https://www.inaturalist.org/observations/16426708\n・Kym Nicolson https://www.inaturalist.org/observations/49394696\n・Slunky https://www.inaturalist.org/observations/416054731\n・pittafisher https://www.inaturalist.org/observations/240041116\n・Nicole Kearney https://www.inaturalist.org/observations/190524663\n・SNSSO https://www.inaturalist.org/observations/408437175\n・Barry Stewart https://www.inaturalist.org/observations/381755705\n・Nathan Ruser https://www.inaturalist.org/observations/55038059\n・Maria Duynisveld https://www.inaturalist.org/observations/256358476\n・Dean Hester https://www.inaturalist.org/observations/324041192\n\n▼制作について\n音声は合成音声です。図解はイメージ・模式図を含みます。生き物への悪口は、すべて敬意の裏返しです。\n\n#ウォンバット #動物 #生き物 #雑学 #生きもの査定課\n",
+   "tags": [
+    "ウォンバット",
+    "動物",
+    "生き物",
+    "雑学",
+    "生きもの査定課"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "001_wombat-shorts",
+   "type": "short",
+   "title": "ウォンバット、人生をケツに頼りすぎている #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/shorts.mp4",
+    "bytes": 15754465,
+    "sha256": "cb6de51272711fd994704dd3a633f607ed0acdb2e8e061ce474ae8f25c3d2115"
+   },
+   "platform": "youtube",
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/001_wombat/description.txt",
+   "description": "守りも、名刺も、子育ても、親戚の恋まで、全部うしろ。\nオーストラリアの草食動物ウォンバットのケツを、無駄に真面目に査定しました。\n\n※主役はヒメウォンバット(Vombatus ursinus)です。ケツを噛む習性は近縁のミナミケバナウォンバットの研究で、一部の巣穴・後ろ姿にも近縁種の写真を使っています。\n\n▼ナレーション\nVOICEVOX:青山龍星\n\n▼BGM\nShake / Anno Domini Beats https://www.youtube.com/watch?v=y-kREhscl-I\n\n▼参考文献\n・Intestines of non-uniform stiffness mold the corners of wombat feces https://pubs.rsc.org/en/content/articlelanding/2021/sm/d0sm01230k\n・Why do wombats do cube-shaped poo? https://www.sbs.com.au/news/why-do-wombats-do-cube-shaped-poo\n・Studying Wombats' Cubic Poop https://qbios.gatech.edu/node/312\n・Kudos for cracking cubed poo code https://www.utas.edu.au/about/news-and-stories/articles/2019/923-kudos-for-cracking-cubed-poo-code\n・Daft but brilliant science honoured https://www.bps.org.uk/psychologist/daft-brilliant-science-honoured\n・Why do wombats have square poop? https://news.uga.edu/why-do-wombats-have-square-poop/\n・New UGA study finds square-shaped poop might help wombats communicate https://www.wabe.org/new-uga-study-finds-square-shaped-poop-might-help-wombats-communicate/\n・Breeding benefits when love bites wombats on the butt https://news.uq.edu.au/2018-05-10-breeding-benefits-when-love-bites-wombats-butt\n・Bare-nosed Wombat https://nre.tas.gov.au/wildlife-management/fauna-of-tasmania/mammals/possums-kangaroos-and-wombats/wombat\n・Bare-nosed Wombat https://australian.museum/learn/animals/mammals/bare-nosed-wombat/\n・Bare-nosed wombat https://www.nationalparks.nsw.gov.au/plants-and-animals/bare-nosed-wombat\n・Wombats https://www.environment.nsw.gov.au/topics/animals-and-plants/native-animals/native-animal-facts/wombats\n・Common wombat https://www.nationalgeographic.com/animals/mammals/facts/common-wombat\n・Wombats Have the Most Bizarre Defense Mechanism in Nature https://www.aol.com/articles/wombats-most-bizarre-defense-mechanism-160227244.html\n・Wombats use bums https://www.natureworldnews.com/articles/44678/20201105/wombats-use-bums.htm\n・Wombat butts kill https://popsci.com/environment/wombat-butts-kill\n・Scientists Have Solved the Mystery of How Wombats Poop Cubes https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/\n\n▼使用素材（トリミング・拡大・色調整などの加工をしています）\n[CC BY 4.0] https://creativecommons.org/licenses/by/4.0/\n・Alan Bell https://www.inaturalist.org/observations/311435513\n・Tim https://www.inaturalist.org/observations/252143969\n・Paul Dufour https://www.inaturalist.org/observations/261819963\n・Timo Walcher https://www.inaturalist.org/observations/342037923\n・Caleb Catto https://www.inaturalist.org/observations/306039708\n・Kai Squires https://www.inaturalist.org/observations/38679878\n・Kai Squires https://www.inaturalist.org/observations/40861642\n・Donald Hobern https://www.inaturalist.org/observations/16426708\n・Kym Nicolson https://www.inaturalist.org/observations/49394696\n・Slunky https://www.inaturalist.org/observations/416054731\n・pittafisher https://www.inaturalist.org/observations/240041116\n・Nicole Kearney https://www.inaturalist.org/observations/190524663\n・SNSSO https://www.inaturalist.org/observations/408437175\n・Barry Stewart https://www.inaturalist.org/observations/381755705\n・Nathan Ruser https://www.inaturalist.org/observations/55038059\n・Maria Duynisveld https://www.inaturalist.org/observations/256358476\n・Dean Hester https://www.inaturalist.org/observations/324041192\n\n▼制作について\n音声は合成音声です。図解はイメージ・模式図を含みます。生き物への悪口は、すべて敬意の裏返しです。\n\n#ウォンバット #動物 #生き物 #雑学 #生きもの査定課\n",
+   "tags": [
+    "ウォンバット",
+    "動物",
+    "生き物",
+    "雑学",
+    "生きもの査定課"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  }
+ ]
+}
