@@ -192,6 +192,18 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140517377/original.jpeg",
    "sha1": "998205fab641ea5939d32ad9398e3e26fe64c895"
   },
+  "oct_jet": {
+   "file": "oct_jet.jpg",
+   "kind": "photo",
+   "author": "Falk Viczian Solarboot-Projekte gGmbH",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/136894796",
+   "title": "iNaturalist Octopus vulgaris obs 136894796",
+   "species": "Octopus vulgaris",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233708239/original.jpg",
+   "sha1": "27ae0303b52f7ac0543f6cf90db20a0bc00c2daa"
+  },
   "oct_jet2": {
    "file": "oct_jet2.jpg",
    "kind": "photo",

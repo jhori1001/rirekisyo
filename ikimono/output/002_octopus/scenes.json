@@ -1186,7 +1186,7 @@
   ]
  },
  "shorts": {
-  "duration": 34.6,
+  "duration": 33.49,
   "width": 1080,
   "height": 1920,
   "fps": 30,
@@ -1194,10 +1194,10 @@
    {
     "id": "s01",
     "start": 0.12,
-    "end": 1.997,
-    "narration": "タコの頭が、遅刻しすぎる。",
-    "subtitle": "タコの頭が遅刻しすぎる。",
-    "kana": "タ'コノ/アタマ'ガ、_チコク'/_シスギ'ル",
+    "end": 1.912,
+    "narration": "タコの心臓が、多すぎる。",
+    "subtitle": "タコの心臓が多すぎる。",
+    "kana": "タ'コノ/シンゾオガ'、オオスギ'ル",
     "purpose": "タイトルコール",
     "references": [],
     "bgm": "none",
@@ -1217,54 +1217,54 @@
       "overlay": [
        {
         "type": "impact",
-        "text": "タコの頭が",
+        "text": "タコの心臓が",
         "x": 0.5,
+        "y": 0.42,
         "size": 150,
         "grad": [
          "#FF3A2E",
          "#B00010",
          "#3A0004"
         ],
-        "glow": "#000000",
-        "y": 0.42
+        "glow": "#000000"
        },
        {
         "type": "impact",
-        "text": "遅刻しすぎる",
+        "text": "多すぎる",
         "x": 0.5,
-        "size": 150,
+        "y": 0.52,
+        "size": 190,
         "grad": [
          "#FF3A2E",
          "#B00010",
          "#3A0004"
         ],
-        "glow": "#000000",
-        "y": 0.51
+        "glow": "#000000"
        }
       ],
       "start": 0.0,
-      "end": 2.8,
+      "end": 2.7,
       "source": "https://www.inaturalist.org/observations/173165604"
      }
     ]
    },
    {
     "id": "s02",
-    "start": 2.797,
-    "end": 9.784,
-    "narration": "この、腕だらけの、きしょくわるいのは、タコと言い、神経細胞の、さんぶんのに、いじょうが、腕と体にあるとされます。",
-    "subtitle": "この腕だらけの気色悪いのはタコと言い、神経細胞の3分の2以上が、腕と体にあるとされます。",
-    "kana": "コノ'、ウデダ'ラケノ、_キショ'クワルイ/ノワ'、タ'コト/イイ'、シンケエサ'イボオノ、サンブンノニ'、イジョオガ'、ウデ'ト/カラダニ'/ア'ルト/サレマ'_ス",
+    "start": 2.712,
+    "end": 7.0,
+    "narration": "この、きしょくわるいヌルヌルは、タコと言い、なんと心臓が、みっつもあります。",
+    "subtitle": "この気色悪いヌルヌルはタコと言い、なんと心臓が3つもあります。",
+    "kana": "コノ'、_キショ'クワルイ/ヌ'ルヌルワ、タ'コト/イイ'、ナ'ント/シンゾオガ'、ミ'ッツモ/アリマ'_ス",
     "purpose": "特徴",
     "references": [
-     "neurons_oist"
+     "three_hearts"
     ],
     "bgm": "A",
     "sfx": [],
     "shots": [
      {
       "kind": "photo",
-      "asset": "oct_open",
+      "asset": "oct_ghost",
       "zoom": [
        1,
        1.1
@@ -1273,16 +1273,16 @@
        0.45,
        0.45
       ],
-      "start": 2.8,
-      "end": 5.833333333333333,
-      "source": "https://www.inaturalist.org/observations/184933472"
+      "start": 2.7,
+      "end": 5.133333333333334,
+      "source": "https://www.inaturalist.org/observations/343163830"
      },
      {
       "kind": "gfx",
-      "name": "nerve",
+      "name": "hearts",
       "at": 1,
-      "start": 5.833333333333333,
-      "end": 9.966666666666667,
+      "start": 5.133333333333334,
+      "end": 7.166666666666667,
       "opt": {
        "head": "ミス報告書"
       },
@@ -1292,109 +1292,54 @@
    },
    {
     "id": "s03",
-    "start": 9.964,
-    "end": 15.703,
-    "narration": "この腕が、無駄に優秀で、マダコの実験では、狭い穴に、八本とも、先に通しました。",
-    "subtitle": "この腕が無駄に優秀で、マダコの実験では狭い穴に、8本とも先に通しました。",
-    "kana": "コノ'/ウデ'ガ、ムダニ'/ユウシュウデ'、マダコノ'/ジッケンデワ'、セマ'イ/アナ'ニ、ハッ'ポントモ、サキニ'/トオシマ'_シタ",
+    "start": 7.18,
+    "end": 11.137,
+    "narration": "ふたつは、えらに、残りのひとつは、全身に、血を送っています。",
+    "subtitle": "2つはえらに、残りの1つは全身に血を送っています。",
+    "kana": "_フタツワ'、エラニ'、ノコリ'ノ/_ヒト'ツワ、ゼンシンニ'、チオ'/オクッテ'/イマ'_ス",
     "purpose": "長所",
     "references": [
-     "squeeze_release"
+     "three_hearts"
     ],
     "bgm": null,
     "sfx": [],
     "shots": [
      {
-      "kind": "photo",
-      "asset": "oct_den",
-      "zoom": [
-       1,
-       1.12
-      ],
-      "focus": [
-       0.6,
-       0.45
-      ],
-      "overlay": [
-       {
-        "type": "tag",
-        "text": "※マダコでの実験",
-        "x": 0.5,
-        "y": 0.12,
-        "size": 40
-       }
-      ],
-      "start": 9.966666666666667,
-      "end": 11.8,
-      "source": "https://www.inaturalist.org/observations/108899266"
+      "kind": "gfx",
+      "name": "hearts",
+      "opt": {
+       "show": 1,
+       "head": "ミス報告書"
+      },
+      "start": 7.166666666666667,
+      "end": 8.466666666666667,
+      "source": "オリジナル図解(factory/graphics.html)"
      },
      {
       "kind": "gfx",
-      "name": "arms8",
-      "at": 1,
-      "start": 11.8,
-      "end": 15.866666666666667,
+      "name": "hearts",
       "opt": {
+       "show": 2,
        "head": "ミス報告書"
       },
+      "at": 1,
+      "start": 8.466666666666667,
+      "end": 11.333333333333334,
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
    },
    {
     "id": "s04",
-    "start": 15.883,
-    "end": 19.979,
-    "narration": "一方、偉そうに付いている頭は、まだ穴の外で、ボケッとしています。",
-    "subtitle": "一方、偉そうに付いている頭は、まだ穴の外でボケッとしています。",
-    "kana": "イッポ'オ、エラ'ソオニ/ツ'イテ/イル'/アタマ'ワ、マ'ダ/アナ'ノ/ソ'トデ、ボケ'ット/_シテ'/イマ'_ス",
+    "start": 11.317,
+    "end": 17.632,
+    "narration": "さぞかし、スタミナがあるのかと思いきや、ジェット噴射で泳ぐたびに、全身用の心臓が、一時停止します。",
+    "subtitle": "さぞかしスタミナがあるのかと思いきや、ジェット噴射で泳ぐたびに、全身用の心臓が一時停止します。",
+    "kana": "サ'ゾカシ、_スタミナガ'/ア'ル/ノカト'/オモ'イキヤ、ジェットフ'ンシャデ/オヨ'グ/タビ'ニ、ゼンシン'ヨオノ/シンゾオガ'、イチ'ジ/テエ_シ'/シマ'_ス",
     "purpose": "短所",
     "references": [
-     "squeeze_release"
+     "jet_arrest"
     ],
-    "bgm": null,
-    "sfx": [],
-    "shots": [
-     {
-      "kind": "photo",
-      "asset": "oct_twoeyes",
-      "zoom": [
-       1.2,
-       1.3
-      ],
-      "focus": [
-       0.5,
-       0.45
-      ],
-      "start": 15.866666666666667,
-      "end": 18.066666666666666,
-      "source": "https://www.inaturalist.org/observations/94982893"
-     },
-     {
-      "kind": "gfx",
-      "name": "left",
-      "opt": {
-       "a": "到着 ×8",
-       "b": "まだ外",
-       "at": 0.7,
-       "head": "ミス報告書"
-      },
-      "at": 1,
-      "start": 18.066666666666666,
-      "end": 20.166666666666668,
-      "source": "オリジナル図解(factory/graphics.html)"
-     }
-    ]
-   },
-   {
-    "id": "s05",
-    "start": 20.159,
-    "end": 23.529,
-    "narration": "腕が全員到着しているのに、平気で遅刻する、アホです。",
-    "subtitle": "腕が全員到着しているのに、平気で遅刻するアホです。",
-    "kana": "ウデ'ガ/ゼンイン'/トオチャク'/_シテ'/イル'ノニ、ヘエキデ'/_チコ_ク'/スル'、ア'ホデ_ス",
-    "purpose": "悪口",
-    "references": [],
     "bgm": null,
     "sfx": [],
     "shots": [
@@ -1409,62 +1354,212 @@
        0.55,
        0.5
       ],
-      "start": 20.166666666666668,
-      "end": 21.833333333333332,
+      "start": 11.333333333333334,
+      "end": 13.766666666666667,
       "source": "https://www.inaturalist.org/observations/138126140"
      },
      {
       "kind": "photo",
-      "asset": "oct_hide",
+      "asset": "oct_jet2",
       "zoom": [
        1,
-       1.25
+       1.15
       ],
       "focus": [
-       0.45,
-       0.5
+       0.5,
+       0.45
       ],
       "at": 1,
-      "start": 21.833333333333332,
-      "end": 23.866666666666667,
-      "source": "https://www.inaturalist.org/observations/85407385"
-     }
-    ]
-   },
-   {
-    "id": "s06",
-    "start": 23.879,
-    "end": 27.57,
-    "narration": "最後は、体ごと、ギュウギュウに押し込み、やっと通過します。",
-    "subtitle": "最後は体ごとギュウギュウに押し込み、やっと通過します。",
-    "kana": "サ'イゴワ、カラダゴト'、ギュウギュウニ'/オ_シコミ'、ヤット'/ツウカ'/シマ'_ス",
-    "purpose": "結末",
-    "references": [
-     "squeeze_release"
-    ],
-    "bgm": null,
-    "sfx": [],
-    "shots": [
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "※マダコでの測定",
+        "x": 0.5,
+        "y": 0.2,
+        "size": 40
+       }
+      ],
+      "start": 13.766666666666667,
+      "end": 15.266666666666667,
+      "source": "https://www.inaturalist.org/observations/136894796"
+     },
      {
       "kind": "gfx",
-      "name": "squeeze",
+      "name": "hearts",
       "opt": {
-       "push": 1,
+       "show": 3,
        "head": "ミス報告書"
       },
-      "start": 23.866666666666667,
-      "end": 27.966666666666665,
+      "at": 2,
+      "start": 15.266666666666667,
+      "end": 18.033333333333335,
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
    },
    {
+    "id": "s05",
+    "start": 18.032,
+    "end": 18.672,
+    "narration": "止まるな。",
+    "subtitle": "止まるな。",
+    "kana": "トマル'ナ",
+    "purpose": "特大テロップ",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oct_face",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "止まるな",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 230
+       }
+      ],
+      "start": 18.033333333333335,
+      "end": 19.366666666666667,
+      "source": "https://www.inaturalist.org/observations/388406859"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 19.372,
+    "end": 24.247,
+    "narration": "しかも、酸素が足りなくなるので、この泳ぎでは、数メートルが、限界とされています。",
+    "subtitle": "しかも酸素が足りなくなるので、この泳ぎでは数メートルが限界とされています。",
+    "kana": "_シカ'モ、サ'ンソガ/タリナク'/ナ'ルノデ、コノ'/オヨギ'デワ、スウメ'エトルガ、ゲンカイト'/サレテ'/イマ'_ス",
+    "purpose": "短所の結果",
+    "references": [
+     "jet_arrest"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oct_jet",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "※止まるのは噴射中の一時的なもの",
+        "x": 0.5,
+        "y": 0.2,
+        "size": 38
+       }
+      ],
+      "start": 19.366666666666667,
+      "end": 21.266666666666666,
+      "source": "https://www.inaturalist.org/observations/136894796"
+     },
+     {
+      "kind": "photo",
+      "asset": "oct_walk",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 1,
+      "start": 21.266666666666666,
+      "end": 24.433333333333334,
+      "source": "https://www.inaturalist.org/observations/289308645"
+     }
+    ]
+   },
+   {
     "id": "s07",
-    "start": 27.97,
-    "end": 32.151,
-    "narration": "それが、腕だけを働かせて、頭は遅刻する、給料泥棒、",
-    "subtitle": "それが、腕だけを働かせて頭は遅刻する給料泥棒、",
-    "kana": "ソレガ'、ウデダケオ'/ハタラカセテ'、アタマ'ワ/_チコ_ク'/スル'、キュウリョオド'ロボオ",
+    "start": 24.427,
+    "end": 27.819,
+    "narration": "心臓がみっつもあるくせに、泳ぐたびに止まる、ポンコツです。",
+    "subtitle": "心臓が3つもあるくせに、泳ぐたびに止まるポンコツです。",
+    "kana": "シンゾオガ'/ミ'ッツモ/ア'ル/_クセ'ニ、オヨ'グ/タビ'ニ/トマル'、ポンコツデ'_ス",
+    "purpose": "悪口",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oct_twoeyes",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 24.433333333333334,
+      "end": 26.066666666666666,
+      "source": "https://www.inaturalist.org/observations/94982893"
+     },
+     {
+      "kind": "photo",
+      "asset": "oct_stare",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "ポンコツ",
+        "at": 0.6,
+        "x": 0.5,
+        "y": 0.26,
+        "size": 170
+       }
+      ],
+      "start": 26.066666666666666,
+      "end": 28.166666666666668,
+      "source": "https://www.inaturalist.org/observations/173165604"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 28.169,
+    "end": 31.038,
+    "narration": "それが、心臓の数だけは立派な、アホ、",
+    "subtitle": "それが、心臓の数だけは立派なアホ、",
+    "kana": "ソレガ'、シンゾオノ'/カズダケワ'/リッパナ'、ア'ホ",
     "purpose": "締め",
     "references": [],
     "bgm": null,
@@ -1472,51 +1567,25 @@
     "shots": [
      {
       "kind": "photo",
-      "asset": "oct_blue",
-      "zoom": [
-       1,
-       1.1
-      ],
-      "focus": [
-       0.5,
-       0.5
-      ],
-      "start": 27.966666666666665,
-      "end": 30.133333333333333,
-      "source": "https://www.inaturalist.org/observations/299781028"
-     },
-     {
-      "kind": "photo",
-      "asset": "oct_face",
+      "asset": "oct_open",
       "zoom": [
        1,
        1.12
       ],
       "focus": [
-       0.5,
-       0.5
+       0.45,
+       0.45
       ],
-      "at": 1,
-      "overlay": [
-       {
-        "type": "stamp",
-        "text": "給料泥棒",
-        "at": 1.1,
-        "x": 0.5,
-        "y": 0.26,
-        "size": 150
-       }
-      ],
-      "start": 30.133333333333333,
-      "end": 32.56666666666667,
-      "source": "https://www.inaturalist.org/observations/388406859"
+      "start": 28.166666666666668,
+      "end": 31.433333333333334,
+      "source": "https://www.inaturalist.org/observations/184933472"
      }
     ]
    },
    {
-    "id": "s08",
-    "start": 32.551,
-    "end": 33.202,
+    "id": "s09",
+    "start": 31.438,
+    "end": 32.089,
     "narration": "タコです。",
     "subtitle": "タコです。",
     "kana": "タ'コデ_ス",
@@ -1552,8 +1621,8 @@
         "size": 210
        }
       ],
-      "start": 32.56666666666667,
-      "end": 34.6,
+      "start": 31.433333333333334,
+      "end": 33.5,
       "source": "https://www.inaturalist.org/observations/173165604"
      }
     ]

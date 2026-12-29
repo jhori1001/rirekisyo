@@ -158,5 +158,17 @@
    "血液が青いのは、鉄を含むヘモグロビンではなく、銅を含むヘモシアニンで酸素を運ぶため。スミソニアン誌の説明とも一致する"
   ],
   "confidence": "high"
+ },
+ "jet_arrest": {
+  "title": "Blood Flow and Pressure Changes in Exercising Octopuses (Octopus vulgaris)",
+  "url": "https://cob.silverchair.com/jeb/article/131/1/175/5279/Blood-Flow-and-Pressure-Changes-in-Exercising",
+  "publisher": "Journal of Experimental Biology 131 (1987)",
+  "facts": [
+   "自由に動くマダコの大動脈で血圧と血流を測定。ジェット推進中は心臓(全身に送る体心臓)の拍動が止まる",
+   "止まるのは噴射に伴う一時的なもので、泳いでいる間ずっとではない",
+   "酸素負債の限界から、ジェット推進で移動できるのは数メートルまでと著者らは推定"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 要旨と検索結果の抜粋で確認(論文全文は未読)"
  }
 }

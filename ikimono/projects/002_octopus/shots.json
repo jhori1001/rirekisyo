@@ -754,29 +754,29 @@
     "overlay": [
      {
       "type": "impact",
-      "text": "タコの頭が",
+      "text": "タコの心臓が",
       "x": 0.5,
+      "y": 0.42,
       "size": 150,
       "grad": [
        "#FF3A2E",
        "#B00010",
        "#3A0004"
       ],
-      "glow": "#000000",
-      "y": 0.42
+      "glow": "#000000"
      },
      {
       "type": "impact",
-      "text": "遅刻しすぎる",
+      "text": "多すぎる",
       "x": 0.5,
-      "size": 150,
+      "y": 0.52,
+      "size": 190,
       "grad": [
        "#FF3A2E",
        "#B00010",
        "#3A0004"
       ],
-      "glow": "#000000",
-      "y": 0.51
+      "glow": "#000000"
      }
     ]
    }
@@ -784,7 +784,7 @@
   "s02": [
    {
     "kind": "photo",
-    "asset": "oct_open",
+    "asset": "oct_ghost",
     "zoom": [
      1,
      1.1
@@ -796,63 +796,28 @@
    },
    {
     "kind": "gfx",
-    "name": "nerve",
+    "name": "hearts",
     "at": 1
    }
   ],
   "s03": [
    {
-    "kind": "photo",
-    "asset": "oct_den",
-    "zoom": [
-     1,
-     1.12
-    ],
-    "focus": [
-     0.6,
-     0.45
-    ],
-    "overlay": [
-     {
-      "type": "tag",
-      "text": "※マダコでの実験",
-      "x": 0.5,
-      "y": 0.12,
-      "size": 40
-     }
-    ]
-   },
-   {
     "kind": "gfx",
-    "name": "arms8",
-    "at": 1
-   }
-  ],
-  "s04": [
-   {
-    "kind": "photo",
-    "asset": "oct_twoeyes",
-    "zoom": [
-     1.2,
-     1.3
-    ],
-    "focus": [
-     0.5,
-     0.45
-    ]
-   },
-   {
-    "kind": "gfx",
-    "name": "left",
+    "name": "hearts",
     "opt": {
-     "a": "到着 ×8",
-     "b": "まだ外",
-     "at": 0.7
+     "show": 1
+    }
+   },
+   {
+    "kind": "gfx",
+    "name": "hearts",
+    "opt": {
+     "show": 2
     },
     "at": 1
    }
   ],
-  "s05": [
+  "s04": [
    {
     "kind": "photo",
     "asset": "oct_eye",
@@ -867,65 +832,148 @@
    },
    {
     "kind": "photo",
-    "asset": "oct_hide",
+    "asset": "oct_jet2",
     "zoom": [
      1,
-     1.25
+     1.15
     ],
     "focus": [
-     0.45,
-     0.5
+     0.5,
+     0.45
     ],
-    "at": 1
-   }
-  ],
-  "s06": [
+    "at": 1,
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "※マダコでの測定",
+      "x": 0.5,
+      "y": 0.2,
+      "size": 40
+     }
+    ]
+   },
    {
     "kind": "gfx",
-    "name": "squeeze",
+    "name": "hearts",
     "opt": {
-     "push": 1
-    }
+     "show": 3
+    },
+    "at": 2
    }
   ],
-  "s07": [
+  "s05": [
    {
     "kind": "photo",
-    "asset": "oct_blue",
+    "asset": "oct_face",
     "zoom": [
-     1,
-     1.1
+     1.1,
+     1.25
     ],
     "focus": [
      0.5,
      0.5
+    ],
+    "vignette": 1.2,
+    "shake": 1,
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "止まるな",
+      "x": 0.5,
+      "y": 0.5,
+      "size": 230
+     }
     ]
-   },
+   }
+  ],
+  "s06": [
    {
     "kind": "photo",
-    "asset": "oct_face",
+    "asset": "oct_jet",
     "zoom": [
      1,
      1.12
     ],
     "focus": [
      0.5,
+     0.45
+    ],
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "※止まるのは噴射中の一時的なもの",
+      "x": 0.5,
+      "y": 0.2,
+      "size": 38
+     }
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "oct_walk",
+    "zoom": [
+     1,
+     1.1
+    ],
+    "focus": [
+     0.6,
      0.5
+    ],
+    "at": 1
+   }
+  ],
+  "s07": [
+   {
+    "kind": "photo",
+    "asset": "oct_twoeyes",
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "oct_stare",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.42,
+     0.45
     ],
     "at": 1,
     "overlay": [
      {
       "type": "stamp",
-      "text": "給料泥棒",
-      "at": 1.1,
+      "text": "ポンコツ",
+      "at": 0.6,
       "x": 0.5,
       "y": 0.26,
-      "size": 150
+      "size": 170
      }
     ]
    }
   ],
   "s08": [
+   {
+    "kind": "photo",
+    "asset": "oct_open",
+    "zoom": [
+     1,
+     1.12
+    ],
+    "focus": [
+     0.45,
+     0.45
+    ]
+   }
+  ],
+  "s09": [
    {
     "kind": "photo",
     "asset": "oct_redeyes",

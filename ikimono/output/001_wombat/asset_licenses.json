@@ -12,30 +12,6 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451809647/original.jpeg",
    "sha1": "03efefda73400e8b884d47e1f0b2551fca63f9be"
   },
-  "wombat_burrow_desert": {
-   "file": "wombat_burrow_desert.jpg",
-   "kind": "photo",
-   "author": "Alan Bell",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/311435513",
-   "title": "iNaturalist Lasiorhinus latifrons obs 311435513",
-   "species": "Lasiorhinus latifrons",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562205136/original.jpg",
-   "sha1": "8730a8583e1f68640a851cc103edd348cd7a65b6"
-  },
-  "wombat_burrow_grass": {
-   "file": "wombat_burrow_grass.jpeg",
-   "kind": "photo",
-   "author": "Tim",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/252143969",
-   "title": "iNaturalist Vombatus ursinus obs 252143969",
-   "species": "Vombatus ursinus",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451311310/original.jpeg",
-   "sha1": "d309fd2ecea7191f01be585eb5cde63d25bd11a8"
-  },
   "wombat_cube_hand": {
    "file": "wombat_cube_hand.jpeg",
    "kind": "photo",
@@ -108,6 +84,18 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64780758/original.jpeg",
    "sha1": "22a104076344a18aa96f0e56de1d9d04a667bd83"
   },
+  "wombat_front_walk": {
+   "file": "wombat_front_walk.jpeg",
+   "kind": "photo",
+   "author": "Eric Knight",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/197240166",
+   "title": "iNaturalist Vombatus ursinus hirsutus obs 197240166",
+   "species": "Vombatus ursinus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347341523/original.jpeg",
+   "sha1": "84e70c8a45c41b973a3041ef2e9e51fb46d7b312"
+  },
   "wombat_graze_dark": {
    "file": "wombat_graze_dark.jpg",
    "kind": "photo",
@@ -155,30 +143,6 @@
    "species": "Lasiorhinus latifrons",
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322359883/original.jpg",
    "sha1": "51d79b3c93c97f1cf49d5d3d234b9104bb523a61"
-  },
-  "wombat_hairy_grass": {
-   "file": "wombat_hairy_grass.jpg",
-   "kind": "photo",
-   "author": "Joshua S. Martin",
-   "license": "CC0",
-   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-   "source_url": "https://www.inaturalist.org/observations/79766134",
-   "title": "iNaturalist Lasiorhinus latifrons obs 79766134",
-   "species": "Lasiorhinus latifrons",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130676812/original.jpg",
-   "sha1": "f8ddbe09ace4bf69e2237a07b04666190ad9482f"
-  },
-  "wombat_hairy_mound": {
-   "file": "wombat_hairy_mound.jpg",
-   "kind": "photo",
-   "author": "Donald Hobern",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "source_url": "https://www.inaturalist.org/observations/16426708",
-   "title": "iNaturalist Lasiorhinus latifrons obs 16426708",
-   "species": "Lasiorhinus latifrons",
-   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24717995/original.jpg",
-   "sha1": "64591df3e7b62ff28865216efd0c9448c55c1fb3"
   },
   "wombat_hairy_night": {
    "file": "wombat_hairy_night.jpeg",
@@ -252,6 +216,18 @@
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427600644/original.jpeg",
    "sha1": "7599824b9ea30028d512c9249adb4f4734ee719f"
   },
+  "wombat_mum_joey_far": {
+   "file": "wombat_mum_joey_far.jpg",
+   "kind": "photo",
+   "author": "Slunky",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/416054731",
+   "title": "iNaturalist Vombatus ursinus ursinus obs 416054731",
+   "species": "Vombatus ursinus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766167525/original.jpg",
+   "sha1": "6d5a6b24c57e5655222d7b59ff878fa6e30c589d"
+  },
   "wombat_mum_joey_side": {
    "file": "wombat_mum_joey_side.jpg",
    "kind": "photo",
@@ -323,6 +299,18 @@
    "species": "Vombatus ursinus",
    "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698547159/original.jpg",
    "sha1": "f0c46a0e4029257229d203ca0e0475227f917a6f"
+  },
+  "wombat_stand_moss": {
+   "file": "wombat_stand_moss.jpeg",
+   "kind": "photo",
+   "author": "Peter Crowcroft",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/155430402",
+   "title": "iNaturalist Vombatus ursinus hirsutus obs 155430402",
+   "species": "Vombatus ursinus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268676144/original.jpeg",
+   "sha1": "dec30a5392a6bd6bd48c4ccadf2f2723d3b22a6d"
   },
   "wombat_stare_grey": {
    "file": "wombat_stare_grey.jpeg",
@@ -400,7 +388,7 @@
      "source_url": "https://soundeffect-lab.info/",
      "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
      "terms_url": "https://soundeffect-lab.info/agreement/",
-     "checked": "入手元はユーザーの申告。条件は公式FAQの検索抜粋と解説記事で確認(規約本文は未読)"
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)"
     }
    }
   }
