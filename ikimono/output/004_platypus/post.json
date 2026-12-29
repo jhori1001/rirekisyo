@@ -1,0 +1,98 @@
+{
+ "pid": "004_platypus",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "004_platypus-main",
+   "type": "regularVideo",
+   "title": "カモノハシの体が適当すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/004_platypus/main.mp4",
+    "bytes": 37691288,
+    "sha256": "43270281d854f7188d8440c2374f6b1da1c7d364d32277c08a4de30c8dfef4b6"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/004_platypus/thumbnail_01.png",
+    "bytes": 1960039,
+    "sha256": "f7dd69bdfe710add6b94ca49ebe635523a16f041529e2f4b9f2a3ca488bc34d1"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/004_platypus/description.txt",
+   "description": "4万個の電気センサーと毒針を持つカモノハシ。\nそのわりに胃がなく、大人には歯もありません。\n昔の学者に偽物だと疑われた、寄せ集めみたいな体を解説しました。\n\n※「胃がない」は、胃液を出す普通の胃がないという意味です。大人は歯の代わりに、口の中のざらざらした板で食べ物をすりつぶします。毒を持つのはオスだけです。毒の話は1人の症例で、薬の追加と神経への麻酔で痛みは和らいでいます。縫い目をハサミで探したという話は、広く伝わる逸話です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カモノハシ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "カモノハシ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "004_platypus-shorts",
+   "type": "short",
+   "title": "カモノハシの授乳が雑すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/004_platypus/shorts.mp4",
+    "bytes": 13316220,
+    "sha256": "83c93cd180e531a6139b925cfc36e1f5fccd19b9c94d80478a57383e60deedfb"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/004_platypus/description_shorts.txt",
+   "description": "卵を産むのに、母乳で子供を育てるカモノハシ。\nただし、その母乳の出し方が雑すぎるというお話です。\n\n※「2倍以上」は摂取エネルギーのことで、飼育下の1匹を、授乳していないメスと比べたものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カモノハシ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "カモノハシ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "004_platypus-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/004_platypus/shorts.mp4",
+    "bytes": 13316220,
+    "sha256": "83c93cd180e531a6139b925cfc36e1f5fccd19b9c94d80478a57383e60deedfb"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/004_platypus/cover_shorts.png",
+    "bytes": 3553410,
+    "sha256": "67baa806f486e53e148ac6f2bfc6ad6ecafb6761bae2a327f672dab58e5da2f0"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/004_platypus/caption_sns.txt",
+   "caption": "カモノハシの授乳が雑すぎる\n\n卵を産むのに、母乳で子供を育てるカモノハシ。\nただし、その母乳の出し方が雑すぎるというお話です。\n\n※「2倍以上」は摂取エネルギーのことで、飼育下の1匹を、授乳していないメスと比べたものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カモノハシ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "004_platypus-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/004_platypus/shorts.mp4",
+    "bytes": 13316220,
+    "sha256": "83c93cd180e531a6139b925cfc36e1f5fccd19b9c94d80478a57383e60deedfb"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/004_platypus/cover_shorts.png",
+    "bytes": 3553410,
+    "sha256": "67baa806f486e53e148ac6f2bfc6ad6ecafb6761bae2a327f672dab58e5da2f0"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/004_platypus/caption_sns.txt",
+   "caption": "カモノハシの授乳が雑すぎる\n\n卵を産むのに、母乳で子供を育てるカモノハシ。\nただし、その母乳の出し方が雑すぎるというお話です。\n\n※「2倍以上」は摂取エネルギーのことで、飼育下の1匹を、授乳していないメスと比べたものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カモノハシ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

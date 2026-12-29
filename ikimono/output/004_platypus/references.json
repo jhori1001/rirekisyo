@@ -1,0 +1,153 @@
+{
+ "amnh": {
+  "title": "To Hunt, the Platypus Uses Its Electric Sixth Sense",
+  "url": "https://www.amnh.org/explore/news-blogs/platypus-electroreception-hunting",
+  "publisher": "American Museum of Natural History",
+  "facts": [
+   "潜水中は目・耳・鼻を閉じ、クチバシで獲物を探す",
+   "クチバシの電気受容器は約4万個",
+   "獲物の筋肉などが出す弱い電気信号を感じ取る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "uwa": {
+  "title": "Platypus electroreception",
+  "url": "https://www.uwa.edu.au/study/-/media/faculties/science/docs/platypus-electroreception.pdf",
+  "publisher": "The University of Western Australia",
+  "facts": [
+   "約4万の電気受容器がクチバシに列状に並ぶ",
+   "機械受容器は約6万"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "venom": {
+  "title": "Platypus envenomation: a painful learning experience (Fenner et al. 1992) の紹介",
+  "url": "https://bio.davidson.edu/people/kabernd/seminar/2001/Home/lae/platypus%20attack%201.html",
+  "publisher": "Davidson College / Med J Aust 1992;157:829-832",
+  "facts": [
+   "オスの後ろ足には毒を出す蹴爪(けづめ)がある",
+   "1991年に刺された57歳男性は、モルヒネ15mgの静脈注射でも痛みが和らがなかった。追加投与で耐えられる程度になり、本人は手首の神経ブロックまで大きな改善はなかったと述べた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mja": {
+  "title": "Platypus envenomation (2025)",
+  "url": "https://www.mja.com.au/journal/2025/222/8/platypus-envenomation",
+  "publisher": "Medical Journal of Australia",
+  "facts": [
+   "痛みは通常のオピオイド鎮痛薬が効きにくいことがある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "natgeo": {
+  "title": "How the Platypus and a Quarter of Fishes Lost Their Stomachs",
+  "url": "https://www.nationalgeographic.com/science/article/how-the-platypus-and-a-quarter-of-fishes-lost-their-stomachs",
+  "publisher": "National Geographic",
+  "facts": [
+   "カモノハシには胃がなく、食道が直接腸につながる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ordonez": {
+  "title": "Loss of genes implicated in gastric function during platypus evolution",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2441467",
+  "publisher": "Genome Biology (2008)",
+  "facts": [
+   "胃の消化酵素ペプシンや胃酸を作る主要な遺伝子が、進化の過程で失われたり働かなくなったりしている"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "iflsci": {
+  "title": "How The Platypus Lost Its Stomach",
+  "url": "https://www.iflscience.com/how-the-platypus-lost-its-stomach-74923",
+  "publisher": "IFLScience",
+  "facts": [
+   "胃にあたる部分は小さく腺がなく、食道や腸と見分けにくいとする説明もある"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "teeth": {
+  "title": "Specimen of the Week 190: The Platypus Tooth",
+  "url": "https://blogs.ucl.ac.uk/museums/2015/06/01/specimen-of-the-week-190-the-platypus-tooth",
+  "publisher": "UCL Museums",
+  "facts": [
+   "子供には歯があるが、大人になると失われる",
+   "巣穴を出る頃に抜けるとされる"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "apc": {
+  "title": "Platypus myths",
+  "url": "https://platypus.asn.au/platypus-myths/",
+  "publisher": "Australian Platypus Conservancy",
+  "facts": [
+   "歯を失った後は、あごの奥にあるざらざらした板で獲物をすりつぶす",
+   "砂利で食べ物をすりつぶすという話は俗説"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "fish": {
+  "title": "Energetics of terrestrial locomotion of the platypus",
+  "url": "https://cob.silverchair.com/jeb/article/204/4/797/8747/Energetics-of-terrestrial-locomotion-of-the",
+  "publisher": "Journal of Experimental Biology (2001)",
+  "facts": [
+   "前足の大きな水かきが邪魔にならないよう、こぶし(指の節)をついて歩く",
+   "移動コストは、歩く時が泳ぐ時の2.1倍"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "shaw": {
+  "title": "Why 19th-Century Naturalists Didn't Believe in the Platypus / The Duckbilled Platypus",
+  "url": "https://www.atlasobscura.com/articles/why-19th-century-naturalists-didnt-believe-in-the-platypus",
+  "publisher": "Atlas Obscura / hoaxes.org",
+  "facts": [
+   "1799年に学名を付けて記載したジョージ・ショーは、本物かどうか疑わずにはいられないと書いた",
+   "縫い目を探してハサミで切ったという話が広く伝わる"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "museum": {
+  "title": "Platypus",
+  "url": "https://australian.museum/learn/animals/mammals/platypus/",
+  "publisher": "Australian Museum",
+  "facts": [
+   "オーストラリア東部の川などにすむ哺乳類で、卵を産む(通常2個)",
+   "授乳期間は3〜4か月",
+   "オスは800〜3000g、メスは600〜1700g"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "milk": {
+  "title": "Meet Your Relatives: Platypus",
+  "url": "https://amnh.org/exhibitions/extreme-mammals/meet-your-relatives/platypus",
+  "publisher": "American Museum of Natural History",
+  "facts": [
+   "乳首がなく、母乳は皮膚からにじみ出る",
+   "子は皮膚の溝にたまった母乳や、毛の房についた母乳をなめて飲む"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "care": {
+  "title": "Maternal care of platypus nestlings",
+  "url": "https://connectsci.au/am/article/42/3/283/36105/Maternal-care-of-platypus-nestlings",
+  "publisher": "Australian Mammalogy (2020)",
+  "facts": [
+   "飼育下の1匹のメスは、授乳の最後の1か月、摂取エネルギーが授乳していないメスの2倍以上だった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

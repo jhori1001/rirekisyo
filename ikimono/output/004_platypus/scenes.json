@@ -1,0 +1,1713 @@
+{
+ "main": {
+  "duration": 104.61,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.264,
+    "narration": "カモノハシの体が、適当すぎる。",
+    "subtitle": "カモノハシの体が適当すぎる。",
+    "kana": "カ'モノハシノ/カラダガ'、テ_キトオ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_stare2",
+      "zoom": [
+       1,
+       1.06
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カモノハシの",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "体が適当すぎる",
+        "x": 0.5,
+        "y": 0.8,
+        "size": 180,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.2666666666666666,
+      "source": "https://www.inaturalist.org/observations/290675872"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.264,
+    "end": 10.549,
+    "narration": "この、クチバシの付いた、キモい毛皮は、カモノハシと言い、川に住んで、卵を産む、重くても3キロほどの、ほにゅうるいです。",
+    "subtitle": "このクチバシの付いたキモい毛皮はカモノハシと言い、川に住んで卵を産む、重くても3キロほどの哺乳類です。",
+    "kana": "コノ'、_クチバシノ'/ツ'イタ、キモ'イ/ケガワワ'、カ'モノハ_シト/イイ'、カワ'ニ/ス'ンデ、タマ'ゴオ/ウム'、オモ_クテモ'/サンキロホドノ'、ホニュウ'ルイデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "museum"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_stone3",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 3.2666666666666666,
+      "end": 5.7,
+      "source": "https://www.inaturalist.org/observations/334711138"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_full",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：カモノハシ",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 5.7,
+      "end": 6.766666666666667,
+      "source": "https://www.inaturalist.org/observations/191289513"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_green",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2,
+      "start": 6.766666666666667,
+      "end": 8.5,
+      "source": "https://www.inaturalist.org/observations/189440650"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_grey",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3,
+      "start": 8.5,
+      "end": 10.733333333333333,
+      "source": "https://www.inaturalist.org/observations/221716318"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 10.729,
+    "end": 15.721,
+    "narration": "クチバシには、約4万個のセンサーがあって、獲物が出す、弱い電気を感じ取れます。",
+    "subtitle": "クチバシには約4万個のセンサーがあって、獲物が出す弱い電気を感じ取れます。",
+    "kana": "_クチバシニワ'、ヤ'ク/ヨンマ'ンコノ/セ'ンサアガ/ア'ッテ、エモノガ'/ダ'ス、ヨワ'イ/デ'ンキオ/カンジトレマ'_ス",
+    "purpose": "長所1",
+    "references": [
+     "amnh",
+     "uwa"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_full2",
+      "zoom": [
+       1.5,
+       1.7
+      ],
+      "focus": [
+       0.75,
+       0.35
+      ],
+      "start": 10.733333333333333,
+      "end": 12.333333333333334,
+      "source": "https://www.inaturalist.org/observations/191289513"
+     },
+     {
+      "kind": "gfx",
+      "name": "bill",
+      "at": 1,
+      "start": 12.333333333333334,
+      "end": 15.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 15.901,
+    "end": 20.061,
+    "narration": "おかげで、水の中では、目も耳も鼻も閉じたまま、エサを見つけられます。",
+    "subtitle": "おかげで水の中では、目も耳も鼻も閉じたままエサを見つけられます。",
+    "kana": "オカゲデ'、ミズノ'/ナ'カデワ、メ'モ/ミミ'モ/ハナモ'/トジ'タ/ママ'、エサ'オ/ミ_ツケラレマ'_ス",
+    "purpose": "長所2",
+    "references": [
+     "amnh"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "shut",
+      "start": 15.9,
+      "end": 19.066666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_dive",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 2,
+      "start": 19.066666666666666,
+      "end": 20.233333333333334,
+      "source": "https://www.inaturalist.org/observations/191180856"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 20.241,
+    "end": 27.356,
+    "narration": "さらにオスは、後ろ足に、毒ばりまで持っていて、刺された人に、モルヒネを打っても、最初は、効かなかった記録があります。",
+    "subtitle": "さらにオスは、後ろ足に毒針まで持っていて、刺された人にモルヒネを打っても最初は効かなかった記録があります。",
+    "kana": "サ'ラニ/オス'ワ、ウシロ'アシニ、ドクバリマ'デ/モ'ッテ/イテ'、サ'サレタ/_ヒトニ'、モルヒネオ'/ウ'ッテモ、サイショワ'、_キカナカッタ'/キロクガ'/アリマ'_ス",
+    "purpose": "長所3",
+    "references": [
+     "venom",
+     "mja"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "spur",
+      "start": 20.233333333333334,
+      "end": 23.333333333333332,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_land",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2,
+      "start": 23.333333333333332,
+      "end": 25.366666666666667,
+      "source": "https://www.inaturalist.org/observations/334711138"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_dark",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3,
+      "start": 25.366666666666667,
+      "end": 27.7,
+      "source": "https://www.inaturalist.org/observations/334711138"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 27.706,
+    "end": 33.711,
+    "narration": "そんな、漫画みたいな能力を持つ、カモノハシですが、残念ながら、大事な内臓が、ひとつ足りません。",
+    "subtitle": "そんな漫画みたいな能力を持つカモノハシですが、残念ながら、大事な内臓がひとつ足りません。",
+    "kana": "ソンナ'、マンガミ'タイナ/ノ'オリョクオ/モ'ツ、カ'モノハシデ_スガ、ザンネンナ'ガラ、ダイジナ'/ナイゾオガ'、_ヒト'_ツ/タリマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_rock",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 27.7,
+      "end": 29.966666666666665,
+      "source": "https://www.inaturalist.org/observations/290675871"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_clear",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1,
+      "start": 29.966666666666665,
+      "end": 31.0,
+      "source": "https://www.inaturalist.org/observations/345064585"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_look",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.7
+      ],
+      "at": 2,
+      "start": 31.0,
+      "end": 32.96666666666667,
+      "source": "https://www.inaturalist.org/observations/290675871"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_look",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.43,
+       0.75
+      ],
+      "at": 3,
+      "start": 32.96666666666667,
+      "end": 34.1,
+      "source": "https://www.inaturalist.org/observations/290675871"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 34.111,
+    "end": 35.487,
+    "narration": "胃袋が、ない。",
+    "subtitle": "胃袋がない。",
+    "kana": "イブ'クロガ、ナ'イ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "natgeo"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_face",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "胃袋がない",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 240
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 34.1,
+      "end": 36.233333333333334,
+      "source": "https://www.inaturalist.org/observations/290675871"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 36.237,
+    "end": 44.557,
+    "narration": "食べた物は、のどから、ほぼそのまま、腸へ直行します。胃液を作る、おもな遺伝子も、進化の途中で、壊れたり、消えたりしています。",
+    "subtitle": "食べた物は、のどからほぼそのまま腸へ直行します。胃液を作る主な遺伝子も、進化の途中で壊れたり消えたりしています。",
+    "kana": "タベ'タ/モノ'ワ、ノ'ドカラ、ホ'ボ/ソノ'/ママ'、チョ'オエ/チョッコオ'/シマ'_ス、イエキオ'/_ツク'ル、オ'モナ/イデ'ンシモ、シ'ンカノ/トチュウデ'、コワレタ'リ、キエタ'リ/_シテ'/イマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "natgeo",
+     "ordonez"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "nostom",
+      "start": 36.233333333333334,
+      "end": 39.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_shore",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2,
+      "start": 39.9,
+      "end": 44.733333333333334,
+      "source": "https://www.inaturalist.org/observations/265107359"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 44.737,
+    "end": 48.62,
+    "narration": "内臓を、丸ごと忘れてくるとは、ふざけた、しんたい構造です。",
+    "subtitle": "内臓を丸ごと忘れてくるとは、ふざけた身体構造です。",
+    "kana": "ナイゾオオ'、マルゴト'/ワスレテ'/ク'ルトワ、フザケ'タ、シンタイコ'オゾオデ_ス",
+    "purpose": "短所1への悪口",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_mud",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 44.733333333333334,
+      "end": 46.93333333333333,
+      "source": "https://www.inaturalist.org/observations/191668480"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_mud",
+      "zoom": [
+       1.7,
+       1.9
+      ],
+      "focus": [
+       0.42,
+       0.55
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "ふざけてる",
+        "at": 0.5,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 125
+       }
+      ],
+      "start": 46.93333333333333,
+      "end": 48.96666666666667,
+      "source": "https://www.inaturalist.org/observations/191668480"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 48.97,
+    "end": 52.799,
+    "narration": "しかも、子供の頃は歯があるのに、大人になると、全部なくなります。",
+    "subtitle": "しかも子供の頃は歯があるのに、大人になると全部なくなります。",
+    "kana": "_シカ'モ、コドモノ'/コ'ロワ/ハ'ガ/ア'ルノニ、オトナニ'/ナ'ルト、ゼ'ンブ/ナクナリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "teeth",
+     "apc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_stone",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 48.96666666666667,
+      "end": 50.96666666666667,
+      "source": "https://www.inaturalist.org/observations/334711138"
+     },
+     {
+      "kind": "gfx",
+      "name": "teeth",
+      "at": 1,
+      "start": 50.96666666666667,
+      "end": 52.96666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 52.979,
+    "end": 56.99,
+    "narration": "胃袋もないのに、歯まで捨てるとは、生存戦略が、はたんしています。",
+    "subtitle": "胃袋もないのに歯まで捨てるとは、生存戦略が破綻しています。",
+    "kana": "イブ'クロモナイノニ、ハ'マデ/_ステルトワ'、セエゾンセ'ンリャクガ、ハタン'/_シテ'/イマ'_ス",
+    "purpose": "短所2への悪口",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_creek",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 52.96666666666667,
+      "end": 55.0,
+      "source": "https://www.inaturalist.org/observations/191180856"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_side",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "破綻",
+        "at": 0.6,
+        "x": 0.75,
+        "y": 0.23,
+        "size": 180
+       }
+      ],
+      "start": 55.0,
+      "end": 57.333333333333336,
+      "source": "https://www.inaturalist.org/observations/290675872"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 57.34,
+    "end": 62.193,
+    "narration": "陸に上がると、もっとひどく、前足の水かきが邪魔なので、げんこつをついて歩きます。",
+    "subtitle": "陸に上がるともっとひどく、前足の水かきが邪魔なので、げんこつをついて歩きます。",
+    "kana": "リクニ'/アガルト'、モ'ット/ヒ'ドク、マエアシノ'/ミズカキ'ガ/ジャマナ'ノデ、ゲンコツオ'/ツ'イテ/アルキマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "fish"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_hand",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "start": 57.333333333333336,
+      "end": 59.233333333333334,
+      "source": "https://www.inaturalist.org/observations/290675871"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_land",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 1,
+      "start": 59.233333333333334,
+      "end": 60.833333333333336,
+      "source": "https://www.inaturalist.org/observations/334711138"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_bank",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2,
+      "start": 60.833333333333336,
+      "end": 63.06666666666667,
+      "source": "https://www.inaturalist.org/observations/191668480"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 62.373,
+    "end": 66.469,
+    "narration": "同じ距離を進むのに、泳ぐ時の、約2倍も、エネルギーを使います。",
+    "subtitle": "同じ距離を進むのに、泳ぐ時の約2倍もエネルギーを使います。",
+    "kana": "オナジ'/キョ'リオ/ススム'ノニ、オヨ'グ/トキ'ノ、ヤ'ク/ニ'バイモ、エネ'ルギイオ/_ツカイマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "fish"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "vs",
+      "at": 0.7,
+      "opt": {
+       "a": "泳ぐ",
+       "an": "1",
+       "b": "歩く",
+       "bn": "約2倍",
+       "sub": "同じ距離を進むエネルギー",
+       "head": "ミス報告書"
+      },
+      "start": 63.06666666666667,
+      "end": 66.63333333333334,
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 66.649,
+    "end": 70.031,
+    "narration": "自分の足に邪魔されていて、恐ろしく、効率が悪いです。",
+    "subtitle": "自分の足に邪魔されていて、恐ろしく効率が悪いです。",
+    "kana": "ジブンノ'/アシ'ニ/ジャマ'/サレテ'/イテ'、オソロシ'ク、コオリツガ'/ワル'イデ_ス",
+    "purpose": "短所3への悪口",
+    "references": [
+     "fish"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_hand2",
+      "zoom": [
+       1.4,
+       1.6
+      ],
+      "focus": [
+       0.35,
+       0.45
+      ],
+      "start": 66.63333333333334,
+      "end": 68.26666666666667,
+      "source": "https://www.inaturalist.org/observations/290675871"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_hand2",
+      "zoom": [
+       1.8,
+       2.0
+      ],
+      "focus": [
+       0.32,
+       0.5
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "効率最悪",
+        "at": 0.4,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 68.26666666666667,
+      "end": 70.36666666666666,
+      "source": "https://www.inaturalist.org/observations/290675871"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 70.381,
+    "end": 78.487,
+    "narration": "鳥とけものを、縫い合わせたような体なので、1799年に、学名を付けた学者は、ハサミで、縫い目を探したと、言われています。",
+    "subtitle": "鳥と獣を縫い合わせたような体なので、1799年に学名を付けた学者は、ハサミで縫い目を探したと言われています。",
+    "kana": "トリト'/ケモノオ'、ヌイアワセ'タ/ヨ'オナ/カラダナ'ノデ、セ'ン/ナナ'ヒャ_ク/キュ'ウジュウ/キュウ'ネンニ、ガクメエオ'/_ツケ'タ/ガ_クシャワ'、ハサミ'デ、ヌイメ'オ/サガ_シタ'ト、イワレテ'/イマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "shaw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_long",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 70.36666666666666,
+      "end": 72.86666666666666,
+      "source": "https://www.inaturalist.org/observations/193506197"
+     },
+     {
+      "kind": "gfx",
+      "name": "fake",
+      "at": 1,
+      "start": 72.86666666666666,
+      "end": 77.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_glide",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.25,
+       0.6
+      ],
+      "at": 3,
+      "start": 77.7,
+      "end": 78.9,
+      "source": "https://www.inaturalist.org/observations/33776988"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 78.887,
+    "end": 80.69,
+    "narration": "偽物だと、疑われた。",
+    "subtitle": "偽物だと疑われた。",
+    "kana": "ニセモノダト'、ウタガワレタ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "shaw"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_face2",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "偽物だと疑われた",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 200
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 78.9,
+      "end": 81.43333333333334,
+      "source": "https://www.inaturalist.org/observations/290675871"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 81.44,
+    "end": 85.877,
+    "narration": "4万個のセンサーで、エサは見つけますが、噛む歯も、溶かす胃もありません。",
+    "subtitle": "4万個のセンサーでエサは見つけますが、噛む歯も溶かす胃もありません。",
+    "kana": "ヨンマ'ンコノ/セ'ンサアデ、エサ'ワ/ミ_ツケマ'_スガ、カ'ム/ハ'モ、トカ'ス/イモアリマセ'ン",
+    "purpose": "たたみかけ1",
+    "references": [
+     "amnh",
+     "natgeo",
+     "apc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "bill",
+      "opt": {
+       "fast": 1,
+       "head": "ミス報告書"
+      },
+      "start": 81.43333333333334,
+      "end": 84.13333333333334,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_stone2",
+      "zoom": [
+       1.5,
+       1.7
+      ],
+      "focus": [
+       0.75,
+       0.5
+      ],
+      "at": 2,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "両方なし",
+        "at": 0.3,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 84.13333333333334,
+      "end": 86.06666666666666,
+      "source": "https://www.inaturalist.org/observations/334711138"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 86.077,
+    "end": 89.192,
+    "narration": "毒ばりまで仕込んでおいて、陸では、げんこつあるきです。",
+    "subtitle": "毒針まで仕込んでおいて、陸ではげんこつ歩きです。",
+    "kana": "ドクバリマ'デ/_シコ'ンデ/オ'イテ、リクデワ'、ゲンコツア'ルキデ_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "fish",
+     "venom"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "spur",
+      "start": 86.06666666666666,
+      "end": 87.56666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_land",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "げんこつ歩き",
+        "at": 0.3,
+        "x": 0.72,
+        "y": 0.22,
+        "size": 115
+       }
+      ],
+      "start": 87.56666666666666,
+      "end": 89.4,
+      "source": "https://www.inaturalist.org/observations/334711138"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 89.392,
+    "end": 92.677,
+    "narration": "見た目は、学者が偽物を疑うほど、きしょくわるいです。",
+    "subtitle": "見た目は、学者が偽物を疑うほど気色悪いです。",
+    "kana": "ミタメワ'、ガ_クシャガ'/ニセモノオ'/ウタガウホド'、_キショ'クワルイデ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "shaw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_orange",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.35,
+       0.55
+      ],
+      "start": 89.4,
+      "end": 91.8,
+      "source": "https://www.inaturalist.org/observations/143384900"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_orange",
+      "zoom": [
+       1.7,
+       1.9
+      ],
+      "focus": [
+       0.3,
+       0.65
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "気色悪い",
+        "at": 0.3,
+        "x": 0.72,
+        "y": 0.22,
+        "size": 140
+       }
+      ],
+      "start": 91.8,
+      "end": 92.86666666666666,
+      "source": "https://www.inaturalist.org/observations/143384900"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 92.877,
+    "end": 96.6,
+    "narration": "しかも、ほにゅうるいのくせに、赤ちゃんではなく、卵を産みます。",
+    "subtitle": "しかも哺乳類のくせに、赤ちゃんではなく卵を産みます。",
+    "kana": "_シカ'モ、ホニュウ'ルイノ/_クセ'ニ、ア'カチャンデワナク、タマ'ゴオ/ウミマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "museum"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_wave",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 92.86666666666666,
+      "end": 94.63333333333334,
+      "source": "https://www.inaturalist.org/observations/290675871"
+     },
+     {
+      "kind": "gfx",
+      "name": "egg",
+      "at": 1,
+      "start": 94.63333333333334,
+      "end": 97.06666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 97.05,
+    "end": 101.605,
+    "narration": "それが、胃も歯も足りないまま、平気な顔で生きている、驚異的なポンコツ、",
+    "subtitle": "それが、胃も歯も足りないまま平気な顔で生きている驚異的なポンコツ、",
+    "kana": "ソレガ'、イモ'/ハ'モ/タリナイ'/ママ'、ヘエキナ'/カオデ'/イキ'テ/イル'、キョオイ'テキナ/ポンコツ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_top",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 97.06666666666666,
+      "end": 99.03333333333333,
+      "source": "https://www.inaturalist.org/observations/186779694"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_stare",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 1,
+      "start": 99.03333333333333,
+      "end": 100.5,
+      "source": "https://www.inaturalist.org/observations/290675871"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_bank",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "at": 2,
+      "start": 100.5,
+      "end": 102.0,
+      "source": "https://www.inaturalist.org/observations/191668480"
+     }
+    ]
+   },
+   {
+    "id": "m22",
+    "start": 102.005,
+    "end": 103.007,
+    "narration": "カモノハシです。",
+    "subtitle": "カモノハシです。",
+    "kana": "カ'モノハシデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_stare2",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.65
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カモノハシです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 215
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 102.0,
+      "end": 104.6,
+      "source": "https://www.inaturalist.org/observations/290675872"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.87,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.2,
+    "narration": "カモノハシの授乳が、ざつすぎる。",
+    "subtitle": "カモノハシの授乳が雑すぎる。",
+    "kana": "カ'モノハシノ/ジュニュウガ'、ザ'/ツ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_look",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.43,
+       0.6
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カモノハシの",
+        "x": 0.5,
+        "y": 0.42,
+        "size": 145,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "授乳が雑すぎる",
+        "x": 0.5,
+        "y": 0.51,
+        "size": 140,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.0,
+      "source": "https://www.inaturalist.org/observations/290675871"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.0,
+    "end": 10.136,
+    "narration": "この、間抜けな顔の生き物は、カモノハシと言い、卵を産むのに、母乳で、3か月から4か月も、子供を育てます。",
+    "subtitle": "この間抜けな顔の生き物はカモノハシと言い、卵を産むのに、母乳で3〜4か月も子供を育てます。",
+    "kana": "コノ'、マヌケナ'/カオノ'/イキ'モノワ、カ'モノハ_シト/イイ'、タマ'ゴオ/ウム'ノニ、ボニュウデ'、サンカ'ゲ_ツカラ/ヨンカ'ゲツモ、コドモオ'/ソダテマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "museum",
+     "milk"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_stare",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "start": 3.0,
+      "end": 5.033333333333333,
+      "source": "https://www.inaturalist.org/observations/290675871"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_full",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.3,
+       0.5
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：カモノハシ",
+        "x": 0.3,
+        "y": 0.2
+       }
+      ],
+      "start": 5.033333333333333,
+      "end": 6.2,
+      "source": "https://www.inaturalist.org/observations/191289513"
+     },
+     {
+      "kind": "gfx",
+      "name": "egg",
+      "at": 2,
+      "start": 6.2,
+      "end": 8.033333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_top",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 3,
+      "start": 8.033333333333333,
+      "end": 10.3,
+      "source": "https://www.inaturalist.org/observations/186779694"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 10.316,
+    "end": 14.572,
+    "narration": "そんな、子育て熱心なカモノハシですが、母乳を、吸う所がありません。",
+    "subtitle": "そんな子育て熱心なカモノハシですが、母乳を吸う所がありません。",
+    "kana": "ソンナ'、コソ'ダテ/ネ'ッシンナ/カ'モノハシデ_スガ、ボニュウオ'、スウ'/トコロガ'/アリマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "milk"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_gold3",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 10.3,
+      "end": 11.733333333333333,
+      "source": "https://www.inaturalist.org/observations/18927461"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_clear",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 1,
+      "start": 11.733333333333333,
+      "end": 12.8,
+      "source": "https://www.inaturalist.org/observations/345064585"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_creek",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2,
+      "start": 12.8,
+      "end": 14.966666666666667,
+      "source": "https://www.inaturalist.org/observations/191180856"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 14.972,
+    "end": 17.073,
+    "narration": "母乳が、腹から、にじむ。",
+    "subtitle": "母乳が腹からにじむ。",
+    "kana": "ボニュウガ'、ハラ'カラ、ニジ'ム",
+    "purpose": "特大テロップ",
+    "references": [
+     "milk"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_mud",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "母乳が",
+        "x": 0.5,
+        "y": 0.6,
+        "size": 170
+       },
+       {
+        "type": "impact",
+        "text": "腹からにじむ",
+        "x": 0.5,
+        "y": 0.69,
+        "size": 160
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 14.966666666666667,
+      "end": 17.766666666666666,
+      "source": "https://www.inaturalist.org/observations/191668480"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 17.773,
+    "end": 22.883,
+    "narration": "お腹の皮膚から、出てくるだけなので、子供は、母親の毛についた母乳を、なめて飲みます。",
+    "subtitle": "お腹の皮膚から出てくるだけなので、子供は母親の毛についた母乳をなめて飲みます。",
+    "kana": "オナカノ'/ヒ'_フカラ、デテ'/ク'ルダケナノデ、コドモワ'、ハハオヤノ'/ケニ'/ツ'イタ/ボニュウオ'、ナ'メテ/ノミマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "milk"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "milk",
+      "start": 17.766666666666666,
+      "end": 22.066666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_side",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 2,
+      "start": 22.066666666666666,
+      "end": 23.066666666666666,
+      "source": "https://www.inaturalist.org/observations/290675872"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 23.063,
+    "end": 26.892,
+    "narration": "毛だらけの腹を、なめさせるとは、飲ませ方が、汚すぎます。",
+    "subtitle": "毛だらけの腹をなめさせるとは、飲ませ方が汚すぎます。",
+    "kana": "ケダ'ラケノ/ハラ'オ、ナメサセ'ルトワ、ノマセ'カタガ、_キタナスギマ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_brown",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 23.066666666666666,
+      "end": 25.166666666666668,
+      "source": "https://www.inaturalist.org/observations/173742309"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_brown",
+      "zoom": [
+       1.7,
+       1.9
+      ],
+      "focus": [
+       0.42,
+       0.4
+      ],
+      "at": 1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "汚い",
+        "at": 0.4,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 190
+       }
+      ],
+      "start": 25.166666666666668,
+      "end": 27.2,
+      "source": "https://www.inaturalist.org/observations/173742309"
+     }
+    ]
+   },
+   {
+    "id": "s07b",
+    "start": 27.192,
+    "end": 33.592,
+    "narration": "しかも、授乳の終わり頃には、授乳していないメスの、2倍以上食べた記録もあり、くいいじだけは、一流です。",
+    "subtitle": "しかも授乳の終わり頃には、授乳していないメスの2倍以上食べた記録もあり、食い意地だけは一流です。",
+    "kana": "_シカ'モ、ジュニュウノ'/オワリ'/コ'ロニワ、ジュニュウ'/_シテ'/イナイ'/メ'スノ、ニ'バイ/イ'ジョオ/タベ'タ/キロクモ'/ア'リ、クイ'/イジダケワ'、イチリュウデ'_ス",
+    "purpose": "悪口2",
+    "references": [
+     "care"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_dive",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.6
+      ],
+      "start": 27.2,
+      "end": 29.1,
+      "source": "https://www.inaturalist.org/observations/191180856"
+     },
+     {
+      "kind": "gfx",
+      "name": "num",
+      "at": 1,
+      "opt": {
+       "top": "授乳していないメスとの比較",
+       "n": "2倍以上",
+       "sub": "※飼育下の1匹の摂取エネルギー(最後の1か月)",
+       "head": "ミス報告書"
+      },
+      "start": 29.1,
+      "end": 31.9,
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_duo",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "at": 3,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "食い意地",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 150
+       }
+      ],
+      "start": 31.9,
+      "end": 33.9,
+      "source": "https://www.inaturalist.org/observations/334711138"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 33.892,
+    "end": 37.465,
+    "narration": "それが、母乳の吸い口を付け忘れた、ガバガバな生き物、",
+    "subtitle": "それが、母乳の吸い口を付け忘れたガバガバな生き物、",
+    "kana": "ソレガ'、ボニュウノ'/スイ'_クチオ/_ツケ'ワスレタ、ガ'バガバナ/イキ'モノ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_stone",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.7,
+       0.5
+      ],
+      "start": 33.9,
+      "end": 36.46666666666667,
+      "source": "https://www.inaturalist.org/observations/334711138"
+     },
+     {
+      "kind": "photo",
+      "asset": "pl_orange",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1,
+      "start": 36.46666666666667,
+      "end": 37.766666666666666,
+      "source": "https://www.inaturalist.org/observations/143384900"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 37.765,
+    "end": 38.768,
+    "narration": "カモノハシです。",
+    "subtitle": "カモノハシです。",
+    "kana": "カ'モノハシデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pl_stare2",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.48,
+       0.6
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カモノハシです",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 138
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 37.766666666666666,
+      "end": 39.86666666666667,
+      "source": "https://www.inaturalist.org/observations/290675872"
+     }
+    ]
+   }
+  ]
+ }
+}
