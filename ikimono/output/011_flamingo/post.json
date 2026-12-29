@@ -1,10 +1,8 @@
 {
  "pid": "011_flamingo",
- "ready": false,
- "blockers": [
-  "チャンネル主の承認がまだ"
- ],
- "approved_at": null,
+ "ready": true,
+ "blockers": [],
+ "approved_at": "2026-12-29 14:08",
  "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
  "videos": [
   {
@@ -22,7 +20,7 @@
     "sha256": "658cc8976fa0700b04a7eeaf8166e4d6fcc1892728585e81299cf498a9cda75c"
    },
    "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/011_flamingo/description.txt",
-   "description": "片足で完璧に立てて、塩まで体の外に出せる高性能な鳥、フラミンゴ。\nところが、アフリカのコフラミンゴが子育てをするのは、肌が焼けるほどの湖です。\n事故物件にしか見えない家選びを解説しました。\n\n※湖の話は、タンザニアのナトロン湖とコフラミンゴのことです。pHと泥の温度は最も高い時の値です。脚の皮膚は丈夫で、この水でも平気だとされています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n映像:Pixabay\n\n#フラミンゴ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "description": "片足で完璧に立てて、塩まで体の外に出せる高性能な鳥、フラミンゴ。\nところが、アフリカのコフラミンゴが子育てをするのは、肌が焼けるほどの湖です。\n事故物件にしか見えない家選びを解説しました。\n\n※湖の話は、タンザニアのナトロン湖とコフラミンゴのことです。pHと泥の温度は最も高い時の値です。脚の皮膚は丈夫で、この水でも平気だとされています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#フラミンゴ #動物 #生き物 #雑学 #進化ミスってる\n",
    "platform": "youtube",
    "tags": [
     "フラミンゴ",
@@ -46,7 +44,7 @@
     "sha256": "b688fea6ac13a7ebab68f17e97c676f72b17cf5a0ef139ff562db6a7ffc2dd4b"
    },
    "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/011_flamingo/description_shorts.txt",
-   "description": "フラミンゴのピンクは、エサの色素で染まったもの。\n生まれた時は灰色です。\n\n※羽に油を塗る「化粧」は、スペインのオオフラミンゴの研究で報告されたものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n映像:Pixabay\n\n#フラミンゴ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "description": "フラミンゴのピンクは、エサの色素で染まったもの。\n生まれた時は灰色です。\n\n※羽に油を塗る「化粧」は、スペインのオオフラミンゴの研究で報告されたものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#フラミンゴ #動物 #生き物 #雑学 #進化ミスってる\n",
    "platform": "youtube",
    "tags": [
     "フラミンゴ",
@@ -75,7 +73,7 @@
     "sha256": "6abb1f87ef43dec6eec75ed129f0933829a23e01c479ca6b4a7ed904811e6ff8"
    },
    "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/011_flamingo/caption_sns.txt",
-   "caption": "フラミンゴのピンクが嘘すぎる\n\nフラミンゴのピンクは、エサの色素で染まったもの。\n生まれた時は灰色です。\n\n※羽に油を塗る「化粧」は、スペインのオオフラミンゴの研究で報告されたものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n映像:Pixabay\n\n#フラミンゴ #動物 #生き物 #雑学 #進化ミスってる\n"
+   "caption": "フラミンゴのピンクが嘘すぎる\n\nフラミンゴのピンクは、エサの色素で染まったもの。\n生まれた時は灰色です。\n\n※羽に油を塗る「化粧」は、スペインのオオフラミンゴの研究で報告されたものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#フラミンゴ #動物 #生き物 #雑学 #進化ミスってる\n"
   },
   {
    "id": "011_flamingo-tiktok",
@@ -92,7 +90,7 @@
     "sha256": "6abb1f87ef43dec6eec75ed129f0933829a23e01c479ca6b4a7ed904811e6ff8"
    },
    "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/011_flamingo/caption_sns.txt",
-   "caption": "フラミンゴのピンクが嘘すぎる\n\nフラミンゴのピンクは、エサの色素で染まったもの。\n生まれた時は灰色です。\n\n※羽に油を塗る「化粧」は、スペインのオオフラミンゴの研究で報告されたものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n映像:Pixabay\n\n#フラミンゴ #動物 #生き物 #雑学 #進化ミスってる\n"
+   "caption": "フラミンゴのピンクが嘘すぎる\n\nフラミンゴのピンクは、エサの色素で染まったもの。\n生まれた時は灰色です。\n\n※羽に油を塗る「化粧」は、スペインのオオフラミンゴの研究で報告されたものです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#フラミンゴ #動物 #生き物 #雑学 #進化ミスってる\n"
   }
  ]
 }

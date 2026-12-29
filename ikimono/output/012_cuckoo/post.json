@@ -1,10 +1,8 @@
 {
  "pid": "012_cuckoo",
- "ready": false,
- "blockers": [
-  "チャンネル主の承認がまだ"
- ],
- "approved_at": null,
+ "ready": true,
+ "blockers": [],
+ "approved_at": "2026-12-29 14:08",
  "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
  "videos": [
   {
@@ -22,7 +20,7 @@
     "sha256": "feab4f9023ef8ea1f7774c8333ad99a541f77b2dcd9a5430995f063908d7f09a"
    },
    "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/012_cuckoo/description.txt",
-   "description": "アフリカまで旅をして、10秒ほどで卵を産む多才な鳥、カッコウ。\nところが、子育ては全て他の鳥に押しつけます。\nヒナまで悪さをする、親子そろっての手口を解説しました。\n\n※渡りの話はイギリスのカッコウの調査です。産卵の時間と卵の数は、最も早い例と最大の値です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n映像:Pixabay\n\n#カッコウ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "description": "アフリカまで旅をして、10秒ほどで卵を産む多才な鳥、カッコウ。\nところが、子育ては全て他の鳥に押しつけます。\nヒナまで悪さをする、親子そろっての手口を解説しました。\n\n※渡りの話はイギリスのカッコウの調査です。産卵の時間と卵の数は、最も早い例と最大の値です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カッコウ #動物 #生き物 #雑学 #進化ミスってる\n",
    "platform": "youtube",
    "tags": [
     "カッコウ",
@@ -46,7 +44,7 @@
     "sha256": "c09d18ce6ee1b0b1b9f9d36a394ad9564a377051c5d233d4f72ff3e30a37d29f"
    },
    "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/012_cuckoo/description_shorts.txt",
-   "description": "他の鳥の巣で育つ、カッコウのヒナ。\n1羽なのに、ヒナ全員分に聞こえる速さで鳴いて、エサを運ばせます。\n\n※ヨーロッパヨシキリという鳥の巣で調べた研究です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n映像:Pixabay\n\n#カッコウ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "description": "他の鳥の巣で育つ、カッコウのヒナ。\n1羽なのに、ヒナ全員分に聞こえる速さで鳴いて、エサを運ばせます。\n\n※ヨーロッパヨシキリという鳥の巣で調べた研究です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カッコウ #動物 #生き物 #雑学 #進化ミスってる\n",
    "platform": "youtube",
    "tags": [
     "カッコウ",
@@ -75,7 +73,7 @@
     "sha256": "e37573f1724181bc5fbb38bef1cb6753af382c1ebbd68c6f23695c8819e42bb5"
    },
    "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/012_cuckoo/caption_sns.txt",
-   "caption": "カッコウのヒナが図々しすぎる\n\n他の鳥の巣で育つ、カッコウのヒナ。\n1羽なのに、ヒナ全員分に聞こえる速さで鳴いて、エサを運ばせます。\n\n※ヨーロッパヨシキリという鳥の巣で調べた研究です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n映像:Pixabay\n\n#カッコウ #動物 #生き物 #雑学 #進化ミスってる\n"
+   "caption": "カッコウのヒナが図々しすぎる\n\n他の鳥の巣で育つ、カッコウのヒナ。\n1羽なのに、ヒナ全員分に聞こえる速さで鳴いて、エサを運ばせます。\n\n※ヨーロッパヨシキリという鳥の巣で調べた研究です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カッコウ #動物 #生き物 #雑学 #進化ミスってる\n"
   },
   {
    "id": "012_cuckoo-tiktok",
@@ -92,7 +90,7 @@
     "sha256": "e37573f1724181bc5fbb38bef1cb6753af382c1ebbd68c6f23695c8819e42bb5"
    },
    "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/012_cuckoo/caption_sns.txt",
-   "caption": "カッコウのヒナが図々しすぎる\n\n他の鳥の巣で育つ、カッコウのヒナ。\n1羽なのに、ヒナ全員分に聞こえる速さで鳴いて、エサを運ばせます。\n\n※ヨーロッパヨシキリという鳥の巣で調べた研究です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n映像:Pixabay\n\n#カッコウ #動物 #生き物 #雑学 #進化ミスってる\n"
+   "caption": "カッコウのヒナが図々しすぎる\n\n他の鳥の巣で育つ、カッコウのヒナ。\n1羽なのに、ヒナ全員分に聞こえる速さで鳴いて、エサを運ばせます。\n\n※ヨーロッパヨシキリという鳥の巣で調べた研究です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カッコウ #動物 #生き物 #雑学 #進化ミスってる\n"
   }
  ]
 }

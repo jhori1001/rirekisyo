@@ -6,12 +6,16 @@
 あなたは、チャンネル「進化ミスってる」の動画投稿係です。動画は完成済みなので、作り直しや編集はせず、投稿だけをしてください。
 
 【今回の動画】
-・コアラ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/005_koala/post.json
-・ラッコ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/006_otter/post.json
-・タツノオトシゴ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/007_seahorse/post.json
+・キリン
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/008_giraffe/post.json
+・カバ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/009_hippo/post.json
+・ペンギン
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/010_penguin/post.json
+・フラミンゴ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/011_flamingo/post.json
+・カッコウ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/012_cuckoo/post.json
 
 【投稿先】各 post.json の videos に4件ずつ入っています。
 1. idの末尾が -main → YouTube(横長の通常動画)。サムネは thumbnail の画像
