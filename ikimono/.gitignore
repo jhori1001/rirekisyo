@@ -1,0 +1,4 @@
+__pycache__/
+factory.db*
+library/files/
+output/*/work/

@@ -1,0 +1,41 @@
+# 生きもの査定課 — 動画自動制作システム
+
+生き物の意味不明な生態を、無駄に真面目に査定する動画を、企画から投稿待機まで作ります。
+
+## 準備（Linux / Docker）
+```
+python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
+docker run -d -p 127.0.0.1:50021:50021 voicevox/voicevox_engine:cpu-ubuntu24.04-latest
+```
+ほかに ffmpeg、Node.js と Playwright(Chromium)、台本AI用の `claude` コマンド（Claude Code）を使います。
+Playwright の場所が違う環境では `factory/graphics.js` の require を直してください。
+
+## 毎日の使い方
+```
+python run.py new タコ "Octopus vulgaris" "タコの脱走能力が異常すぎる" "狭い隙間を抜ける"
+python run.py run 002_octopus        # 失敗しても、同じコマンドで止まった工程から再開
+python run.py run 002_octopus --from main   # 途中の工程からやり直す
+python dashboard.py                  # 管理画面 http://127.0.0.1:8080
+```
+自動: 重複確認 → 調査 → 台本 → 別セッションのAI審査(最大3稿) → 出典照合 → 音声 → 素材候補の収集 → レンダリング → サムネイル → 概要欄 → 品質検査。
+
+人の判断で止まる所:
+1. **素材選び**: `candidates.json` の写真を目視し、`shots.json`（カット割り）と `meta.json` の `thumbnails` を作る。001 が見本。死んだ個体や種の誤認を機械だけでは防げないため。
+2. **台本が3稿とも90点未満**: 台本を直すか、納得なら再実行して先へ進める。
+3. **完成の承認**: 全編を視聴して管理画面で承認。YouTubeへの公開機能は意図的に付けていない。
+
+## 主なファイル
+| 場所 | 役割 |
+|---|---|
+| `planning/ideas.tsv` `planning/top10.md` | 企画100案と上位10案 |
+| `planning/style_guide.md` | 台本の規則（AIにも渡る） |
+| `projects/<ID>/script.json` `shots.json` | 台本 / カット割り。直して再実行すれば反映 |
+| `factory/graphics.html` | 図解アニメ。関数を1つ足すと使える |
+| `factory/audio.py` | BGM・効果音の合成 |
+| `library/assets.json` | 素材の出典・許諾。実体は自動で再取得 |
+| `output/<ID>/` | 完成ファイル一式 |
+
+## 権利
+- 音声: `VOICEVOX:青山龍星` の表記が必須。**個人利用が前提**で、企業が関わる場合は「ななはぴ」への事前確認が必要。`config.json` で変更可（例: 玄野武宏 = 11）。
+- 写真は CC0 / CC BY だけを採用し、画面と概要欄に表記。NC・ND・SA は自動で除外。
+- 収益化を保証するものではありません。

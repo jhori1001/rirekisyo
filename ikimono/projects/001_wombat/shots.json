@@ -1,0 +1,1056 @@
+{
+ "main": {
+  "m01": [
+   {
+    "kind": "photo",
+    "asset": "wombat_stare_grey",
+    "zoom": [
+     1.15,
+     1.25
+    ],
+    "focus": [
+     0.45,
+     0.4
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_mum_butt",
+    "zoom": [
+     1.5,
+     1.6
+    ],
+    "focus": [
+     0.57,
+     0.55
+    ],
+    "at": 1,
+    "punch": 1.0,
+    "punch_z": 1.35
+   }
+  ],
+  "m02": [
+   {
+    "kind": "photo",
+    "asset": "wombat_side_gold",
+    "zoom": [
+     1,
+     1.06
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "対象：ヒメウォンバット",
+      "x": 0.19,
+      "y": 0.1,
+      "at": 0.15
+     }
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "map",
+    "at": 1
+   }
+  ],
+  "m03": [
+   {
+    "kind": "photo",
+    "asset": "wombat_graze_dark",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_mum_joey_side",
+    "zoom": [
+     1.25,
+     1.35
+    ],
+    "focus": [
+     0.55,
+     0.55
+    ],
+    "at": 1
+   }
+  ],
+  "m03b": [
+   {
+    "kind": "photo",
+    "asset": "wombat_cube_one",
+    "zoom": [
+     1.5,
+     1.6
+    ],
+    "focus": [
+     0.53,
+     0.55
+    ],
+    "shake": 1
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_face_close",
+    "zoom": [
+     1,
+     1.05
+    ],
+    "focus": [
+     0.42,
+     0.42
+    ],
+    "at": 1
+   }
+  ],
+  "m04": [
+   {
+    "kind": "photo",
+    "asset": "wombat_walk_beach",
+    "zoom": [
+     1,
+     1.12
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "bob": 34,
+    "bob_hz": 5
+   },
+   {
+    "kind": "gfx",
+    "name": "speed",
+    "at": 1
+   }
+  ],
+  "m05": [
+   {
+    "kind": "gfx",
+    "name": "ticket"
+   }
+  ],
+  "m06": [
+   {
+    "kind": "photo",
+    "asset": "wombat_stride_road",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     0.7,
+     0.4
+    ],
+    "bob": 38,
+    "bob_hz": 5
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_burrow_desert",
+    "zoom": [
+     1.0,
+     1.9
+    ],
+    "focus": [
+     0.52,
+     0.5
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "※写真は近縁種の巣穴",
+      "x": 0.13,
+      "y": 0.065,
+      "size": 32
+     }
+    ]
+   }
+  ],
+  "m07": [
+   {
+    "kind": "gfx",
+    "name": "burrow",
+    "opt": {
+     "label": 1
+    }
+   }
+  ],
+  "m08": [
+   {
+    "kind": "photo",
+    "asset": "wombat_burrow_grass",
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_mum_butt",
+    "zoom": [
+     1.7,
+     1.85
+    ],
+    "focus": [
+     0.57,
+     0.55
+    ],
+    "at": 1
+   }
+  ],
+  "m09": [
+   {
+    "kind": "photo",
+    "asset": "wombat_grey_side",
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "focus": [
+     0.5,
+     0.55
+    ]
+   }
+  ],
+  "m10": [
+   {
+    "kind": "gfx",
+    "name": "armor"
+   }
+  ],
+  "m11": [
+   {
+    "kind": "photo",
+    "asset": "wombat_burrow_desert",
+    "zoom": [
+     1.0,
+     2.4
+    ],
+    "focus": [
+     0.52,
+     0.5
+    ],
+    "dark": 0.8,
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "敵の視点",
+      "x": 0.12,
+      "y": 0.09
+     },
+     {
+      "type": "tag",
+      "text": "※写真は近縁種の巣穴",
+      "x": 0.87,
+      "y": 0.09,
+      "size": 32
+     }
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_hairy_butt",
+    "zoom": [
+     2.2,
+     2.3
+    ],
+    "focus": [
+     0.52,
+     0.5
+    ],
+    "at": 2,
+    "shake": 1,
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "※写真は近縁種",
+      "x": 0.105,
+      "y": 0.065,
+      "size": 32
+     }
+    ]
+   }
+  ],
+  "m12": [
+   {
+    "kind": "gfx",
+    "name": "door"
+   }
+  ],
+  "m13": [
+   {
+    "kind": "photo",
+    "asset": "wombat_brown_burrow",
+    "zoom": [
+     1.0,
+     1.3
+    ],
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "dark": 0.6
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_face_close",
+    "zoom": [
+     1.35,
+     1.6
+    ],
+    "focus": [
+     0.42,
+     0.42
+    ],
+    "at": 1,
+    "dark": 0.6,
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "※ 記録で確認されていない説",
+      "x": 0.2,
+      "y": 0.1,
+      "at": 0.2
+     }
+    ]
+   }
+  ],
+  "m14": [
+   {
+    "kind": "photo",
+    "asset": "wombat_walk_forest",
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "要・再調査",
+      "at": 1.3,
+      "x": 0.25,
+      "y": 0.24,
+      "size": 100
+     }
+    ]
+   }
+  ],
+  "m15": [
+   {
+    "kind": "photo",
+    "asset": "wombat_face_front",
+    "zoom": [
+     1.15,
+     1.2
+    ],
+    "focus": [
+     0.5,
+     0.42
+    ],
+    "punch": 0.98,
+    "punch_z": 1.55
+   }
+  ],
+  "m16": [
+   {
+    "kind": "photo",
+    "asset": "wombat_brown_burrow",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_cube_hand",
+    "zoom": [
+     1.5,
+     1.65
+    ],
+    "focus": [
+     0.43,
+     0.48
+    ],
+    "at": 1
+   }
+  ],
+  "m17": [
+   {
+    "kind": "gfx",
+    "name": "count"
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_cubes_black",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "本日の製造分",
+      "x": 0.14,
+      "y": 0.1,
+      "at": 0.15
+     }
+    ]
+   }
+  ],
+  "m18": [
+   {
+    "kind": "gfx",
+    "name": "round"
+   }
+  ],
+  "m19": [
+   {
+    "kind": "photo",
+    "asset": "wombat_cubes_five",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "gut",
+    "at": 1
+   }
+  ],
+  "m20": [
+   {
+    "kind": "photo",
+    "asset": "wombat_cube_hand",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "ig",
+    "at": 1
+   }
+  ],
+  "m20b": [
+   {
+    "kind": "photo",
+    "asset": "wombat_stare_grey",
+    "zoom": [
+     1.25,
+     1.35
+    ],
+    "focus": [
+     0.45,
+     0.42
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_stare_grey",
+    "zoom": [
+     1.9,
+     2.0
+    ],
+    "focus": [
+     0.45,
+     0.45
+    ],
+    "at": 1
+   }
+  ],
+  "m21": [
+   {
+    "kind": "photo",
+    "asset": "wombat_cubes_five",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.47,
+     0.45
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_scat_on_rock",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     0.65,
+     0.45
+    ],
+    "at": 1
+   }
+  ],
+  "m22": [
+   {
+    "kind": "gfx",
+    "name": "card"
+   }
+  ],
+  "m23": [
+   {
+    "kind": "photo",
+    "asset": "wombat_hairy_walk",
+    "zoom": [
+     1.2,
+     1.3
+    ],
+    "focus": [
+     0.45,
+     0.55
+    ]
+   }
+  ],
+  "m24": [
+   {
+    "kind": "photo",
+    "asset": "wombat_hairy_front",
+    "zoom": [
+     1,
+     1.06
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "親戚：ミナミケバナウォンバット",
+      "x": 0.24,
+      "y": 0.1,
+      "at": 0.15
+     }
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_hairy_night",
+    "zoom": [
+     1.1,
+     1.4
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "※飼育下での観察による",
+      "x": 0.14,
+      "y": 0.065,
+      "size": 32
+     }
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_hairy_butt",
+    "zoom": [
+     1.9,
+     2.5
+    ],
+    "focus": [
+     0.52,
+     0.5
+    ],
+    "at": 2,
+    "shake": 1
+   }
+  ],
+  "m25": [
+   {
+    "kind": "photo",
+    "asset": "wombat_hairy_mound",
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "focus": [
+     0.48,
+     0.5
+    ],
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "被害1：敵",
+      "at": 0.1,
+      "x": 0.24,
+      "y": 0.3,
+      "size": 120
+     }
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_hairy_front",
+    "zoom": [
+     1.7,
+     1.8
+    ],
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "被害2：恋人",
+      "at": 0.1,
+      "x": 0.24,
+      "y": 0.3,
+      "size": 120
+     }
+    ]
+   }
+  ],
+  "m26": [
+   {
+    "kind": "photo",
+    "asset": "wombat_hairy_grass",
+    "zoom": [
+     1.05,
+     1.15
+    ],
+    "focus": [
+     0.35,
+     0.45
+    ]
+   }
+  ],
+  "m27": [
+   {
+    "kind": "photo",
+    "asset": "wombat_mum_joey_a",
+    "zoom": [
+     1.2,
+     1.3
+    ],
+    "focus": [
+     0.55,
+     0.55
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "pouch",
+    "at": 1
+   }
+  ],
+  "m28": [
+   {
+    "kind": "photo",
+    "asset": "wombat_joey_front",
+    "zoom": [
+     1.4,
+     1.5
+    ],
+    "focus": [
+     0.6,
+     0.6
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "view",
+    "at": 1
+   }
+  ],
+  "m29": [
+   {
+    "kind": "photo",
+    "asset": "wombat_joey_follow",
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_mum_butt",
+    "zoom": [
+     1.4,
+     1.9
+    ],
+    "focus": [
+     0.57,
+     0.5
+    ],
+    "at": 1
+   }
+  ],
+  "m30": [
+   {
+    "kind": "photo",
+    "asset": "wombat_walk_beach",
+    "zoom": [
+     1.1,
+     1.16
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_face_front",
+    "zoom": [
+     1.05,
+     1.12
+    ],
+    "focus": [
+     0.5,
+     0.42
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "差し戻し",
+      "at": 2.0,
+      "x": 0.29,
+      "y": 0.25,
+      "size": 150
+     }
+    ]
+   }
+  ],
+  "m21b": [
+   {
+    "kind": "photo",
+    "asset": "wombat_scat_rocks",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_side_backlit",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.3,
+     0.35
+    ],
+    "at": 1
+   }
+  ]
+ },
+ "shorts": {
+  "s01": [
+   {
+    "kind": "photo",
+    "asset": "wombat_cube_hand",
+    "zoom": [
+     1.25,
+     1.4
+    ],
+    "focus": [
+     0.43,
+     0.48
+    ],
+    "punch": 1.2,
+    "punch_z": 1.35
+   }
+  ],
+  "s02": [
+   {
+    "kind": "photo",
+    "asset": "wombat_face_front",
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "focus": [
+     0.48,
+     0.45
+    ],
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "対象：ヒメウォンバット",
+      "x": 0.5,
+      "y": 0.2
+     }
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "count",
+    "at": 1
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_cubes_black",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 2
+   }
+  ],
+  "s03": [
+   {
+    "kind": "photo",
+    "asset": "wombat_stare_grey",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     0.42,
+     0.45
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "round",
+    "at": 1
+   }
+  ],
+  "s04": [
+   {
+    "kind": "photo",
+    "asset": "wombat_graze_dark",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "gut",
+    "at": 1
+   }
+  ],
+  "s05": [
+   {
+    "kind": "photo",
+    "asset": "wombat_brown_burrow",
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "稼働中",
+      "x": 0.5,
+      "y": 0.24,
+      "size": 170,
+      "at": 0.9
+     }
+    ]
+   }
+  ],
+  "s06": [
+   {
+    "kind": "photo",
+    "asset": "wombat_cube_one",
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "focus": [
+     0.53,
+     0.55
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_scat_rocks",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "at": 1
+   }
+  ],
+  "s07": [
+   {
+    "kind": "photo",
+    "asset": "wombat_side_backlit",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.3,
+     0.4
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_face_close",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     0.42,
+     0.45
+    ],
+    "at": 1
+   }
+  ],
+  "s08": [
+   {
+    "kind": "photo",
+    "asset": "wombat_scat_on_rock",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.6,
+     0.4
+    ],
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "生産者：本人",
+      "at": 0.55,
+      "x": 0.5,
+      "y": 0.26,
+      "size": 120
+     }
+    ]
+   }
+  ],
+  "s09": [
+   {
+    "kind": "photo",
+    "asset": "wombat_cubes_five",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "ig",
+    "at": 1
+   }
+  ],
+  "s10": [
+   {
+    "kind": "gfx",
+    "name": "winner"
+   }
+  ],
+  "s11": [
+   {
+    "kind": "photo",
+    "asset": "wombat_mum_butt",
+    "zoom": [
+     1.0,
+     1.3
+    ],
+    "focus": [
+     0.57,
+     0.55
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "wombat_scat_stack",
+    "zoom": [
+     1.3,
+     1.5
+    ],
+    "focus": [
+     0.42,
+     0.5
+    ],
+    "at": 1,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "納品済",
+      "x": 0.5,
+      "y": 0.27,
+      "size": 170,
+      "at": 1.0
+     }
+    ]
+   }
+  ]
+ }
+}
