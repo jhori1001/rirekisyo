@@ -1,0 +1,1627 @@
+{
+ "main": {
+  "duration": 98.26,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 1.88,
+    "narration": "リスが、うたぐり深すぎる。",
+    "subtitle": "リスが疑り深すぎる。",
+    "kana": "リ'スガ、ウタグリブカスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_53",
+      "zoom": [
+       1.45,
+       1.52
+      ],
+      "focus": [
+       0.52,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "リスが",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "疑り深すぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 250,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.7666666666666666,
+      "source": "https://www.inaturalist.org/observations/251589994"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.78,
+    "end": 8.871,
+    "narration": "この、目つきの怪しい生き物は、ハイイロリスと言い、後ろ足の足首が、ほぼ、180度回ります。",
+    "subtitle": "この目つきの怪しい生き物はハイイロリスと言い、後ろ足の足首がほぼ180度回ります。",
+    "kana": "コノ'、メ'_ツキノ/アヤシイ'/イキ'モノワ、ハイイロ'リ_スト/イイ'、ウシロ'アシノ/アシ'クビガ、ホ'ボ、ヒャク'/ハチジュウ'ド/マワリマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "ebsco"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_42047",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ハイイロリス",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 2.7666666666666666,
+      "end": 5.4,
+      "source": "https://pixabay.com/videos/id-42047/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_109",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.63,
+      "start": 5.4,
+      "end": 7.033333333333333,
+      "source": "https://www.inaturalist.org/observations/32233844"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_2717",
+      "ss": 17,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.26,
+      "start": 7.033333333333333,
+      "end": 9.066666666666666,
+      "source": "https://pixabay.com/videos/id-2717/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 9.051,
+    "end": 11.931,
+    "narration": "そのおかげで、木の幹を、頭から駆け下りられます。",
+    "subtitle": "そのおかげで、木の幹を頭から駆け下りられます。",
+    "kana": "ソノ'/オカゲデ'、キ'ノ/ミ'キオ、アタマ'カラ/カケオリラレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ebsco"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_2717",
+      "ss": 2,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 9.066666666666666,
+      "end": 10.566666666666666,
+      "source": "https://pixabay.com/videos/id-2717/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_61",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.53,
+      "start": 10.566666666666666,
+      "end": 12.1,
+      "source": "https://www.inaturalist.org/observations/107228115"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 12.111,
+    "end": 19.236,
+    "narration": "枝から枝へは、最大で、約、6メートル跳び、冬に備えて、木の実を、30分に、25個も隠せます。",
+    "subtitle": "枝から枝へは最大で約6メートル跳び、冬に備えて、木の実を30分に25個も隠せます。",
+    "kana": "エダカラ'/エダエワ'、サイダイデ'、ヤ'ク、ロクメ'エトル/トビ'、フユ'ニ/ソナエ'テ、コ'ノミオ、サンジュッ'プンニ、ニ'ジュウ/ゴ'コモ/カ_クセマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ebsco",
+     "mn"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_68",
+      "zoom": [
+       1.1,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "start": 12.1,
+      "end": 13.566666666666666,
+      "source": "https://www.inaturalist.org/observations/185502837"
+     },
+     {
+      "kind": "gfx",
+      "name": "sjump",
+      "at": 1.46,
+      "start": 13.566666666666666,
+      "end": 15.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_2685",
+      "ss": 5,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "at": 3.8,
+      "start": 15.9,
+      "end": 17.8,
+      "source": "https://pixabay.com/videos/id-2685/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_18",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 5.7,
+      "start": 17.8,
+      "end": 19.4,
+      "source": "https://www.inaturalist.org/observations/7251303"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 19.416,
+    "end": 23.725,
+    "narration": "しかも、隠した実の、約、八割を、あとから見つけ出せるとされます。",
+    "subtitle": "しかも隠した実の約8割を、後から見つけ出せるとされます。",
+    "kana": "_シカ'モ、カ_クシ'タ/ミノ'、ヤ'ク、ハチ'ワリオ、ア'トカラ/ミ_ツケダセ'ルト/サレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "mn"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_150424",
+      "ss": 8,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.45,
+       0.6
+      ],
+      "start": 19.4,
+      "end": 21.733333333333334,
+      "source": "https://pixabay.com/videos/id-150424/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_131",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "at": 2.33,
+      "start": 21.733333333333334,
+      "end": 23.9,
+      "source": "https://www.inaturalist.org/observations/322604596"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 23.905,
+    "end": 28.897,
+    "narration": "そんな、賢くて働き者のリスですが、仲間のことは、いっさい、信用していません。",
+    "subtitle": "そんな賢くて働き者のリスですが、仲間のことは一切信用していません。",
+    "kana": "ソンナ'、カ_シコ'_クテ/ハタラキモノノ'/リ'スデ_スガ、ナカマ'ノ/コト'ワ、イッサイ'、シンヨオ'/_シテ'/イマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "nwf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_21170",
+      "ss": 5,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 23.9,
+      "end": 26.066666666666666,
+      "source": "https://pixabay.com/videos/id-21170/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_102",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "at": 2.16,
+      "start": 26.066666666666666,
+      "end": 27.666666666666668,
+      "source": "https://www.inaturalist.org/observations/255457540"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_87",
+      "zoom": [
+       1.2,
+       1.5
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.77,
+      "start": 27.666666666666668,
+      "end": 29.3,
+      "source": "https://www.inaturalist.org/observations/68845901"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 29.297,
+    "end": 31.143,
+    "narration": "埋める、ふりを、する。",
+    "subtitle": "埋めるふりをする。",
+    "kana": "ウメル'、フリオ'、スル'",
+    "purpose": "特大テロップ1",
+    "references": [
+     "nwf"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_112875",
+      "ss": 3,
+      "zoom": [
+       1.35,
+       1.404
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "埋めるふりをする",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 200
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 29.3,
+      "end": 31.833333333333332,
+      "source": "https://pixabay.com/videos/id-112875/"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 31.843,
+    "end": 38.627,
+    "narration": "木の実を口に隠したまま穴を掘り、空っぽの穴に、丁寧に土をかけます。こういう、嘘の穴埋めを、混ぜるのです。",
+    "subtitle": "木の実を口に隠したまま穴を掘り、空っぽの穴に丁寧に土をかけます。こういう嘘の穴埋めを混ぜるのです。",
+    "kana": "コ'ノミオ/_クチニ'/カ_クシ'タ/ママアナオ'/ホ'リ、カラッポノ'/アナ'ニ、テ'エネエニ/_ツチ'オ/カケマ'_ス、コオユウ'、ウ'ソノ/アナウメオ'、マゼ'ル/ノデ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "nwf",
+     "sb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "sfake",
+      "start": 31.833333333333332,
+      "end": 35.1,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_44",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 3.27,
+      "start": 35.1,
+      "end": 37.13333333333333,
+      "source": "https://www.inaturalist.org/observations/108024878"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_150424",
+      "ss": 1,
+      "zoom": [
+       1.25,
+       1.3
+      ],
+      "focus": [
+       0.4,
+       0.6
+      ],
+      "at": 5.29,
+      "start": 37.13333333333333,
+      "end": 38.8,
+      "source": "https://pixabay.com/videos/id-150424/"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 38.807,
+    "end": 41.559,
+    "narration": "誰も頼んでいないのに、やることが、陰険です。",
+    "subtitle": "誰も頼んでいないのに、やることが陰険です。",
+    "kana": "ダ'レモ/タノ'ンデ/イナイ'ノニ、ヤル'/コト'ガ、インケンデ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_14",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 38.8,
+      "end": 40.36666666666667,
+      "source": "https://www.inaturalist.org/observations/361292430"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_21170",
+      "ss": 8,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.55,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "陰険",
+        "at": 0.3,
+        "x": 0.78,
+        "y": 0.25,
+        "size": 170
+       }
+      ],
+      "start": 40.36666666666667,
+      "end": 41.9,
+      "source": "https://pixabay.com/videos/id-21170/"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 41.909,
+    "end": 45.215,
+    "narration": "この嘘は、ほかのリスが、近くにいる時ほど、増えます。",
+    "subtitle": "この嘘は、ほかのリスが近くにいる時ほど増えます。",
+    "kana": "コノ'/ウ'ソワ、ホカノ'/リ'スガ、チ'カクニ/イル'/ト_キホド'、フエマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "nwf",
+     "sb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_49",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 41.9,
+      "end": 43.166666666666664,
+      "source": "https://www.inaturalist.org/observations/97201482"
+     },
+     {
+      "kind": "gfx",
+      "name": "swatch",
+      "at": 1.25,
+      "start": 43.166666666666664,
+      "end": 45.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 45.395,
+    "end": 49.406,
+    "narration": "仲間が近くにいるだけで、泥棒扱いとは、心が、狭すぎます。",
+    "subtitle": "仲間が近くにいるだけで泥棒扱いとは、心が狭すぎます。",
+    "kana": "ナカマ'ガ/チ'カクニ/イルダケデ'、ドロボオア'_ツカイトワ、ココ'ロガ、セマスギマ'_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_91",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "start": 45.4,
+      "end": 47.36666666666667,
+      "source": "https://www.inaturalist.org/observations/203029358"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_52",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.96,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "疑いすぎ",
+        "at": 0.35,
+        "x": 0.25,
+        "y": 0.26,
+        "size": 150
+       }
+      ],
+      "start": 47.36666666666667,
+      "end": 49.766666666666666,
+      "source": "https://www.inaturalist.org/observations/251589994"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 49.756,
+    "end": 55.537,
+    "narration": "しかも、リスの世界では、隠した実の、最大、25パーセントが、仲間に盗まれるとされます。",
+    "subtitle": "しかもリスの世界では、隠した実の最大25パーセントが仲間に盗まれるとされます。",
+    "kana": "_シカ'モ、リ'スノ/セ'カイデワ、カ_クシ'タ/ミノ'、サイダイ'、ニ'ジュウ/ゴパアセ'ントガ、ナカマ'ニ/ヌス'マレルト/サレマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "steal"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_147443",
+      "ss": 4,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 49.766666666666666,
+      "end": 51.733333333333334,
+      "source": "https://pixabay.com/videos/id-147443/"
+     },
+     {
+      "kind": "gfx",
+      "name": "srob",
+      "at": 1.97,
+      "start": 51.733333333333334,
+      "end": 54.03333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_38",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 4.29,
+      "start": 54.03333333333333,
+      "end": 55.733333333333334,
+      "source": "https://www.inaturalist.org/observations/282491989"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 55.717,
+    "end": 59.44,
+    "narration": "隠すほうも、盗むほうも、そろって、根性が、汚いです。",
+    "subtitle": "隠すほうも盗むほうも、そろって根性が汚いです。",
+    "kana": "カク'_ス/ホ'オモ、ヌス'ム/ホ'オモ、ソロ'ッテ、コ'ンジョオガ、_キタナ'イデ_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_37",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "start": 55.733333333333334,
+      "end": 57.766666666666666,
+      "source": "https://www.inaturalist.org/observations/282491989"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_73",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "at": 2.04,
+      "start": 57.766666666666666,
+      "end": 59.8,
+      "source": "https://www.inaturalist.org/observations/154633846"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 59.79,
+    "end": 65.465,
+    "narration": "そこで人間が、リスが埋めたはずの場所を調べたところ、木の実が見つかったのは、10回に一回だけでした。",
+    "subtitle": "そこで人間が、リスが埋めたはずの場所を調べたところ、木の実が見つかったのは10回に1回だけでした。",
+    "kana": "ソコデ'/ニンゲンガ'、リ'スガ/ウメタ'/ハズノ'/バショオ'/シラベ'タ/トコロ'、コ'ノミガ/ミ_ツカッタ'/ノワ'、ジュッ'カイニ/イッカイダケデ_シタ'",
+    "purpose": "短所4",
+    "references": [
+     "nwf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_2685",
+      "ss": 14,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "start": 59.8,
+      "end": 61.36666666666667,
+      "source": "https://pixabay.com/videos/id-2685/"
+     },
+     {
+      "kind": "gfx",
+      "name": "sdig",
+      "at": 1.58,
+      "start": 61.36666666666667,
+      "end": 64.03333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_143",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.25,
+      "start": 64.03333333333333,
+      "end": 65.86666666666666,
+      "source": "https://www.inaturalist.org/observations/120416395"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 65.865,
+    "end": 67.433,
+    "narration": "人間でも、お手上げ。",
+    "subtitle": "人間でもお手上げ。",
+    "kana": "ニンゲンデモ'、オテアゲ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "nwf"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_40",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "人間でもお手上げ",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 205
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 65.86666666666666,
+      "end": 68.13333333333334,
+      "source": "https://www.inaturalist.org/observations/282491989"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 68.133,
+    "end": 71.823,
+    "narration": "木の実ひとつで、人間を振り回すとは、ケチにも、程があります。",
+    "subtitle": "木の実ひとつで人間を振り回すとは、ケチにも程があります。",
+    "kana": "コノミ_ヒト'ツデ、ニンゲンオ'/フリマワ'_ストワ、ケ'チニモ、ホドガ'/アリマ'_ス",
+    "purpose": "悪口4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_2776",
+      "ss": 8,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 68.13333333333334,
+      "end": 70.16666666666667,
+      "source": "https://pixabay.com/videos/id-2776/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_2",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.02,
+      "start": 70.16666666666667,
+      "end": 72.16666666666667,
+      "source": "https://www.inaturalist.org/observations/104976531"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 72.173,
+    "end": 76.632,
+    "narration": "足首は、ほぼ180度回るのに、心は、いちミリも、開きません。",
+    "subtitle": "足首はほぼ180度回るのに、心は1ミリも開きません。",
+    "kana": "アシ'クビワ、ホ'ボ/ヒャク'/ハチジュウ'ド/マワル'ノニ、ココ'ロワ、イチ'ミリモ、ヒラキマセ'ン",
+    "purpose": "たたみかけ1",
+    "references": [
+     "ebsco"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_21170",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 72.16666666666667,
+      "end": 74.5,
+      "source": "https://pixabay.com/videos/id-21170/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_55",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "at": 2.33,
+      "start": 74.5,
+      "end": 76.83333333333333,
+      "source": "https://www.inaturalist.org/observations/347354149"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 76.832,
+    "end": 81.216,
+    "narration": "最大、6メートル跳べる足も、使い道は、木の実の、ひとりじめです。",
+    "subtitle": "最大6メートル跳べる足も、使い道は木の実の独り占めです。",
+    "kana": "サイダイ'、ロクメ'エトル/トベル'/アシ'モ、_ツカイミチワ'、コ'ノミノ、_ヒトリジメデ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "ebsco"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_68",
+      "zoom": [
+       1.4,
+       1.6
+      ],
+      "focus": [
+       0.48,
+       0.45
+      ],
+      "start": 76.83333333333333,
+      "end": 78.9,
+      "source": "https://www.inaturalist.org/observations/185502837"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_137",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.06,
+      "start": 78.9,
+      "end": 81.4,
+      "source": "https://www.inaturalist.org/observations/6455090"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 81.416,
+    "end": 85.405,
+    "narration": "30分に25個も隠しておいて、いっこも、分ける気はありません。",
+    "subtitle": "30分に25個も隠しておいて、1個も分ける気はありません。",
+    "kana": "サンジュッ'プンニ/ニ'ジュウ/ゴ'コモ/カ_クシ'テ/オ'イテ、イ'ッコモ、ワケ'ル/キワアリマセ'ン",
+    "purpose": "たたみかけ3",
+    "references": [
+     "mn"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_138",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 81.4,
+      "end": 83.5,
+      "source": "https://www.inaturalist.org/observations/334670529"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_147443",
+      "ss": 40,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.09,
+      "start": 83.5,
+      "end": 85.6,
+      "source": "https://pixabay.com/videos/id-147443/"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 85.605,
+    "end": 90.171,
+    "narration": "よりによって、八割も見つけ出すとされる、執念深さだけは、一流です。",
+    "subtitle": "よりによって8割も見つけ出すとされる、執念深さだけは一流です。",
+    "kana": "ヨリ'ニヨッテ、ハチ'ワリモ/ミ_ツケダ'_スト/サレル'、シュウネンブカサダケワ'、イチリュウデ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "mn"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_93",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 85.6,
+      "end": 88.2,
+      "source": "https://www.inaturalist.org/observations/203029358"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_112875",
+      "ss": 9,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 2.61,
+      "start": 88.2,
+      "end": 90.63333333333334,
+      "source": "https://pixabay.com/videos/id-112875/"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 90.621,
+    "end": 95.357,
+    "narration": "それが、かわいい顔で、平気で嘘をつく、性格の曲がった、詐欺師、",
+    "subtitle": "それが、かわいい顔で平気で嘘をつく性格の曲がった詐欺師、",
+    "kana": "ソレガ'、カワイ'イ/カオデ'、ヘエキデ'/ウ'ソオ/ツ'ク、セエカクノ'/マガ'ッタ、サギ'シ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_42047",
+      "ss": 8,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 90.63333333333334,
+      "end": 93.3,
+      "source": "https://pixabay.com/videos/id-42047/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_9",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 2.67,
+      "start": 93.3,
+      "end": 95.76666666666667,
+      "source": "https://www.inaturalist.org/observations/191545276"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 95.757,
+    "end": 96.855,
+    "narration": "ハイイロリスです。",
+    "subtitle": "ハイイロリスです。",
+    "kana": "ハイイロ'リスデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_53",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.52,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ハイイロリスです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 210
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 95.76666666666667,
+      "end": 98.26666666666667,
+      "source": "https://www.inaturalist.org/observations/251589994"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.2,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.264,
+    "narration": "リスが街を、停電させすぎる。",
+    "subtitle": "リスが街を停電させすぎる。",
+    "kana": "リ'スガ/マチ'オ、テエデン'/サセスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_2",
+      "zoom": [
+       1.12,
+       1.18
+      ],
+      "focus": [
+       0.51,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "リスが街を",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "停電させすぎる",
+        "x": 0.5,
+        "y": 0.7899999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.1666666666666665,
+      "source": "https://www.inaturalist.org/observations/104976531"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.164,
+    "end": 7.26,
+    "narration": "この小さな生き物はリスで、アメリカでは、停電の、常習犯です。",
+    "subtitle": "この小さな生き物はリスで、アメリカでは停電の常習犯です。",
+    "kana": "コノ'/チ'イサナ/イキ'モノワ/リ'スデ、アメリカデワ'、テエデンノ'、ジョオシュ'ウハンデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "appa"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_42047",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ハイイロリス",
+        "x": 0.3,
+        "y": 0.2
+       }
+      ],
+      "start": 3.1666666666666665,
+      "end": 5.2,
+      "source": "https://pixabay.com/videos/id-42047/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_40",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.05,
+      "start": 5.2,
+      "end": 7.433333333333334,
+      "source": "https://www.inaturalist.org/observations/282491989"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.44,
+    "end": 11.237,
+    "narration": "見た目はかわいいのに、線をかじり、機械に入り、ショートさせます。",
+    "subtitle": "見た目はかわいいのに、線をかじり、機械に入り、ショートさせます。",
+    "kana": "ミタメワ'/カワイ'イノニ、セ'ンオ/カジ'リ、キ'カイニ/ハイリ'、ショ'オト/サセマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "appa",
+     "wiki"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_2685",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "start": 7.433333333333334,
+      "end": 9.133333333333333,
+      "source": "https://pixabay.com/videos/id-2685/"
+     },
+     {
+      "kind": "gfx",
+      "name": "sshort",
+      "at": 1.68,
+      "start": 9.133333333333333,
+      "end": 11.633333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 11.637,
+    "end": 14.613,
+    "narration": "停電が、一年で、24万件。",
+    "subtitle": "停電が1年で24万件。",
+    "kana": "テエデンガ'、イチ'ネンデ、ニ'ジュウ/ヨンマン'ゲン",
+    "purpose": "特大テロップ",
+    "references": [
+     "appa"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_53",
+      "zoom": [
+       1.25,
+       1.4
+      ],
+      "focus": [
+       0.52,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "停電が1年で",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 165
+       },
+       {
+        "type": "impact",
+        "text": "24万件",
+        "x": 0.5,
+        "y": 0.73,
+        "size": 250
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 11.633333333333333,
+      "end": 15.3,
+      "source": "https://www.inaturalist.org/observations/251589994"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 15.313,
+    "end": 21.617,
+    "narration": "2018年の、リスのせいの停電は、全米で、約、24万件と、推計されています。",
+    "subtitle": "2018年のリスのせいの停電は、全米で約24万件と推計されています。",
+    "kana": "ニセ'ンジュウ/ハチ'ネンノ、リ'スノ/セ'イノ/テエデンワ'、ゼンベエデ'、ヤ'ク、ニ'ジュウ/ヨンマン'ゲント、スイケエ'/サレテ'/イマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "appa"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_2717",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 15.3,
+      "end": 17.9,
+      "source": "https://pixabay.com/videos/id-2717/"
+     },
+     {
+      "kind": "gfx",
+      "name": "smap",
+      "at": 2.59,
+      "start": 17.9,
+      "end": 21.8,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 21.797,
+    "end": 25.691,
+    "narration": "勝手に入り込んで、街の明かりを消すとは、普通に、迷惑です。",
+    "subtitle": "勝手に入り込んで街の明かりを消すとは、普通に迷惑です。",
+    "kana": "カッテニ'/ハイリコ'ンデ、マチ'ノ/アカリオ'/ケ_ストワ'、_フツウニ'、メ'エワクデ_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_73",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.56,
+       0.5
+      ],
+      "start": 21.8,
+      "end": 23.9,
+      "source": "https://www.inaturalist.org/observations/154633846"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_21170",
+      "ss": 6,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.1,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "やめろ",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 170
+       }
+      ],
+      "start": 23.9,
+      "end": 26.0,
+      "source": "https://pixabay.com/videos/id-21170/"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 25.991,
+    "end": 31.601,
+    "narration": "1987年には、株式市場、ナスダックまで、1時間以上、止めました。",
+    "subtitle": "1987年には、株式市場ナスダックまで1時間以上止めました。",
+    "kana": "セ'ン/キュ'ウヒャ_ク/ハチジュウ'/ナナ'ネンニワ、カブ_シキシ'ジョオ、ナ'スダックマデ、イチジ'カン/イ'ジョオ、トメマ'_シタ",
+    "purpose": "短所2",
+    "references": [
+     "nas"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "snas",
+      "start": 26.0,
+      "end": 29.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_38",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 3.31,
+      "start": 29.3,
+      "end": 31.9,
+      "source": "https://www.inaturalist.org/observations/282491989"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 31.901,
+    "end": 37.043,
+    "narration": "それが、かわいい顔で、株式市場まで止める、しっぽ付きの、やくびょうがみ、",
+    "subtitle": "それが、かわいい顔で株式市場まで止めるしっぽ付きの疫病神、",
+    "kana": "ソレガ'、カワイ'イ/カオデ'、カブ_シキシ'ジョオマデ/トメル'、シッポ_ツキノ'、ヤクビョオ'ガミ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_42047",
+      "ss": 11,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 31.9,
+      "end": 34.63333333333333,
+      "source": "https://pixabay.com/videos/id-42047/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ri_52",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 2.72,
+      "start": 34.63333333333333,
+      "end": 37.333333333333336,
+      "source": "https://www.inaturalist.org/observations/251589994"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 37.343,
+    "end": 38.004,
+    "narration": "リスです。",
+    "subtitle": "リスです。",
+    "kana": "リ'スデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ri_2",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.51,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "リスです",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 220
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 37.333333333333336,
+      "end": 39.2,
+      "source": "https://www.inaturalist.org/observations/104976531"
+     }
+    ]
+   }
+  ]
+ }
+}

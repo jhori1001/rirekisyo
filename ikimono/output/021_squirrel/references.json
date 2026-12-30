@@ -1,0 +1,88 @@
+{
+ "ebsco": {
+  "title": "Squirrels",
+  "url": "https://www.ebsco.com/research-starters/anatomy-and-physiology/squirrels",
+  "publisher": "EBSCO Research Starters",
+  "facts": [
+   "後ろ足はほぼ180度回り、頭を下にして幹を上り下りできる",
+   "枝の間を最大20フィート(約6m)跳べる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mn": {
+  "title": "Gray squirrel",
+  "url": "https://dnr.state.mn.us/mammals/graysquirrel.html",
+  "publisher": "Minnesota DNR",
+  "facts": [
+   "30分に25個の木の実を隠せる",
+   "隠した実の約80%を後で見つけられる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nwf": {
+  "title": "Science Sleuths: How Squirrels Hide Nuts",
+  "url": "https://www.nwf.org/Magazines/National-Wildlife/2008/Science-Sleuths-How-Squirrels-Hide-Nuts",
+  "publisher": "National Wildlife Federation",
+  "facts": [
+   "ハイイロリスは空の穴に土をかける「埋めたふり」をする",
+   "ほかのリスが近くにいると増える",
+   "人がその場所を探しても、実が見つかったのは10回に1回だった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sb": {
+  "title": "Squirrels deceive would-be thieves",
+  "url": "https://scienceblog.com/?p=601617",
+  "publisher": "ScienceBlog",
+  "facts": [
+   "実を口にくわえたまま、空の穴に土をかける",
+   "埋めたふりは貯食行動の1割以上",
+   "2008年のAnimal Behaviourの研究"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "steal": {
+  "title": "Why Do Squirrels Bury Nuts and Other Mysteries",
+  "url": "https://ssec.si.edu/stemvisions-blog/why-do-squirrels-bury-nuts-and-other-mysteries",
+  "publisher": "Smithsonian Science Education Center",
+  "facts": [
+   "隠した実の最大25%を仲間に盗まれることがある"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "appa": {
+  "title": "Defending against outages: squirrel tracker",
+  "url": "https://publicpower.org/blog/defending-against-outages-squirrel-tracker",
+  "publisher": "American Public Power Association",
+  "facts": [
+   "2018年にリスが原因の停電は全米で約24万4千件と推計"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "wiki": {
+  "title": "Electrical disruptions caused by squirrels",
+  "url": "https://en.wikipedia.org/wiki/Electrical_disruptions_caused_by_squirrels",
+  "publisher": "Wikipedia",
+  "facts": [
+   "電線や設備をかじる、または設備に入り込んでショートさせる"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nas": {
+  "title": "From hungry squirrels to cyberattacks, exchange outages roil markets",
+  "url": "https://sg.news.yahoo.com/hungry-squirrels-cyberattacks-exchange-outages-201812719.html",
+  "publisher": "Reuters",
+  "facts": [
+   "1987年12月、リスが原因の停電でナスダックが1時間以上止まった"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

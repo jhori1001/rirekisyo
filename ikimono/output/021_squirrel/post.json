@@ -1,0 +1,98 @@
+{
+ "pid": "021_squirrel",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "021_squirrel-main",
+   "type": "regularVideo",
+   "title": "リスが疑り深すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/021_squirrel/main.mp4",
+    "bytes": 51448918,
+    "sha256": "ac260882ec4af07b47d3ea5bb81926f921f7c06cd932a56a05b889a89f0a8be0"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/021_squirrel/thumbnail_01.png",
+    "bytes": 1521748,
+    "sha256": "37e10466531c8a874872b01f83c78c03aa3dd845c0783df9775f6ca496d92d98"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/021_squirrel/description.txt",
+   "description": "足首がほぼ180度回り、枝から枝へ約6メートル跳ぶ、かわいい働き者のハイイロリス。\nところが頭の中は「誰かに盗まれる」という心配でいっぱい。\n木の実を口に隠したまま、空っぽの穴に丁寧に土をかけます。人間が探してもお手上げの、疑り深さを解説しました。\n\n※「埋めたふり」は2008年に発表された研究などで報告されている行動です。割合や、隠した実を見つけ出せる割合には、調べ方による差があります。人間が探して見つからなかった分が、全部「埋めたふり」だったわけではありません。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#リス #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "リス",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "021_squirrel-shorts",
+   "type": "short",
+   "title": "リスが街を停電させすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/021_squirrel/shorts.mp4",
+    "bytes": 16014016,
+    "sha256": "b09975905d999845a082228eb0ff05efc56f81490ee4cc05b878c1fdc5b7fce2"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/021_squirrel/description_shorts.txt",
+   "description": "アメリカではリスが停電の常習犯。2018年だけで約24万件と推計されています。1987年には株式市場ナスダックまで止めました。\n\n※件数は電力業界団体の推計です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#リス #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "リス",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "021_squirrel-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/021_squirrel/shorts.mp4",
+    "bytes": 16014016,
+    "sha256": "b09975905d999845a082228eb0ff05efc56f81490ee4cc05b878c1fdc5b7fce2"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/021_squirrel/cover_shorts.png",
+    "bytes": 3075118,
+    "sha256": "fa29a2aeea5e0599d6d7cd1e622d6235230fc3d71c1ad31c9886518ac870b326"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/021_squirrel/caption_sns.txt",
+   "caption": "リスが街を停電させすぎる\n\nアメリカではリスが停電の常習犯。2018年だけで約24万件と推計されています。1987年には株式市場ナスダックまで止めました。\n\n※件数は電力業界団体の推計です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#リス #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "021_squirrel-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/021_squirrel/shorts.mp4",
+    "bytes": 16014016,
+    "sha256": "b09975905d999845a082228eb0ff05efc56f81490ee4cc05b878c1fdc5b7fce2"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/021_squirrel/cover_shorts.png",
+    "bytes": 3075118,
+    "sha256": "fa29a2aeea5e0599d6d7cd1e622d6235230fc3d71c1ad31c9886518ac870b326"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/021_squirrel/caption_sns.txt",
+   "caption": "リスが街を停電させすぎる\n\nアメリカではリスが停電の常習犯。2018年だけで約24万件と推計されています。1987年には株式市場ナスダックまで止めました。\n\n※件数は電力業界団体の推計です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#リス #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}
