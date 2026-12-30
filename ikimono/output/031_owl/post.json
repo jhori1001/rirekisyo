@@ -1,0 +1,98 @@
+{
+ "pid": "031_owl",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "031_owl-main",
+   "type": "regularVideo",
+   "title": "フクロウの賢さが見かけ倒しすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/031_owl/main.mp4",
+    "bytes": 37488661,
+    "sha256": "c8da2d15d898b789cdf5eed52fe9fbf200e6169f30574c987833fa7b935cebff"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/031_owl/thumbnail_01.png",
+    "bytes": 1857845,
+    "sha256": "6a8fb29cc031ab3d118d65331a65a0dc61b250d38b7aee3d69feb3779e8cb4f5"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/031_owl/description.txt",
+   "description": "真っ暗でも耳だけで獲物を見つけ、ほとんど音を立てずに飛ぶ。古代ギリシャの時代から知恵のシンボルとされてきたフクロウ。\nところが、餌付きのひもと餌なしのひもを選ばせる実験では、ほとんどの鳥が当てずっぽうでした。\nさらにアナホリフクロウは、巣穴の玄関に牛のウンコを並べます。\n\n※ひもの実験はカラフトフクロウ、暗闇で獲物を捕る話はメンフクロウの記録です。知能の測り方はいろいろあり、フクロウは狩りの能力がとても高い鳥です。\n※ウンコに集まる虫を狙って置いているのかどうかは、分かっていません。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#フクロウ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "フクロウ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "031_owl-shorts",
+   "type": "short",
+   "title": "フクロウの首が回りすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/031_owl/shorts.mp4",
+    "bytes": 11957694,
+    "sha256": "50d8e504d31d91d8ab78aa1ee54590b47b073fee1524de07d6e77681f0c4d008"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/031_owl/description_shorts.txt",
+   "description": "フクロウの目玉はほとんど動かないので、代わりに首が約270度も回ります。首の骨の穴にはゆとりがあり、頭の下には血をためる場所まであります。\n\n※映像と写真には、ワシミミズクなどいくつかの種類が出てきます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#フクロウ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "フクロウ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "031_owl-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/031_owl/shorts.mp4",
+    "bytes": 11957694,
+    "sha256": "50d8e504d31d91d8ab78aa1ee54590b47b073fee1524de07d6e77681f0c4d008"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/031_owl/cover_shorts.png",
+    "bytes": 3692175,
+    "sha256": "34039693d5a814f1ff7e057130d91ec0fa314d6c5d80c0f152689d486ae36af7"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/031_owl/caption_sns.txt",
+   "caption": "フクロウの首が回りすぎる\n\nフクロウの目玉はほとんど動かないので、代わりに首が約270度も回ります。首の骨の穴にはゆとりがあり、頭の下には血をためる場所まであります。\n\n※映像と写真には、ワシミミズクなどいくつかの種類が出てきます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#フクロウ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "031_owl-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/031_owl/shorts.mp4",
+    "bytes": 11957694,
+    "sha256": "50d8e504d31d91d8ab78aa1ee54590b47b073fee1524de07d6e77681f0c4d008"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/031_owl/cover_shorts.png",
+    "bytes": 3692175,
+    "sha256": "34039693d5a814f1ff7e057130d91ec0fa314d6c5d80c0f152689d486ae36af7"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/031_owl/caption_sns.txt",
+   "caption": "フクロウの首が回りすぎる\n\nフクロウの目玉はほとんど動かないので、代わりに首が約270度も回ります。首の骨の穴にはゆとりがあり、頭の下には血をためる場所まであります。\n\n※映像と写真には、ワシミミズクなどいくつかの種類が出てきます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#フクロウ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

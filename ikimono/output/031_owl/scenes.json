@@ -1,0 +1,1520 @@
+{
+ "main": {
+  "duration": 96.9,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.477,
+    "narration": "フクロウの賢さが、見かけ倒しすぎる。",
+    "subtitle": "フクロウの賢さが見かけ倒しすぎる。",
+    "kana": "_フク'ロオノ/カ_シコ'サガ、ミカケダオ'_シ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ow_8",
+      "zoom": [
+       1.08,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "フクロウの賢さが",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "見かけ倒しすぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 205,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.3666666666666667,
+      "source": "https://www.inaturalist.org/observations/71125810"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.377,
+    "end": 10.599,
+    "narration": "この、偉そうな顔の鳥は、フクロウと言い、目玉は、ほとんど動きませんが、首が、約、270度も回ります。",
+    "subtitle": "この偉そうな顔の鳥はフクロウと言い、目玉はほとんど動きませんが、首が約270度も回ります。",
+    "kana": "コノ'、エラ'ソオナ/カオノ'/トリワ'、_フク'ロオト/イイ'、メダマ'ワ、ホト'ンド/ウゴキマセ'ンガ、クビガ'、ヤ'ク、ニヒャク'/ナナジュウ'ドモ/マワリマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "mdc",
+     "jhu"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_161402",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：フクロウ",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 3.3666666666666667,
+      "end": 5.9,
+      "source": "https://pixabay.com/videos/id-161402/"
+     },
+     {
+      "kind": "photo",
+      "asset": "oz_29",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.52,
+      "start": 5.9,
+      "end": 8.133333333333333,
+      "source": "https://www.inaturalist.org/observations/99825845"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_80154",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 4.74,
+      "start": 8.133333333333333,
+      "end": 10.766666666666667,
+      "source": "https://pixabay.com/videos/id-80154/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 10.779,
+    "end": 14.789,
+    "narration": "真っ暗闇でも、耳だけで、ネズミの居場所を当てる、仲間までいます。",
+    "subtitle": "真っ暗闇でも、耳だけでネズミの居場所を当てる仲間までいます。",
+    "kana": "マック'ラヤミデモ、ミミダケデ'、ネズミノ'/イバショオ'/アテル'、ナカマ'マデ/イマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "adfg"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "owear",
+      "start": 10.766666666666667,
+      "end": 13.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_134476",
+      "ss": 3,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 2.93,
+      "start": 13.7,
+      "end": 14.966666666666667,
+      "source": "https://pixabay.com/videos/id-134476/"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 14.969,
+    "end": 19.044,
+    "narration": "飛ぶ音は、ほとんどせず、獲物に気づかれにくい、夜の狩りの名人です。",
+    "subtitle": "飛ぶ音はほとんどせず、獲物に気づかれにくい、夜の狩りの名人です。",
+    "kana": "トブ'/オト'ワ、ホト'ンド/セ'ズ、エモノニ'/キズカレニ'/ク'イ、ヨ'ルノ/カ'リノ/メエジ'ンデ_ス",
+    "purpose": "長所",
+    "references": [
+     "adfg"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ox_15",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 14.966666666666667,
+      "end": 16.433333333333334,
+      "source": "https://www.inaturalist.org/observations/352453362"
+     },
+     {
+      "kind": "gfx",
+      "name": "owfly",
+      "at": 1.45,
+      "start": 16.433333333333334,
+      "end": 19.233333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 19.224,
+    "end": 23.181,
+    "narration": "古代ギリシャの時代から、知恵の、シンボルとして、尊敬されてきました。",
+    "subtitle": "古代ギリシャの時代から、知恵のシンボルとして尊敬されてきました。",
+    "kana": "コダイギ'リシャノ/ジダイカラ'、チエ'ノ、シ'ンボルト/_シテ'、ソンケエ'/サレテ'/キマ'_シタ",
+    "purpose": "長所",
+    "references": [
+     "ath"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "owgre",
+      "start": 19.233333333333334,
+      "end": 22.033333333333335,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ow_33",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.81,
+      "start": 22.033333333333335,
+      "end": 23.366666666666667,
+      "source": "https://www.inaturalist.org/observations/360224294"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 23.361,
+    "end": 29.047,
+    "narration": "そんな、賢そうなフクロウですが、餌付きのひもを選ぶテストをしたら、目を覆いたくなる、結果でした。",
+    "subtitle": "そんな賢そうなフクロウですが、餌付きのひもを選ぶテストをしたら、目を覆いたくなる結果でした。",
+    "kana": "ソンナ'、カ_シコ'ソオナ/_フク'ロオデ_スガ、エサ_ツキノ'/ヒモオ'/エラ'ブ/テ'_ストオ/_シタ'ラ、メ'オ/オオイタ'ク/ナ'ル、ケッカデ_シタ'",
+    "purpose": "長所から短所へ",
+    "references": [
+     "ob"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ox_18",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.42,
+       0.35
+      ],
+      "start": 23.366666666666667,
+      "end": 26.4,
+      "source": "https://www.inaturalist.org/observations/17883965"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_95059",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.04,
+      "start": 26.4,
+      "end": 29.433333333333334,
+      "source": "https://pixabay.com/videos/id-95059/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 29.447,
+    "end": 30.865,
+    "narration": "にたくがほぼ当てずっぽう。",
+    "subtitle": "2択がほぼ当てずっぽう。",
+    "kana": "ニ'/タ'クガ/ホ'ボ/アテズッポオ'",
+    "purpose": "特大テロップ1",
+    "references": [
+     "ob"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ox_60",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "2択がほぼ当てずっぽう",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 170
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 29.433333333333334,
+      "end": 31.566666666666666,
+      "source": "https://www.inaturalist.org/observations/253603246"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 31.565,
+    "end": 37.272,
+    "narration": "カラフトフクロウに、餌付きのひもと、餌なしのひもを並べて見せても、ほとんどの鳥が、勘で選んでいました。",
+    "subtitle": "カラフトフクロウに、餌付きのひもと餌なしのひもを並べて見せても、ほとんどの鳥が勘で選んでいました。",
+    "kana": "カラ_フト_フク'ロオニ、エサ_ツキノ'/ヒモト'、エサ'/ナ'シノ/ヒモオ'/ナ'ベテ/ミセ'テモ、ホト'ンドノ/トリガ'、カンデ'/エラ'ンデ/イマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "ob"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ox_4",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "start": 31.566666666666666,
+      "end": 33.1,
+      "source": "https://www.inaturalist.org/observations/121313121"
+     },
+     {
+      "kind": "gfx",
+      "name": "owstr",
+      "at": 1.53,
+      "start": 33.1,
+      "end": 36.5,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ox_61",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 4.95,
+      "start": 36.5,
+      "end": 37.46666666666667,
+      "source": "https://www.inaturalist.org/observations/253603246"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 37.452,
+    "end": 41.249,
+    "narration": "答えは、目の前に見えているのに、判断力が、絶望的です。",
+    "subtitle": "答えは目の前に見えているのに、判断力が絶望的です。",
+    "kana": "コタ'エワ、メノマ'エニ/ミエ'テ/イル'ノニ、ハンダンリョ'クガ、ゼツボオ'テキデ_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ox_38",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "start": 37.46666666666667,
+      "end": 39.53333333333333,
+      "source": "https://www.inaturalist.org/observations/151482010"
+     },
+     {
+      "kind": "photo",
+      "asset": "ox_39",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "at": 2.07,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "お留守",
+        "at": 0.3,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 170
+       }
+      ],
+      "start": 39.53333333333333,
+      "end": 41.6,
+      "source": "https://www.inaturalist.org/observations/151482010"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 41.599,
+    "end": 48.149,
+    "narration": "ひもが1本なら、12羽中、6羽が餌を取れましたが、それも、仕組みは分かっていないと、研究者は見ています。",
+    "subtitle": "ひもが1本なら12羽中6羽が餌を取れましたが、それも仕組みは分かっていないと研究者は見ています。",
+    "kana": "ヒモガ'/イッ'ポンナラ、ジュウ'/ニワチュウ'、ロク'ワガ/エサ'オ/トレマ'_シタガ、ソレモ'、_シクミワ'/ワカ'ッテ/イナイト'、ケンキュウシャワ'/ミ'テ/イマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "ob"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ox_51",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 41.6,
+      "end": 43.233333333333334,
+      "source": "https://www.inaturalist.org/observations/253603336"
+     },
+     {
+      "kind": "gfx",
+      "name": "owone",
+      "at": 1.62,
+      "start": 43.233333333333334,
+      "end": 46.96666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ox_1",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 5.38,
+      "start": 46.96666666666667,
+      "end": 48.333333333333336,
+      "source": "https://www.inaturalist.org/observations/279255717"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 48.329,
+    "end": 51.209,
+    "narration": "引いたら餌が出ただけで、ガチャの、当たりと同じです。",
+    "subtitle": "引いたら餌が出ただけで、ガチャの当たりと同じです。",
+    "kana": "ヒイタ'ラ/エサ'ガ/デタ'ダケデ、ガ'チャノ、アタリト'/オナジデ'_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ox_53",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 48.333333333333336,
+      "end": 49.93333333333333,
+      "source": "https://www.inaturalist.org/observations/253603336"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_95059",
+      "ss": 12,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.61,
+      "start": 49.93333333333333,
+      "end": 51.56666666666667,
+      "source": "https://pixabay.com/videos/id-95059/"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 51.559,
+    "end": 57.212,
+    "narration": "さらに、身の回りも、ひどいです。アナホリフクロウは、巣穴の入り口に、牛のウンコを並べます。",
+    "subtitle": "さらに身の回りもひどいです。アナホリフクロウは巣穴の入り口に牛のウンコを並べます。",
+    "kana": "サ'ラニ、ミノマワリモ'、ヒド'イデ_ス、ア'ナホリ/_フク'ロオワ、スアナノ'/イリグチニ'、ウシノ'/ウ'ンコオ/ナラベマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oy_77",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 51.56666666666667,
+      "end": 53.3,
+      "source": "https://www.inaturalist.org/observations/5241672"
+     },
+     {
+      "kind": "gfx",
+      "name": "owdung",
+      "at": 1.75,
+      "start": 53.3,
+      "end": 57.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 57.392,
+    "end": 63.515,
+    "narration": "実は、フンコロガシが寄って来て、ウンコなしの、10倍食べられますが、わざとやっているかは、分かっていません。",
+    "subtitle": "実はフンコロガシが寄って来て、ウンコなしの10倍食べられますが、わざとやっているかは分かっていません。",
+    "kana": "ジツ'ワ、フンコ'ロガシガ/ヨッテ'/キ'テ、ウ'ンコ/ナ'シノ、ジュウ'バイ/タベラレマ'_スガ、ワ'ザト/ヤ'ッテ/イル'カワ、ワカ'ッテ/イマセ'ン",
+    "purpose": "短所4",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oy_40",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 57.4,
+      "end": 58.9,
+      "source": "https://www.inaturalist.org/observations/26185063"
+     },
+     {
+      "kind": "gfx",
+      "name": "owbeet",
+      "at": 1.51,
+      "start": 58.9,
+      "end": 62.56666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "oy_16",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "at": 5.17,
+      "start": 62.56666666666667,
+      "end": 63.7,
+      "source": "https://www.inaturalist.org/observations/107450615"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 63.695,
+    "end": 65.028,
+    "narration": "玄関がウンコだらけ。",
+    "subtitle": "玄関がウンコだらけ。",
+    "kana": "ゲ'ンカンガ/ウンコダ'ラケ",
+    "purpose": "特大テロップ2",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oy_8",
+      "zoom": [
+       1.6,
+       1.75
+      ],
+      "focus": [
+       0.38,
+       0.52
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "玄関がウンコだらけ",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 195
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 63.7,
+      "end": 65.73333333333333,
+      "source": "https://www.inaturalist.org/observations/153533777"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 65.728,
+    "end": 69.077,
+    "narration": "賢者の家とは思えない、センスが壊滅的な、玄関です。",
+    "subtitle": "賢者の家とは思えない、センスが壊滅的な玄関です。",
+    "kana": "ケ'ンジャノ/イエ'トワ/オモエ'ナイ、セ'ンスガ/カイメツ'テキナ、ゲ'ンカンデ_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oy_53",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.52,
+       0.6
+      ],
+      "start": 65.73333333333333,
+      "end": 67.56666666666666,
+      "source": "https://www.inaturalist.org/observations/419965380"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_154710",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.85,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "壊滅的",
+        "at": 0.28,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 170
+       }
+      ],
+      "start": 67.56666666666666,
+      "end": 69.43333333333334,
+      "source": "https://pixabay.com/videos/id-154710/"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 69.427,
+    "end": 74.313,
+    "narration": "270度回る首があるのに、カラフトフクロウは、目の前のひもを、勘で選びます。",
+    "subtitle": "270度回る首があるのに、カラフトフクロウは目の前のひもを勘で選びます。",
+    "kana": "ニヒャク'/ナナジュウ'ド/マワル'/クビガ'/ア'ルノニ、カラ_フト_フク'ロオワ、メノマ'エノ/ヒモオ'、カンデ'/エラビマ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "jhu",
+     "ob"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_18244",
+      "ss": 0.2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 69.43333333333334,
+      "end": 71.26666666666667,
+      "source": "https://pixabay.com/videos/id-18244/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ox_5",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.53,
+       0.2
+      ],
+      "at": 1.83,
+      "start": 71.26666666666667,
+      "end": 74.5,
+      "source": "https://www.inaturalist.org/observations/121313121"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 74.513,
+    "end": 78.886,
+    "narration": "真っ暗でも、獲物を当てる仲間がいるのに、ひものにたくでは、つまずいています。",
+    "subtitle": "真っ暗でも獲物を当てる仲間がいるのに、ひもの2択ではつまずいています。",
+    "kana": "マック'ラデモ、エモノオ'/アテル'/ナカマ'ガ/イル'ノニ、ヒモノニ'/タクデ'ワ、ツマズイテ'/イマ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "adfg",
+     "ob"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_93235",
+      "ss": 2,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 74.5,
+      "end": 76.8,
+      "source": "https://pixabay.com/videos/id-93235/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ow_97",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 2.29,
+      "start": 76.8,
+      "end": 79.1,
+      "source": "https://www.inaturalist.org/observations/112521678"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 79.086,
+    "end": 83.833,
+    "narration": "ほとんど音を出さずに飛ぶ仲間もいるのに、こっちの自慢は、ウンコ付きの、玄関です。",
+    "subtitle": "ほとんど音を出さずに飛ぶ仲間もいるのに、こっちの自慢はウンコ付きの玄関です。",
+    "kana": "ホト'ンド/オト'オ/ダサズニ'/トブ'/ナカマ'モ/イル'ノニ、コッチ'ノ/ジマンワ'、ウンコ_ツキノ'、ゲ'ンカンデ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "adfg",
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ox_13",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 79.1,
+      "end": 81.56666666666666,
+      "source": "https://www.inaturalist.org/observations/352453362"
+     },
+     {
+      "kind": "photo",
+      "asset": "oy_79",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.47,
+      "start": 81.56666666666666,
+      "end": 84.03333333333333,
+      "source": "https://www.inaturalist.org/observations/207841409"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 84.033,
+    "end": 88.779,
+    "narration": "よりによって、知恵のシンボルが、カラスより、頭が悪いと、言われています。",
+    "subtitle": "よりによって知恵のシンボルが、カラスより頭が悪いと言われています。",
+    "kana": "ヨリ'ニヨッテ、チエ'ノ/シ'ンボルガ、カ'ラスヨリ、アタマ'ガ/ワル'イト、イワレテ'/イマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "ath"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oz_23",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "start": 84.03333333333333,
+      "end": 86.63333333333334,
+      "source": "https://www.inaturalist.org/observations/149963344"
+     },
+     {
+      "kind": "photo",
+      "asset": "ow_48",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "at": 2.6,
+      "start": 86.63333333333334,
+      "end": 89.23333333333333,
+      "source": "https://www.inaturalist.org/observations/334211015"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 89.229,
+    "end": 94.253,
+    "narration": "それが、顔の雰囲気だけで、何千年も得をしてきた、見た目だけの、賢者、",
+    "subtitle": "それが、顔の雰囲気だけで何千年も得をしてきた、見た目だけの賢者、",
+    "kana": "ソレガ'、カオノ'/フンイキダケデ'、ナンゼン'ネンモ/トクオ'/_シテ'/キ'タ、ミタメダケノ'、ケ'ンジャ",
+    "purpose": "締め",
+    "references": [
+     "ath"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_107839",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 89.23333333333333,
+      "end": 91.93333333333334,
+      "source": "https://pixabay.com/videos/id-107839/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ow_53",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.6,
+       0.35
+      ],
+      "at": 2.71,
+      "start": 91.93333333333334,
+      "end": 94.66666666666667,
+      "source": "https://www.inaturalist.org/observations/146147167"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 94.653,
+    "end": 95.496,
+    "narration": "フクロウです。",
+    "subtitle": "フクロウです。",
+    "kana": "_フク'ロオデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ow_8",
+      "zoom": [
+       1.15,
+       1.28
+      ],
+      "focus": [
+       0.5,
+       0.52
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "フクロウです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 240
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 94.66666666666667,
+      "end": 96.9,
+      "source": "https://www.inaturalist.org/observations/71125810"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 36.99,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.008,
+    "narration": "フクロウの首が、回りすぎる。",
+    "subtitle": "フクロウの首が回りすぎる。",
+    "kana": "_フク'ロオノ/クビガ'、マワリスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oz_64",
+      "zoom": [
+       1.3,
+       1.38
+      ],
+      "focus": [
+       0.61,
+       0.62
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "フクロウの首が",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "回りすぎる",
+        "x": 0.5,
+        "y": 0.8099999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.9,
+      "source": "https://www.inaturalist.org/observations/9837694"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.908,
+    "end": 8.273,
+    "narration": "この、真顔の鳥は、フクロウで、大きな目が自慢ですが、その目玉は、ほとんど動きません。",
+    "subtitle": "この真顔の鳥はフクロウで、大きな目が自慢ですが、その目玉はほとんど動きません。",
+    "kana": "コノ'、マガオノ'/トリワ'、_フク'ロオデ、オ'オキナ/メ'ガ/ジマンデ'_スガ、ソノ'/メダマ'ワ、ホト'ンド/ウゴキマセ'ン",
+    "purpose": "特徴",
+    "references": [
+     "mdc"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_80954",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：フクロウ",
+        "x": 0.27,
+        "y": 0.2
+       }
+      ],
+      "start": 2.9,
+      "end": 5.8,
+      "source": "https://pixabay.com/videos/id-80954/"
+     },
+     {
+      "kind": "photo",
+      "asset": "oz_8",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "at": 2.88,
+      "start": 5.8,
+      "end": 8.466666666666667,
+      "source": "https://www.inaturalist.org/observations/293650407"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.453,
+    "end": 13.285,
+    "narration": "横を、チラッと見ることもできないので、解決方法が、完全に、力技です。",
+    "subtitle": "横をチラッと見ることもできないので、解決方法が完全に力技です。",
+    "kana": "ヨコオ'、チ'ラット/ミ'ル/コト'モ/デキ'ナイノデ、カイケ_ツホ'オホオガ、カンゼンニ'、_チカラワザデ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "mdc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "oweye",
+      "start": 8.466666666666667,
+      "end": 12.1,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ow_48",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "at": 3.66,
+      "start": 12.1,
+      "end": 13.7,
+      "source": "https://www.inaturalist.org/observations/334211015"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 13.685,
+    "end": 15.253,
+    "narration": "首が270度回る。",
+    "subtitle": "首が270度回る。",
+    "kana": "クビガ'/ニヒャク'/ナナジュウ'ド/マワル'",
+    "purpose": "特大テロップ",
+    "references": [
+     "jhu",
+     "mdc"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_80154",
+      "ss": 2.5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "首が",
+        "x": 0.5,
+        "y": 0.61,
+        "size": 240
+       },
+       {
+        "type": "impact",
+        "text": "270度回る",
+        "x": 0.5,
+        "y": 0.73,
+        "size": 205
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 13.7,
+      "end": 15.966666666666667,
+      "source": "https://pixabay.com/videos/id-80154/"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 15.953,
+    "end": 21.628,
+    "narration": "首の骨の穴には、血管のための、ゆとりがあり、頭の下には、血をためる場所まで、あります。",
+    "subtitle": "首の骨の穴には、血管のためのゆとりがあり、頭の下には血をためる場所まであります。",
+    "kana": "クビノ'/ホネ'ノ/アナ'ニワ、ケッカンノ'/タメ'ノ、ユトリガ'/ア'リ、アタマ'ノ/_シタニワ'、チオ'/タメル'/バショマ'デ、アリマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "jhu"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "owneck",
+      "start": 15.966666666666667,
+      "end": 19.8,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ow_17",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.47,
+       0.35
+      ],
+      "at": 3.86,
+      "start": 19.8,
+      "end": 21.8,
+      "source": "https://www.inaturalist.org/observations/410450788"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 21.808,
+    "end": 25.179,
+    "narration": "目玉を動かせば済む話なのに、大工事を、しすぎです。",
+    "subtitle": "目玉を動かせば済む話なのに、大工事をしすぎです。",
+    "kana": "メダマ'オ/ウゴカ'セバ/ス'ム/ハナシ'ナノニ、ダイコ'オジオ、_シスギデ_ス'",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ow_104",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.47,
+       0.45
+      ],
+      "start": 21.8,
+      "end": 23.633333333333333,
+      "source": "https://www.inaturalist.org/observations/126344880"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_88067",
+      "ss": 18,
+      "zoom": [
+       1.42,
+       1.477
+      ],
+      "focus": [
+       0.42,
+       0.5
+      ],
+      "at": 1.84,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "大げさ",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.45,
+        "size": 180
+       }
+      ],
+      "start": 23.633333333333333,
+      "end": 25.466666666666665,
+      "source": "https://pixabay.com/videos/id-88067/"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 25.479,
+    "end": 29.233,
+    "narration": "そこまでして、ぐるっと1周は無理とされ、詰めが、甘いです。",
+    "subtitle": "そこまでして、ぐるっと1周は無理とされ、詰めが甘いです。",
+    "kana": "ソコマ'デ/_シテ'、グル'ット/イッシュウワ'/ム'リト/サレ'、ツメ'ガ、アマイ'デ_ス",
+    "purpose": "短所2",
+    "references": [
+     "mdc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "owspin",
+      "start": 25.466666666666665,
+      "end": 28.466666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_81032",
+      "ss": 9,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 3.0,
+      "start": 28.466666666666665,
+      "end": 29.533333333333335,
+      "source": "https://pixabay.com/videos/id-81032/"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 29.533,
+    "end": 34.643,
+    "narration": "それが、横目も使えず、首だけで、全部片付ける、真顔の、ねじれどり、",
+    "subtitle": "それが、横目も使えず首だけで全部片付ける、真顔のねじれ鳥、",
+    "kana": "ソレガ'、ヨコメモ'/_ツカエ'ズ、クビダケデ'、ゼ'ンブ/カタズケ'ル、マガオノ'、ネジレ'ドリ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_107839",
+      "ss": 6,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 29.533333333333335,
+      "end": 32.233333333333334,
+      "source": "https://pixabay.com/videos/id-107839/"
+     },
+     {
+      "kind": "photo",
+      "asset": "oz_30",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.58,
+       0.5
+      ],
+      "at": 2.7,
+      "start": 32.233333333333334,
+      "end": 34.93333333333333,
+      "source": "https://www.inaturalist.org/observations/99825845"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 34.943,
+    "end": 35.785,
+    "narration": "フクロウです。",
+    "subtitle": "フクロウです。",
+    "kana": "_フク'ロオデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "oz_64",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.61,
+       0.62
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "フクロウです",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 170
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 34.93333333333333,
+      "end": 37.0,
+      "source": "https://www.inaturalist.org/observations/9837694"
+     }
+    ]
+   }
+  ]
+ }
+}
