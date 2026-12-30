@@ -1,0 +1,1541 @@
+{
+ "main": {
+  "duration": 107.43,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.413,
+    "narration": "ハチドリの、燃費が、悪すぎる。",
+    "subtitle": "ハチドリの燃費が悪すぎる。",
+    "kana": "ハチ'ドリノ、ネンピガ'、ワルスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_7",
+      "zoom": [
+       1.5,
+       1.58
+      ],
+      "focus": [
+       0.5,
+       0.33
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ハチドリの",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "燃費が悪すぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 220,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.3,
+      "source": "https://www.inaturalist.org/observations/48115943"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.313,
+    "end": 10.161,
+    "narration": "この、落ち着きのない生き物は、ハチドリと言い、いちばん小さい種類は、体長、5センチほど、世界最小の鳥です。",
+    "subtitle": "この落ち着きのない生き物はハチドリと言い、いちばん小さい種類は体長5センチほど、世界最小の鳥です。",
+    "kana": "コノ'、オ_チツキノ'/ナ'イ/イキ'モノワ、ハチ'ドリト/イイ'、イチ'バン/チイサ'イ/シュ'ルイワ、タイチョオ'、ゴセン_チホド'、セカイサ'イショオノ/トリデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "bee"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_56128",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ハチドリ",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 3.3,
+      "end": 6.266666666666667,
+      "source": "https://pixabay.com/videos/id-56128/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_15",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "at": 2.95,
+      "start": 6.266666666666667,
+      "end": 8.233333333333333,
+      "source": "https://www.inaturalist.org/observations/44777122"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_263460",
+      "ss": 2,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 4.92,
+      "start": 8.233333333333333,
+      "end": 10.333333333333334,
+      "source": "https://pixabay.com/videos/id-263460/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 10.341,
+    "end": 15.696,
+    "narration": "1秒に、50回以上も羽ばたく種類がいて、空中で止まるうえ、うしろ向きにも飛べます。",
+    "subtitle": "1秒に50回以上も羽ばたく種類がいて、空中で止まるうえ、後ろ向きにも飛べます。",
+    "kana": "イチ'ビョオニ、ゴジュッ'カイ/イ'ジョオモ/ハバタ'_ク/シュ'ルイガ/イテ'、クウチュウデ'/トマル'/ウエ'、ウシロムキニモ'/トベマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "wing",
+     "back"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hbwing",
+      "start": 10.333333333333334,
+      "end": 14.2,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_18",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.53,
+       0.42
+      ],
+      "at": 3.87,
+      "start": 14.2,
+      "end": 15.866666666666667,
+      "source": "https://www.inaturalist.org/observations/138799680"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 15.876,
+    "end": 21.625,
+    "narration": "心臓は、多い時で、1分間に、約、1200回も動く、とんでもないエンジンです。",
+    "subtitle": "心臓は、多い時で1分間に約1200回も動く、とんでもないエンジンです。",
+    "kana": "シンゾオワ'、オ'オイ/トキ'デ、イップ'ンカンニ、ヤ'ク、セ'ン/ニヒャッ'カイモ/ウゴ'ク、トンデモナイ'/エ'ンジンデ_ス",
+    "purpose": "長所",
+    "references": [
+     "heart"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hbheart",
+      "start": 15.866666666666667,
+      "end": 19.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_28",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 4.03,
+      "start": 19.9,
+      "end": 21.8,
+      "source": "https://www.inaturalist.org/observations/139587119"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 21.805,
+    "end": 26.072,
+    "narration": "記憶力がいい種類もいて、どの花の蜜を、いつ吸ったかまで、覚えています。",
+    "subtitle": "記憶力がいい種類もいて、どの花の蜜をいつ吸ったかまで覚えています。",
+    "kana": "キオクリョ'クガ/イ'イ/シュ'ルイモ/イテ'、ド'ノ/ハナ'ノ/ミ'ツオ、イ'_ツ/スッタ'カマデ、オボエ'テ/イマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "memory"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hbmem",
+      "start": 21.8,
+      "end": 24.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_42",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 3.11,
+      "start": 24.9,
+      "end": 26.266666666666666,
+      "source": "https://www.inaturalist.org/observations/285595759"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 26.252,
+    "end": 31.276,
+    "narration": "そんな、高性能な体を持つハチドリですが、動かすのに必要な燃料が、多すぎます。",
+    "subtitle": "そんな高性能な体を持つハチドリですが、動かすのに必要な燃料が多すぎます。",
+    "kana": "ソンナ'、コオセ'エノオナ/カラダオ'/モ'_ツ/ハチ'ドリデ_スガ、ウゴカ'ス/ノニ'/_ヒツヨオナ'/ネンリョ'オガ、オオスギマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "diet"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_110462",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 26.266666666666666,
+      "end": 28.966666666666665,
+      "source": "https://pixabay.com/videos/id-110462/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_19",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 2.71,
+      "start": 28.966666666666665,
+      "end": 31.666666666666668,
+      "source": "https://www.inaturalist.org/observations/138799680"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 31.676,
+    "end": 33.511,
+    "narration": "1日に体重の8割飲む。",
+    "subtitle": "1日に体重の8割飲む。",
+    "kana": "イチニチ'ニ/タイジュウノ'/ハチ'ワリ/ノ'ム",
+    "purpose": "特大テロップ1",
+    "references": [
+     "diet"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_43",
+      "zoom": [
+       1.1,
+       1.22
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "1日に体重の8割飲む",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 190
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 31.666666666666668,
+      "end": 34.2,
+      "source": "https://www.inaturalist.org/observations/90044568"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 34.211,
+    "end": 40.141,
+    "narration": "毎日、それだけの蜜が必要と言われ、体重、60キロの人なら、48キロ飲む計算です。",
+    "subtitle": "毎日それだけの蜜が必要と言われ、体重60キロの人なら48キロ飲む計算です。",
+    "kana": "マイニチ'、ソレダケノ'/ミ'ツガ/_ヒツヨオト'/イワレ'、タイジュウ'、ロクジュッ'キロノ/_ヒトナラ'、ヨ'ンジュウ/ハチ'キロ/ノ'ム/ケエサンデ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "diet"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_55",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 34.2,
+      "end": 35.93333333333333,
+      "source": "https://www.inaturalist.org/observations/30432420"
+     },
+     {
+      "kind": "gfx",
+      "name": "hbdrink",
+      "at": 1.71,
+      "start": 35.93333333333333,
+      "end": 40.333333333333336,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 40.321,
+    "end": 48.108,
+    "narration": "蜜は、約、8割が水とはいえ、あのカバが食べる量でも、体重の、1.5パーセントほどなので、食い意地が、異常です。",
+    "subtitle": "蜜は約8割が水とはいえ、あのカバが食べる量でも体重の1.5%ほどなので、食い意地が異常です。",
+    "kana": "ミ'ツワ、ヤ'ク、ハチ'ワリガ/ミズトワ'/イ'エ、アノ'/カ'バガ/タベ'ル/リョ'オデモ、タイジュウノ'、イ'ッテン/ゴパアセントホドナ'ノデ、クイイジガ'、イジョオデ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "diet",
+     "hippo",
+     "nec"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hbhippo",
+      "start": 40.333333333333336,
+      "end": 44.86666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_215937",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 4.56,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "食べすぎ",
+        "at": 0.3,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 160
+       }
+      ],
+      "start": 44.86666666666667,
+      "end": 48.46666666666667,
+      "source": "https://pixabay.com/videos/id-215937/"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 48.458,
+    "end": 52.319,
+    "narration": "その蜜を集めるために、1日に、1000から2000もの花を回ります。",
+    "subtitle": "その蜜を集めるために、1日に1000から2000もの花を回ります。",
+    "kana": "ソノ'/ミ'ツオ/アツメ'ル/タメ'ニ、イチニチ'ニ、セ'ンカラ/ニセ'ンモノ/ハナ'オ/マワリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "flowers"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_263450",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "start": 48.46666666666667,
+      "end": 49.86666666666667,
+      "source": "https://pixabay.com/videos/id-263450/"
+     },
+     {
+      "kind": "gfx",
+      "name": "hbflow",
+      "at": 1.41,
+      "start": 49.86666666666667,
+      "end": 52.5,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 52.499,
+    "end": 56.777,
+    "narration": "小さい体で、めしのことばかりとは、恐ろしく、効率の悪い暮らしです。",
+    "subtitle": "小さい体で飯のことばかりとは、恐ろしく効率の悪い暮らしです。",
+    "kana": "チイサ'イ/カラダデ'、メシ'ノ/コト'バカリトワ、オソロシ'ク、コオリツノ'/ワル'イ/クラシデ'_ス",
+    "purpose": "悪口2",
+    "references": [
+     "flowers"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_14",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.35
+      ],
+      "start": 52.5,
+      "end": 54.8,
+      "source": "https://www.inaturalist.org/observations/87217298"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_58",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 2.31,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "自転車操業",
+        "at": 0.3,
+        "x": 0.28,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 54.8,
+      "end": 57.13333333333333,
+      "source": "https://www.inaturalist.org/observations/98354099"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 57.127,
+    "end": 65.372,
+    "narration": "そこまで飲んでも、夜は、燃料を節約するため、しんぱくを、1分間に、50回ほどに落として、冬眠のように、眠ることがあります。",
+    "subtitle": "そこまで飲んでも、夜は燃料を節約するため、心拍を1分間に50回ほどに落として冬眠のように眠ることがあります。",
+    "kana": "ソコマ'デ/ノ'ンデモ、ヨ'ルワ、ネンリョ'オオ/セツヤ_ク'/スル'/タメ'、シンパクオ'、イップ'ンカンニ、ゴジュッカイホドニ'/オトシ'テ、トオミンノ'/ヨ'オニ、ネムル'/コト'ガ/アリマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "torpor",
+     "heart"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_92600",
+      "ss": 1,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 57.13333333333333,
+      "end": 60.166666666666664,
+      "source": "https://pixabay.com/videos/id-92600/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_52",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.35
+      ],
+      "at": 3.03,
+      "start": 60.166666666666664,
+      "end": 62.86666666666667,
+      "source": "https://www.inaturalist.org/observations/136754389"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_180811",
+      "ss": 2,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 5.73,
+      "start": 62.86666666666667,
+      "end": 65.56666666666666,
+      "source": "https://pixabay.com/videos/id-180811/"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 65.552,
+    "end": 71.131,
+    "narration": "情けない話ですが、アンデス山脈の種類には、ありえない温度まで、体を冷やした記録もあります。",
+    "subtitle": "情けない話ですが、アンデス山脈の種類には、ありえない温度まで体を冷やした記録もあります。",
+    "kana": "ナサケナ'イ/ハナシ'デ_スガ、アンデスサ'ンミャクノ/シュ'ルイニワ、アリエ'ナイ/オ'ンドマデ、カラダオ'/ヒヤ'_シタ/キロクモ'/アリマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "torpor",
+     "cornell"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_54",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "写真：別の種類のハチドリ",
+        "size": 40,
+        "x": 0.167,
+        "y": 0.075
+       }
+      ],
+      "start": 65.56666666666666,
+      "end": 67.26666666666667,
+      "source": "https://www.inaturalist.org/observations/12533049"
+     },
+     {
+      "kind": "gfx",
+      "name": "hbcold",
+      "at": 1.73,
+      "start": 67.26666666666667,
+      "end": 71.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 71.311,
+    "end": 72.9,
+    "narration": "きゅうみん中の体温3度。",
+    "subtitle": "休眠中の体温3度。",
+    "kana": "キュウミンチュウノ'/タ'イオン/サン'ド",
+    "purpose": "特大テロップ2",
+    "references": [
+     "torpor"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_53",
+      "zoom": [
+       1,
+       1.08
+      ],
+      "focus": [
+       0.6,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "休眠中の体温3度",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 215
+       },
+       {
+        "type": "tag",
+        "text": "写真：別の種類のハチドリ",
+        "size": 40,
+        "x": 0.167,
+        "y": 0.075
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 71.3,
+      "end": 73.6,
+      "source": "https://www.inaturalist.org/observations/136754389"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 73.6,
+    "end": 78.581,
+    "narration": "冷蔵庫の牛乳と、同じくらい冷えた体で、朝を待つ姿は、正気とは思えません。",
+    "subtitle": "冷蔵庫の牛乳と同じくらい冷えた体で朝を待つ姿は、正気とは思えません。",
+    "kana": "レエゾ'オコノ/ギュウニュウト'、オナジク'ライ/ヒエ'タ/カラダデ'、ア'サオ/マ'_ツ/ス'ガタワ、ショオ_キトワ'/オモエマセ'ン",
+    "purpose": "悪口4",
+    "references": [
+     "torpor"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_148373",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 73.6,
+      "end": 76.26666666666667,
+      "source": "https://pixabay.com/videos/id-148373/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_51",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.36
+      ],
+      "at": 2.67,
+      "start": 76.26666666666667,
+      "end": 78.93333333333334,
+      "source": "https://www.inaturalist.org/observations/136754389"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 78.931,
+    "end": 83.518,
+    "narration": "とんでもないエンジンを積んでおいて、夜は節電とは、計画性が、ゼロです。",
+    "subtitle": "とんでもないエンジンを積んでおいて、夜は節電とは、計画性がゼロです。",
+    "kana": "トンデモナイ'/エ'ンジンオ/ツンデ'/オ'イテ、ヨ'ルワ/セツデントワ'、ケエカ_クセエガ'、ゼ'ロデ_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "heart",
+     "torpor"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_17",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 78.93333333333334,
+      "end": 81.33333333333333,
+      "source": "https://www.inaturalist.org/observations/138799680"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_263439",
+      "ss": 0.3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 2.39,
+      "start": 81.33333333333333,
+      "end": 83.73333333333333,
+      "source": "https://pixabay.com/videos/id-263439/"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 83.718,
+    "end": 88.785,
+    "narration": "うしろ向きに飛べる体まで使って、花から花へ、めしをあさる姿は、意地汚いです。",
+    "subtitle": "後ろ向きに飛べる体まで使って、花から花へ飯をあさる姿は、意地汚いです。",
+    "kana": "ウシロムキニ'/トベル'/カラダマ'デ/_ツカッテ'、ハナ'カラ/ハナ'エ、メシ'オ/アサル'/ス'ガタワ、イジ_キタナ'イデ_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "back",
+     "flowers"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_1",
+      "zoom": [
+       1.5,
+       1.7
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "start": 83.73333333333333,
+      "end": 86.33333333333333,
+      "source": "https://www.inaturalist.org/observations/180695032"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_30",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 2.63,
+      "start": 86.33333333333333,
+      "end": 89.0,
+      "source": "https://www.inaturalist.org/observations/90700215"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 88.985,
+    "end": 93.881,
+    "narration": "花を覚える頭はあるのに、使い道が、次のめしの場所とは、宝の持ち腐れです。",
+    "subtitle": "花を覚える頭はあるのに、使い道が次の飯の場所とは、宝の持ち腐れです。",
+    "kana": "ハナ'オ/オボエ'ル/アタマ'ワ/ア'ルノニ、_ツカイミチガ'、ツギ'ノ/メシ'ノ/バショトワ'、タカラ'ノ/モチグサレデ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "memory"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_27",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 89.0,
+      "end": 91.53333333333333,
+      "source": "https://www.inaturalist.org/observations/139587119"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_80158",
+      "ss": 2,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "at": 2.55,
+      "start": 91.53333333333333,
+      "end": 94.06666666666666,
+      "source": "https://pixabay.com/videos/id-80158/"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 94.081,
+    "end": 98.614,
+    "narration": "よりによって、世界一小さい鳥の仲間が、胃袋だけ、いっちょまえです。",
+    "subtitle": "よりによって、世界一小さい鳥の仲間が、胃袋だけ一丁前です。",
+    "kana": "ヨリ'ニヨッテ、セカ'イイ_チ/チイサ'イ/トリノ'/ナカマ'ガ、イブクロダケ'、イッチョマエデ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "bee",
+     "diet"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_63",
+      "zoom": [
+       1.4,
+       1.6
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 94.06666666666666,
+      "end": 96.56666666666666,
+      "source": "https://www.inaturalist.org/observations/71014492"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_57",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 2.49,
+      "start": 96.56666666666666,
+      "end": 99.06666666666666,
+      "source": "https://www.inaturalist.org/observations/364160028"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 99.064,
+    "end": 104.803,
+    "narration": "それが、食べるために飛び回り、飛び回って、また腹を減らす、働き損の、おおぐらい、",
+    "subtitle": "それが、食べるために飛び回り、飛び回ってまた腹を減らす、働き損の大食らい、",
+    "kana": "ソレガ'、タベ'ル/タメ'ニ/トビマワ'リ、トビマワ'ッテ、マタ'/ハラ'オ/ヘラス'、ハタラキ'ソンノ、オオグ'ライ",
+    "purpose": "締め",
+    "references": [
+     "flowers",
+     "diet"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_110462",
+      "ss": 6,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 99.06666666666666,
+      "end": 102.13333333333334,
+      "source": "https://pixabay.com/videos/id-110462/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_6",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 3.07,
+      "start": 102.13333333333334,
+      "end": 105.2,
+      "source": "https://www.inaturalist.org/observations/28541375"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 105.203,
+    "end": 106.035,
+    "narration": "ハチドリです。",
+    "subtitle": "ハチドリです。",
+    "kana": "ハチ'ドリデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_7",
+      "zoom": [
+       1.5,
+       1.62
+      ],
+      "focus": [
+       0.5,
+       0.33
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ハチドリです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 240
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 105.2,
+      "end": 107.43333333333334,
+      "source": "https://www.inaturalist.org/observations/48115943"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 37.57,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.467,
+    "narration": "ハチドリの、ケンカが、激しすぎる。",
+    "subtitle": "ハチドリのケンカが激しすぎる。",
+    "kana": "ハチ'ドリノ、ケンカガ'、ハゲ_シスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_8",
+      "zoom": [
+       1.55,
+       1.65
+      ],
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ハチドリのケンカが",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "激しすぎる",
+        "x": 0.5,
+        "y": 0.7899999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.3666666666666667,
+      "source": "https://www.inaturalist.org/observations/48115943"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.367,
+    "end": 9.276,
+    "narration": "この、すぐキレる生き物は、ハチドリと言い、いちばん小さい種類のオスは、体重、2グラムもありません。",
+    "subtitle": "このすぐキレる生き物はハチドリと言い、いちばん小さい種類のオスは体重2グラムもありません。",
+    "kana": "コノ'、ス'グ/キレ'ル/イキ'モノワ、ハチ'ドリト/イイ'、イチ'バン/チイサ'イ/シュ'ルイノ/オス'ワ、タイジュウ'、ニグラムモアリマセ'ン",
+    "purpose": "特徴",
+    "references": [
+     "bee"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_56128",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ハチドリ",
+        "x": 0.27,
+        "y": 0.2
+       }
+      ],
+      "start": 3.3666666666666667,
+      "end": 6.4,
+      "source": "https://pixabay.com/videos/id-56128/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_15",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "at": 3.04,
+      "start": 6.4,
+      "end": 9.466666666666667,
+      "source": "https://www.inaturalist.org/observations/44777122"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 9.456,
+    "end": 13.627,
+    "narration": "そんな、小さくてかわいいハチドリですが、ケンカのやり方が、物騒です。",
+    "subtitle": "そんな小さくてかわいいハチドリですが、ケンカのやり方が物騒です。",
+    "kana": "ソンナ'、チイサ'_クテ/カワイ'イ/ハチ'ドリデ_スガ、ケンカノ'/ヤリカタガ'、ブッソ'オデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "bill"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_9",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 9.466666666666667,
+      "end": 11.733333333333333,
+      "source": "https://www.inaturalist.org/observations/48115943"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_263460",
+      "ss": 8,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 2.29,
+      "start": 11.733333333333333,
+      "end": 14.033333333333333,
+      "source": "https://pixabay.com/videos/id-263460/"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 14.027,
+    "end": 15.221,
+    "narration": "くちばしでのどを刺す。",
+    "subtitle": "くちばしでのどを刺す。",
+    "kana": "_クチバシデ'/ノ'ドオ/サ'ス",
+    "purpose": "特大テロップ",
+    "references": [
+     "throat"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_17",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.5,
+       0.38
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "くちばしで",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 190
+       },
+       {
+        "type": "impact",
+        "text": "のどを刺す",
+        "x": 0.5,
+        "y": 0.73,
+        "size": 200
+       },
+       {
+        "type": "tag",
+        "text": "写真：別の種類のハチドリ",
+        "size": 40,
+        "x": 0.303,
+        "y": 0.185
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 14.033333333333333,
+      "end": 15.933333333333334,
+      "source": "https://www.inaturalist.org/observations/138799680"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 15.921,
+    "end": 20.423,
+    "narration": "オナガユミハチドリのオスは、こうして争い、くちばしがとがったオスほど、有利です。",
+    "subtitle": "オナガユミハチドリのオスは、こうして争い、くちばしがとがったオスほど有利です。",
+    "kana": "オナガ'/ユミハチ'ドリノ/オス'ワ、コオ_シテ'/アラソイ'、_クチバシガ'/トガ'ッタ/オ_スホド'、ユ'ウリデ_ス",
+    "purpose": "短所1",
+    "references": [
+     "throat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hbduel",
+      "start": 15.933333333333334,
+      "end": 19.366666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_18",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.53,
+       0.42
+      ],
+      "at": 3.46,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "写真：別の種類のハチドリ",
+        "size": 40,
+        "x": 0.303,
+        "y": 0.185
+       }
+      ],
+      "start": 19.366666666666667,
+      "end": 20.6,
+      "source": "https://www.inaturalist.org/observations/138799680"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 20.603,
+    "end": 23.899,
+    "narration": "蜜を吸う道具を、凶器にする、バチクソ凶暴な鳥です。",
+    "subtitle": "蜜を吸う道具を凶器にする、バチクソ凶暴な鳥です。",
+    "kana": "ミ'ツオ/スウ'/ドオグ'オ、キョ'オキニ/スル'、バ'_チ/クソキョ'オボオナ/トリデ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "bill"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_148373",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 20.6,
+      "end": 22.4,
+      "source": "https://pixabay.com/videos/id-148373/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_28",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "at": 1.8,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "凶器",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.46,
+        "size": 200
+       }
+      ],
+      "start": 22.4,
+      "end": 24.2,
+      "source": "https://www.inaturalist.org/observations/139587119"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 24.199,
+    "end": 30.012,
+    "narration": "さらに、ハチドリの仲間は、はるかに大きい、タカやフクロウにも、ケンカを売る、身の程知らずです。",
+    "subtitle": "さらにハチドリの仲間は、はるかに大きいタカやフクロウにもケンカを売る、身の程知らずです。",
+    "kana": "サ'ラニ、ハチ'ドリノ/ナカマ'ワ、ハ'ルカニ/オオキ'イ、タカヤ'/_フク'ロオニモ、ケンカオ'/ウル'、ミノホドシ'ラズデ_ス",
+    "purpose": "短所2",
+    "references": [
+     "bill"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hbhawk",
+      "start": 24.2,
+      "end": 28.366666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_19",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.42
+      ],
+      "at": 4.16,
+      "start": 28.366666666666667,
+      "end": 30.3,
+      "source": "https://www.inaturalist.org/observations/138799680"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 30.312,
+    "end": 35.24,
+    "narration": "それが、かわいい顔をして、くちばしを凶器にする、見境のない、ケンカバカ、",
+    "subtitle": "それが、かわいい顔をしてくちばしを凶器にする、見境のないケンカバカ、",
+    "kana": "ソレガ'、カワイ'イ/カオオ'/_シテ'、_クチバシオ'/キョ'オキニ/スル'、ミサカイノ'/ナ'イ、ケンカ'/バ'カ",
+    "purpose": "締め",
+    "references": [
+     "throat",
+     "bill"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_215937",
+      "ss": 16,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 30.3,
+      "end": 32.93333333333333,
+      "source": "https://pixabay.com/videos/id-215937/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hm_7",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "at": 2.61,
+      "start": 32.93333333333333,
+      "end": 35.53333333333333,
+      "source": "https://www.inaturalist.org/observations/48115943"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 35.54,
+    "end": 36.372,
+    "narration": "ハチドリです。",
+    "subtitle": "ハチドリです。",
+    "kana": "ハチ'ドリデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hm_8",
+      "zoom": [
+       1.65,
+       1.8
+      ],
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ハチドリです",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 170
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 35.53333333333333,
+      "end": 37.56666666666667,
+      "source": "https://www.inaturalist.org/observations/48115943"
+     }
+    ]
+   }
+  ]
+ }
+}

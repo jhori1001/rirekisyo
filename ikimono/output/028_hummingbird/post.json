@@ -1,0 +1,98 @@
+{
+ "pid": "028_hummingbird",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "028_hummingbird-main",
+   "type": "regularVideo",
+   "title": "ハチドリの燃費が悪すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/028_hummingbird/main.mp4",
+    "bytes": 36470645,
+    "sha256": "b52f9a1d5a854bf7a2aaae96e93751cb3d2b2be570c101bec69bf6d8a1d3b2e5"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/028_hummingbird/thumbnail_01.png",
+    "bytes": 1385154,
+    "sha256": "cc1459aeb94fe84ca29f1a5138b9e8b2b4f22cf9ebf5d11b11a4070b2f602341"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/028_hummingbird/description.txt",
+   "description": "世界最小の鳥の仲間、ハチドリ。1秒に50回以上羽ばたき、心臓は多い時で1分間に約1200回も動きます。\nところがその体を動かすために、1日に体重の8割もの蜜が必要。それでも夜は燃料を節約するため、体を冷やして朝を待ちます。\n\n※ハチドリには多くの種類がいて、数字は種類によって違います。画面の写真・映像は主にノドアカハチドリなど、最小のマメハチドリとは別の種類です。羽ばたきはノドアカハチドリ、体長はマメハチドリ、体温3度の記録はアンデスの種類のものです。1日に飲む量や休眠中の心拍は、資料によって差があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ハチドリ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ハチドリ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "028_hummingbird-shorts",
+   "type": "short",
+   "title": "ハチドリのケンカが激しすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/028_hummingbird/shorts.mp4",
+    "bytes": 14442485,
+    "sha256": "5c2cfebee4ac882f741026e0249dc021263e2a132679f75d51fb74bddaf494b9"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/028_hummingbird/description_shorts.txt",
+   "description": "小さくてかわいいハチドリですが、オナガユミハチドリのオスはくちばしで相手ののどを刺して争います。タカやフクロウに突っかかることもあります。\n\n※画面の写真・映像は主にノドアカハチドリなど、別の種類のハチドリです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ハチドリ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ハチドリ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "028_hummingbird-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/028_hummingbird/shorts.mp4",
+    "bytes": 14442485,
+    "sha256": "5c2cfebee4ac882f741026e0249dc021263e2a132679f75d51fb74bddaf494b9"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/028_hummingbird/cover_shorts.png",
+    "bytes": 3159196,
+    "sha256": "3a0ba58b299423d24408947683e315ca78e43be65d15752caafe1ced05787cdf"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/028_hummingbird/caption_sns.txt",
+   "caption": "ハチドリのケンカが激しすぎる\n\n小さくてかわいいハチドリですが、オナガユミハチドリのオスはくちばしで相手ののどを刺して争います。タカやフクロウに突っかかることもあります。\n\n※画面の写真・映像は主にノドアカハチドリなど、別の種類のハチドリです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ハチドリ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "028_hummingbird-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/028_hummingbird/shorts.mp4",
+    "bytes": 14442485,
+    "sha256": "5c2cfebee4ac882f741026e0249dc021263e2a132679f75d51fb74bddaf494b9"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/028_hummingbird/cover_shorts.png",
+    "bytes": 3159196,
+    "sha256": "3a0ba58b299423d24408947683e315ca78e43be65d15752caafe1ced05787cdf"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/028_hummingbird/caption_sns.txt",
+   "caption": "ハチドリのケンカが激しすぎる\n\n小さくてかわいいハチドリですが、オナガユミハチドリのオスはくちばしで相手ののどを刺して争います。タカやフクロウに突っかかることもあります。\n\n※画面の写真・映像は主にノドアカハチドリなど、別の種類のハチドリです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ハチドリ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}
