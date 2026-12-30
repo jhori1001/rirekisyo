@@ -1,0 +1,80 @@
+{
+ "aab": {
+  "title": "Acorn Woodpecker Overview",
+  "url": "https://www.allaboutbirds.org/guide/Acorn_Woodpecker/overview",
+  "publisher": "Cornell Lab of Ornithology",
+  "facts": [
+   "1本の木に最大5万個の穴を開け、1つの穴に1個ずつドングリを詰める",
+   "乾いて緩んだドングリは小さい穴に移す",
+   "アリゾナで木の水タンクに約220kgのドングリを入れていた",
+   "取り出せない場所に入れてしまうことがある",
+   "体長19〜23cm、体重65〜90g"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nc": {
+  "title": "Acorn Woodpecker: The Fascinating Life of the Master Hoarder",
+  "url": "https://blog.nature.org/2017/04/24/acorn-woodpecker-the-fascinating-life-of-the-master-hoarder/",
+  "publisher": "The Nature Conservancy",
+  "facts": [
+   "家族の群れで貯蔵の木を守り、何世代も使い続ける"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "pk": {
+  "title": "On the acorn-storing habit of certain woodpeckers",
+  "url": "https://digitalcommons.usf.edu/condor/vol23/iss4/8",
+  "publisher": "The Condor (1921) M. E. Peck",
+  "facts": [
+   "英領ホンジュラスのドングリキツツキの亜種が、空洞の松の中に約20フィート(約6m)近くドングリが詰まっていた"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "npr": {
+  "title": "Woodpeckers stashed 700 pounds of acorns in a California home",
+  "url": "https://www.npr.org/2023/02/08/1155458695",
+  "publisher": "NPR (2023)",
+  "facts": [
+   "カリフォルニアの家の壁から約700ポンド(約320kg)のドングリが出てきた",
+   "断熱材やネズミのフンにまみれ、すべて処分された",
+   "駆除業者が壁に穴を開けて見つけた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sm": {
+  "title": "How do woodpeckers avoid brain injury?",
+  "url": "https://www.smithsonianmag.com/smart-news/how-do-woodpeckers-avoid-brain-injury-180980426/",
+  "publisher": "Smithsonian Magazine",
+  "facts": [
+   "キツツキは1日に約1万2000回つつく",
+   "頭の骨が衝撃を吸うという説を2022年の研究が否定した"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "eu": {
+  "title": "Woodpeckers' heads act more like stiff hammers than safety helmets",
+  "url": "https://www.eurekalert.org/news-releases/957444",
+  "publisher": "Current Biology (2022) Van Wassenbergh et al.",
+  "facts": [
+   "高速度撮影で、頭は衝撃をほとんど吸わず硬いハンマーのように働くと分かった",
+   "脳が小さいため、衝撃に耐えられる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "npr2": {
+  "title": "Why woodpeckers don't get concussions",
+  "url": "https://www.npr.org/2022/07/14/1111551995",
+  "publisher": "NPR (2022)",
+  "facts": [
+   "キツツキの脳は人間の約700分の1の大きさ"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

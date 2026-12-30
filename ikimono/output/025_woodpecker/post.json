@@ -1,0 +1,98 @@
+{
+ "pid": "025_woodpecker",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "025_woodpecker-main",
+   "type": "regularVideo",
+   "title": "キツツキのドングリ集めが異常すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/025_woodpecker/main.mp4",
+    "bytes": 35172828,
+    "sha256": "4335ab9761f93686ac1376a61adbf32b400982862d9f2ea3c23bfc8b3725a241"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/025_woodpecker/thumbnail_01.png",
+    "bytes": 1651477,
+    "sha256": "717771ed92eceaa30cb9fe51ae7633f6107911b27f9e8eca166f02b9827a9545"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/025_woodpecker/description.txt",
+   "description": "1本の木に最大5万粒。家族で何世代もドングリをため続ける働き者、ドングリキツツキ。\nところが肝心の隠し場所が、だいぶ残念です。\n取り出せない水タンクに220キロ、人の家の壁に320キロ。報われない倉庫番を解説しました。\n\n※ほとんどのドングリは、ちゃんと取り出せる穴に保存されています。今回は、うまくいかなかった例を集めました。6メートル近くの話は、中米にいる仲間についての1921年の報告です。家の壁の重さは、駆除業者の話をもとにした報道の数字です。別の種類の映像には札を付けています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#キツツキ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "キツツキ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "025_woodpecker-shorts",
+   "type": "short",
+   "title": "キツツキの頭が心配すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/025_woodpecker/shorts.mp4",
+    "bytes": 14773259,
+    "sha256": "4f33ba2aca0b7dfb3baf4d36dd3c344a6e21344ab1b50d4748242744717d46d6"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/025_woodpecker/description_shorts.txt",
+   "description": "キツツキの頭の骨は衝撃を吸うクッションだと言われてきましたが、2022年の研究で否定されました。無事でいられるのは、脳が小さくて軽いからだとされます。\n\n※1日約1万2000回は目安の数字です。映像と写真には、いろいろな種類のキツツキが登場します。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#キツツキ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "キツツキ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "025_woodpecker-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/025_woodpecker/shorts.mp4",
+    "bytes": 14773259,
+    "sha256": "4f33ba2aca0b7dfb3baf4d36dd3c344a6e21344ab1b50d4748242744717d46d6"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/025_woodpecker/cover_shorts.png",
+    "bytes": 2877107,
+    "sha256": "155b44faf7a711ebe6288b1b62f37bef9cc2382955611359294eef23d274da31"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/025_woodpecker/caption_sns.txt",
+   "caption": "キツツキの頭が心配すぎる\n\nキツツキの頭の骨は衝撃を吸うクッションだと言われてきましたが、2022年の研究で否定されました。無事でいられるのは、脳が小さくて軽いからだとされます。\n\n※1日約1万2000回は目安の数字です。映像と写真には、いろいろな種類のキツツキが登場します。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#キツツキ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "025_woodpecker-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/025_woodpecker/shorts.mp4",
+    "bytes": 14773259,
+    "sha256": "4f33ba2aca0b7dfb3baf4d36dd3c344a6e21344ab1b50d4748242744717d46d6"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/025_woodpecker/cover_shorts.png",
+    "bytes": 2877107,
+    "sha256": "155b44faf7a711ebe6288b1b62f37bef9cc2382955611359294eef23d274da31"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/025_woodpecker/caption_sns.txt",
+   "caption": "キツツキの頭が心配すぎる\n\nキツツキの頭の骨は衝撃を吸うクッションだと言われてきましたが、2022年の研究で否定されました。無事でいられるのは、脳が小さくて軽いからだとされます。\n\n※1日約1万2000回は目安の数字です。映像と写真には、いろいろな種類のキツツキが登場します。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#キツツキ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

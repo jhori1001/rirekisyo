@@ -1,0 +1,1598 @@
+{
+ "main": {
+  "duration": 102.17,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.563,
+    "narration": "キツツキのドングリ集めが、異常すぎる。",
+    "subtitle": "キツツキのドングリ集めが異常すぎる。",
+    "kana": "_キツ'_ツキノ/ドングリア'ツメガ、イジョオ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_12",
+      "zoom": [
+       1.05,
+       1.1
+      ],
+      "focus": [
+       0.38,
+       0.3
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "キツツキのドングリ集めが",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "異常すぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 220,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.466666666666667,
+      "source": "https://www.inaturalist.org/observations/70130149"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.463,
+    "end": 13.991,
+    "narration": "この、目が笑っていない鳥は、ドングリキツツキと言い、体長は、約、20センチ、体重は、約、80グラム。名前の通り、ドングリばかり、集めています。",
+    "subtitle": "この目が笑っていない鳥はドングリキツツキと言い、体長は約20センチ、体重は約80グラム。名前の通り、ドングリばかり集めています。",
+    "kana": "コノ'、メ'ガ/ワラッテ'/イナイ'/トリワ'、ドングリ_キツ'_ツキト/イイ'、タイチョオワ'、ヤ'ク、ニジュッセ'ンチ、タイジュウワ'、ヤ'ク、ハチジュウグ'ラム、ナマエノ'/トオリ'、ド'ングリバカリ、アツメ'テ/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "aab"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_102684",
+      "ss": 2,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ドングリキツツキ",
+        "x": 0.22,
+        "y": 0.1
+       }
+      ],
+      "start": 3.466666666666667,
+      "end": 7.733333333333333,
+      "source": "https://pixabay.com/videos/id-102684/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kt_142",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.25
+      ],
+      "at": 4.28,
+      "start": 7.733333333333333,
+      "end": 10.966666666666667,
+      "source": "https://www.inaturalist.org/observations/251964129"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_102678",
+      "ss": 8,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "at": 7.5,
+      "start": 10.966666666666667,
+      "end": 14.166666666666666,
+      "source": "https://pixabay.com/videos/id-102678/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 14.171,
+    "end": 18.32,
+    "narration": "木に小さな穴を開けて、ひとつの穴に1個ずつ、ぴったり詰めて保存します。",
+    "subtitle": "木に小さな穴を開けて、1つの穴に1個ずつ、ぴったり詰めて保存します。",
+    "kana": "キ'ニ/チ'イサナ/アナ'オ/アケテ'、_ヒト'ツノ/アナ'ニ/イッコズ'ツ、ピッタ'リ/ツメ'テ/ホゾン'/シマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "aab",
+     "nc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_97",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.2
+      ],
+      "start": 14.166666666666666,
+      "end": 15.833333333333334,
+      "source": "https://www.inaturalist.org/observations/417312061"
+     },
+     {
+      "kind": "gfx",
+      "name": "wpfit",
+      "at": 1.65,
+      "start": 15.833333333333334,
+      "end": 18.5,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 18.5,
+    "end": 24.399,
+    "narration": "多い木では、その数、約、5万つぶ。家族で協力して、何世代も、使い続けます。",
+    "subtitle": "多い木では、その数約5万粒。家族で協力して、何世代も使い続けます。",
+    "kana": "オ'オイ/キ'デワ、ソノ'/カ'ズ、ヤ'ク、ゴマン'ツブ、カ'ゾクデ/キョオリョク'/_シテ'、ナンセ'ダイモ、_ツカイツズケマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "aab",
+     "nc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_54",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 18.5,
+      "end": 20.566666666666666,
+      "source": "https://www.inaturalist.org/observations/75785442"
+     },
+     {
+      "kind": "photo",
+      "asset": "kt_52",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.07,
+      "start": 20.566666666666666,
+      "end": 22.5,
+      "source": "https://www.inaturalist.org/observations/314130711"
+     },
+     {
+      "kind": "photo",
+      "asset": "kt_100",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 4.01,
+      "start": 22.5,
+      "end": 24.566666666666666,
+      "source": "https://www.inaturalist.org/observations/255935741"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 24.579,
+    "end": 29.496,
+    "narration": "乾いて縮んだドングリは、小さい穴に移し替えます。倉庫番としては、優秀です。",
+    "subtitle": "乾いて縮んだドングリは、小さい穴に移し替えます。倉庫番としては優秀です。",
+    "kana": "カワ'イテ/チジンダ'/ド'ングリワ、チイサ'イ/アナ'ニ/ウ_ツシカエマ'_ス、ソオコ'バント/_シテワ'、ユウシュウデ'_ス",
+    "purpose": "長所",
+    "references": [
+     "aab"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_46",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "start": 24.566666666666666,
+      "end": 26.1,
+      "source": "http://www.inaturalist.org/observations/2376"
+     },
+     {
+      "kind": "gfx",
+      "name": "wpmove",
+      "at": 1.53,
+      "start": 26.1,
+      "end": 29.666666666666668,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 29.676,
+    "end": 34.465,
+    "narration": "そんな、働き者のキツツキですが、肝心なところで、頭が、働いていません。",
+    "subtitle": "そんな働き者のキツツキですが、肝心なところで、頭が働いていません。",
+    "kana": "ソンナ'、ハタラキモノノ'/_キツ'_ツキデ_スガ、カンジンナ'/トコロデ'、アタマ'ガ、ハタライテ'/イマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "aab"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_90",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "start": 29.666666666666668,
+      "end": 31.433333333333334,
+      "source": "https://www.inaturalist.org/observations/238648905"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_102684",
+      "ss": 14,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 1.76,
+      "start": 31.433333333333334,
+      "end": 33.3,
+      "source": "https://pixabay.com/videos/id-102684/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kt_76",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.25
+      ],
+      "at": 3.63,
+      "start": 33.3,
+      "end": 34.86666666666667,
+      "source": "https://www.inaturalist.org/observations/375406675"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 34.865,
+    "end": 36.337,
+    "narration": "取り出せない所に隠す。",
+    "subtitle": "取り出せない所に隠す。",
+    "kana": "トリダセ'ナイ/トコロニ'/カク'ス",
+    "purpose": "特大テロップ1",
+    "references": [
+     "aab"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_37",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "取り出せない所に隠す",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 175
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 34.86666666666667,
+      "end": 37.03333333333333,
+      "source": "https://www.inaturalist.org/observations/70825377"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 37.037,
+    "end": 43.693,
+    "narration": "アリゾナでは、一度落としたら取り出せない、木の水タンクに、約、220キロものドングリを、ため込んでいました。",
+    "subtitle": "アリゾナでは、一度落としたら取り出せない木の水タンクに、約220キロものドングリをため込んでいました。",
+    "kana": "アリゾナデワ'、イチド'/オトシ'タラ/トリダセ'ナイ、キ'ノ/ミズタ'ンクニ、ヤ'ク、ニヒャク'/ニジュッ'キロモノ/ド'ングリオ、タメコ'ンデ/イマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "aab"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_106",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.25
+      ],
+      "start": 37.03333333333333,
+      "end": 38.666666666666664,
+      "source": "https://www.inaturalist.org/observations/103666130"
+     },
+     {
+      "kind": "gfx",
+      "name": "wptank",
+      "at": 1.64,
+      "start": 38.666666666666664,
+      "end": 42.63333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "kt_77",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.2
+      ],
+      "at": 5.61,
+      "start": 42.63333333333333,
+      "end": 43.86666666666667,
+      "source": "https://www.inaturalist.org/observations/375406675"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 43.873,
+    "end": 46.945,
+    "narration": "出せない貯金をするとは、学習能力が、ゼロです。",
+    "subtitle": "出せない貯金をするとは、学習能力がゼロです。",
+    "kana": "ダセ'ナイ/チョキンオ'/スルトワ'、ガ_クシュウノ'オリョクガ、ゼ'ロデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "aab"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_58",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.3
+      ],
+      "start": 43.86666666666667,
+      "end": 45.666666666666664,
+      "source": "https://www.inaturalist.org/observations/399753826"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_102683",
+      "ss": 8,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.78,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "学ばない",
+        "at": 0.3,
+        "x": 0.27,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 45.666666666666664,
+      "end": 47.3,
+      "source": "https://pixabay.com/videos/id-102683/"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 47.295,
+    "end": 52.255,
+    "narration": "中米でも、空洞の松の中に、ドングリを、6メートル近くも、落とし込んでいました。",
+    "subtitle": "中米でも、空洞の松の中に、ドングリを6メートル近くも落とし込んでいました。",
+    "kana": "チュウベエデモ'、クウドオノ'/マ'ツノ/ナ'カニ、ド'ングリオ、ロクメ'エトル/チ'カクモ、オト_シコ'ンデ/イマ'_シタ",
+    "purpose": "短所2",
+    "references": [
+     "pk"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_381829",
+      "ss": 3,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別のキツツキ",
+        "size": 40,
+        "x": 0.135,
+        "y": 0.075
+       }
+      ],
+      "start": 47.3,
+      "end": 48.93333333333333,
+      "source": "https://pixabay.com/videos/id-381829/"
+     },
+     {
+      "kind": "gfx",
+      "name": "wppine",
+      "at": 1.64,
+      "start": 48.93333333333333,
+      "end": 51.5,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "kt_55",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 4.21,
+      "start": 51.5,
+      "end": 52.43333333333333,
+      "source": "https://www.inaturalist.org/observations/267866585"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 52.435,
+    "end": 55.123,
+    "narration": "残念ながら、考えることが、ガバガバです。",
+    "subtitle": "残念ながら、考えることがガバガバです。",
+    "kana": "ザンネンナ'ガラ、カンガ'エル/コト'ガ、ガ'バガバデ_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_145",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "start": 52.43333333333333,
+      "end": 54.0,
+      "source": "https://www.inaturalist.org/observations/200576362"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_102678",
+      "ss": 14,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.65,
+       0.5
+      ],
+      "at": 1.58,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "からっぽ",
+        "at": 0.3,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 54.0,
+      "end": 55.46666666666667,
+      "source": "https://pixabay.com/videos/id-102678/"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 55.473,
+    "end": 62.247,
+    "narration": "カリフォルニアでは、人の家の壁に詰め込み、業者が開けると、約、320キロのドングリが、あふれ出しました。",
+    "subtitle": "カリフォルニアでは人の家の壁に詰め込み、業者が開けると、約320キロのドングリがあふれ出しました。",
+    "kana": "カリフォルニアデワ'、_ヒトノ'/イエ'ノ/カベニ'/ツメコミ'、ギョ'オシャガ/アケルト'、ヤ'ク、サ'ンビャク/ニジュッ'キロノ/ド'ングリガ、アフレダシマ'_シタ",
+    "purpose": "短所3",
+    "references": [
+     "npr"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_144",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 55.46666666666667,
+      "end": 57.96666666666667,
+      "source": "https://www.inaturalist.org/observations/19238305"
+     },
+     {
+      "kind": "gfx",
+      "name": "wpwall",
+      "at": 2.5,
+      "start": 57.96666666666667,
+      "end": 62.43333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 62.427,
+    "end": 65.68,
+    "narration": "人の家に勝手に詰め込むとは、自分勝手の、きわみです。",
+    "subtitle": "人の家に勝手に詰め込むとは、自分勝手の極みです。",
+    "kana": "_ヒトノ'/イエ'ニ/カッテニ'/ツメコムトワ'、ジブンカ'ッテノ、キワミ'デ_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_65",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 62.43333333333333,
+      "end": 64.3,
+      "source": "https://www.inaturalist.org/observations/232723724"
+     },
+     {
+      "kind": "photo",
+      "asset": "kt_26",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "at": 1.87,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "不法入居",
+        "at": 0.3,
+        "x": 0.27,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 64.3,
+      "end": 66.03333333333333,
+      "source": "https://www.inaturalist.org/observations/9012774"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 66.03,
+    "end": 70.83,
+    "narration": "しかも、断熱材と、ネズミのフンまみれで、もう、食べ物には見えません。",
+    "subtitle": "しかも、断熱材とネズミのフンまみれで、もう食べ物には見えません。",
+    "kana": "_シカ'モ、ダンネツザイト'、ネズミノ'/フン'マミレデ、モ'オ、タベモ'ノニワ/ミエマセ'ン",
+    "purpose": "短所4",
+    "references": [
+     "npr"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "wpdump",
+      "start": 66.03333333333333,
+      "end": 69.43333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "kt_60",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 3.39,
+      "start": 69.43333333333334,
+      "end": 71.0,
+      "source": "https://www.inaturalist.org/observations/51211535"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 71.01,
+    "end": 72.919,
+    "narration": "ドングリ320キロ処分。",
+    "subtitle": "ドングリ320キロ処分。",
+    "kana": "ド'ングリ/サ'ンビャク/ニジュッ'キロ/ショ'ブン",
+    "purpose": "特大テロップ2",
+    "references": [
+     "npr"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_72",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.25
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ドングリ320キロ処分",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 185
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 71.0,
+      "end": 73.63333333333334,
+      "source": "https://www.inaturalist.org/observations/392572934"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 73.619,
+    "end": 75.934,
+    "narration": "もはや、何がしたいのか、分かりません。",
+    "subtitle": "もはや、何がしたいのか分かりません。",
+    "kana": "モ'ハヤ、ナ'ニガ/_シタ'イ/ノカ'、ワカリマセ'ン",
+    "purpose": "悪口4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_36",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.25
+      ],
+      "start": 73.63333333333334,
+      "end": 74.93333333333334,
+      "source": "https://www.inaturalist.org/observations/180818341"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_102684",
+      "ss": 20,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 1.33,
+      "start": 74.93333333333334,
+      "end": 76.3,
+      "source": "https://pixabay.com/videos/id-102684/"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 76.284,
+    "end": 80.401,
+    "narration": "5万つぶも集める根気はあるのに、隠し場所の選び方が、雑すぎます。",
+    "subtitle": "5万粒も集める根気はあるのに、隠し場所の選び方が雑すぎます。",
+    "kana": "ゴマン'ツブモ/アツメ'ル/コンキワ'/ア'ルノニ、カ_クシバショノ'/エラビカタガ'、ザ_ツ'/スギマ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "aab"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_54",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.7,
+       0.45
+      ],
+      "start": 76.3,
+      "end": 78.53333333333333,
+      "source": "https://www.inaturalist.org/observations/75785442"
+     },
+     {
+      "kind": "photo",
+      "asset": "kt_98",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.2
+      ],
+      "at": 2.24,
+      "start": 78.53333333333333,
+      "end": 80.6,
+      "source": "https://www.inaturalist.org/observations/417312061"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 80.601,
+    "end": 84.345,
+    "narration": "1個ずつ詰める几帳面さは、空洞の前では、行方不明です。",
+    "subtitle": "1個ずつ詰める几帳面さは、空洞の前では行方不明です。",
+    "kana": "イッコズ'_ツ/ツメ'ル/_キチョオメン'サワ、クウドオノ'/マ'エデワ、ユクエ'/フメエデ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "aab"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_100",
+      "zoom": [
+       1.4,
+       1.6
+      ],
+      "focus": [
+       0.7,
+       0.45
+      ],
+      "start": 80.6,
+      "end": 82.56666666666666,
+      "source": "https://www.inaturalist.org/observations/255935741"
+     },
+     {
+      "kind": "photo",
+      "asset": "kt_133",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "at": 1.97,
+      "start": 82.56666666666666,
+      "end": 84.53333333333333,
+      "source": "https://www.inaturalist.org/observations/394210356"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 84.545,
+    "end": 87.799,
+    "narration": "何世代も続く家業なのに、誰も、止めてくれません。",
+    "subtitle": "何世代も続く家業なのに、誰も止めてくれません。",
+    "kana": "ナンセ'ダイモ/ツズ_ク'/カ'ギョオナノニ、ダ'レモ、トメテ'/クレマセ'ン",
+    "purpose": "たたみかけ3",
+    "references": [
+     "nc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_10",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "start": 84.53333333333333,
+      "end": 86.33333333333333,
+      "source": "https://www.inaturalist.org/observations/190542251"
+     },
+     {
+      "kind": "photo",
+      "asset": "kt_52",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.8,
+      "start": 86.33333333333333,
+      "end": 88.0,
+      "source": "https://www.inaturalist.org/observations/314130711"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 87.999,
+    "end": 93.78,
+    "narration": "よりによって、名前にドングリが付く鳥が、ドングリ、320キロを、台無しにしていました。",
+    "subtitle": "よりによって、名前にドングリが付く鳥が、ドングリ320キロを台無しにしていました。",
+    "kana": "ヨリ'ニヨッテ、ナマエニ'/ド'ングリガ/ツ'_ク/トリガ'、ド'ングリ、サ'ンビャク/ニジュッ'キロオ、ダイナシニ'/_シテ'/イマ'_シタ",
+    "purpose": "たたみかけ4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_143",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 88.0,
+      "end": 91.23333333333333,
+      "source": "https://www.inaturalist.org/observations/233884714"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_102678",
+      "ss": 2,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 3.24,
+      "start": 91.23333333333333,
+      "end": 94.23333333333333,
+      "source": "https://pixabay.com/videos/id-102678/"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 94.23,
+    "end": 99.115,
+    "narration": "それが、働き者なのに、隠し場所だけ壊滅的な、ポンコツ、倉庫番、",
+    "subtitle": "それが、働き者なのに隠し場所だけ壊滅的な、ポンコツ倉庫番、",
+    "kana": "ソレガ'、ハタラキモノナ'ノニ、カ_クシバショダケ'/カイメツ'テキナ、ポンコツ'、ソオコ'バン",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_124",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 94.23333333333333,
+      "end": 96.96666666666667,
+      "source": "https://www.inaturalist.org/observations/170130032"
+     },
+     {
+      "kind": "photo",
+      "asset": "kt_59",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 2.75,
+      "start": 96.96666666666667,
+      "end": 99.5,
+      "source": "https://www.inaturalist.org/observations/51211535"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 99.515,
+    "end": 100.774,
+    "narration": "ドングリキツツキです。",
+    "subtitle": "ドングリキツツキです。",
+    "kana": "ドングリ_キツ'_ツキデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_12",
+      "zoom": [
+       1.12,
+       1.28
+      ],
+      "focus": [
+       0.38,
+       0.3
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ドングリキツツキです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 180
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 99.5,
+      "end": 102.16666666666667,
+      "source": "https://www.inaturalist.org/observations/70130149"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.42,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.264,
+    "narration": "キツツキの頭が、心配すぎる。",
+    "subtitle": "キツツキの頭が心配すぎる。",
+    "kana": "_キツ'_ツキノ/アタマ'ガ、シンパイ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_72",
+      "zoom": [
+       1.05,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.27
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "キツツキの頭が",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "心配すぎる",
+        "x": 0.5,
+        "y": 0.7899999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.1666666666666665,
+      "source": "https://www.inaturalist.org/observations/392572934"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.164,
+    "end": 9.223,
+    "narration": "この、頭が心配な鳥は、キツツキで、1日に、約、1万2000回も、木をつつきます。",
+    "subtitle": "この頭が心配な鳥はキツツキで、1日に約1万2000回も木をつつきます。",
+    "kana": "コノ'、アタマ'ガ/シンパイナ'/トリワ'、_キツ'_ツキデ、イチニチ'ニ、ヤ'ク、イチマ'ン/ニセン'カイモ、キ'オ/_ツツキマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "sm"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_284701",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：キツツキ",
+        "x": 0.27,
+        "y": 0.2
+       }
+      ],
+      "start": 3.1666666666666665,
+      "end": 5.4,
+      "source": "https://pixabay.com/videos/id-284701/"
+     },
+     {
+      "kind": "gfx",
+      "name": "wppeck",
+      "at": 2.25,
+      "start": 5.4,
+      "end": 9.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 9.403,
+    "end": 13.989,
+    "narration": "平気な理由は、長いあいだ、頭の骨が、クッションになっているからとされてきました。",
+    "subtitle": "平気な理由は、長い間、頭の骨がクッションになっているからとされてきました。",
+    "kana": "ヘエキナ'/リユウワ'、ナガ'イ/アイダ'、アタマ'ノ/ホネ'ガ、ク'ッションニ/ナ'ッテ/イル'カラト/サレテ'/キマ'_シタ",
+    "purpose": "長所",
+    "references": [
+     "sm",
+     "eu"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_3285",
+      "ss": 20,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.36,
+       0.45
+      ],
+      "start": 9.4,
+      "end": 11.133333333333333,
+      "source": "https://pixabay.com/videos/id-3285/"
+     },
+     {
+      "kind": "gfx",
+      "name": "wpcush",
+      "at": 1.72,
+      "start": 11.133333333333333,
+      "end": 14.166666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 14.169,
+    "end": 15.279,
+    "narration": "クッションはなかった。",
+    "subtitle": "クッションはなかった。",
+    "kana": "ク'ッションワ/ナ'カッタ",
+    "purpose": "特大テロップ",
+    "references": [
+     "sm",
+     "eu"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_12",
+      "zoom": [
+       1.05,
+       1.18
+      ],
+      "focus": [
+       0.36,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "クッションは",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 170
+       },
+       {
+        "type": "impact",
+        "text": "なかった",
+        "x": 0.5,
+        "y": 0.73,
+        "size": 250
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 14.166666666666666,
+      "end": 15.966666666666667,
+      "source": "https://www.inaturalist.org/observations/70130149"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 15.979,
+    "end": 21.792,
+    "narration": "2022年の研究で調べると、頭は、衝撃をほとんど吸わず、硬い、ハンマーのままでした。",
+    "subtitle": "2022年の研究で調べると、頭は衝撃をほとんど吸わず、硬いハンマーのままでした。",
+    "kana": "ニセ'ン/ニ'ジュウ/ニ'ネンノ/ケンキュウデ'/シラベ'ルト、アタマ'ワ、ショオゲキオ'/ホト'ンド/スワ'ズ、カタイ'、ハ'ンマアノ/ママ'デ_シタ",
+    "purpose": "短所1",
+    "references": [
+     "sm",
+     "eu"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "wpham",
+      "start": 15.966666666666667,
+      "end": 20.166666666666668,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_21964",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 4.2,
+      "start": 20.166666666666668,
+      "end": 21.966666666666665,
+      "source": "https://pixabay.com/videos/id-21964/"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 21.972,
+    "end": 26.804,
+    "narration": "毎日1万回以上、まさかの、直撃です。見ているほうが、痛いです。",
+    "subtitle": "毎日1万回以上、まさかの直撃です。見ているほうが痛いです。",
+    "kana": "マ'イニチ/イチマン'カイ/イ'ジョオ、マ'サカノ、チョクゲキデ'_ス、ミ'テ/イル'/ホ'オガ、イタ'イデ_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_284701",
+      "ss": 15,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 21.966666666666665,
+      "end": 24.533333333333335,
+      "source": "https://pixabay.com/videos/id-284701/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kt_133",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 2.57,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "痛い痛い",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 160
+       }
+      ],
+      "start": 24.533333333333335,
+      "end": 27.1,
+      "source": "https://www.inaturalist.org/observations/394210356"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 27.104,
+    "end": 33.163,
+    "narration": "無事でいられるのは、脳が、人間の、約、700分の1と、小さくて、軽いからです。",
+    "subtitle": "無事でいられるのは、脳が人間の約700分の1と小さくて軽いからです。",
+    "kana": "ブジデ'/イラレル'/ノワ'、ノ'オガ、ニンゲンノ'、ヤ'ク、ナナヒャッ'プンノ/イチ'ト、チイサ'_クテ、カルイ'カラデ_ス",
+    "purpose": "短所2",
+    "references": [
+     "npr2",
+     "eu"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_77",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.25
+      ],
+      "start": 27.1,
+      "end": 29.0,
+      "source": "https://www.inaturalist.org/observations/375406675"
+     },
+     {
+      "kind": "gfx",
+      "name": "wpbrain",
+      "at": 1.91,
+      "start": 29.0,
+      "end": 33.46666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 33.463,
+    "end": 37.068,
+    "narration": "それが、脳が小さくて助かっている、ずつきの、職人、",
+    "subtitle": "それが、脳が小さくて助かっている頭突きの職人、",
+    "kana": "ソレガ'、ノ'オガ/チイサ'_クテ/タ_スカ'ッテ/イル'、ズ'_ツ/キ'ノ、ショクニン'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_21965",
+      "ss": 2,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 33.46666666666667,
+      "end": 35.5,
+      "source": "https://pixabay.com/videos/id-21965/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kt_142",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.3
+      ],
+      "at": 2.03,
+      "start": 35.5,
+      "end": 37.36666666666667,
+      "source": "https://www.inaturalist.org/observations/251964129"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 37.368,
+    "end": 38.221,
+    "narration": "キツツキです。",
+    "subtitle": "キツツキです。",
+    "kana": "_キツ'_ツキデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kt_72",
+      "zoom": [
+       1.15,
+       1.28
+      ],
+      "focus": [
+       0.5,
+       0.27
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "キツツキです",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 170
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 37.36666666666667,
+      "end": 39.43333333333333,
+      "source": "https://www.inaturalist.org/observations/392572934"
+     }
+    ]
+   }
+  ]
+ }
+}
