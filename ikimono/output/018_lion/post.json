@@ -1,10 +1,8 @@
 {
  "pid": "018_lion",
- "ready": false,
- "blockers": [
-  "チャンネル主の承認がまだ"
- ],
- "approved_at": null,
+ "ready": true,
+ "blockers": [],
+ "approved_at": "2026-12-30 07:40",
  "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
  "videos": [
   {

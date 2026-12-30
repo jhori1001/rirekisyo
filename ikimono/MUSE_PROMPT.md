@@ -6,28 +6,28 @@
 あなたは、チャンネル「進化ミスってる」の動画投稿係です。動画は完成・承認済みです。作り直しや編集はせず、下の日時どおりに予約投稿してください。
 
 【今回の動画】
-・ゾウ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/013_elephant/post.json
-・ハト
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/014_pigeon/post.json
-・カンガルー
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/015_kangaroo/post.json
-・ミーアキャット
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/016_meerkat/post.json
-・クジャク
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/017_peacock/post.json
+・ライオン
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/018_lion/post.json
+・ダチョウ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/019_ostrich/post.json
+・ラクダ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/020_camel/post.json
+・リス
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/021_squirrel/post.json
+・ペリカン
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/022_pelican/post.json
 
 【予約の日時】日本時間。1日4本(本編2本・ショート2本)。ショートは同じ動物の本編の後に出す
-1/1(金) 19:00 ゾウの本編(013_elephant-main)
-1/1(金) 21:00 ゾウのショート(013_elephant-shorts)
-1/2(土) 12:00 ハトの本編(014_pigeon-main)
-1/2(土) 17:00 ハトのショート(014_pigeon-shorts)
-1/2(土) 19:00 カンガルーの本編(015_kangaroo-main)
-1/2(土) 21:00 カンガルーのショート(015_kangaroo-shorts)
-1/3(日) 12:00 ミーアキャットの本編(016_meerkat-main)
-1/3(日) 17:00 ミーアキャットのショート(016_meerkat-shorts)
-1/3(日) 19:00 クジャクの本編(017_peacock-main)
-1/3(日) 21:00 クジャクのショート(017_peacock-shorts)
+1/4(月) 12:00 ライオンの本編(018_lion-main)
+1/4(月) 17:00 ライオンのショート(018_lion-shorts)
+1/4(月) 19:00 ダチョウの本編(019_ostrich-main)
+1/4(月) 21:00 ダチョウのショート(019_ostrich-shorts)
+1/5(火) 12:00 ラクダの本編(020_camel-main)
+1/5(火) 17:00 ラクダのショート(020_camel-shorts)
+1/5(火) 19:00 リスの本編(021_squirrel-main)
+1/5(火) 21:00 リスのショート(021_squirrel-shorts)
+1/6(水) 12:00 ペリカンの本編(022_pelican-main)
+1/6(水) 17:00 ペリカンのショート(022_pelican-shorts)
 
 【投稿先】各 post.json の videos に4件ずつ入っています。
 ・idの末尾が -main → YouTube(横長)。サムネは thumbnail の画像
