@@ -118,16 +118,13 @@
      },
      {
       "kind": "gfx",
-      "name": "num",
+      "name": "eseesaw",
       "at": 4.0,
-      "opt": {
-       "top": "オスの体重",
-       "n": "6トン超",
-       "sub": "大きい個体の場合",
-       "head": "ミス報告書"
-      },
       "start": 7.633333333333334,
       "end": 9.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
@@ -212,16 +209,13 @@
      },
      {
       "kind": "gfx",
-      "name": "num",
+      "name": "esmell",
       "at": 2.0,
-      "opt": {
-       "top": "匂いを感じる遺伝子",
-       "n": "約2000個",
-       "sub": "人間は約400個",
-       "head": "ミス報告書"
-      },
       "start": 15.666666666666666,
       "end": 17.966666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      },
      {
@@ -434,15 +428,13 @@
      },
      {
       "kind": "gfx",
-      "name": "hbar",
+      "name": "emusth",
       "at": 2.0,
-      "opt": {
-       "top": "オスのゾウの男性ホルモン(平均)",
-       "n": "60倍",
-       "head": "ミス報告書"
-      },
       "start": 35.166666666666664,
       "end": 37.36666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      },
      {
@@ -807,16 +799,13 @@
      },
      {
       "kind": "gfx",
-      "name": "num",
+      "name": "erhino",
       "at": 6.4,
-      "opt": {
-       "top": "命を落としたサイ",
-       "n": "40頭以上",
-       "sub": "1990年代・南アフリカの公園",
-       "head": "ミス報告書"
-      },
       "start": 66.46666666666667,
       "end": 69.03333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
@@ -1331,16 +1320,13 @@
      },
      {
       "kind": "gfx",
-      "name": "num",
+      "name": "bscale",
       "at": 3.2,
-      "opt": {
-       "top": "生まれた時の体重",
-       "n": "約100キロ",
-       "sub": "",
-       "head": "ミス報告書"
-      },
       "start": 6.166666666666667,
       "end": 8.8,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
@@ -1463,15 +1449,12 @@
     "shots": [
      {
       "kind": "gfx",
-      "name": "num",
-      "opt": {
-       "top": "ゾウの鼻の筋肉",
-       "n": "約4万",
-       "sub": "",
-       "head": "ミス報告書"
-      },
+      "name": "etrunk",
       "start": 16.033333333333335,
       "end": 17.933333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      },
      {

@@ -119,16 +119,13 @@
      },
      {
       "kind": "gfx",
-      "name": "num",
+      "name": "mmilk",
       "at": 3.7,
-      "opt": {
-       "top": "体重",
-       "n": "1キロ未満",
-       "sub": "",
-       "head": "ミス報告書"
-      },
       "start": 6.933333333333334,
       "end": 8.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
@@ -404,16 +401,13 @@
      },
      {
       "kind": "gfx",
-      "name": "num",
+      "name": "mrank",
       "at": 2.2,
-      "opt": {
-       "top": "仲間に命を奪われる割合",
-       "n": "哺乳類で1位",
-       "sub": "1024種を調べた研究",
-       "head": "ミス報告書"
-      },
       "start": 31.033333333333335,
       "end": 33.733333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      },
      {
@@ -435,16 +429,13 @@
      },
      {
       "kind": "gfx",
-      "name": "num",
+      "name": "mfive",
       "at": 6.6,
-      "opt": {
-       "top": "仲間が原因の割合",
-       "n": "5頭に1頭",
-       "sub": "被害の大半は子供",
-       "head": "ミス報告書"
-      },
       "start": 35.43333333333333,
       "end": 37.63333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
@@ -645,16 +636,13 @@
      },
      {
       "kind": "gfx",
-      "name": "num",
+      "name": "mout",
       "at": 4.7,
-      "opt": {
-       "top": "群れから追い出す期間",
-       "n": "最長3週間",
-       "sub": "",
-       "head": "ミス報告書"
-      },
       "start": 54.86666666666667,
       "end": 56.93333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
@@ -1424,28 +1412,12 @@
     "shots": [
      {
       "kind": "gfx",
-      "name": "flow",
-      "opt": {
-       "top": "サソリの授業",
-       "items": [
-        [
-         "息なし",
-         "#fff"
-        ],
-        [
-         "針なし",
-         "#CFE6F2"
-        ],
-        [
-         "針付き",
-         "#FFD91A"
-        ]
-       ],
-       "sub": "",
-       "head": "ミス報告書"
-      },
+      "name": "mlesson",
       "start": 15.2,
       "end": 18.1,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      },
      {
@@ -1568,16 +1540,13 @@
      },
      {
       "kind": "gfx",
-      "name": "num",
+      "name": "mescape",
       "at": 3.0,
-      "opt": {
-       "top": "本物に逃げられた子",
-       "n": "3匹に2匹",
-       "sub": "練習でゆで卵をもらった子の場合",
-       "head": "ミス報告書"
-      },
       "start": 28.1,
       "end": 31.966666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]

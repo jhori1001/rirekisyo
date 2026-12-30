@@ -119,16 +119,13 @@
      },
      {
       "kind": "gfx",
-      "name": "num",
+      "name": "kscale",
       "at": 4.2,
-      "opt": {
-       "top": "大きいオスの体重",
-       "n": "90キロ",
-       "sub": "",
-       "head": "ミス報告書"
-      },
       "start": 7.333333333333333,
       "end": 8.933333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
@@ -181,16 +178,13 @@
      },
      {
       "kind": "gfx",
-      "name": "num",
+      "name": "khop60",
       "at": 3.6,
-      "opt": {
-       "top": "最高の速さ",
-       "n": "時速60キロ",
-       "sub": "",
-       "head": "ミス報告書"
-      },
       "start": 12.533333333333333,
       "end": 14.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
@@ -227,16 +221,13 @@
      },
      {
       "kind": "gfx",
-      "name": "num",
+      "name": "kcoin",
       "at": 2.6,
-      "opt": {
-       "top": "生まれた時の大きさ",
-       "n": "約2.5センチ",
-       "sub": "",
-       "head": "ミス報告書"
-      },
       "start": 17.033333333333335,
       "end": 19.033333333333335,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      },
      {
@@ -661,16 +652,13 @@
      },
      {
       "kind": "gfx",
-      "name": "num",
+      "name": "kmonth",
       "at": 2.6,
-      "opt": {
-       "top": "袋を完全に卒業",
-       "n": "約11カ月",
-       "sub": "オオカンガルーの場合",
-       "head": "ミス報告書"
-      },
       "start": 53.2,
       "end": 55.0,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      },
      {
@@ -1333,16 +1321,13 @@
      },
      {
       "kind": "gfx",
-      "name": "num",
+      "name": "khop60",
       "at": 3.9,
-      "opt": {
-       "top": "最高の速さ",
-       "n": "時速60キロ",
-       "sub": "",
-       "head": "ミス報告書"
-      },
       "start": 7.133333333333334,
       "end": 9.266666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
       "source": "オリジナル図解(factory/graphics.html)"
      }
     ]
