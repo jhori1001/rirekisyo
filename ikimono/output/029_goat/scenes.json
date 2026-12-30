@@ -1,0 +1,1580 @@
+{
+ "main": {
+  "duration": 100.86,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 1.955,
+    "narration": "ヤギのモテ方が、臭すぎる。",
+    "subtitle": "ヤギのモテ方が臭すぎる。",
+    "kana": "ヤ'ギノ/モテ'カタガ、_クサスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_33",
+      "zoom": [
+       1.5,
+       1.58
+      ],
+      "focus": [
+       0.5,
+       0.345
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ヤギのモテ方が",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "臭すぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 230,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.8666666666666667,
+      "source": "https://www.inaturalist.org/observations/325173318"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.855,
+    "end": 11.665,
+    "narration": "この、目の焦点が怪しい生き物は、ヤギと言い、体重は、種類によって、10キロほどから、100キロ以上。瞳は、横長の、四角です。",
+    "subtitle": "この目の焦点が怪しい生き物はヤギと言い、体重は種類によって10キロほどから100キロ以上。瞳は横長の四角です。",
+    "kana": "コノ'、メ'ノ/ショ'オテンガ/アヤシイ'/イキ'モノワ、ヤ'ギト/イイ'、タイジュウワ'、シュ'ルイニヨッテ、ジュッキロホドカラ'、ヒャッ'キロ/イ'ジョオ、_ヒトミワ'、ヨコナガノ'、_シカクデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "nz",
+     "pup"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_102422",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ヤギ",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 2.8666666666666667,
+      "end": 6.1,
+      "source": "https://pixabay.com/videos/id-102422/"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_61",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.24,
+      "start": 6.1,
+      "end": 8.966666666666667,
+      "source": "https://www.inaturalist.org/observations/231669503"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_113681",
+      "ss": 1,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 6.11,
+      "start": 8.966666666666667,
+      "end": 11.833333333333334,
+      "source": "https://pixabay.com/videos/id-113681/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 11.845,
+    "end": 16.165,
+    "narration": "この瞳のおかげで、左右を広く見渡せるので、敵を見つけるのが得意です。",
+    "subtitle": "この瞳のおかげで左右を広く見渡せるので、敵を見つけるのが得意です。",
+    "kana": "コノ'/_ヒトミノ'/オカゲデ'、サ'ユウオ/ヒロ'クミワタセルノデ、テキオ'/ミ_ツケル'/ノガ'/トク'イデ_ス",
+    "purpose": "長所",
+    "references": [
+     "pup"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_10",
+      "zoom": [
+       1.15,
+       1.35
+      ],
+      "focus": [
+       0.47,
+       0.45
+      ],
+      "start": 11.833333333333334,
+      "end": 13.3,
+      "source": "https://www.inaturalist.org/observations/405723472"
+     },
+     {
+      "kind": "gfx",
+      "name": "gtwide",
+      "at": 1.44,
+      "start": 13.3,
+      "end": 16.333333333333332,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 16.345,
+    "end": 22.02,
+    "narration": "頭も良く、仕掛け付きの餌箱を、12頭のうち9頭が開け、10か月たっても、覚えていました。",
+    "subtitle": "頭も良く、仕掛け付きの餌箱を12頭のうち9頭が開け、10か月たっても覚えていました。",
+    "kana": "アタマ'モ/ヨ'ク、_シカケ_ツキノ'/エサ'バコオ、ジュウ'/ニトオ'ノ/ウ_チ'/キュウトオ'ガ/アケ'、ジュッカ'ゲ_ツ/タ'ッテモ、オボエ'テ/イマ'_シタ",
+    "purpose": "長所",
+    "references": [
+     "box"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_117",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.65,
+       0.45
+      ],
+      "start": 16.333333333333332,
+      "end": 17.766666666666666,
+      "source": "https://www.inaturalist.org/observations/142383546"
+     },
+     {
+      "kind": "gfx",
+      "name": "gtbox",
+      "at": 1.41,
+      "start": 17.766666666666666,
+      "end": 22.2,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 22.2,
+    "end": 27.256,
+    "narration": "人間の顔の写真を並べると、怒った顔より、笑顔のほうへ、先に寄って行くそうです。",
+    "subtitle": "人間の顔の写真を並べると、怒った顔より笑顔のほうへ先に寄って行くそうです。",
+    "kana": "ニンゲンノ'/カオノ'/シャシンオ'/ナラベルト'、オコ'ッタ/カオヨ'リ、エ'ガオノ/ホ'オエ、サキニ'/ヨッテ'/イ_ク'/ソオデ'_ス",
+    "purpose": "長所",
+    "references": [
+     "face"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "gtface",
+      "start": 22.2,
+      "end": 25.966666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_98",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "at": 3.77,
+      "start": 25.966666666666665,
+      "end": 27.433333333333334,
+      "source": "https://www.inaturalist.org/observations/326143469"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 27.436,
+    "end": 32.769,
+    "narration": "そんな、賢いヤギですが、恋の季節に、オスがする支度が、とんでもなく、汚いです。",
+    "subtitle": "そんな賢いヤギですが、恋の季節にオスがする支度が、とんでもなく汚いです。",
+    "kana": "ソンナ'、カ_シコ'イ/ヤ'ギデ_スガ、コ'イノ/キ'セツニ、オス'ガ/スル'/_シタクガ'、トンデモナク'、_キタナ'イデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "msd"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_171642",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 27.433333333333334,
+      "end": 30.3,
+      "source": "https://pixabay.com/videos/id-171642/"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_60",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 2.87,
+      "start": 30.3,
+      "end": 33.166666666666664,
+      "source": "https://www.inaturalist.org/observations/231669503"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 33.169,
+    "end": 34.556,
+    "narration": "自分の顔におしっこ。",
+    "subtitle": "自分の顔におしっこ。",
+    "kana": "ジブンノ'/カオニ'/オシ'ッコ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "msd",
+     "cor"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_111",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "自分の顔におしっこ",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 195
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 33.166666666666664,
+      "end": 35.266666666666666,
+      "source": "https://www.inaturalist.org/observations/133001582"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 35.256,
+    "end": 41.219,
+    "narration": "恋の季節のオスは、メスの気を引くため、自分の、顔と、ヒゲと、前足に、おしっこをかけます。",
+    "subtitle": "恋の季節のオスは、メスの気を引くため、自分の顔とヒゲと前足におしっこをかけます。",
+    "kana": "コ'イノ/キ'セツノ/オス'ワ、メ'スノ/キオ'/_ヒク'/タメ'、ジブンノ'、カオト'、ヒゲト'、マエアシニ'、オシ'ッコオ/カケマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "msd",
+     "cor"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_118",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 35.266666666666666,
+      "end": 36.96666666666667,
+      "source": "https://www.inaturalist.org/observations/334492648"
+     },
+     {
+      "kind": "gfx",
+      "name": "gtpee",
+      "at": 1.72,
+      "start": 36.96666666666667,
+      "end": 41.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 41.399,
+    "end": 45.559,
+    "narration": "本人は、香水のつもりでしょうが、衛生観念が、崩壊しています。",
+    "subtitle": "本人は香水のつもりでしょうが、衛生観念が崩壊しています。",
+    "kana": "ホ'ンニンワ、コオスイノ'/ツモリデショオガ'、エエセエカ'ンネンガ、ホオカイ'/_シテ'/イマ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_128697",
+      "ss": 0,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 41.4,
+      "end": 43.63333333333333,
+      "source": "https://pixabay.com/videos/id-128697/"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_64",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 2.25,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "汚すぎる",
+        "at": 0.3,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 160
+       }
+      ],
+      "start": 43.63333333333333,
+      "end": 45.9,
+      "source": "https://www.inaturalist.org/observations/147651988"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 45.909,
+    "end": 48.874,
+    "narration": "しかも、そのおしっこで、肌がただれることまであります。",
+    "subtitle": "しかも、そのおしっこで肌がただれることまであります。",
+    "kana": "_シカ'モ、ソノ'/オシ'ッコデ、ハ'ダガ/タダレル'/コト'マデ/アリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "msd"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_53",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "start": 45.9,
+      "end": 47.46666666666667,
+      "source": "https://www.inaturalist.org/observations/204244442"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_99",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.57,
+      "start": 47.46666666666667,
+      "end": 49.06666666666667,
+      "source": "https://www.inaturalist.org/observations/365483663"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 49.054,
+    "end": 52.393,
+    "narration": "おしゃれで肌を壊すとは、努力の方向が、間違っています。",
+    "subtitle": "おしゃれで肌を壊すとは、努力の方向が間違っています。",
+    "kana": "オシャ'レデ/ハ'ダオ/コワ'_ストワ、ド'リョクノ/ホオコオガ'、マチガ'ッテ/イマ'_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_148327",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 49.06666666666667,
+      "end": 50.9,
+      "source": "https://pixabay.com/videos/id-148327/"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_84",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.84,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "やりすぎ",
+        "at": 0.3,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 160
+       }
+      ],
+      "start": 50.9,
+      "end": 52.733333333333334,
+      "source": "https://www.inaturalist.org/observations/160811794"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 52.743,
+    "end": 57.607,
+    "narration": "さらに、おしっこだけでなく、頭の皮膚や毛からも、匂いを出し、鼻が曲がります。",
+    "subtitle": "さらに、おしっこだけでなく頭の皮膚や毛からも匂いを出し、鼻が曲がります。",
+    "kana": "サ'ラニ、オシッコダケデナク'、アタマ'ノ/ヒ'フヤ/ケカラモ'、ニオ'イオ/ダ'シ、ハナガ'/マガリマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "pher"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "gtsmell",
+      "start": 52.733333333333334,
+      "end": 56.266666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_171642",
+      "ss": 6.5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 3.53,
+      "start": 56.266666666666666,
+      "end": 57.8,
+      "source": "https://pixabay.com/videos/id-171642/"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 57.787,
+    "end": 65.563,
+    "narration": "ところが、東京大学などの研究で、頭から出る、かんきつっぽい匂いの成分が、メスの脳の、恋のスイッチを入れると、分かりました。",
+    "subtitle": "ところが東京大学などの研究で、頭から出る柑橘っぽい匂いの成分が、メスの脳の恋のスイッチを入れると分かりました。",
+    "kana": "トコロ'ガ、トオキョオダ'イガクナドノ/ケンキュウデ'、アタマ'カラ/デ'ル、カン_キツッポイ'/ニオ'イノ/セ'エブンガ、メ'スノ/ノ'オノ、コ'イノ/スイ'ッチオ/イレルト'、ワカリマ'_シタ",
+    "purpose": "短所4",
+    "references": [
+     "pher"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_54",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "start": 57.8,
+      "end": 61.13333333333333,
+      "source": "https://www.inaturalist.org/observations/204244442"
+     },
+     {
+      "kind": "gfx",
+      "name": "gtlab",
+      "at": 3.34,
+      "start": 61.13333333333333,
+      "end": 65.73333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 65.743,
+    "end": 69.956,
+    "narration": "しかもその成分は、空気に触れて酸化すると、ヤギ臭さの元に変わります。",
+    "subtitle": "しかもその成分は、空気に触れて酸化すると、ヤギ臭さの元に変わります。",
+    "kana": "_シカ'モ/ソノ'/セ'エブンワ、ク'ウキニ/フレテ'/サンカ'/スルト'、ヤ'ギ/_クサ'サノ/モト'ニ/カワリマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "pher"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_171643",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 65.73333333333333,
+      "end": 68.03333333333333,
+      "source": "https://pixabay.com/videos/id-171643/"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_1",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.7
+      ],
+      "at": 2.28,
+      "start": 68.03333333333333,
+      "end": 70.13333333333334,
+      "source": "https://www.inaturalist.org/observations/154582235"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 70.136,
+    "end": 71.043,
+    "narration": "くさいのにモテる。",
+    "subtitle": "臭いのにモテる。",
+    "kana": "_クサ'イ/ノニ'/モテ'ル",
+    "purpose": "特大テロップ2",
+    "references": [
+     "cor",
+     "pher"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_38",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "臭いのにモテる",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 230
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 70.13333333333334,
+      "end": 71.73333333333333,
+      "source": "https://www.inaturalist.org/observations/263800353"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 71.743,
+    "end": 75.188,
+    "narration": "毎日、風呂に入っている人間たちに、謝ってほしいです。",
+    "subtitle": "毎日風呂に入っている人間たちに、謝ってほしいです。",
+    "kana": "マイニチ'、フロ'ニ/ハ'イッテ/イル'/ニンゲン'タチニ、アヤマ'ッテホシイデ_ス",
+    "purpose": "悪口4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_175008",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 71.73333333333333,
+      "end": 73.63333333333334,
+      "source": "https://pixabay.com/videos/id-175008/"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_98",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.45,
+       0.3
+      ],
+      "at": 1.9,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "納得不可",
+        "at": 0.3,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 73.63333333333334,
+      "end": 75.53333333333333,
+      "source": "https://www.inaturalist.org/observations/326143469"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 75.538,
+    "end": 79.527,
+    "narration": "左右を広く見渡せる目なのに、自分の汚さだけは、見えていません。",
+    "subtitle": "左右を広く見渡せる目なのに、自分の汚さだけは見えていません。",
+    "kana": "サ'ユウオ/ヒロ'クミワタセル/メ'ナノニ、ジブンノ'/_キタナサダケワ'、ミエ'テ/イマセ'ン",
+    "purpose": "たたみかけ1",
+    "references": [
+     "pup"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_13",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 75.53333333333333,
+      "end": 77.63333333333334,
+      "source": "https://www.inaturalist.org/observations/405723472"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_102422",
+      "ss": 11,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.09,
+      "start": 77.63333333333334,
+      "end": 79.73333333333333,
+      "source": "https://pixabay.com/videos/id-102422/"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 79.727,
+    "end": 83.557,
+    "narration": "餌箱の開け方は忘れないのに、顔を洗うことは、思いつきません。",
+    "subtitle": "餌箱の開け方は忘れないのに、顔を洗うことは思い付きません。",
+    "kana": "エサ'バコノ/アケ'カタワ/ワスレナイ'ノニ、カオオ'/アラウ'/コト'ワ、オモイ_ツキマセ'ン",
+    "purpose": "たたみかけ2",
+    "references": [
+     "box"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_85105",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 79.73333333333333,
+      "end": 81.73333333333333,
+      "source": "https://pixabay.com/videos/id-85105/"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_83",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 2.02,
+      "start": 81.73333333333333,
+      "end": 83.76666666666667,
+      "source": "https://www.inaturalist.org/observations/184989073"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 83.757,
+    "end": 88.439,
+    "narration": "人間の笑顔が好きだそうですが、その匂いで近寄られたら、笑顔は、消えます。",
+    "subtitle": "人間の笑顔が好きだそうですが、その匂いで近寄られたら笑顔は消えます。",
+    "kana": "ニンゲンノ'/エ'ガオガ/_スキ'ダ/ソオデ'_スガ、ソノ'/ニオ'イデ/_チカヨ'ラレタラ、エ'ガオワ、キエマ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "face"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_100",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 83.76666666666667,
+      "end": 86.2,
+      "source": "https://www.inaturalist.org/observations/191838426"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_2",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 2.44,
+      "start": 86.2,
+      "end": 88.63333333333334,
+      "source": "https://www.inaturalist.org/observations/151867657"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 88.639,
+    "end": 93.119,
+    "narration": "よりによって、おしっこまみれの顔で、ちゃんとモテているのが、腹立たしいです。",
+    "subtitle": "よりによって、おしっこまみれの顔で、ちゃんとモテているのが腹立たしいです。",
+    "kana": "ヨリ'ニヨッテ、オシッコ'マミレノ/カオデ'、チャント'/モテ'テ/イル'/ノガ'、ハラダタシ'イデ_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "cor"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_113681",
+      "ss": 9,
+      "zoom": [
+       1.25,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 88.63333333333334,
+      "end": 91.1,
+      "source": "https://pixabay.com/videos/id-113681/"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_25",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.47,
+      "start": 91.1,
+      "end": 93.56666666666666,
+      "source": "https://www.inaturalist.org/observations/139639059"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 93.569,
+    "end": 98.38,
+    "narration": "それが、顔におしっこを浴びて、恋に向かう、悪臭ただよう、モテ男、",
+    "subtitle": "それが、顔におしっこを浴びて恋に向かう、悪臭ただようモテ男、",
+    "kana": "ソレガ'、カオニ'/オシ'ッコオ/アビテ'、コ'イニ/ムカウ'、ア_クシュウ'/タダヨ'ウ、モテオ'トコ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_64",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 93.56666666666666,
+      "end": 96.16666666666667,
+      "source": "https://www.inaturalist.org/observations/147651988"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_102",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.61,
+      "start": 96.16666666666667,
+      "end": 98.76666666666667,
+      "source": "https://www.inaturalist.org/observations/184151445"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 98.78,
+    "end": 99.463,
+    "narration": "ヤギです。",
+    "subtitle": "ヤギです。",
+    "kana": "ヤ'ギデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_33",
+      "zoom": [
+       1.5,
+       1.62
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ヤギです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 270
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 98.76666666666667,
+      "end": 100.86666666666666,
+      "source": "https://www.inaturalist.org/observations/325173318"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.42,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.083,
+    "narration": "ヤギの登る場所が、おかしすぎる。",
+    "subtitle": "ヤギの登る場所がおかしすぎる。",
+    "kana": "ヤ'ギノ/ノボル'/バショガ'、オカ_シスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_63",
+      "zoom": [
+       1.25,
+       1.32
+      ],
+      "focus": [
+       0.6,
+       0.52
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ヤギの登る場所が",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "おかしすぎる",
+        "x": 0.5,
+        "y": 0.7899999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.966666666666667,
+      "source": "https://www.inaturalist.org/observations/231669503"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.983,
+    "end": 7.804,
+    "narration": "この、四角い瞳の生き物は、ヤギで、草や葉っぱを食べて、のんびり暮らしています。",
+    "subtitle": "この四角い瞳の生き物はヤギで、草や葉っぱを食べてのんびり暮らしています。",
+    "kana": "コノ'、_シカク'イ/_ヒトミノ'/イキ'モノワ、ヤ'ギデ、_クサ'ヤ/ハッパオ'/タベ'テ、ノンビ'リ/クラ_シテ'/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "pup"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_171641",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ヤギ",
+        "x": 0.23,
+        "y": 0.2
+       }
+      ],
+      "start": 2.966666666666667,
+      "end": 5.566666666666666,
+      "source": "https://pixabay.com/videos/id-171641/"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_10",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.47,
+       0.45
+      ],
+      "at": 2.6,
+      "start": 5.566666666666666,
+      "end": 8.0,
+      "source": "https://www.inaturalist.org/observations/405723472"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.984,
+    "end": 12.795,
+    "narration": "ところが、モロッコの乾いた土地では、餌が少なくなると、行く場所が、おかしくなります。",
+    "subtitle": "ところがモロッコの乾いた土地では、餌が少なくなると、行く場所がおかしくなります。",
+    "kana": "トコロ'ガ、モロ'ッコノ/カワ'イタ/トチデワ'、エサ'ガ/_スクナ'クナルト、イク'/バショガ'、オカ_シクナリマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "arg"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_46",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 8.0,
+      "end": 10.6,
+      "source": "https://www.inaturalist.org/observations/151868039"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_87735",
+      "ss": 10,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.3,
+       0.5
+      ],
+      "at": 2.61,
+      "start": 10.6,
+      "end": 13.2,
+      "source": "https://pixabay.com/videos/id-87735/"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 13.195,
+    "end": 14.421,
+    "narration": "木の上がヤギだらけ。",
+    "subtitle": "木の上がヤギだらけ。",
+    "kana": "キ'ノ/ウエガ'/ヤギダ'ラケ",
+    "purpose": "特大テロップ",
+    "references": [
+     "arg"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_106476",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.32,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "木の上が",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 230
+       },
+       {
+        "type": "impact",
+        "text": "ヤギだらけ",
+        "x": 0.5,
+        "y": 0.73,
+        "size": 205
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 13.2,
+      "end": 15.133333333333333,
+      "source": "https://pixabay.com/videos/id-106476/"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 15.121,
+    "end": 18.865,
+    "narration": "アルガンの木に、ひづめのまま登って、葉っぱや実を、食い荒らします。",
+    "subtitle": "アルガンの木にひづめのまま登って、葉っぱや実を食い荒らします。",
+    "kana": "ア'ルガンノ/キ'ニ、ヒズメ'ノ/ママ'/ノボッテ'、ハッパヤ'/ミオ'、クイアラシマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "arg"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "gttree",
+      "start": 15.133333333333333,
+      "end": 17.966666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_103",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.42
+      ],
+      "at": 2.83,
+      "start": 17.966666666666665,
+      "end": 19.033333333333335,
+      "source": "https://www.inaturalist.org/observations/184151445"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 19.045,
+    "end": 22.0,
+    "narration": "遠くから見れば、ヤギのみのる木で、気味が悪いです。",
+    "subtitle": "遠くから見ればヤギの実る木で、気味が悪いです。",
+    "kana": "トオ_クカラ'/ミ'レバ、ヤ'ギノ/ミノ'ル/キ'デ、キミガワル'イデ_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_120",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "start": 19.033333333333335,
+      "end": 20.666666666666668,
+      "source": "https://www.inaturalist.org/observations/201252308"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_85109",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1.63,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "気味悪い",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 165
+       }
+      ],
+      "start": 20.666666666666668,
+      "end": 22.3,
+      "source": "https://pixabay.com/videos/id-85109/"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 22.3,
+    "end": 26.076,
+    "narration": "しかも、あとでモグモグしながら、実の種を、ペッと吐き出します。",
+    "subtitle": "しかも後でモグモグしながら、実の種をペッと吐き出します。",
+    "kana": "_シカ'モ、ア'トデ/モ'グモグ/シナ'ガラ、ミノ'/タ'ネオ、ペ'ット/ハキダシマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "arg"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_33",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.52,
+       0.4
+      ],
+      "start": 22.3,
+      "end": 23.933333333333334,
+      "source": "https://www.inaturalist.org/observations/325173318"
+     },
+     {
+      "kind": "gfx",
+      "name": "gtspit",
+      "at": 1.63,
+      "start": 23.933333333333334,
+      "end": 26.366666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s07b",
+    "start": 26.376,
+    "end": 32.115,
+    "narration": "吐き出された種を、いろいろな植物で調べた研究では、約、7割が、まだ生きていました。",
+    "subtitle": "吐き出された種を、いろいろな植物で調べた研究では、約7割がまだ生きていました。",
+    "kana": "ハキダ'サレタ/タ'ネオ、イロイロナ'/ショク'ブツデ/シラベ'タ/ケンキュウデワ'、ヤ'ク、ナナ'ワリガ、マ'ダ/イキ'テ/イマ'_シタ",
+    "purpose": "短所2",
+    "references": [
+     "arg"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "gtsprout",
+      "start": 26.366666666666667,
+      "end": 30.0,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_100",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 3.62,
+      "start": 30.0,
+      "end": 32.4,
+      "source": "https://www.inaturalist.org/observations/191838426"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 32.415,
+    "end": 37.236,
+    "narration": "それが、木を食い荒らして、種を吐き散らす、行儀最悪の、植木屋、",
+    "subtitle": "それが、木を食い荒らして種を吐き散らす、行儀最悪の植木屋、",
+    "kana": "ソレガ'、キ'オ/クイアラ'_シテ、タ'ネオ/ハ_キチラ'ス、ギョオギサ'イアクノ、ウエキヤ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_120006",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 32.4,
+      "end": 34.96666666666667,
+      "source": "https://pixabay.com/videos/id-120006/"
+     },
+     {
+      "kind": "photo",
+      "asset": "gt_48",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.6
+      ],
+      "at": 2.56,
+      "start": 34.96666666666667,
+      "end": 37.53333333333333,
+      "source": "https://www.inaturalist.org/observations/151868125"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 37.536,
+    "end": 38.219,
+    "narration": "ヤギです。",
+    "subtitle": "ヤギです。",
+    "kana": "ヤ'ギデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "gt_63",
+      "zoom": [
+       1.35,
+       1.5
+      ],
+      "focus": [
+       0.6,
+       0.52
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ヤギです",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 220
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 37.53333333333333,
+      "end": 39.43333333333333,
+      "source": "https://www.inaturalist.org/observations/231669503"
+     }
+    ]
+   }
+  ]
+ }
+}

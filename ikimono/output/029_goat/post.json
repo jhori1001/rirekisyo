@@ -1,0 +1,98 @@
+{
+ "pid": "029_goat",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "029_goat-main",
+   "type": "regularVideo",
+   "title": "ヤギのモテ方が臭すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/029_goat/main.mp4",
+    "bytes": 44880450,
+    "sha256": "444f2ae93fa1b452fbe05b83f066c726b8dfefcc2d247adea061889ed672e4d8"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/029_goat/thumbnail_01.png",
+    "bytes": 1375886,
+    "sha256": "28fec7783d31b43c9198df20c73dc4bfadeb5a9c08084396b984c24fa8bf8ffc"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/029_goat/description.txt",
+   "description": "仕掛け付きの餌箱を開け、10か月たっても開け方を忘れない。実は賢いヤギ。\nところが恋の季節のオスは、自分の顔とヒゲと前足におしっこをかけます。しかもそれでモテます。\n\n※メスの脳に働く成分そのものは、柑橘に似た匂いだと報告されています。\n※おしっこをかけるのは、去勢していないオスの繁殖期の行動です。メスの脳に働くと分かった匂いの成分は、おしっこではなく頭の皮膚や毛から出るものです。\n※見える範囲の広さは資料によって差があります。笑顔の実験は、写真の置き方によって差が出ない条件もありました。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ヤギ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ヤギ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "029_goat-shorts",
+   "type": "short",
+   "title": "ヤギの登る場所がおかしすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/029_goat/shorts.mp4",
+    "bytes": 14743047,
+    "sha256": "cc0bd4cb964ff46ec8319900b79de8bd626010d925d8f6867d937e1cbe7a5df0"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/029_goat/description_shorts.txt",
+   "description": "モロッコ南部では、餌が少ない時期になるとヤギがアルガンの木に登って葉や実を食べます。ヤギが吐いたいろいろな植物の種を調べた研究では、約7割がまだ生きていました。\n\n※人が木に登らせる例や、観光用に木の上へ置く例もあると指摘されています。映像と写真のヤギはモロッコのものとは限りません。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ヤギ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ヤギ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "029_goat-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/029_goat/shorts.mp4",
+    "bytes": 14743047,
+    "sha256": "cc0bd4cb964ff46ec8319900b79de8bd626010d925d8f6867d937e1cbe7a5df0"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/029_goat/cover_shorts.png",
+    "bytes": 2986135,
+    "sha256": "8e55cca4d56562384ae58620583dcf74a52fa0c03773e200797ecd789c8921b7"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/029_goat/caption_sns.txt",
+   "caption": "ヤギの登る場所がおかしすぎる\n\nモロッコ南部では、餌が少ない時期になるとヤギがアルガンの木に登って葉や実を食べます。ヤギが吐いたいろいろな植物の種を調べた研究では、約7割がまだ生きていました。\n\n※人が木に登らせる例や、観光用に木の上へ置く例もあると指摘されています。映像と写真のヤギはモロッコのものとは限りません。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ヤギ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "029_goat-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/029_goat/shorts.mp4",
+    "bytes": 14743047,
+    "sha256": "cc0bd4cb964ff46ec8319900b79de8bd626010d925d8f6867d937e1cbe7a5df0"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/029_goat/cover_shorts.png",
+    "bytes": 2986135,
+    "sha256": "8e55cca4d56562384ae58620583dcf74a52fa0c03773e200797ecd789c8921b7"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/029_goat/caption_sns.txt",
+   "caption": "ヤギの登る場所がおかしすぎる\n\nモロッコ南部では、餌が少ない時期になるとヤギがアルガンの木に登って葉や実を食べます。ヤギが吐いたいろいろな植物の種を調べた研究では、約7割がまだ生きていました。\n\n※人が木に登らせる例や、観光用に木の上へ置く例もあると指摘されています。映像と写真のヤギはモロッコのものとは限りません。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ヤギ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

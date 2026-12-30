@@ -1,0 +1,87 @@
+{
+ "nz": {
+  "title": "Goat",
+  "url": "https://nationalzoo.si.edu/animals/goat",
+  "publisher": "Smithsonian's National Zoo",
+  "facts": [
+   "種類によって体重は約9〜113kg"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "pup": {
+  "title": "Why do goats have such weird eyes?",
+  "url": "https://www.mentalfloss.com/animals/why-do-goats-have-such-weird-eyes",
+  "publisher": "Mental Floss (Banks et al. 2015, Science Advances)",
+  "facts": [
+   "横長の四角い瞳で左右を広く見渡し、敵を見つけるのに役立つ",
+   "見える範囲は資料により280〜340度"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "box": {
+  "title": "Goats excel at learning and remembering a highly novel cognitive task",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3987177",
+  "publisher": "Frontiers in Zoology (2014) Briefer et al.",
+  "facts": [
+   "12頭のうち9頭が、レバーを引いて持ち上げる餌箱の開け方を平均12回以内で覚えた",
+   "最長10か月後も、2分ほどで解けた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "face": {
+  "title": "Goats prefer positive human emotional facial expressions",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6124102",
+  "publisher": "Royal Society Open Science (2018) Nawroth et al.",
+  "facts": [
+   "怒った顔より笑顔の写真に先に近づき、長く接した(笑顔が右側にある時に差が出た)"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "msd": {
+  "title": "Common diseases of goats",
+  "url": "https://www.msdvetmanual.com/management-and-nutrition/health-management-interaction-goats/common-diseases-of-goats",
+  "publisher": "MSD Veterinary Manual",
+  "facts": [
+   "繁殖期のオスは自分の顔、ひげ、前脚におしっこをかけ、皮膚がただれることがある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "cor": {
+  "title": "Goat mating and maternal behavior",
+  "url": "https://cals.cornell.edu/nys-4-h-animal-science-programs/livestock/goats/goat-fact-sheets/goat-mating-and-maternal-behavior",
+  "publisher": "Cornell University 4-H",
+  "facts": [
+   "オスは自分におしっこをかけ、メスはその匂いに引かれる",
+   "オスの匂いを付けた布をメスに嗅がせて発情を確かめる方法がある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "pher": {
+  "title": "オスヤギの匂いがメスの繁殖中枢を刺激する(4-エチルオクタナール)",
+  "url": "https://www.a.u-tokyo.ac.jp/english/topics_e/topics_2014_e/20140311-1.html",
+  "publisher": "東京大学 / Current Biology (2014) Murata et al.",
+  "facts": [
+   "オスの頭の皮膚や毛から出る匂いの成分が、メスの脳の繁殖をつかさどる部分を活発にする",
+   "この成分自体は柑橘系の匂いで、酸化するとヤギ臭さの元になる物質に変わる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "arg": {
+  "title": "Tree-climbing goats disperse seeds by spitting",
+  "url": "https://esa.org/esablog/2017/05/24/tree-climbing-goats-disperse-seeds-by-spitting/",
+  "publisher": "Ecological Society of America (2017) Delibes et al.",
+  "facts": [
+   "モロッコ南部では、餌の少ない時期にヤギがアルガンの木に登って葉や実を食べる",
+   "反すう中に種を吐き出す。いろいろな植物の種で調べたところ約7割(71%)が生きていた(アルガンだけの数字ではない)"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}
