@@ -1,0 +1,102 @@
+{
+ "wk": {
+  "title": "Great white pelican",
+  "url": "https://en.wikipedia.org/wiki/Great_white_pelican",
+  "publisher": "Wikipedia",
+  "facts": [
+   "翼を広げると226〜360cm",
+   "体重は10〜11kgになることがある"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "eb": {
+  "title": "Old World white pelican",
+  "url": "https://www.ebsco.com/research-starters/science/old-world-white-pelican",
+  "publisher": "EBSCO Research Starters",
+  "facts": [
+   "のど袋には約13Lが入る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "hsw": {
+  "title": "Pelican bill vs. belly",
+  "url": "https://animals.howstuffworks.com/birds/pelican-bill-vs-belly.htm",
+  "publisher": "HowStuffWorks",
+  "facts": [
+   "のど袋で水ごと魚をすくい、水を出してから飲み込む"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "bbc": {
+  "title": "Pelican swallows pigeon in park",
+  "url": "https://www.newssniffer.co.uk/articles/8218/versions/20222",
+  "publisher": "BBC News (2006)",
+  "facts": [
+   "2006年10月、ロンドンのセントジェームズパークでペリカンがハトを丸飲みした",
+   "飲んだのはEastern White Pelican(モモイロペリカン、Pelecanus onocrotalus)と報じられた",
+   "くちばしにくわえて20分以上かかった",
+   "家族連れや観光客が見ていた",
+   "専門家によるとペリカンが鳥を食べるのはとても珍しい"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "esr": {
+  "title": "Breeding seabirds at Dassen Island: chances of surviving great white pelican predation",
+  "url": "https://int-res.com/abstracts/esr/v9/n2/p125-131",
+  "publisher": "Endangered Species Research (2010)",
+  "facts": [
+   "南アフリカのダッセン島で、カモメやウのヒナがペリカンに食べられた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "eco": {
+  "title": "Overfishing sends Cape gannet ecosystem haywire",
+  "url": "https://theecologist.org/2009/jun/19/overfishing-sends-cape-gannet-ecosystem-haywire",
+  "publisher": "The Ecologist",
+  "facts": [
+   "場所はマルガス島",
+   "ペリカンが2kgもあるカツオドリのヒナを食べるようになった",
+   "1日に最大120羽が巣に押しかけた"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mul": {
+  "title": "Pelican predation on seabirds",
+  "url": "https://science.uct.ac.za/media/198129",
+  "publisher": "University of Cape Town",
+  "facts": [
+   "2006年、サルダニャ湾周辺の島で、ペリカンから逃れたウのヒナは20%未満と推定"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "fish": {
+  "title": "Pelicans",
+  "url": "https://www.ebsco.com/research-starters/zoology/pelicans",
+  "publisher": "EBSCO Research Starters",
+  "facts": [
+   "普段の食べ物はほとんどが魚",
+   "親は両方とも、消化しかけた魚を吐き戻してヒナに食べさせる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "gb": {
+  "title": "Pelecanus",
+  "url": "https://www.gbif.org/species/113268017",
+  "publisher": "GBIF",
+  "facts": [
+   "ヒナは食べた後などに大声を出し、ぐるぐる回り、頭を地面や物に打ちつける",
+   "そのまま少しの間気を失うことがある",
+   "理由ははっきり分かっていない"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

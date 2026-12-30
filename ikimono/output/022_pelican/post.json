@@ -1,0 +1,98 @@
+{
+ "pid": "022_pelican",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "022_pelican-main",
+   "type": "regularVideo",
+   "title": "ペリカンが何でも飲み込みすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/022_pelican/main.mp4",
+    "bytes": 49149135,
+    "sha256": "ca6c83a0bb7c7bdbd5b02455fd0ea596df90e844bd3173d83ac7b9f9c3bdbd02"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/022_pelican/thumbnail_01.png",
+    "bytes": 883278,
+    "sha256": "c676829bc0cf795d1312db88653e998901340fdb18f909a0c4505054df933463"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/022_pelican/description.txt",
+   "description": "翼を広げると約3メートル、くちばしの下には13リットル入る袋。魚取りの名人、モモイロペリカン。\nところがこの鳥、食べ物の範囲が広すぎます。\nロンドンの公園ではハトを丸飲み、南アフリカの島ではよその海鳥のヒナまで。空飛ぶ底なし袋を解説しました。\n\n※普段の食べ物はほとんどが魚です。ハトの話は2006年にロンドンの公園で報じられた珍しい出来事、ヒナの話は南アフリカの一部の島で報告されたもので、人間の魚の取りすぎが背景にあるとする見方もあります。別の種類のペリカンの映像には、画面に名前を表示しています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ペリカン #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ペリカン",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "022_pelican-shorts",
+   "type": "short",
+   "title": "ペリカンの子供がキレすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/022_pelican/shorts.mp4",
+    "bytes": 12679627,
+    "sha256": "dd55d2fb05eb389f38036713a150d42dc9fc78d3ecf980852fa52d9e1d2a7b4a"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/022_pelican/description_shorts.txt",
+   "description": "ペリカンのヒナは、食べた後に大声で叫び、ぐるぐる回り、頭を地面に打ちつけます。そのまま気絶することもあり、理由ははっきり分かっていません。\n\n※画面の実写は大人や若い鳥です。ヒナの様子はアニメで再現しています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ペリカン #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ペリカン",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "022_pelican-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/022_pelican/shorts.mp4",
+    "bytes": 12679627,
+    "sha256": "dd55d2fb05eb389f38036713a150d42dc9fc78d3ecf980852fa52d9e1d2a7b4a"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/022_pelican/cover_shorts.png",
+    "bytes": 2932222,
+    "sha256": "def9d9cff525f794cd7657ad698ecd0533d54023b3a3d80f40a80eeae83e2cd1"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/022_pelican/caption_sns.txt",
+   "caption": "ペリカンの子供がキレすぎる\n\nペリカンのヒナは、食べた後に大声で叫び、ぐるぐる回り、頭を地面に打ちつけます。そのまま気絶することもあり、理由ははっきり分かっていません。\n\n※画面の実写は大人や若い鳥です。ヒナの様子はアニメで再現しています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ペリカン #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "022_pelican-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/022_pelican/shorts.mp4",
+    "bytes": 12679627,
+    "sha256": "dd55d2fb05eb389f38036713a150d42dc9fc78d3ecf980852fa52d9e1d2a7b4a"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/022_pelican/cover_shorts.png",
+    "bytes": 2932222,
+    "sha256": "def9d9cff525f794cd7657ad698ecd0533d54023b3a3d80f40a80eeae83e2cd1"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/022_pelican/caption_sns.txt",
+   "caption": "ペリカンの子供がキレすぎる\n\nペリカンのヒナは、食べた後に大声で叫び、ぐるぐる回り、頭を地面に打ちつけます。そのまま気絶することもあり、理由ははっきり分かっていません。\n\n※画面の実写は大人や若い鳥です。ヒナの様子はアニメで再現しています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ペリカン #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

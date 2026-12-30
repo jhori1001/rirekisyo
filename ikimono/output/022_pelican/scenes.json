@@ -1,0 +1,1698 @@
+{
+ "main": {
+  "duration": 99.68,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.595,
+    "narration": "ペリカンが、なんでも、飲み込みすぎる。",
+    "subtitle": "ペリカンが何でも飲み込みすぎる。",
+    "kana": "ペリカンガ'、ナ'ンデモ、ノミコミスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_0",
+      "zoom": [
+       1.25,
+       1.32
+      ],
+      "focus": [
+       0.6,
+       0.3
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ペリカンが何でも",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "飲み込みすぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 220,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.5,
+      "source": "https://www.inaturalist.org/observations/223582865"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.495,
+    "end": 9.724,
+    "narration": "この、締まりのない口の生き物は、モモイロペリカンと言い、翼を広げると、約、3メートルにもなります。",
+    "subtitle": "この締まりのない口の生き物はモモイロペリカンと言い、翼を広げると約3メートルにもなります。",
+    "kana": "コノ'、シ'マリノ/ナ'イ/_クチノ'/イキ'モノワ、モモイロペ'リカント/イイ'、ツバサオ'/ヒロゲルト'、ヤ'ク、サンメ'エトルニモ/ナリマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "wk"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_80989",
+      "ss": 8,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：モモイロペリカン",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 3.5,
+      "end": 6.066666666666666,
+      "source": "https://pixabay.com/videos/id-80989/"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_12",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.56,
+      "start": 6.066666666666666,
+      "end": 7.333333333333333,
+      "source": "https://www.inaturalist.org/observations/210145106"
+     },
+     {
+      "kind": "gfx",
+      "name": "pewing",
+      "at": 3.85,
+      "start": 7.333333333333333,
+      "end": 9.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 9.904,
+    "end": 14.245,
+    "narration": "くちばしの下には、約、13リットルも入る、大きな袋が付いています。",
+    "subtitle": "くちばしの下には、約13リットルも入る大きな袋が付いています。",
+    "kana": "_クチバシノ'/_シタニワ'、ヤ'ク、ジュウ'/サンリ'ットルモ/ハ'イル、オ'オキナ/_フクロ'ガ/ツ'イテ/イマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "eb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_38",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "start": 9.9,
+      "end": 11.7,
+      "source": "https://www.inaturalist.org/observations/99222265"
+     },
+     {
+      "kind": "gfx",
+      "name": "pepouch",
+      "at": 1.81,
+      "start": 11.7,
+      "end": 14.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 14.425,
+    "end": 20.623,
+    "narration": "この袋で、水ごと、さかなをすくい、水だけを捨てて飲み込みます。体に、網が付いているような物です。",
+    "subtitle": "この袋で水ごと魚をすくい、水だけを捨てて飲み込みます。体に網が付いているような物です。",
+    "kana": "コノ'/_フクロ'デ、ミズゴト'、サカナオ'/_スクイ'、ミズダケオ'/_ステテ'/ノミコミマ'_ス、カラダニ'、アミ'ガ/ツ'イテ/イル'/ヨ'オナ/モノ'デ_ス",
+    "purpose": "長所",
+    "references": [
+     "hsw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_137410",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 14.433333333333334,
+      "end": 16.466666666666665,
+      "source": "https://pixabay.com/videos/id-137410/"
+     },
+     {
+      "kind": "gfx",
+      "name": "pescoop",
+      "at": 2.04,
+      "start": 16.466666666666665,
+      "end": 19.133333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_54",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 4.72,
+      "start": 19.133333333333333,
+      "end": 20.8,
+      "source": "https://www.inaturalist.org/observations/276999683"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 20.803,
+    "end": 24.749,
+    "narration": "体重、じゅっキロを超えることもある巨体で、しっかり、空も飛びます。",
+    "subtitle": "体重10キロを超えることもある巨体で、しっかり空も飛びます。",
+    "kana": "タイジュウ'、ジュ'ッ/キ'ロオ/コエル'/コト'モ/ア'ル/キョタイデ'、シッカ'リ、ソ'ラモ/トビマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "wk"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_120",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 20.8,
+      "end": 22.966666666666665,
+      "source": "https://www.inaturalist.org/observations/68706931"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_115",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.15,
+      "start": 22.966666666666665,
+      "end": 24.933333333333334,
+      "source": "https://www.inaturalist.org/observations/59577525"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 24.929,
+    "end": 29.484,
+    "narration": "そんな、魚取りの名人ですが、たまに魚以外を見て、みさかいがなくなります。",
+    "subtitle": "そんな魚取りの名人ですが、たまに魚以外を見て、見境がなくなります。",
+    "kana": "ソンナ'、サカナ'トリノ/メエジ'ンデ_スガ、タマニ'/サカナイ'ガイオ/ミ'テ、ミサカイガ'/ナクナリマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "bbc",
+     "fish"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_80295",
+      "ss": 1,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 24.933333333333334,
+      "end": 26.7,
+      "source": "https://pixabay.com/videos/id-80295/"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_13",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 1.78,
+      "start": 26.7,
+      "end": 28.4,
+      "source": "https://www.inaturalist.org/observations/267288002"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_176207",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.47,
+      "start": 28.4,
+      "end": 29.9,
+      "source": "https://pixabay.com/videos/id-176207/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 29.884,
+    "end": 31.26,
+    "narration": "ハトを、丸飲み。",
+    "subtitle": "ハトを丸飲み。",
+    "kana": "ハ'トオ、マルノミ'",
+    "purpose": "特大テロップ1",
+    "references": [
+     "bbc"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_46",
+      "zoom": [
+       1.4,
+       1.6
+      ],
+      "focus": [
+       0.52,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ハトを丸飲み",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 240
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 29.9,
+      "end": 31.966666666666665,
+      "source": "https://www.inaturalist.org/observations/59577465"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 31.96,
+    "end": 38.893,
+    "narration": "2006年、ロンドンの公園のペリカンが、家族連れの前で、ハトをくわえ、20分以上かけて、そのまま飲み込みました。",
+    "subtitle": "2006年、ロンドンの公園のペリカンが、家族連れの前でハトをくわえ、20分以上かけてそのまま飲み込みました。",
+    "kana": "ニセ'ン/ロク'ネン、ロ'ンドンノ/コオエンノ'/ペリカンガ'、カゾクズレノ'/マ'エデ、ハ'トオ/クワエ'、ニジュッ'プン/イ'ジョオ/カケ'テ、ソノ'/ママ'/ノミコミマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "bbc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pepigeon",
+      "start": 31.966666666666665,
+      "end": 35.36666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_172616",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 3.41,
+      "start": 35.36666666666667,
+      "end": 37.36666666666667,
+      "source": "https://pixabay.com/videos/id-172616/"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_108",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "at": 5.41,
+      "start": 37.36666666666667,
+      "end": 39.06666666666667,
+      "source": "https://www.inaturalist.org/observations/193982761"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 39.073,
+    "end": 43.596,
+    "narration": "鳥の専門家も珍しがる事件ですが、とりあえず、食べ方が、汚いです。",
+    "subtitle": "鳥の専門家も珍しがる事件ですが、とりあえず、食べ方が汚いです。",
+    "kana": "トリノ'/センモン'カモ/メズラシガ'ル/ジ'ケンデ_スガ、トリア'エズ、タベ'カタガ、_キタナ'イデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "bbc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_372990",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ニシハイイロペリカン",
+        "size": 40,
+        "x": 0.177,
+        "y": 0.075
+       }
+      ],
+      "start": 39.06666666666667,
+      "end": 41.6,
+      "source": "https://pixabay.com/videos/id-372990/"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_8",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.62,
+       0.45
+      ],
+      "at": 2.53,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "行儀最悪",
+        "at": 0.3,
+        "x": 0.27,
+        "y": 0.26,
+        "size": 150
+       }
+      ],
+      "start": 41.6,
+      "end": 43.93333333333333,
+      "source": "https://www.inaturalist.org/observations/57062465"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 43.946,
+    "end": 49.397,
+    "narration": "南アフリカの島では、もっとひどいことに、カモメや、ウのヒナを、次々と、食べていました。",
+    "subtitle": "南アフリカの島では、もっとひどいことに、カモメやウのヒナを次々と食べていました。",
+    "kana": "ミナミア'フリカノ/シマ'デワ、モ'ット/ヒド'イ/コト'ニ、カモメヤ'、ウ'ノ/ヒ'ナオ、ツギ'ツギト、タベ'テ/イマ'_シタ",
+    "purpose": "短所2",
+    "references": [
+     "esr",
+     "eco"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_106",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 43.93333333333333,
+      "end": 45.96666666666667,
+      "source": "https://www.inaturalist.org/observations/257793417"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_18",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.03,
+      "start": 45.96666666666667,
+      "end": 47.9,
+      "source": "https://www.inaturalist.org/observations/330772221"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_80025",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.94,
+      "start": 47.9,
+      "end": 49.56666666666667,
+      "source": "https://pixabay.com/videos/id-80025/"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 49.577,
+    "end": 52.905,
+    "narration": "よその子をおやつ扱いとは、良心の、かけらもありません。",
+    "subtitle": "よその子をおやつ扱いとは、良心のかけらもありません。",
+    "kana": "ヨ'ソノ/コオ'/オヤツア'_ツカイトワ、リョ'オシンノ、カケラモアリマセ'ン",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_124",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "start": 49.56666666666667,
+      "end": 51.43333333333333,
+      "source": "https://www.inaturalist.org/observations/73979781"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_176207",
+      "ss": 5,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1.84,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "良心ゼロ",
+        "at": 0.3,
+        "x": 0.75,
+        "y": 0.75,
+        "size": 150
+       }
+      ],
+      "start": 51.43333333333333,
+      "end": 53.266666666666666,
+      "source": "https://pixabay.com/videos/id-176207/"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 53.255,
+    "end": 58.961,
+    "narration": "別の島では、多い日には120羽が、カツオドリの巣に押しかけ、2キロもあるヒナまで、食べました。",
+    "subtitle": "別の島では、多い日には120羽がカツオドリの巣に押しかけ、2キロもあるヒナまで食べました。",
+    "kana": "ベツノ'/シマ'デワ、オ'オイ/ヒニワ'/ヒャク'/ニジュウ'ワガ、カツオ'ドリノ/ス'ニ/オ_シカケ'、ニ'キロモ/ア'ル/ヒ'ナマデ、タベマ'_シタ",
+    "purpose": "短所3",
+    "references": [
+     "eco",
+     "mul"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_40",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 53.266666666666666,
+      "end": 54.833333333333336,
+      "source": "https://www.inaturalist.org/observations/393441778"
+     },
+     {
+      "kind": "gfx",
+      "name": "peraid",
+      "at": 1.59,
+      "start": 54.833333333333336,
+      "end": 57.6,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_129",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.36,
+      "start": 57.6,
+      "end": 59.13333333333333,
+      "source": "https://www.inaturalist.org/observations/329073997"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 59.141,
+    "end": 62.096,
+    "narration": "集団で子供を狙うとは、卑怯者の、集まりです。",
+    "subtitle": "集団で子供を狙うとは、卑怯者の集まりです。",
+    "kana": "シュウダンデ'/コドモオ'/ネラウトワ'、_ヒキョオシャノ'、アツマリデ'_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_62",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 59.13333333333333,
+      "end": 60.8,
+      "source": "https://www.inaturalist.org/observations/323129102"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_172616",
+      "ss": 11,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.65,
+      "start": 60.8,
+      "end": 62.43333333333333,
+      "source": "https://pixabay.com/videos/id-172616/"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 62.446,
+    "end": 69.315,
+    "narration": "そして2006年、一部の島で、ペリカンから逃げ切ったウのヒナは、5羽に1羽より、少なかったと、推定されています。",
+    "subtitle": "そして2006年、一部の島でペリカンから逃げ切ったウのヒナは、5羽に1羽より少なかったと推定されています。",
+    "kana": "ソ_シテ'/ニセ'ン/ロク'ネン、イチ'ブノ/シマ'デ、ペリカンカラ'/ニゲキ'ッタ/ウ'ノ/ヒ'ナワ、ゴ'ワニ/イチ'ワヨリ、_スクナ'カッタト、スイテエ'/サレテ'/イマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "mul"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_94",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 62.43333333333333,
+      "end": 64.76666666666667,
+      "source": "https://www.inaturalist.org/observations/118378965"
+     },
+     {
+      "kind": "gfx",
+      "name": "pefive",
+      "at": 2.33,
+      "start": 64.76666666666667,
+      "end": 67.96666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_44",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.56,
+       0.45
+      ],
+      "at": 5.52,
+      "start": 67.96666666666667,
+      "end": 69.7,
+      "source": "https://www.inaturalist.org/observations/59577465"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 69.715,
+    "end": 73.033,
+    "narration": "ウのヒナ、推定、八割超が、犠牲。",
+    "subtitle": "ウのヒナ推定8割超が犠牲。",
+    "kana": "ウ'ノ/ヒ'ナ、スイテエ'、ハチワリ'チョオガ、ギセエ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "mul"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_6",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウのヒナ推定8割超が犠牲",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 145
+       },
+       {
+        "type": "tag",
+        "text": "2006年・南アフリカの一部の島の推定",
+        "x": 0.27,
+        "y": 0.1
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 69.7,
+      "end": 73.73333333333333,
+      "source": "https://www.inaturalist.org/observations/180595709"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 73.733,
+    "end": 76.101,
+    "narration": "もはや、食欲だけで、動いています。",
+    "subtitle": "もはや、食欲だけで動いています。",
+    "kana": "モ'ハヤ、ショクヨクダケデ'、ウゴ'イテ/イマ'_ス",
+    "purpose": "悪口4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_260650",
+      "ss": 20,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：アメリカシロペリカン",
+        "size": 40,
+        "x": 0.177,
+        "y": 0.075
+       }
+      ],
+      "start": 73.73333333333333,
+      "end": 75.1,
+      "source": "https://pixabay.com/videos/id-260650/"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_63",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.36,
+      "start": 75.1,
+      "end": 76.46666666666667,
+      "source": "https://www.inaturalist.org/observations/323129102"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 76.451,
+    "end": 80.035,
+    "narration": "13リットルも入る袋に、常識は、入っていませんでした。",
+    "subtitle": "13リットルも入る袋に、常識は入っていませんでした。",
+    "kana": "ジュウ'/サンリ'ットルモ/ハ'イル/_フクロ'ニ、ジョオ_シキワ'、ハ'イッテ/イマセ'ンデ_シタ",
+    "purpose": "たたみかけ1",
+    "references": [
+     "eb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_0",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.35
+      ],
+      "start": 76.46666666666667,
+      "end": 78.33333333333333,
+      "source": "https://www.inaturalist.org/observations/223582865"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_80989",
+      "ss": 1,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.89,
+      "start": 78.33333333333333,
+      "end": 80.23333333333333,
+      "source": "https://pixabay.com/videos/id-80989/"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 80.235,
+    "end": 83.68,
+    "narration": "魚をすくう網を持ちながら、わざわざ、ハトまで飲みました。",
+    "subtitle": "魚をすくう網を持ちながら、わざわざハトまで飲みました。",
+    "kana": "サカナオ'/_スクウ'/アミ'オ/モチナ'ガラ、ワ'ザワザ、ハ'トマデ/ノミマ'_シタ",
+    "purpose": "たたみかけ2",
+    "references": [
+     "hsw",
+     "bbc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_145199",
+      "ss": 5,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.35,
+       0.55
+      ],
+      "start": 80.23333333333333,
+      "end": 82.06666666666666,
+      "source": "https://pixabay.com/videos/id-145199/"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_46",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.82,
+      "start": 82.06666666666666,
+      "end": 83.86666666666666,
+      "source": "https://www.inaturalist.org/observations/59577465"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 83.88,
+    "end": 87.72,
+    "narration": "3メートルの翼で、やって来た先が、子供の、寝床です。",
+    "subtitle": "3メートルの翼で、やって来た先が子供の寝床です。",
+    "kana": "サンメ'エトルノ/ツバサデ'、ヤッテキ'タ/サキガ'、コドモノ'、ネドコデ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "wk",
+     "esr"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_115",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 83.86666666666666,
+      "end": 85.9,
+      "source": "https://www.inaturalist.org/observations/59577525"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_12",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.02,
+      "start": 85.9,
+      "end": 87.93333333333334,
+      "source": "https://www.inaturalist.org/observations/210145106"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 87.92,
+    "end": 92.453,
+    "narration": "よりによって、じゅっキロの巨体で、自分より小さいヒナを、狙いに行きます。",
+    "subtitle": "よりによって10キロの巨体で、自分より小さいヒナを狙いに行きます。",
+    "kana": "ヨリ'ニヨッテ、ジュ'ッ/キ'ロノ/キョタイデ'、ジブンヨ'リ/チイサ'イ/ヒ'ナオ、ネライニ'/イキマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "wk"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_120",
+      "zoom": [
+       1.25,
+       1.4
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "start": 87.93333333333334,
+      "end": 90.4,
+      "source": "https://www.inaturalist.org/observations/68706931"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_137410",
+      "ss": 3,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.49,
+      "start": 90.4,
+      "end": 92.9,
+      "source": "https://pixabay.com/videos/id-137410/"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 92.903,
+    "end": 96.647,
+    "narration": "それが、口は大きいのに、器は小さい、食いしんぼう、",
+    "subtitle": "それが、口は大きいのに器は小さい食いしん坊、",
+    "kana": "ソレガ'、_クチワ'/オオキ'イノニ、ウツワワ'/チイサ'イ、クイシ'ンボオ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_145199",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "start": 92.9,
+      "end": 95.06666666666666,
+      "source": "https://pixabay.com/videos/id-145199/"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_18",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 2.15,
+      "start": 95.06666666666666,
+      "end": 97.03333333333333,
+      "source": "https://www.inaturalist.org/observations/330772221"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 97.047,
+    "end": 98.285,
+    "narration": "モモイロペリカンです。",
+    "subtitle": "モモイロペリカンです。",
+    "kana": "モモイロペ'リカンデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_0",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.6,
+       0.3
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "モモイロペリカンです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 175
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 97.03333333333333,
+      "end": 99.7,
+      "source": "https://www.inaturalist.org/observations/223582865"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 36.92,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 1.976,
+    "narration": "ペリカンの子供が、キレすぎる。",
+    "subtitle": "ペリカンの子供がキレすぎる。",
+    "kana": "ペリカンノ'/コドモガ'、キレ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_8",
+      "zoom": [
+       1.5,
+       1.58
+      ],
+      "focus": [
+       0.64,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ペリカンの子供が",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "キレすぎる",
+        "x": 0.5,
+        "y": 0.7899999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "tag",
+        "text": "写真：大人のペリカン",
+        "x": 0.32,
+        "y": 0.125
+       }
+      ],
+      "start": 0.0,
+      "end": 2.8666666666666667,
+      "source": "https://www.inaturalist.org/observations/57062465"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.876,
+    "end": 7.548,
+    "narration": "この、口の大きな鳥はペリカンで、親は魚をせっせと運び、ヒナに食べさせます。",
+    "subtitle": "この口の大きな鳥はペリカンで、親は魚をせっせと運び、ヒナに食べさせます。",
+    "kana": "コノ'、_クチノ'/オ'オキナ/トリワ'/ペリカンデ'、オヤ'ワ/サカナオ'/セ'ッセト/ハコビ'、ヒ'ナニ/タベサセマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "gb",
+     "fish"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_137410",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ペリカン",
+        "x": 0.25,
+        "y": 0.2
+       }
+      ],
+      "start": 2.8666666666666667,
+      "end": 5.2,
+      "source": "https://pixabay.com/videos/id-137410/"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_129",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 2.33,
+      "start": 5.2,
+      "end": 7.733333333333333,
+      "source": "https://www.inaturalist.org/observations/329073997"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.728,
+    "end": 12.048,
+    "narration": "食事が終われば、満足して寝そうなものですが、ペリカンのヒナは、違います。",
+    "subtitle": "食事が終われば、満足して寝そうなものですが、ペリカンのヒナは違います。",
+    "kana": "ショクジガ'/オワレ'バ、マ'ンゾク/_シテ'/ネ'ソオナ/モノ'デ_スガ、ペリカンノ'/ヒ'ナワ、チガイマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "gb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_94",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 7.733333333333333,
+      "end": 10.1,
+      "source": "https://www.inaturalist.org/observations/118378965"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_0",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.25
+      ],
+      "at": 2.36,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "写真：大人のペリカン",
+        "x": 0.32,
+        "y": 0.125
+       }
+      ],
+      "start": 10.1,
+      "end": 12.433333333333334,
+      "source": "https://www.inaturalist.org/observations/223582865"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 12.448,
+    "end": 14.005,
+    "narration": "食後に、大暴れ。",
+    "subtitle": "食後に大暴れ。",
+    "kana": "ショクゴニ'、ダイア'バレ",
+    "purpose": "特大テロップ",
+    "references": [
+     "gb"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_372995",
+      "ss": 3,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：若いペリカン",
+        "x": 0.3,
+        "y": 0.125
+       },
+       {
+        "type": "impact",
+        "text": "食後に",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 210
+       },
+       {
+        "type": "impact",
+        "text": "大暴れ",
+        "x": 0.5,
+        "y": 0.73,
+        "size": 250
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 12.433333333333334,
+      "end": 14.7,
+      "source": "https://pixabay.com/videos/id-372995/"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 14.705,
+    "end": 19.303,
+    "narration": "大声で叫びながら、ぐるぐる回り、地面に、自分の頭を、打ちつけます。",
+    "subtitle": "大声で叫びながらぐるぐる回り、地面に自分の頭を打ちつけます。",
+    "kana": "オオゴ'エデ/サケビナ'ガラ、グ'ルグル/マワリ'、ジ'メンニ、ジブンノ'/アタマ'オ、ウ_チツケマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "gb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "petan",
+      "start": 14.7,
+      "end": 17.866666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pe_124",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.42,
+       0.3
+      ],
+      "at": 3.15,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "写真：大人のペリカン",
+        "x": 0.32,
+        "y": 0.125
+       }
+      ],
+      "start": 17.866666666666667,
+      "end": 19.466666666666665,
+      "source": "https://www.inaturalist.org/observations/73979781"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 19.483,
+    "end": 23.269,
+    "narration": "食べさせてもらって、その態度とは、恩知らずにも、程があります。",
+    "subtitle": "食べさせてもらってその態度とは、恩知らずにも程があります。",
+    "kana": "タベ'サセテ/モラッテ'、ソノ'/タ'イドトワ、オンシ'ラズニモ、ホドガ'/アリマ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_80025",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：大人のペリカン",
+        "x": 0.32,
+        "y": 0.125
+       }
+      ],
+      "start": 19.466666666666665,
+      "end": 21.533333333333335,
+      "source": "https://pixabay.com/videos/id-80025/"
+     },
+     {
+      "kind": "gfx",
+      "name": "petan",
+      "at": 2.04,
+      "start": 21.533333333333335,
+      "end": 23.566666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 23.569,
+    "end": 28.721,
+    "narration": "挙げ句の果てに、そのまま気絶することも。なぜ暴れるのかは、はっきり、分かっていません。",
+    "subtitle": "挙げ句の果てに、そのまま気絶することも。なぜ暴れるのかは、はっきり分かっていません。",
+    "kana": "アゲクノ'/ハテ'ニ、ソノ'/ママキ'ゼ_ツ/スル'/コト'モ、ナ'ゼ/アバレル'/ノカワ'、ハッキ'リ、ワカ'ッテ/イマセ'ン",
+    "purpose": "短所2",
+    "references": [
+     "gb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_80989",
+      "ss": 10,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.65,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：大人のペリカン",
+        "x": 0.32,
+        "y": 0.125
+       }
+      ],
+      "start": 23.566666666666666,
+      "end": 25.366666666666667,
+      "source": "https://pixabay.com/videos/id-80989/"
+     },
+     {
+      "kind": "gfx",
+      "name": "pefaint",
+      "at": 1.8,
+      "start": 25.366666666666667,
+      "end": 29.033333333333335,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 29.021,
+    "end": 33.917,
+    "narration": "それが、ご飯のあとに暴れて、勝手に倒れる、手の付けられない、反抗期、",
+    "subtitle": "それが、ご飯の後に暴れて勝手に倒れる手の付けられない反抗期、",
+    "kana": "ソレガ'、ゴ'ハンノ/ア'トニ/アバレテ'、カッテニ'/タオレ'ル、テ'ノ/_ツケラレ'ナイ、ハンコオ'キ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_172616",
+      "ss": 9,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.3,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：大人のペリカン",
+        "x": 0.32,
+        "y": 0.125
+       }
+      ],
+      "start": 29.033333333333335,
+      "end": 31.366666666666667,
+      "source": "https://pixabay.com/videos/id-172616/"
+     },
+     {
+      "kind": "gfx",
+      "name": "pefaint",
+      "at": 2.34,
+      "start": 31.366666666666667,
+      "end": 34.233333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 34.217,
+    "end": 35.721,
+    "narration": "ペリカンの、ヒナです。",
+    "subtitle": "ペリカンのヒナです。",
+    "kana": "ペリカンノ'、ヒ'ナデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pe_8",
+      "zoom": [
+       1.55,
+       1.7
+      ],
+      "focus": [
+       0.64,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ペリカンの",
+        "x": 0.5,
+        "y": 0.66,
+        "size": 170
+       },
+       {
+        "type": "impact",
+        "text": "ヒナです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 200
+       },
+       {
+        "type": "tag",
+        "text": "写真：大人のペリカン",
+        "x": 0.32,
+        "y": 0.125
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 34.233333333333334,
+      "end": 36.93333333333333,
+      "source": "https://www.inaturalist.org/observations/57062465"
+     }
+    ]
+   }
+  ]
+ }
+}
