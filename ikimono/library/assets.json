@@ -13510,5 +13510,17 @@
   "species": "Athene cunicularia",
   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180722861/original.jpg",
   "sha1": "c0250c54f785b0d24cbbbb7f7e20d6a92b970a74"
+ },
+ "ox_5": {
+  "file": "ox_5.jpg",
+  "kind": "photo",
+  "author": "Braden J. Judson",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_url": "https://www.inaturalist.org/observations/121313121",
+  "title": "Strix nebulosa obs 121313121",
+  "species": "Strix nebulosa",
+  "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205267313/original.jpg",
+  "sha1": "62510b2288290789f41a5e22da91b604c3a57b42"
  }
 }
