@@ -1,0 +1,1663 @@
+{
+ "main": {
+  "duration": 101.84,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.104,
+    "narration": "ラクダの口説き方が、キモすぎる。",
+    "subtitle": "ラクダの口説き方がキモすぎる。",
+    "kana": "ラクダノ'/クドキ'カタガ、キモスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_133",
+      "zoom": [
+       1.2,
+       1.27
+      ],
+      "focus": [
+       0.46,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ラクダの口説き方が",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "キモすぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 240,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.0,
+      "source": "https://www.inaturalist.org/observations/106195659"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.004,
+    "end": 10.385,
+    "narration": "この、間抜けな顔の生き物は、ヒトコブラクダと言い、コブの中身は水ではなく、最大、約、36キロの脂肪です。",
+    "subtitle": "この間抜けな顔の生き物はヒトコブラクダと言い、コブの中身は水ではなく、最大約36キロの脂肪です。",
+    "kana": "コノ'、マヌケナ'/カオノ'/イキ'モノワ、_ヒトコブラ'クダト/イイ'、コブ'ノ/ナカ'ミワ/ミズデワナク'、サイダイ'、ヤ'ク、サ'ンジュウ/ロッ'キロノ/シボオデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "ng"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_112039",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ヒトコブラクダ",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 3.0,
+      "end": 5.5,
+      "source": "https://pixabay.com/videos/id-112039/"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_0",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 2.5,
+      "start": 5.5,
+      "end": 7.7,
+      "source": "https://www.inaturalist.org/observations/65803331"
+     },
+     {
+      "kind": "gfx",
+      "name": "rhump",
+      "at": 4.69,
+      "start": 7.7,
+      "end": 10.566666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 10.565,
+    "end": 15.301,
+    "narration": "喉が渇いていれば、100リットル以上の水を、たった、13分で飲み干します。",
+    "subtitle": "喉が渇いていれば、100リットル以上の水をたった13分で飲み干します。",
+    "kana": "ノ'ドガ/カワ'イテ/イレ'バ、ヒャクリ'ットル/イ'ジョオノ/ミズオ'、タッタ'、ジュウ'/サン'プンデ/ノミホシマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ng"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_83599",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 10.566666666666666,
+      "end": 12.633333333333333,
+      "source": "https://pixabay.com/videos/id-83599/"
+     },
+     {
+      "kind": "gfx",
+      "name": "rdrink",
+      "at": 2.06,
+      "start": 12.633333333333333,
+      "end": 15.466666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 15.481,
+    "end": 18.596,
+    "narration": "背中には最大、270キロの荷物を乗せられます。",
+    "subtitle": "背中には最大270キロの荷物を乗せられます。",
+    "kana": "セナカニワ'/サイダイ'、ニヒャク'/ナナジュッ'キロノ/ニ'モツオ/ノセラレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ls"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_112040",
+      "ss": 2,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 15.466666666666667,
+      "end": 17.3,
+      "source": "https://pixabay.com/videos/id-112040/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_112043",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "at": 1.81,
+      "start": 17.3,
+      "end": 18.766666666666666,
+      "source": "https://pixabay.com/videos/id-112043/"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 18.776,
+    "end": 23.651,
+    "narration": "見た目はのんびりですが、急げば、時速、約、67キロで走ります。",
+    "subtitle": "見た目はのんびりですが、急げば時速約67キロで走ります。",
+    "kana": "ミタメワ'/ノンビ'リデ_スガ、イソ'ゲバ、ジソク'、ヤ'ク、ロクジュウ'/ナナ'キロデ/ハシリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ls"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_127",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 18.766666666666666,
+      "end": 20.8,
+      "source": "https://www.inaturalist.org/observations/67720143"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_66",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 2.02,
+      "start": 20.8,
+      "end": 22.3,
+      "source": "https://www.inaturalist.org/observations/336976755"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_112040",
+      "ss": 10,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 3.54,
+      "start": 22.3,
+      "end": 23.833333333333332,
+      "source": "https://pixabay.com/videos/id-112040/"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 23.831,
+    "end": 28.94,
+    "narration": "砂漠では頼れるラクダですが、恋の季節になったオスは、絶対に近寄りたくない姿になります。",
+    "subtitle": "砂漠では頼れるラクダですが、恋の季節になったオスは、絶対に近寄りたくない姿になります。",
+    "kana": "サバクデワ'/タヨレ'ル/ラクダデ'_スガ、コ'イノ/キ'セツニ/ナ'ッタ/オス'ワ、ゼッタイニ'/_チカヨリタク'ナイ/ス'ガタニ/ナリマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "ivis"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_27",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 23.833333333333332,
+      "end": 25.766666666666666,
+      "source": "https://www.inaturalist.org/observations/49054480"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_134296",
+      "ss": 2,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.93,
+      "start": 25.766666666666666,
+      "end": 27.8,
+      "source": "https://pixabay.com/videos/id-134296/"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_18",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.35,
+       0.45
+      ],
+      "at": 3.97,
+      "start": 27.8,
+      "end": 29.333333333333332,
+      "source": "https://www.inaturalist.org/observations/271260180"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 29.34,
+    "end": 31.719,
+    "narration": "口から、謎の袋が、出る。",
+    "subtitle": "口から謎の袋が出る。",
+    "kana": "_クチカラ'、ナゾノ'/_フクロ'ガ、デ'ル",
+    "purpose": "特大テロップ1",
+    "references": [
+     "sdc",
+     "ivis"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_12",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.7,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "口から謎の袋が出る",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 185
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 29.333333333333332,
+      "end": 32.43333333333333,
+      "source": "https://www.inaturalist.org/observations/256872565"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 32.419,
+    "end": 38.328,
+    "narration": "これは、ドゥラと呼ばれる、口の奥の柔らかい部分で、空気でふくらませて、横から、デロンと垂らします。",
+    "subtitle": "これはドゥラと呼ばれる、口の奥の柔らかい部分で、空気でふくらませて、横からデロンと垂らします。",
+    "kana": "コレワ'、ドゥラト'/ヨバレル'、_クチノ'/オ'クノ/ヤワラカ'イ/ブ'ブンデ、ク'ウキデ/_フクラマセ'テ、ヨコカラ'、デ'/ロ'ント/タラシマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "sdc",
+     "dul",
+     "wc",
+     "ivis"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_97",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 32.43333333333333,
+      "end": 34.13333333333333,
+      "source": "https://www.inaturalist.org/observations/68834547"
+     },
+     {
+      "kind": "gfx",
+      "name": "rdulla",
+      "at": 1.7,
+      "start": 34.13333333333333,
+      "end": 37.166666666666664,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_116",
+      "zoom": [
+       1.35,
+       1.5
+      ],
+      "focus": [
+       0.62,
+       0.45
+      ],
+      "at": 4.75,
+      "start": 37.166666666666664,
+      "end": 38.5,
+      "source": "https://www.inaturalist.org/observations/106195716"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 38.508,
+    "end": 41.655,
+    "narration": "恋の季節に、これを見せるとは、普通に、キモいです。",
+    "subtitle": "恋の季節にこれを見せるとは、普通にキモいです。",
+    "kana": "コ'イノ/キ'セツニ、コレオ'/ミセ'ルトワ、_フツウニ'、キモ'イデ_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_241694",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 38.5,
+      "end": 40.2,
+      "source": "https://pixabay.com/videos/id-241694/"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_26",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.3,
+       0.4
+      ],
+      "at": 1.68,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "普通にキモい",
+        "at": 0.35,
+        "x": 0.75,
+        "y": 0.26,
+        "size": 140
+       }
+      ],
+      "start": 40.2,
+      "end": 42.0,
+      "source": "https://www.inaturalist.org/observations/49054480"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 42.005,
+    "end": 48.554,
+    "narration": "しかも、ゴボゴボとうなりながら、15分から30分おきに、一日中。そのうえ口からは、泡まで吹きます。",
+    "subtitle": "しかもゴボゴボとうなりながら、15分から30分おきに一日中。そのうえ口からは、泡まで吹きます。",
+    "kana": "_シカ'モ、ゴ'ボゴボト/ウナリナ'ガラ、ジュウ'/ゴ'フンカラ/サンジュップン'オキニ、イチニチジュウ'、ソノウエ'/_クチカラワ'、アワ'マデ/_フキマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "ivis",
+     "sdc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_107",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.3,
+       0.3
+      ],
+      "start": 42.0,
+      "end": 44.56666666666667,
+      "source": "https://www.inaturalist.org/observations/73646823"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_63",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "at": 2.56,
+      "start": 44.56666666666667,
+      "end": 46.7,
+      "source": "https://www.inaturalist.org/observations/331549104"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_134296",
+      "ss": 9,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 4.71,
+      "start": 46.7,
+      "end": 48.733333333333334,
+      "source": "https://pixabay.com/videos/id-134296/"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 48.734,
+    "end": 51.891,
+    "narration": "求愛の声というより、排水口が、詰まった音です。",
+    "subtitle": "求愛の声というより、排水口が詰まった音です。",
+    "kana": "キュウアイノ'/コ'エト/イウヨリ'、ハイスイコオガ'、ツマ'ッタ/オト'デ_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_116",
+      "zoom": [
+       1.35,
+       1.5
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 48.733333333333334,
+      "end": 50.5,
+      "source": "https://www.inaturalist.org/observations/106195716"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_112039",
+      "ss": 8,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 1.75,
+      "start": 50.5,
+      "end": 52.233333333333334,
+      "source": "https://pixabay.com/videos/id-112039/"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 52.241,
+    "end": 57.084,
+    "narration": "仕上げに、しっぽへオシッコをかけ、パタパタ振って、自分の腰に、まき散らします。",
+    "subtitle": "仕上げに、しっぽへオシッコをかけ、パタパタ振って自分の腰にまき散らします。",
+    "kana": "シアゲニ'、シッポ'エ/オシ'ッコオ/カケ'、パ'タパタ/フッテ'、ジブンノ'/コシニ'、マ_キチラシマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "ivis"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_65",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 52.233333333333334,
+      "end": 53.6,
+      "source": "https://www.inaturalist.org/observations/254485000"
+     },
+     {
+      "kind": "gfx",
+      "name": "rtail",
+      "at": 1.36,
+      "start": 53.6,
+      "end": 55.96666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_134",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.62,
+       0.5
+      ],
+      "at": 3.72,
+      "start": 55.96666666666667,
+      "end": 57.266666666666666,
+      "source": "https://www.inaturalist.org/observations/145829351"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 57.264,
+    "end": 59.941,
+    "narration": "香水のつもりでしょうが、バチクソ、臭いです。",
+    "subtitle": "香水のつもりでしょうが、バチクソ臭いです。",
+    "kana": "コオスイノ'/ツモリデショオガ'、バ'_チ/クソ'、_クサ'イデ_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_61",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 57.266666666666666,
+      "end": 58.766666666666666,
+      "source": "https://www.inaturalist.org/observations/108648958"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_24",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.51,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "激臭",
+        "at": 0.3,
+        "x": 0.76,
+        "y": 0.26,
+        "size": 150
+       }
+      ],
+      "start": 58.766666666666666,
+      "end": 60.3,
+      "source": "https://www.inaturalist.org/observations/202115784"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 60.291,
+    "end": 67.139,
+    "narration": "さらに、頭の後ろからも、強い匂いの汁を出します。口も、頭も、腰も汚して、何をしているのかと言うと。",
+    "subtitle": "さらに頭の後ろからも強い匂いの汁を出します。口も、頭も、腰も汚して、何をしているのかと言うと。",
+    "kana": "サ'ラニ、アタマ'ノ/ウシロカラモ'、ツヨ'イ/ニオ'イノ/シ'ルオ/ダシマ'_ス、_クチモ'、アタマ'モ、コシモ'/ヨゴ_シテ'、ナ'ニオ/_シテ'/イル'/ノカト'/イウト'",
+    "purpose": "短所4",
+    "references": [
+     "ivis"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_241694",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 60.3,
+      "end": 62.9,
+      "source": "https://pixabay.com/videos/id-241694/"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_18",
+      "zoom": [
+       1.45,
+       1.6
+      ],
+      "focus": [
+       0.25,
+       0.4
+      ],
+      "at": 2.61,
+      "start": 62.9,
+      "end": 65.36666666666666,
+      "source": "https://www.inaturalist.org/observations/271260180"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_97",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 5.07,
+      "start": 65.36666666666666,
+      "end": 67.53333333333333,
+      "source": "https://www.inaturalist.org/observations/68834547"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 67.539,
+    "end": 69.011,
+    "narration": "これで、求愛中。",
+    "subtitle": "これで求愛中。",
+    "kana": "コレデ'、キュウアイチュウ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "ivis",
+     "wc"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_133",
+      "zoom": [
+       1.4,
+       1.6
+      ],
+      "focus": [
+       0.46,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "これで求愛中",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 240
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 67.53333333333333,
+      "end": 69.7,
+      "source": "https://www.inaturalist.org/observations/106195659"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 69.711,
+    "end": 73.882,
+    "narration": "ライバルに力も見せつけますが、結局、全体的に、汚いだけです。",
+    "subtitle": "ライバルに力も見せつけますが、結局、全体的に汚いだけです。",
+    "kana": "ラ'イバルニ/_チカラ'モ/ミセ_ツケマ'_スガ、ケッキョク'、ゼンタイ'テキニ、_キタナ'イダケデ_ス",
+    "purpose": "悪口4",
+    "references": [
+     "ivis",
+     "wc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_83599",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 69.7,
+      "end": 71.73333333333333,
+      "source": "https://pixabay.com/videos/id-83599/"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_96",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "at": 2.03,
+      "start": 71.73333333333333,
+      "end": 74.23333333333333,
+      "source": "https://www.inaturalist.org/observations/68834547"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 74.232,
+    "end": 78.467,
+    "narration": "最大、36キロのコブより、口の袋のほうが、目立っています。",
+    "subtitle": "最大36キロのコブより、口の袋のほうが目立っています。",
+    "kana": "サイダイ'、サ'ンジュウ/ロッ'キロノ/コブ'ヨリ、_クチノ'/_フクロ'ノ/ホ'オガ、メダ'ッテ/イマ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "ng",
+     "sdc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_51",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "start": 74.23333333333333,
+      "end": 76.53333333333333,
+      "source": "https://www.inaturalist.org/observations/19559996"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_3",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.7,
+       0.5
+      ],
+      "at": 2.31,
+      "start": 76.53333333333333,
+      "end": 78.66666666666667,
+      "source": "https://www.inaturalist.org/observations/65803331"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 78.667,
+    "end": 83.211,
+    "narration": "100リットルの水を飲める砂漠の達人が、自分の腰を、オシッコまみれにします。",
+    "subtitle": "100リットルの水を飲める砂漠の達人が、自分の腰をオシッコまみれにします。",
+    "kana": "ヒャクリ'ットルノ/ミズオ'/ノメ'ル/サバクノ'/タツジンガ'、ジブンノ'/コシオ'、オシッコ'マミレニ/シマ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "ng",
+     "ivis"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_83599",
+      "ss": 11,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 78.66666666666667,
+      "end": 81.13333333333334,
+      "source": "https://pixabay.com/videos/id-83599/"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_134",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.62,
+       0.55
+      ],
+      "at": 2.47,
+      "start": 81.13333333333334,
+      "end": 83.4,
+      "source": "https://www.inaturalist.org/observations/145829351"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 83.411,
+    "end": 88.061,
+    "narration": "270キロを運べる力も、この匂いでは、誰も、頼みたくありません。",
+    "subtitle": "270キロを運べる力も、この匂いでは誰も頼みたくありません。",
+    "kana": "ニヒャク'/ナナジュッ'キロオ/ハコベル'/_チカラ'モ、コノ'/ニオ'イデワ、ダ'レモ、タノミタ'ク/アリマセ'ン",
+    "purpose": "たたみかけ3",
+    "references": [
+     "ls",
+     "ivis"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_112043",
+      "ss": 2,
+      "zoom": [
+       1.25,
+       1.3
+      ],
+      "focus": [
+       0.4,
+       0.6
+      ],
+      "start": 83.4,
+      "end": 85.83333333333333,
+      "source": "https://pixabay.com/videos/id-112043/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_217298",
+      "ss": 20,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.42,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：フタコブラクダ",
+        "size": 40,
+        "x": 0.146,
+        "y": 0.075
+       }
+      ],
+      "start": 85.83333333333333,
+      "end": 88.26666666666667,
+      "source": "https://pixabay.com/videos/id-217298/"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 88.261,
+    "end": 93.648,
+    "narration": "よりによって、時速67キロで走れる体を持ちながら、努力の方向が、おかしいです。",
+    "subtitle": "よりによって時速67キロで走れる体を持ちながら、努力の方向がおかしいです。",
+    "kana": "ヨリ'ニヨッテ、ジソク'/ロクジュウ'/ナナ'キロデ/ハシレ'ル/カラダオ'/モチナ'ガラ、ド'リョクノ/ホオコオガ'、オカシ'イデ_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "ls"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_66",
+      "zoom": [
+       1.25,
+       1.4
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "start": 88.26666666666667,
+      "end": 91.16666666666667,
+      "source": "https://www.inaturalist.org/observations/336976755"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_27",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.92,
+      "start": 91.16666666666667,
+      "end": 94.1,
+      "source": "https://www.inaturalist.org/observations/49054480"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 94.098,
+    "end": 98.909,
+    "narration": "それが、袋と、泡と、オシッコで愛を語る、砂漠の、不審者、",
+    "subtitle": "それが、袋と泡とオシッコで愛を語る砂漠の不審者、",
+    "kana": "ソレガ'、_フクロ'ト、アワ'ト、オシ'ッコデ/ア'イオ/カタル'、サバクノ'、_フシンシャ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_112039",
+      "ss": 6,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 94.1,
+      "end": 96.8,
+      "source": "https://pixabay.com/videos/id-112039/"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_18",
+      "zoom": [
+       1.35,
+       1.5
+      ],
+      "focus": [
+       0.3,
+       0.45
+      ],
+      "at": 2.71,
+      "start": 96.8,
+      "end": 99.3,
+      "source": "https://www.inaturalist.org/observations/271260180"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 99.309,
+    "end": 100.439,
+    "narration": "ヒトコブラクダです。",
+    "subtitle": "ヒトコブラクダです。",
+    "kana": "_ヒトコブラ'クダデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_20",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ヒトコブラクダです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 195
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 99.3,
+      "end": 101.83333333333333,
+      "source": "https://www.inaturalist.org/observations/271260180"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 34.31,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.179,
+    "narration": "ラクダの怒り方が、汚すぎる。",
+    "subtitle": "ラクダの怒り方が汚すぎる。",
+    "kana": "ラクダノ'/オコリ'カタガ、_キタナスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_12",
+      "zoom": [
+       1.1,
+       1.16
+      ],
+      "focus": [
+       0.72,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ラクダの怒り方が",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "汚すぎる",
+        "x": 0.5,
+        "y": 0.7899999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.066666666666667,
+      "source": "https://www.inaturalist.org/observations/256872565"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.079,
+    "end": 8.007,
+    "narration": "この、眠そうな顔の生き物はラクダで、怒らせると、口から何かを、吹きかけてきます。",
+    "subtitle": "この眠そうな顔の生き物はラクダで、怒らせると口から何かを吹きかけてきます。",
+    "kana": "コノ'、ネム'ソオナ/カオノ'/イキ'モノワ/ラクダデ'、オコラセ'ルト、_クチカラ'/ナ'ニカオ、_フキカケ'テ/キマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "ngp"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_134296",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ラクダ",
+        "x": 0.24,
+        "y": 0.2
+       }
+      ],
+      "start": 3.066666666666667,
+      "end": 5.366666666666666,
+      "source": "https://pixabay.com/videos/id-134296/"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_133",
+      "zoom": [
+       1.35,
+       1.5
+      ],
+      "focus": [
+       0.46,
+       0.45
+      ],
+      "at": 2.3,
+      "start": 5.366666666666666,
+      "end": 8.2,
+      "source": "https://www.inaturalist.org/observations/106195659"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.187,
+    "end": 12.165,
+    "narration": "一見、ツバに見えますが、そんな、生やさしい物ではありません。",
+    "subtitle": "一見ツバに見えますが、そんな生やさしい物ではありません。",
+    "kana": "イッケン'、ツ'バニ/ミエマ'_スガ、ソンナ'、ナマヤサシ'イ/モノデワアリマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "nova"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_18",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.3,
+       0.45
+      ],
+      "start": 8.2,
+      "end": 10.366666666666667,
+      "source": "https://www.inaturalist.org/observations/271260180"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_227961",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.19,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：フタコブラクダ",
+        "size": 40,
+        "x": 0.266,
+        "y": 0.185
+       }
+      ],
+      "start": 10.366666666666667,
+      "end": 12.566666666666666,
+      "source": "https://pixabay.com/videos/id-227961/"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 12.565,
+    "end": 13.536,
+    "narration": "胃の中身でした。",
+    "subtitle": "胃の中身でした。",
+    "kana": "イノ'/ナカ'ミデ_シタ",
+    "purpose": "特大テロップ",
+    "references": [
+     "nova"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_20",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.42,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "胃の中身",
+        "x": 0.5,
+        "y": 0.63,
+        "size": 220
+       },
+       {
+        "type": "impact",
+        "text": "でした",
+        "x": 0.5,
+        "y": 0.73,
+        "size": 220
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 12.566666666666666,
+      "end": 14.233333333333333,
+      "source": "https://www.inaturalist.org/observations/271260180"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 14.236,
+    "end": 18.311,
+    "narration": "胃から戻した食べ物にツバを混ぜて、おびやかしてきた相手に、まとめて浴びせます。",
+    "subtitle": "胃から戻した食べ物にツバを混ぜて、おびやかしてきた相手にまとめて浴びせます。",
+    "kana": "イカラ'/モド'_シタ/タベモ'ノニ/ツ'バオ/マゼ'テ、オビヤカ'_シテ/キ'タ/アイテ'ニ、マトメテ'/アビセマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "nova",
+     "ngp"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_107",
+      "zoom": [
+       1.6,
+       1.75
+      ],
+      "focus": [
+       0.27,
+       0.25
+      ],
+      "start": 14.233333333333333,
+      "end": 15.4,
+      "source": "https://www.inaturalist.org/observations/73646823"
+     },
+     {
+      "kind": "gfx",
+      "name": "rspit",
+      "at": 1.15,
+      "start": 15.4,
+      "end": 18.5,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 18.491,
+    "end": 21.403,
+    "narration": "不満があるにしても、伝え方が、汚すぎます。",
+    "subtitle": "不満があるにしても、伝え方が汚すぎます。",
+    "kana": "フマンガ'/アルニ'/_シテモ'、_ツタエ'カタガ、_キタナスギマ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_112039",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 18.5,
+      "end": 20.1,
+      "source": "https://pixabay.com/videos/id-112039/"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_116",
+      "zoom": [
+       1.35,
+       1.5
+      ],
+      "focus": [
+       0.62,
+       0.45
+      ],
+      "at": 1.61,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "無礼",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 170
+       }
+      ],
+      "start": 20.1,
+      "end": 21.7,
+      "source": "https://www.inaturalist.org/observations/106195716"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 21.703,
+    "end": 26.865,
+    "narration": "吐く前には、ほほが、ぷくっとふくらむとされ、それを見たら、とにかく、逃げてください。",
+    "subtitle": "吐く前には、頬がぷくっとふくらむとされ、それを見たら、とにかく逃げてください。",
+    "kana": "ハ'ク/マ'エニワ、ホ'ホガ、_プク'ット/_フクラムト'/サレ'、ソレオ'/ミ'タラ、ト'ニカク、ニゲ'テ/クダサ'イ",
+    "purpose": "短所2",
+    "references": [
+     "sig"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rcheek",
+      "start": 21.7,
+      "end": 24.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "rk_3",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.62,
+       0.5
+      ],
+      "at": 3.0,
+      "start": 24.7,
+      "end": 27.166666666666668,
+      "source": "https://www.inaturalist.org/observations/65803331"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 27.165,
+    "end": 32.072,
+    "narration": "それが、眠そうな顔をして、昼ご飯を吹きかける、砂漠いちの、ぶれいもの、",
+    "subtitle": "それが、眠そうな顔をして昼ご飯を吹きかける砂漠一の無礼者、",
+    "kana": "ソレガ'、ネム'ソオナ/カオオ'/_シテ'、ヒル'/ゴ'ハンオ/_フキカケ'ル、サバク'/イ'チノ、ブレイモノ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_112040",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 27.166666666666668,
+      "end": 29.766666666666666,
+      "source": "https://pixabay.com/videos/id-112040/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_134296",
+      "ss": 9,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 2.6,
+      "start": 29.766666666666666,
+      "end": 32.36666666666667,
+      "source": "https://pixabay.com/videos/id-134296/"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 32.372,
+    "end": 33.108,
+    "narration": "ラクダです。",
+    "subtitle": "ラクダです。",
+    "kana": "ラクダデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "rk_12",
+      "zoom": [
+       1.2,
+       1.32
+      ],
+      "focus": [
+       0.74,
+       0.33
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ラクダです",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 190
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 32.36666666666667,
+      "end": 34.3,
+      "source": "https://www.inaturalist.org/observations/256872565"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "ng": {
+  "title": "Arabian camel",
+  "url": "https://www.nationalgeographic.com/animals/mammals/facts/arabian-camel",
+  "publisher": "National Geographic",
+  "facts": [
+   "コブには最大80ポンド(約36kg)の脂肪をためる",
+   "のどが渇いていれば30ガロン(約114L)の水を13分で飲む"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ls": {
+  "title": "Camels: Facts, Types & Pictures",
+  "url": "https://www.livescience.com/27503-camels.html",
+  "publisher": "Live Science",
+  "facts": [
+   "ヒトコブラクダは170〜270kgの荷物を背中で運べる",
+   "急げば時速約67kmで走る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sdc": {
+  "title": "Extant Camels: Reproduction",
+  "url": "https://ielc.libguides.com/sdzg/factsheets/extantcamels/reproduction",
+  "publisher": "San Diego Zoo Wildlife Alliance",
+  "facts": [
+   "発情期のオスは軟口蓋の袋(ドゥラ)を口の横から出し、ゴボゴボという低い声を出す"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ivis": {
+  "title": "Reproductive physiology in camels",
+  "url": "https://www.ivis.org/library/recent-advances-camelid-reproduction/reproductive-physiology-male-and-female-camels?page=5",
+  "publisher": "IVIS",
+  "facts": [
+   "ヒトコブラクダのオスは軟口蓋を15〜30分おきに一日中出す",
+   "口から泡を吹く",
+   "尿をしっぽにつけ、振って腰にまき散らす",
+   "後頭部の腺から匂いの強い分泌液が出る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "dul": {
+  "title": "Dulla (soft palate) study in dromedaries",
+  "url": "https://jvr.ut.ac.ir/article_25992.html?lang=en",
+  "publisher": "Journal of Veterinary Research",
+  "facts": [
+   "発情期、吐く息の空気が軟口蓋の袋に入ってふくらみ、オスだけが口の横から外へ出す"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "wc": {
+  "title": "Camel",
+  "url": "https://en.wikipedia.org/wiki/Camel",
+  "publisher": "Wikipedia",
+  "facts": [
+   "オスはドゥラを出して、優位を示し、メスを引きつける"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ngp": {
+  "title": "Camels have a weird mouth",
+  "url": "https://www.nationalgeographic.com/animals/article/camels-cactus-mouth-papillae-animals",
+  "publisher": "National Geographic",
+  "facts": [
+   "おびやかされるとツバを吐く"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nova": {
+  "title": "Defensive Vomiting",
+  "url": "https://www.pbs.org/wgbh/nova/nature/defensive-vomiting.html",
+  "publisher": "PBS NOVA",
+  "facts": [
+   "ラクダのツバは、唾液と胃から戻した中身が混ざった物"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sig": {
+  "title": "Do Camels Spit?",
+  "url": "https://scienceinsights.org/do-camels-spit-the-truth-about-this-defense-mechanism/",
+  "publisher": "ScienceInsights",
+  "facts": [
+   "吐く前に頬がふくらむ"
+  ],
+  "confidence": "low",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

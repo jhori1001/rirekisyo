@@ -1,0 +1,98 @@
+{
+ "pid": "020_camel",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "020_camel-main",
+   "type": "regularVideo",
+   "title": "ラクダの口説き方がキモすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/020_camel/main.mp4",
+    "bytes": 48681164,
+    "sha256": "d94948546823ffa02ec4ee2c04691752ecafdfe28b94d432afbaa19ec45fc63a"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/020_camel/thumbnail_01.png",
+    "bytes": 1097517,
+    "sha256": "1ef396f772be7d7404b443846984a15b34f310bcf8255806536aba9f3d3bbb8b"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/020_camel/description.txt",
+   "description": "100リットル以上の水を13分で飲み、270キロの荷物を運ぶ砂漠の働き者、ヒトコブラクダ。\nところが恋の季節になったオスは、口から謎の袋を垂らし、泡を吹き、しっぽで自分の腰にオシッコをまき散らします。\nこれで求愛中です。\n\n※この行動には、ほかのオスへの威嚇や力の誇示の意味もあるとされます。口から出る袋は「ドゥラ」と呼ばれ、口の奥の柔らかい部分(軟口蓋)がふくらんだもので、ヒトコブラクダのオスの特徴です。実写には一部フタコブラクダの映像が入っており、その場面には画面に表示しています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ラクダ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ラクダ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "020_camel-shorts",
+   "type": "short",
+   "title": "ラクダの怒り方が汚すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/020_camel/shorts.mp4",
+    "bytes": 15767191,
+    "sha256": "38ec50307cf420ad8c13f3754b633dca079ef38b9d69eed728d5f678b15a10f3"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/020_camel/description_shorts.txt",
+   "description": "ラクダが怒って飛ばしてくるのは、ただのツバではありません。胃から戻した食べ物が混ざっています。\n\n※いつも吐くわけではなく、嫌なことをされた時や身を守る時の行動です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ラクダ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ラクダ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "020_camel-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/020_camel/shorts.mp4",
+    "bytes": 15767191,
+    "sha256": "38ec50307cf420ad8c13f3754b633dca079ef38b9d69eed728d5f678b15a10f3"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/020_camel/cover_shorts.png",
+    "bytes": 2619245,
+    "sha256": "08d8396b5f35244e9c5e7251f00f2988e55dde24fb5a0d656dd3b98234cd96df"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/020_camel/caption_sns.txt",
+   "caption": "ラクダの怒り方が汚すぎる\n\nラクダが怒って飛ばしてくるのは、ただのツバではありません。胃から戻した食べ物が混ざっています。\n\n※いつも吐くわけではなく、嫌なことをされた時や身を守る時の行動です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ラクダ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "020_camel-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/020_camel/shorts.mp4",
+    "bytes": 15767191,
+    "sha256": "38ec50307cf420ad8c13f3754b633dca079ef38b9d69eed728d5f678b15a10f3"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/020_camel/cover_shorts.png",
+    "bytes": 2619245,
+    "sha256": "08d8396b5f35244e9c5e7251f00f2988e55dde24fb5a0d656dd3b98234cd96df"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/020_camel/caption_sns.txt",
+   "caption": "ラクダの怒り方が汚すぎる\n\nラクダが怒って飛ばしてくるのは、ただのツバではありません。胃から戻した食べ物が混ざっています。\n\n※いつも吐くわけではなく、嫌なことをされた時や身を守る時の行動です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ラクダ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}
