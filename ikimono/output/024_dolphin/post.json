@@ -1,0 +1,98 @@
+{
+ "pid": "024_dolphin",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "024_dolphin-main",
+   "type": "regularVideo",
+   "title": "イルカの性格が悪すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/024_dolphin/main.mp4",
+    "bytes": 38073418,
+    "sha256": "6797bc082b96215194460c98b16492e6b50e48384666a349cfdba687d8341957"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/024_dolphin/thumbnail_01.png",
+    "bytes": 1580992,
+    "sha256": "e9c24aff906e06289eddbf35f6dcb34e8bbd5d5d61774958beae9518b4ecc6b7"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/024_dolphin/description.txt",
+   "description": "20年以上離れた仲間の声を覚え、時速約29キロで泳ぐ、水族館の人気者イルカ。\nところが水族館の姿からは想像できない野生での行いが、だいぶひどいです。\n食べもしない相手に体当たり、子イルカにまで手を出す。笑顔の裏側を解説しました。\n\n※ネズミイルカと子イルカの話は、スコットランド北東の海で調べた結果です。約6割という数字は、見つかった亡きがらについての研究者の話で、海にいるネズミイルカ全体の割合ではありません。イルカの行動には地域や群れで差があり、すべてのイルカが同じことをするわけではありません。オスが組んでメスを連れ回す話は、オーストラリアのシャーク湾にいる近い仲間(ミナミハンドウイルカ)の研究です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#イルカ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "イルカ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "024_dolphin-shorts",
+   "type": "short",
+   "title": "イルカのフグ遊びがひどすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/024_dolphin/shorts.mp4",
+    "bytes": 13093268,
+    "sha256": "dbff52e44bf09f161439056c64dc36430a9751a27e4a16c74d203530f6436327"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/024_dolphin/description_shorts.txt",
+   "description": "若いイルカが、毒を持つフグをそっとくわえて仲間に回す様子がテレビ番組で撮影されました。毒で酔っているという説もありましたが、疑う研究者もいて、理由ははっきりしていません。\n\n※フグの場面はアニメで再現しています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#イルカ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "イルカ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "024_dolphin-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/024_dolphin/shorts.mp4",
+    "bytes": 13093268,
+    "sha256": "dbff52e44bf09f161439056c64dc36430a9751a27e4a16c74d203530f6436327"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/024_dolphin/cover_shorts.png",
+    "bytes": 2648048,
+    "sha256": "fcf7848e9a7d8e9ca87a1d97073c196247a3e8a1aceafeba30cd9a524f65f34f"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/024_dolphin/caption_sns.txt",
+   "caption": "イルカのフグ遊びがひどすぎる\n\n若いイルカが、毒を持つフグをそっとくわえて仲間に回す様子がテレビ番組で撮影されました。毒で酔っているという説もありましたが、疑う研究者もいて、理由ははっきりしていません。\n\n※フグの場面はアニメで再現しています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#イルカ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "024_dolphin-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/024_dolphin/shorts.mp4",
+    "bytes": 13093268,
+    "sha256": "dbff52e44bf09f161439056c64dc36430a9751a27e4a16c74d203530f6436327"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/024_dolphin/cover_shorts.png",
+    "bytes": 2648048,
+    "sha256": "fcf7848e9a7d8e9ca87a1d97073c196247a3e8a1aceafeba30cd9a524f65f34f"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/024_dolphin/caption_sns.txt",
+   "caption": "イルカのフグ遊びがひどすぎる\n\n若いイルカが、毒を持つフグをそっとくわえて仲間に回す様子がテレビ番組で撮影されました。毒で酔っているという説もありましたが、疑う研究者もいて、理由ははっきりしていません。\n\n※フグの場面はアニメで再現しています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#イルカ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

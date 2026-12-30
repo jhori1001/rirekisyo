@@ -1,0 +1,114 @@
+{
+ "rspb": {
+  "title": "Hedgehog facts",
+  "url": "https://www.rspb.org.uk/birds-and-wildlife/hedgehog",
+  "publisher": "RSPB",
+  "facts": [
+   "針は5000〜7000本、中は空洞",
+   "一晩に約2km動く",
+   "夜に歩いて虫などを食べる",
+   "敵が来ると丸まって針で身を守る",
+   "冬眠中の心拍は1分間190回から20回に下がる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "wlo": {
+  "title": "European Hedgehog Behaviour - Self-Anointing",
+  "url": "https://www.wildlifeonline.me.uk/animals/article/european-hedgehog-behaviour-self-anointing",
+  "publisher": "Wildlife Online",
+  "facts": [
+   "泡のツバを作り、体をねじって舌で針に塗る",
+   "蒸留水で始めた例もあり、何が引き金かは分かっていない",
+   "犬のフンを針に塗った例がある",
+   "匂いを隠す、匂いで仲間に知らせるなどの説があるが、すべてを説明できるものはない"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nwf": {
+  "title": "Meet the Hedgehog",
+  "url": "https://www.nwf.org/Magazines/National-Wildlife/2005/Meet-the-Hedgehog",
+  "publisher": "National Wildlife Federation",
+  "facts": [
+   "ヒキガエルの皮、革、ペンキを塗った木、犬のフンなどを口に入れ、泡のツバを針に塗る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "wp": {
+  "title": "Erinaceus europaeus - Activity Patterns, Grooming and Navigation Behaviour",
+  "url": "http://wildpro.twycrosszoo.org/S/0MInsectivor/Erinaceidae/Erinaceus/Erinaceus_europaeus/16WEHBehActivity.htm",
+  "publisher": "Wildpro (Twycross Zoo)",
+  "facts": [
+   "革、ニス、葉巻の吸い殻、ヒキガエルの皮、犬のフン、たばこなどで始めた記録がある",
+   "匂い隠しや仲間への合図という説がある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "vca": {
+  "title": "What do I need to know about hedgehogs?",
+  "url": "https://vcahospitals.com/know-your-pet/hedgehogs-owning",
+  "publisher": "VCA Animal Hospitals",
+  "facts": [
+   "ペットのハリネズミは冬眠の必要がなく、体が冷えると命に関わることがある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "laf": {
+  "title": "Basic Information Sheet: European Hedgehog",
+  "url": "https://lafeber.com/vet/?p=20590",
+  "publisher": "LafeberVet",
+  "facts": [
+   "泡状のツバを大量に作り、針に塗りつける",
+   "本当の目的は謎のまま"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "thy": {
+  "title": "Overview of Hedgehogs",
+  "url": "https://www.msdvetmanual.com/exotic-and-laboratory-animals/hedgehogs/overview-of-hedgehogs",
+  "publisher": "MSD Veterinary Manual",
+  "facts": [
+   "自分にツバを塗る行動の目的は分かっていない"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "dh": {
+  "title": "Self-anointing behaviour in the European hedgehog",
+  "url": "https://doi.org/10.1007/bf03194480",
+  "publisher": "Acta Theriologica (2005) D'Havé et al.",
+  "facts": [
+   "自分にツバを塗る行動の頻度や状況を調べたが、役割は確定していない"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "bre": {
+  "title": "European Hedgehog Breeding Biology",
+  "url": "https://www.wildlifeonline.me.uk/animals/article/european-hedgehog-breeding-biology-mating-gestation",
+  "publisher": "Wildlife Online",
+  "facts": [
+   "オスはメスのまわりを長い時間回り続け、1時間以上続くこともある",
+   "メスは鼻息で威嚇し、頭突きをする",
+   "騒ぎで別のオスが寄って来て中断することがある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "hs": {
+  "title": "Hedgehog courtship",
+  "url": "https://www.hedgehogstreet.org/about-hedgehogs/",
+  "publisher": "Hedgehog Street (PTES / BHPS)",
+  "facts": [
+   "ふだんは1匹で暮らす",
+   "恋の季節、オスはメスのまわりをぐるぐる回る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

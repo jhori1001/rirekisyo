@@ -1,0 +1,98 @@
+{
+ "pid": "027_hedgehog",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "027_hedgehog-main",
+   "type": "regularVideo",
+   "title": "ハリネズミがツバまみれすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/027_hedgehog/main.mp4",
+    "bytes": 59449002,
+    "sha256": "0549abc71ca5de47b7d01ad2c94fb86a75382ff198ae950fcce83f603b9fb385"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/027_hedgehog/thumbnail_01.png",
+    "bytes": 1648880,
+    "sha256": "0b98446168037a49e44e9b56a388730741cd1ed44ca75276824759f9d1fc8b11"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/027_hedgehog/description.txt",
+   "description": "5000本から7000本の針で身を守り、一晩に約2キロ歩く働き者、ハリネズミ。\nところが色々な物を口に入れると、泡だらけのツバを作って自分の背中に塗りたくります。\nきっかけは革、ヒキガエルの皮、葉巻の吸い殻、犬のフン。理由は今も分かっていません。\n\n※泡のツバを塗るのは、ハリネズミに知られている行動です。きっかけの物は観察された例で、どの個体も反応するわけではありません。真似して物を与えないでください。\n※ヨーロッパの野生のハリネズミの話です。ペットのハリネズミ(ヨツユビハリネズミ)は種類が違い、冬眠させると危険です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ハリネズミ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ハリネズミ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "027_hedgehog-shorts",
+   "type": "short",
+   "title": "ハリネズミの恋がしつこすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/027_hedgehog/shorts.mp4",
+    "bytes": 20489414,
+    "sha256": "f12cf0484b7a748524a78049ab8a07dd6246e8aa48f0fe82d773ff0f9110b60a"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/027_hedgehog/description_shorts.txt",
+   "description": "ハリネズミのオスは、メスのまわりを1時間以上も回り続けることがあります。メスは鼻息と頭突きで応戦。騒ぎを聞いた別のオスが来て、中断することもあります。\n\n※時間には差があり、もっと短く終わることもあります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ハリネズミ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ハリネズミ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "027_hedgehog-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/027_hedgehog/shorts.mp4",
+    "bytes": 20489414,
+    "sha256": "f12cf0484b7a748524a78049ab8a07dd6246e8aa48f0fe82d773ff0f9110b60a"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/027_hedgehog/cover_shorts.png",
+    "bytes": 3785054,
+    "sha256": "c2671c080ce812561deece4b1ffa629721498fb1d050b4443ff579eb41702503"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/027_hedgehog/caption_sns.txt",
+   "caption": "ハリネズミの恋がしつこすぎる\n\nハリネズミのオスは、メスのまわりを1時間以上も回り続けることがあります。メスは鼻息と頭突きで応戦。騒ぎを聞いた別のオスが来て、中断することもあります。\n\n※時間には差があり、もっと短く終わることもあります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ハリネズミ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "027_hedgehog-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/027_hedgehog/shorts.mp4",
+    "bytes": 20489414,
+    "sha256": "f12cf0484b7a748524a78049ab8a07dd6246e8aa48f0fe82d773ff0f9110b60a"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/027_hedgehog/cover_shorts.png",
+    "bytes": 3785054,
+    "sha256": "c2671c080ce812561deece4b1ffa629721498fb1d050b4443ff579eb41702503"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/027_hedgehog/caption_sns.txt",
+   "caption": "ハリネズミの恋がしつこすぎる\n\nハリネズミのオスは、メスのまわりを1時間以上も回り続けることがあります。メスは鼻息と頭突きで応戦。騒ぎを聞いた別のオスが来て、中断することもあります。\n\n※時間には差があり、もっと短く終わることもあります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ハリネズミ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

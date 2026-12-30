@@ -1,0 +1,1581 @@
+{
+ "main": {
+  "duration": 101.14,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.051,
+    "narration": "イルカの性格が、悪すぎる。",
+    "subtitle": "イルカの性格が悪すぎる。",
+    "kana": "イルカノ'/セエカクガ'、ワルスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_83",
+      "zoom": [
+       1.95,
+       2.02
+      ],
+      "focus": [
+       0.3,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "イルカの性格が",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "悪すぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 250,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.966666666666667,
+      "source": "https://www.inaturalist.org/observations/110671656"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.951,
+    "end": 10.567,
+    "narration": "この、うさんくさい笑顔の生き物は、ハンドウイルカと言い、体重は、約、300キロにもなる、見た目より、ごつい動物です。",
+    "subtitle": "このうさんくさい笑顔の生き物はハンドウイルカと言い、体重は約300キロにもなる、見た目よりごつい動物です。",
+    "kana": "コノ'、ウサン_クサ'イ/エ'ガオノ/イキ'モノワ、ハンドオ'イルカト/イイ'、タイジュウワ'、ヤ'ク、サンビャッ'キロニモ/ナ'ル、ミタメヨ'リ、ゴツ'イ/ドオブツデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "ifaw"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_2",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ハンドウイルカ",
+        "x": 0.22,
+        "y": 0.1
+       }
+      ],
+      "start": 2.966666666666667,
+      "end": 5.766666666666667,
+      "source": "https://www.inaturalist.org/observations/32444678"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_30968",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "at": 2.81,
+      "start": 5.766666666666667,
+      "end": 8.266666666666667,
+      "source": "https://pixabay.com/videos/id-30968/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_5",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 5.3,
+      "start": 8.266666666666667,
+      "end": 10.733333333333333,
+      "source": "https://www.inaturalist.org/observations/84337058"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 10.747,
+    "end": 15.824,
+    "narration": "最高時速は、約、29キロ。人間が全力で泳いでも、置いて行かれます。",
+    "subtitle": "最高時速は約29キロ。人間が全力で泳いでも、置いて行かれます。",
+    "kana": "サイコオジ'ソクワ、ヤ'ク、ニ'ジュウ/キュウ'キロ、ニンゲンガ'/ゼンリョクデ'/オヨ'イデモ、オイテ'/イカレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ga"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_66",
+      "zoom": [
+       1.4,
+       1.6
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 10.733333333333333,
+      "end": 12.233333333333333,
+      "source": "https://www.inaturalist.org/observations/359064958"
+     },
+     {
+      "kind": "gfx",
+      "name": "dlrace",
+      "at": 1.47,
+      "start": 12.233333333333333,
+      "end": 16.0,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 16.004,
+    "end": 21.625,
+    "narration": "1頭ずつ、名前のような口笛を持ち、20年以上離れた、仲間の声も、覚えていました。",
+    "subtitle": "1頭ずつ名前のような口笛を持ち、20年以上離れた仲間の声も覚えていました。",
+    "kana": "イットオズ'ツ、ナマエノ'/ヨ'オナ/_クチブエオ'/モチ'、ニジュウ'ネン/イ'ジョオ/ハ'ナレタ、ナカマ'ノ/コ'エモ、オボエ'テ/イマ'_シタ",
+    "purpose": "長所",
+    "references": [
+     "br"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_76",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.38
+      ],
+      "start": 16.0,
+      "end": 17.966666666666665,
+      "source": "https://www.inaturalist.org/observations/108132532"
+     },
+     {
+      "kind": "gfx",
+      "name": "dlname",
+      "at": 1.97,
+      "start": 17.966666666666665,
+      "end": 21.8,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 21.805,
+    "end": 25.496,
+    "narration": "頭が良くて、芸もできて、水族館では、いつも主役です。",
+    "subtitle": "頭が良くて、芸もできて、水族館ではいつも主役です。",
+    "kana": "アタマ'ガ/ヨ'_クテ、ゲ'エモ/デキ'テ、スイゾ'_クカンデワ、イ'ツモ/シュヤクデ'_ス",
+    "purpose": "長所",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_30968",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "start": 21.8,
+      "end": 23.733333333333334,
+      "source": "https://pixabay.com/videos/id-30968/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_1",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "at": 1.94,
+      "start": 23.733333333333334,
+      "end": 25.666666666666668,
+      "source": "https://www.inaturalist.org/observations/194381645"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 25.676,
+    "end": 31.692,
+    "narration": "そんな、海の人気者ですが、水族館の姿からは想像できない、野生での行いが、最悪です。",
+    "subtitle": "そんな海の人気者ですが、水族館の姿からは想像できない、野生での行いが最悪です。",
+    "kana": "ソンナ'、ウ'ミノ/ニンキモノデ'_スガ、スイゾ'_クカンノ/ス'ガタカラワ/ソオゾオ'/デキ'ナイ、ヤセエデノ'/オコナイガ'、サイアクデ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "pp"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_174",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 25.666666666666668,
+      "end": 27.866666666666667,
+      "source": "https://www.inaturalist.org/observations/200766171"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_378772",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.18,
+      "start": 27.866666666666667,
+      "end": 30.166666666666668,
+      "source": "https://pixabay.com/videos/id-378772/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_47",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.49,
+      "start": 30.166666666666668,
+      "end": 32.1,
+      "source": "https://www.inaturalist.org/observations/195866163"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 32.092,
+    "end": 33.169,
+    "narration": "食べないのに襲う。",
+    "subtitle": "食べないのに襲う。",
+    "kana": "タベ'ナイ/ノニ'/オソウ'",
+    "purpose": "特大テロップ1",
+    "references": [
+     "pp",
+     "dm"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_90",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.62,
+       0.62
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "食べないのに襲う",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 215
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 32.1,
+      "end": 33.86666666666667,
+      "source": "https://www.inaturalist.org/observations/142386625"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 33.869,
+    "end": 39.277,
+    "narration": "スコットランドの海では、自分より小さな、ネズミイルカに体当たりして、骨まで、折っています。",
+    "subtitle": "スコットランドの海では、自分より小さなネズミイルカに体当たりして、骨まで折っています。",
+    "kana": "_スコットラ'ンドノ/ウ'ミデワ、ジブンヨ'リ/チ'イサナ、ネズミ'イルカニ/タイア'タリ/_シテ'、ホネ'マデ、オ'ッテ/イマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "pp",
+     "dm"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dlram",
+      "start": 33.86666666666667,
+      "end": 37.233333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_109",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 3.35,
+      "start": 37.233333333333334,
+      "end": 39.46666666666667,
+      "source": "https://www.inaturalist.org/observations/105807971"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 39.457,
+    "end": 44.311,
+    "narration": "しかも、食べずに放置。はっきりした理由も分からず、性格が、終わっています。",
+    "subtitle": "しかも、食べずに放置。はっきりした理由も分からず、性格が終わっています。",
+    "kana": "_シカ'モ、タベズニ'/ホ'オチ、ハッキ'リ/_シタ'/リユウモ'/ワカラ'ズ、セエカクガ'、オワッテ'/イマ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "dm",
+     "cbs"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_378772",
+      "ss": 17,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 39.46666666666667,
+      "end": 41.63333333333333,
+      "source": "https://pixabay.com/videos/id-378772/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_44",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.19,
+      "start": 41.63333333333333,
+      "end": 43.1,
+      "source": "https://www.inaturalist.org/observations/195866163"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_82",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 3.64,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "放置",
+        "at": 0.3,
+        "x": 0.27,
+        "y": 0.25,
+        "size": 200
+       }
+      ],
+      "start": 43.1,
+      "end": 44.666666666666664,
+      "source": "https://www.inaturalist.org/observations/110671656"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 44.661,
+    "end": 51.893,
+    "narration": "研究者によると、その海で見つかる、ネズミイルカのなきがらの、約、6割に、ハンドウイルカに襲われた跡が、ありました。",
+    "subtitle": "研究者によると、その海で見つかるネズミイルカの亡きがらの約6割に、ハンドウイルカに襲われた跡がありました。",
+    "kana": "ケンキュウシャニ'/ヨルト'、ソノ'/ウ'ミデ/ミ_ツカル'、ネズミ'イルカノ/ナキガラノ'、ヤ'ク、ロク'ワリニ、ハンドオ'イルカニ/オソ'ワレタ/ア'トガ、アリマ'_シタ",
+    "purpose": "短所2",
+    "references": [
+     "cbs"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_173",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.65
+      ],
+      "start": 44.666666666666664,
+      "end": 46.733333333333334,
+      "source": "https://www.inaturalist.org/observations/360553729"
+     },
+     {
+      "kind": "gfx",
+      "name": "dlsix",
+      "at": 2.08,
+      "start": 46.733333333333334,
+      "end": 50.6,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_47",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 5.93,
+      "start": 50.6,
+      "end": 52.06666666666667,
+      "source": "https://www.inaturalist.org/observations/195866163"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 52.073,
+    "end": 54.867,
+    "narration": "もはや事故ではなく、完全に、常習犯です。",
+    "subtitle": "もはや事故ではなく、完全に常習犯です。",
+    "kana": "モ'ハヤ/ジ'コデワナク、カンゼンニ'、ジョオシュ'ウハンデ_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_114",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 52.06666666666667,
+      "end": 53.63333333333333,
+      "source": "https://www.inaturalist.org/observations/400001694"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_107",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.57,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "常習犯",
+        "at": 0.3,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 170
+       }
+      ],
+      "start": 53.63333333333333,
+      "end": 55.233333333333334,
+      "source": "https://www.inaturalist.org/observations/105807971"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 55.217,
+    "end": 61.223,
+    "narration": "オーストラリアの近い仲間は、オスが、2、3頭で組んで、1頭のメスを、脅して、連れまわします。",
+    "subtitle": "オーストラリアの近い仲間は、オスが2、3頭で組んで、1頭のメスを脅して連れ回します。",
+    "kana": "オオ_ストラ'リアノ/_チカ'イ/ナカマ'ワ、オス'ガ、ニ'、サントオ'デ/ク'ンデ、イットオ'ノ/メ'スオ、オド_シテ'、ツレマワシマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "sb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_45",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 55.233333333333334,
+      "end": 56.833333333333336,
+      "source": "https://www.inaturalist.org/observations/195866163"
+     },
+     {
+      "kind": "gfx",
+      "name": "dlgang",
+      "at": 1.61,
+      "start": 56.833333333333336,
+      "end": 59.93333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_378772",
+      "ss": 8,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.7,
+      "start": 59.93333333333333,
+      "end": 61.4,
+      "source": "https://pixabay.com/videos/id-378772/"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 61.403,
+    "end": 64.859,
+    "narration": "1頭を相手に、集団で迫るとは、普通に、卑怯です。",
+    "subtitle": "1頭を相手に集団で迫るとは、普通に卑怯です。",
+    "kana": "イットオ'オ/アイテ'ニ、シュウダンデ'/セマ'ルトワ、_フツウニ'、_ヒキョ'オデ_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_161",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 61.4,
+      "end": 63.3,
+      "source": "https://www.inaturalist.org/observations/63835558"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_77",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.55,
+       0.42
+      ],
+      "at": 1.9,
+      "start": 63.3,
+      "end": 65.2,
+      "source": "https://www.inaturalist.org/observations/108132532"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 65.209,
+    "end": 71.726,
+    "narration": "そして、スコットランドの海で、子イルカのなきがらを調べると、8頭のうち5頭が、仲間のイルカに、やられていました。",
+    "subtitle": "そして、スコットランドの海で子イルカの亡きがらを調べると、8頭のうち5頭が、仲間のイルカにやられていました。",
+    "kana": "ソ_シテ'、_スコットラ'ンドノ/ウ'ミデ、コ'イルカノ/ナキガラオ'/シラベ'ルト、ハットオ'ノ/ウチ'/ゴトオ'ガ、ナカマ'ノ/イルカニ'、ヤラレテ'/イマ'_シタ",
+    "purpose": "短所4",
+    "references": [
+     "pp"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_18",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 65.2,
+      "end": 66.93333333333334,
+      "source": "https://www.inaturalist.org/observations/272698744"
+     },
+     {
+      "kind": "gfx",
+      "name": "dlcalf",
+      "at": 1.74,
+      "start": 66.93333333333334,
+      "end": 70.56666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_135",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 5.36,
+      "start": 70.56666666666666,
+      "end": 71.9,
+      "source": "https://www.inaturalist.org/observations/131777959"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 71.906,
+    "end": 72.994,
+    "narration": "子イルカまで襲う。",
+    "subtitle": "子イルカまで襲う。",
+    "kana": "コ'イルカマデ/オソウ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "pp"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_136",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "子イルカまで襲う",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 215
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 71.9,
+      "end": 73.7,
+      "source": "https://www.inaturalist.org/observations/336038250"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 73.694,
+    "end": 76.627,
+    "narration": "子供が相手でも、反省の色は、一切ありません。",
+    "subtitle": "子供が相手でも、反省の色は一切ありません。",
+    "kana": "コドモガ'/アイテ'デモ、ハンセエノ'/イロ'ワ、イ'ッサイ/アリマセ'ン",
+    "purpose": "悪口4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_110",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 73.7,
+      "end": 75.4,
+      "source": "https://www.inaturalist.org/observations/105807971"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_49",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.71,
+      "start": 75.4,
+      "end": 76.96666666666667,
+      "source": "https://www.inaturalist.org/observations/67281515"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 76.977,
+    "end": 81.18,
+    "narration": "20年分の記憶が入る頭に、思いやりだけ、入っていませんでした。",
+    "subtitle": "20年分の記憶が入る頭に、思いやりだけ入っていませんでした。",
+    "kana": "ニジュウネン'ブンノ/キオクガ'/ハ'イル/アタマ'ニ、オモイヤリダケ'、ハ'イッテ/イマセ'ンデ_シタ",
+    "purpose": "たたみかけ1",
+    "references": [
+     "br"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_90",
+      "zoom": [
+       1.4,
+       1.6
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 76.96666666666667,
+      "end": 79.16666666666667,
+      "source": "https://www.inaturalist.org/observations/142386625"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_36",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.2,
+      "start": 79.16666666666667,
+      "end": 81.36666666666666,
+      "source": "https://www.inaturalist.org/observations/15161879"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 81.38,
+    "end": 85.295,
+    "narration": "300キロの体があるのに、自分より小さい相手を、狙います。",
+    "subtitle": "300キロの体があるのに、自分より小さい相手を狙います。",
+    "kana": "サンビャッ'キロノ/カラダガ'/ア'ルノニ、ジブンヨ'リ/チイサ'イ/アイテ'オ、ネライマ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "ifaw",
+     "pp"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_5",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "start": 81.36666666666666,
+      "end": 83.53333333333333,
+      "source": "https://www.inaturalist.org/observations/84337058"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_101",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.14,
+      "start": 83.53333333333333,
+      "end": 85.5,
+      "source": "https://www.inaturalist.org/observations/24791916"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 85.495,
+    "end": 89.132,
+    "narration": "時速29キロで急いで、やることが、弱いものいじめです。",
+    "subtitle": "時速29キロで急いで、やることが弱い者いじめです。",
+    "kana": "ジソク'/ニ'ジュウ/キュウ'キロデ/イソ'イデ、ヤル'/コト'ガ、ヨワ'イ/モノ'イジメデ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "ga"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_65",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 85.5,
+      "end": 87.4,
+      "source": "https://www.inaturalist.org/observations/359064958"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_30968",
+      "ss": 3,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "at": 1.92,
+      "start": 87.4,
+      "end": 89.33333333333333,
+      "source": "https://pixabay.com/videos/id-30968/"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 89.332,
+    "end": 93.673,
+    "narration": "ちなみに、あの笑顔は、ただの口の形です。笑っては、いません。",
+    "subtitle": "ちなみに、あの笑顔はただの口の形です。笑ってはいません。",
+    "kana": "チナミニ'、アノ'/エ'ガオワ、タ'ダノ/_クチノ'/カタチデ'_ス、ワラッテワ'、イマセ'ン",
+    "purpose": "たたみかけ4",
+    "references": [
+     "dm"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dlface",
+      "start": 89.33333333333333,
+      "end": 92.5,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_82",
+      "zoom": [
+       1.7,
+       1.9
+      ],
+      "focus": [
+       0.33,
+       0.45
+      ],
+      "at": 3.16,
+      "start": 92.5,
+      "end": 94.13333333333334,
+      "source": "https://www.inaturalist.org/observations/110671656"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 94.123,
+    "end": 98.603,
+    "narration": "それが、愛想のいい顔で、世間をだましている、海の、チンピラ、",
+    "subtitle": "それが、愛想のいい顔で世間をだましている、海のチンピラ、",
+    "kana": "ソレガ'、アイソ'ノ/イ'イ/カオデ'、セ'ケンオ/ダマ'_シテ/イル'、ウ'ミノ、チンピラ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_107",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 94.13333333333334,
+      "end": 96.66666666666667,
+      "source": "https://www.inaturalist.org/observations/105807971"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_139",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.54,
+      "start": 96.66666666666667,
+      "end": 99.0,
+      "source": "https://www.inaturalist.org/observations/128004546"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 99.003,
+    "end": 99.739,
+    "narration": "イルカです。",
+    "subtitle": "イルカです。",
+    "kana": "イルカデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_83",
+      "zoom": [
+       2,
+       2.2
+      ],
+      "focus": [
+       0.3,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "イルカです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 250
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 99.0,
+      "end": 101.13333333333334,
+      "source": "https://www.inaturalist.org/observations/110671656"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.61,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.115,
+    "narration": "イルカのフグ遊びが、ひどすぎる。",
+    "subtitle": "イルカのフグ遊びがひどすぎる。",
+    "kana": "イルカノ'/フグア'ソビガ、ヒドスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_82",
+      "zoom": [
+       2.0,
+       2.08
+      ],
+      "focus": [
+       0.33,
+       0.47
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "イルカのフグ遊びが",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "ひどすぎる",
+        "x": 0.5,
+        "y": 0.7899999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.0,
+      "source": "https://www.inaturalist.org/observations/110671656"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.015,
+    "end": 8.497,
+    "narration": "この、にやけた顔は、ハンドウイルカで、頭が良く、遊び好きで知られる、海の人気者です。",
+    "subtitle": "このにやけた顔はハンドウイルカで、頭が良く、遊び好きで知られる海の人気者です。",
+    "kana": "コノ'、ニヤケ'タ/カオワ'、ハンドオ'イルカデ、アタマ'ガ/ヨ'ク、アソビ_スキデ'/シラレル'、ウ'ミノ/ニンキモノデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "nbc"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_30968",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：イルカ",
+        "x": 0.27,
+        "y": 0.2
+       }
+      ],
+      "start": 3.0,
+      "end": 5.833333333333333,
+      "source": "https://pixabay.com/videos/id-30968/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_2",
+      "zoom": [
+       1.02,
+       1.12
+      ],
+      "focus": [
+       0.64,
+       0.45
+      ],
+      "at": 2.83,
+      "start": 5.833333333333333,
+      "end": 8.666666666666666,
+      "source": "https://www.inaturalist.org/observations/32444678"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.677,
+    "end": 15.003,
+    "narration": "海藻でも投げていればいいのに、テレビ番組が撮影した、若いイルカたちは、道具の選び方を、間違えました。",
+    "subtitle": "海藻でも投げていればいいのに、テレビ番組が撮影した若いイルカたちは、道具の選び方を間違えました。",
+    "kana": "カイソオデモ'/ナゲ'テ/イレ'バ/イ'イノニ、テレビバ'ングミガ/サツエエ'/_シタ'、ワカ'イ/イルカ'タチワ、ドオグ'ノ/エラビカタオ'、マチガエマ'_シタ",
+    "purpose": "長所から短所へ",
+    "references": [
+     "nbc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_5",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.3,
+       0.5
+      ],
+      "start": 8.666666666666666,
+      "end": 11.1,
+      "source": "https://www.inaturalist.org/observations/84337058"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_378772",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 2.42,
+      "start": 11.1,
+      "end": 13.4,
+      "source": "https://pixabay.com/videos/id-378772/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_76",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.49,
+       0.45
+      ],
+      "at": 4.71,
+      "start": 13.4,
+      "end": 15.4,
+      "source": "https://www.inaturalist.org/observations/108132532"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 15.403,
+    "end": 16.843,
+    "narration": "毒フグを回し遊び。",
+    "subtitle": "毒フグを回し遊び。",
+    "kana": "ドク'フグオ/マワシ'/アソビ'",
+    "purpose": "特大テロップ",
+    "references": [
+     "nbc"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_90",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.52,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "毒フグを",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 230
+       },
+       {
+        "type": "impact",
+        "text": "回し遊び",
+        "x": 0.5,
+        "y": 0.73,
+        "size": 240
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 15.4,
+      "end": 17.533333333333335,
+      "source": "https://www.inaturalist.org/observations/142386625"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 17.543,
+    "end": 22.652,
+    "narration": "毒を持つ、生きたフグを、そっとくわえては放し、仲間のあいだで、次々と回します。",
+    "subtitle": "毒を持つ生きたフグをそっとくわえては放し、仲間の間で次々と回します。",
+    "kana": "ドク'オ/モ'ツ、イキ'タ/フ'グオ、ソット'/クワエ'テワ/ハナ'シ、ナカマ'ノ/アイダデ'、ツギ'ツギト/マワシマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "nbc",
+     "dm"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dlpass",
+      "start": 17.533333333333335,
+      "end": 21.666666666666668,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_136",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "at": 4.13,
+      "start": 21.666666666666668,
+      "end": 22.833333333333332,
+      "source": "https://www.inaturalist.org/observations/336038250"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 22.832,
+    "end": 25.211,
+    "narration": "ボール扱いされたフグは、いい迷惑です。",
+    "subtitle": "ボール扱いされたフグは、いい迷惑です。",
+    "kana": "ボオルア'_ツカイ/サレタ'/フ'グワ、イ'イ/メ'エワクデ_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dlpuff",
+      "start": 22.833333333333332,
+      "end": 25.5,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 25.511,
+    "end": 32.423,
+    "narration": "毒で酔うという説も出ましたが、疑う研究者もいて、理由は不明。たぶん、何も、考えていません。",
+    "subtitle": "毒で酔うという説も出ましたが、疑う研究者もいて、理由は不明。たぶん、何も考えていません。",
+    "kana": "ドク'デ/ヨ'ウト/イウ'/セ'ツモ/デマ'_シタガ、ウタガウ'/ケンキュウシャモ'/イテ'、リユウワ'/フメエ'、タ'ブン、ナ'ニモ、カンガ'エテ/イマセ'ン",
+    "purpose": "短所2",
+    "references": [
+     "nbc",
+     "dm"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dlwhy",
+      "start": 25.5,
+      "end": 29.966666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_173",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.38,
+       0.7
+      ],
+      "at": 4.47,
+      "start": 29.966666666666665,
+      "end": 32.733333333333334,
+      "source": "https://www.inaturalist.org/observations/360553729"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 32.723,
+    "end": 37.373,
+    "narration": "それが、毒のあるさかなで、キャッチボールをする、海の、悪ガキ集団、",
+    "subtitle": "それが、毒のある魚でキャッチボールをする、海の悪ガキ集団、",
+    "kana": "ソレガ'、ドク'ノ/ア'ル/サカナデ'、キャッチボ'オルオ/スル'、ウ'ミノ、アクガ_キシュ'ウダン",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_378772",
+      "ss": 10,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 32.733333333333334,
+      "end": 35.3,
+      "source": "https://pixabay.com/videos/id-378772/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ir_65",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "at": 2.57,
+      "start": 35.3,
+      "end": 37.666666666666664,
+      "source": "https://www.inaturalist.org/observations/359064958"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 37.673,
+    "end": 38.409,
+    "narration": "イルカです。",
+    "subtitle": "イルカです。",
+    "kana": "イルカデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ir_82",
+      "zoom": [
+       2.1,
+       2.25
+      ],
+      "focus": [
+       0.33,
+       0.47
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "イルカです",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 190
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 37.666666666666664,
+      "end": 39.6,
+      "source": "https://www.inaturalist.org/observations/110671656"
+     }
+    ]
+   }
+  ]
+ }
+}

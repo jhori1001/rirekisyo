@@ -1,0 +1,98 @@
+{
+ "pid": "023_crow",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "023_crow-main",
+   "type": "regularVideo",
+   "title": "カラスが根に持ちすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/023_crow/main.mp4",
+    "bytes": 45314334,
+    "sha256": "2494fc6dc21eecf5a163e4298cf0afbf7b87cf41f6c055efbf3a2bdc26906cd3"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/023_crow/thumbnail_01.png",
+    "bytes": 837462,
+    "sha256": "1fc38b10c510ebb07a30126625a03d28920647c959ae54aedb710e6a98575410"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/023_crow/description.txt",
+   "description": "車にクルミを割らせ、針金を曲げて道具まで作る。鳥の中でも指折りの天才、カラス。\nところがその頭脳の使い道が、とにかく陰湿です。\n一度敵だと覚えた顔は、仲間と子供にまで広めて怒鳴り続ける。17年がかりの記録を解説しました。\n\n※お面の話はアメリカガラス、道具の話はニューカレドニアのカラス、クルミの話は仙台のハシボソガラスの記録です(わざと割らせているかどうかは議論があります)。17年というのは群れとしての記録で、同じ1羽が怒り続けたという意味ではありません。画面の写真は主に日本などにいるハシブトガラスです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カラス #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "カラス",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "023_crow-shorts",
+   "type": "short",
+   "title": "カラスの嫌がらせがしょうもなさすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/023_crow/shorts.mp4",
+    "bytes": 16196166,
+    "sha256": "b60efcc50e0abb2a00857da198c016792d83788a2c994fde9bf4aa21cab2ab74"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/023_crow/description_shorts.txt",
+   "description": "カラスの仲間は、ワシやオオカミのしっぽを引っ張ります。気をそらして餌を奪う作戦とされますが、餌がない時にも引っ張ることがあり、理由ははっきりしていません。\n\n※ワタリガラスなど、カラスの仲間全体で見られた行動です。別の種類の映像には札を付けています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カラス #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "カラス",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "023_crow-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/023_crow/shorts.mp4",
+    "bytes": 16196166,
+    "sha256": "b60efcc50e0abb2a00857da198c016792d83788a2c994fde9bf4aa21cab2ab74"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/023_crow/cover_shorts.png",
+    "bytes": 1876243,
+    "sha256": "eb40aa5c50d032d99254fc3de466e2da073d4b8a26125a7c4ad0070a885c3847"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/023_crow/caption_sns.txt",
+   "caption": "カラスの嫌がらせがしょうもなさすぎる\n\nカラスの仲間は、ワシやオオカミのしっぽを引っ張ります。気をそらして餌を奪う作戦とされますが、餌がない時にも引っ張ることがあり、理由ははっきりしていません。\n\n※ワタリガラスなど、カラスの仲間全体で見られた行動です。別の種類の映像には札を付けています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カラス #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "023_crow-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/023_crow/shorts.mp4",
+    "bytes": 16196166,
+    "sha256": "b60efcc50e0abb2a00857da198c016792d83788a2c994fde9bf4aa21cab2ab74"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/023_crow/cover_shorts.png",
+    "bytes": 1876243,
+    "sha256": "eb40aa5c50d032d99254fc3de466e2da073d4b8a26125a7c4ad0070a885c3847"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/023_crow/caption_sns.txt",
+   "caption": "カラスの嫌がらせがしょうもなさすぎる\n\nカラスの仲間は、ワシやオオカミのしっぽを引っ張ります。気をそらして餌を奪う作戦とされますが、餌がない時にも引っ張ることがあり、理由ははっきりしていません。\n\n※ワタリガラスなど、カラスの仲間全体で見られた行動です。別の種類の映像には札を付けています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カラス #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

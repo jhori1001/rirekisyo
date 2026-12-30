@@ -1,0 +1,1573 @@
+{
+ "main": {
+  "duration": 99.08,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.477,
+    "narration": "ハリネズミが、ツバまみれ、すぎる。",
+    "subtitle": "ハリネズミがツバまみれすぎる。",
+    "kana": "ハリネ'ズミガ、ツバ'マミレ、スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_102",
+      "zoom": [
+       1.55,
+       1.62
+      ],
+      "focus": [
+       0.68,
+       0.8
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ハリネズミが",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "ツバまみれすぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 195,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.3666666666666667,
+      "source": "https://www.inaturalist.org/observations/414027350"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.377,
+    "end": 10.076,
+    "narration": "この、清潔感がゼロの生き物は、ハリネズミと言い、背中には、5000本から、7000本の、針が生えています。",
+    "subtitle": "この清潔感がゼロの生き物はハリネズミと言い、背中には5000本から7000本の針が生えています。",
+    "kana": "コノ'、セエケツ'カンガ/ゼ'ロノ/イキ'モノワ、ハリネ'ズミト/イイ'、セナカニワ'、ゴセン'ボンカラ、ナナセン'ボンノ、ハ'リガ/ハエ'テ/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "rspb"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_4250",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ハリネズミ",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 3.3666666666666667,
+      "end": 6.266666666666667,
+      "source": "https://pixabay.com/videos/id-4250/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hr_69",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.89,
+      "start": 6.266666666666667,
+      "end": 8.2,
+      "source": "https://www.inaturalist.org/observations/277575579"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_4251",
+      "ss": 9,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.82,
+      "start": 8.2,
+      "end": 10.266666666666667,
+      "source": "https://pixabay.com/videos/id-4251/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 10.256,
+    "end": 14.96,
+    "narration": "針の中は、空洞になっています。敵が来たら、丸まって、体を守ります。",
+    "subtitle": "針の中は空洞になっています。敵が来たら丸まって、体を守ります。",
+    "kana": "ハ'リノ/ナ'カワ、クウドオニ'/ナ'ッテ/イマ'_ス、テキガ'/キ'タラ、マルマッテ'、カラダオ'/マモリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "rspb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_72",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.4,
+       0.35
+      ],
+      "start": 10.266666666666667,
+      "end": 11.9,
+      "source": "https://www.inaturalist.org/observations/183273972"
+     },
+     {
+      "kind": "gfx",
+      "name": "hzball",
+      "at": 1.66,
+      "start": 11.9,
+      "end": 15.133333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 15.14,
+    "end": 21.401,
+    "narration": "夜になると、一晩に、約、2キロも歩き回って、虫を探します。小さいのに、働き者です。",
+    "subtitle": "夜になると、一晩に約2キロも歩き回って、虫を探します。小さいのに働き者です。",
+    "kana": "ヨ'ルニ/ナ'ルト、_ヒト'バンニ、ヤ'ク、ニ'キロモ/アルキマワ'ッテ、ムシオ'/サガシマ'_ス、チイサ'イノニ、ハタラキモノデ'_ス",
+    "purpose": "長所",
+    "references": [
+     "rspb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_104",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 15.133333333333333,
+      "end": 16.8,
+      "source": "https://www.inaturalist.org/observations/414027350"
+     },
+     {
+      "kind": "gfx",
+      "name": "hzwalk",
+      "at": 1.67,
+      "start": 16.8,
+      "end": 19.766666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_3867",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 4.64,
+      "start": 19.766666666666666,
+      "end": 21.566666666666666,
+      "source": "https://pixabay.com/videos/id-3867/"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 21.581,
+    "end": 28.28,
+    "narration": "冬眠中は、心臓の動きを、1分間、190回から、20回まで落とせる、省エネの名人です。",
+    "subtitle": "冬眠中は、心臓の動きを1分間190回から20回まで落とせる、省エネの名人です。",
+    "kana": "トオミンチュウワ'、シンゾオノ'/ウゴキ'オ、イップ'ンカン、ヒャク'/キュウジュッ'カイカラ、ニジュッ'カイマデ/オトセ'ル、ショオエネノ'/メエジ'ンデ_ス",
+    "purpose": "長所",
+    "references": [
+     "rspb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_96",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 21.566666666666666,
+      "end": 24.2,
+      "source": "https://www.inaturalist.org/observations/286969803"
+     },
+     {
+      "kind": "gfx",
+      "name": "hzheart",
+      "at": 2.61,
+      "start": 24.2,
+      "end": 28.466666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 28.46,
+    "end": 32.812,
+    "narration": "そんな、かわいくて優秀なハリネズミですが、人に見せられない癖が、あります。",
+    "subtitle": "そんなかわいくて優秀なハリネズミですが、人に見せられない癖があります。",
+    "kana": "ソンナ'、カワイ'_クテ/ユウシュウナ'/ハリネ'ズミデ_スガ、_ヒトニ'/ミセラレ'ナイ/_クセ'ガ、アリマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "wlo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_76",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 28.466666666666665,
+      "end": 30.066666666666666,
+      "source": "https://www.inaturalist.org/observations/220848924"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_4251",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.62,
+      "start": 30.066666666666666,
+      "end": 31.7,
+      "source": "https://pixabay.com/videos/id-4251/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hr_75",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 3.23,
+      "start": 31.7,
+      "end": 33.2,
+      "source": "https://www.inaturalist.org/observations/220848924"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 33.212,
+    "end": 34.3,
+    "narration": "自分にツバを塗る。",
+    "subtitle": "自分にツバを塗る。",
+    "kana": "ジブンニ'/ツ'バオ/ヌル'",
+    "purpose": "特大テロップ1",
+    "references": [
+     "wlo",
+     "nwf"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_83",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.7
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "自分にツバを塗る",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 215
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 33.2,
+      "end": 35.0,
+      "source": "https://www.inaturalist.org/observations/108408844"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 35.0,
+    "end": 40.003,
+    "narration": "いろいろな物を口に入れると、泡だらけのツバを作り、自分の針に、塗りたくることがあります。",
+    "subtitle": "色々な物を口に入れると、泡だらけのツバを作り、自分の針に塗りたくることがあります。",
+    "kana": "イロイロナ'/モノ'オ/_クチニ'/イレルト'、アワダ'ラケノ/ツ'バオ/_ツクリ'、ジブンノ'/ハ'リニ、ヌリタク'ル/コト'ガ/アリマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "wlo",
+     "nwf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_7",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.3,
+       0.4
+      ],
+      "start": 35.0,
+      "end": 36.233333333333334,
+      "source": "https://www.inaturalist.org/observations/50172897"
+     },
+     {
+      "kind": "gfx",
+      "name": "hzfoam",
+      "at": 1.24,
+      "start": 36.233333333333334,
+      "end": 40.166666666666664,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 40.183,
+    "end": 42.625,
+    "narration": "かわいい顔をして、普通に、汚いです。",
+    "subtitle": "かわいい顔をして、普通に汚いです。",
+    "kana": "カワイ'イ/カオオ'/_シテ'、_フツウニ'、_キタナ'イデ_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_11",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 40.166666666666664,
+      "end": 41.56666666666667,
+      "source": "https://www.inaturalist.org/observations/121297251"
+     },
+     {
+      "kind": "photo",
+      "asset": "hr_129",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.75,
+       0.5
+      ],
+      "at": 1.4,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "汚い",
+        "at": 0.3,
+        "x": 0.27,
+        "y": 0.25,
+        "size": 210
+       }
+      ],
+      "start": 41.56666666666667,
+      "end": 42.96666666666667,
+      "source": "https://www.inaturalist.org/observations/162842161"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 42.975,
+    "end": 47.487,
+    "narration": "しかも、体をねじって、背中の針まで、わざわざ、舌で、塗ります。",
+    "subtitle": "しかも、体をねじって、背中の針まで、わざわざ舌で塗ります。",
+    "kana": "_シカ'モ、カラダオ'/ネジ'ッテ、セナカノ'/ハ'リマデ、ワ'ザワザ、_シタ'デ、ヌリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "wlo",
+     "nwf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hztwist",
+      "start": 42.96666666666667,
+      "end": 45.8,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_3914",
+      "ss": 1,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.82,
+      "start": 45.8,
+      "end": 47.666666666666664,
+      "source": "https://pixabay.com/videos/id-3914/"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 47.667,
+    "end": 50.142,
+    "narration": "努力の方向が、完全に、迷子です。",
+    "subtitle": "努力の方向が、完全に迷子です。",
+    "kana": "ド'リョクノ/ホオコオガ'、カンゼンニ'、マ'イゴデ_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_92",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "start": 47.666666666666664,
+      "end": 49.06666666666667,
+      "source": "https://www.inaturalist.org/observations/372620198"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_4250",
+      "ss": 9,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.41,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "迷子",
+        "at": 0.3,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 210
+       }
+      ],
+      "start": 49.06666666666667,
+      "end": 50.5,
+      "source": "https://pixabay.com/videos/id-4250/"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 50.492,
+    "end": 55.932,
+    "narration": "なぜやるのかは、匂いを隠すためだとか、仲間への合図だとか、説はありますが、決着なしです。",
+    "subtitle": "なぜやるのかは、匂いを隠すためだとか、仲間への合図だとか、説はありますが、決着なしです。",
+    "kana": "ナ'ゼ/ヤル'/ノカワ'、ニオ'イオ/カク'_ス/タメ'ダトカ、ナカマ'エノ/アイズ'ダトカ、セ'ツワ/アリマ'_スガ、ケッチャク'/ナ'シデ_ス",
+    "purpose": "短所3",
+    "references": [
+     "wlo",
+     "dh",
+     "thy"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hzwhy",
+      "start": 50.5,
+      "end": 54.766666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "hr_120",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 4.27,
+      "start": 54.766666666666666,
+      "end": 56.1,
+      "source": "https://www.inaturalist.org/observations/412687955"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 56.112,
+    "end": 59.717,
+    "narration": "本人に聞いても、たぶん、何も、考えていません。",
+    "subtitle": "本人に聞いても、たぶん、何も考えていません。",
+    "kana": "ホ'ンニンニ/キイテモ'、タ'ブン、ナ'ニモ、カンガ'エテ/イマセ'ン",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_47",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 56.1,
+      "end": 58.1,
+      "source": "https://www.inaturalist.org/observations/359917393"
+     },
+     {
+      "kind": "photo",
+      "asset": "hr_5",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 1.98,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "謎すぎる",
+        "at": 0.27,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 58.1,
+      "end": 60.06666666666667,
+      "source": "https://www.inaturalist.org/observations/50172897"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 60.067,
+    "end": 65.753,
+    "narration": "きっかけになった物も様々で、かわ、ヒキガエルのかわ、葉巻の吸い殻、そして、犬のフンです。",
+    "subtitle": "きっかけになった物も様々で、革、ヒキガエルの皮、葉巻の吸い殻、そして、犬のフンです。",
+    "kana": "キッカケニ'/ナ'ッタ/モノ'モ/サマ'ザマデ、カワ'、_ヒキガ'エルノカワ、ハマキノ'/スイガラ'、ソ_シテ'、イヌ'ノ/フ'ンデ_ス",
+    "purpose": "短所4",
+    "references": [
+     "nwf",
+     "wp"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_81",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "start": 60.06666666666667,
+      "end": 61.833333333333336,
+      "source": "https://www.inaturalist.org/observations/246023072"
+     },
+     {
+      "kind": "gfx",
+      "name": "hzitem",
+      "at": 1.76,
+      "start": 61.833333333333336,
+      "end": 65.93333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 65.933,
+    "end": 67.245,
+    "narration": "犬のフンで泡を吹く。",
+    "subtitle": "犬のフンで泡を吹く。",
+    "kana": "イヌ'ノ/フ'ンデ/アワ'オ/フ'ク",
+    "purpose": "特大テロップ2",
+    "references": [
+     "nwf"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_21",
+      "zoom": [
+       1.6,
+       1.75
+      ],
+      "focus": [
+       0.33,
+       0.8
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "犬のフンで泡を吹く",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 195
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 65.93333333333334,
+      "end": 67.93333333333334,
+      "source": "https://www.inaturalist.org/observations/9248744"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 67.945,
+    "end": 71.55,
+    "narration": "口で味見する時点で、もう、味覚が、終わっています。",
+    "subtitle": "口で味見する時点で、もう、味覚が終わっています。",
+    "kana": "_クチデ'/アジミ'/スル'/ジ'テンデ、モ'オ、ミカクガ'、オワッテ'/イマ'_ス",
+    "purpose": "悪口4",
+    "references": [
+     "nwf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_4",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 67.93333333333334,
+      "end": 69.93333333333334,
+      "source": "https://www.inaturalist.org/observations/50172897"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_4251",
+      "ss": 5,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.98,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "味覚崩壊",
+        "at": 0.27,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 69.93333333333334,
+      "end": 71.9,
+      "source": "https://pixabay.com/videos/id-4251/"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 71.9,
+    "end": 76.967,
+    "narration": "最大、7000本の針は、敵用のはずが、自分のツバまで、塗り込まれています。",
+    "subtitle": "最大7000本の針は敵用のはずが、自分のツバまで塗り込まれています。",
+    "kana": "サイダイ'、ナナセン'ボンノ/ハ'リワ、テキ'ヨオノ/ハズガ'、ジブンノ'/ツ'バマデ、ヌリコ'マレテ/イマ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "rspb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_118",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 71.9,
+      "end": 73.46666666666667,
+      "source": "https://www.inaturalist.org/observations/412687955"
+     },
+     {
+      "kind": "gfx",
+      "name": "hzcatch",
+      "at": 1.58,
+      "start": 73.46666666666667,
+      "end": 77.16666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 77.167,
+    "end": 81.135,
+    "narration": "一晩に2キロも歩けるのに、犬のフンを口に入れた、記録まであります。",
+    "subtitle": "一晩に2キロも歩けるのに、犬のフンを口に入れた記録まであります。",
+    "kana": "_ヒト'バンニ/ニ'キロモ/アルケ'ルノニ、イヌ'ノ/フ'ンオ/_クチニ'/イレタ'、キロクマ'デ/アリマ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "rspb",
+     "nwf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_3867",
+      "ss": 8.9,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.6
+      ],
+      "start": 77.16666666666667,
+      "end": 79.33333333333333,
+      "source": "https://pixabay.com/videos/id-3867/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hr_74",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 2.17,
+      "start": 79.33333333333333,
+      "end": 81.33333333333333,
+      "source": "https://www.inaturalist.org/observations/220848924"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 81.335,
+    "end": 86.231,
+    "narration": "冬は、省エネの名人なのに、ツバだけは、泡になるまで、大量生産です。",
+    "subtitle": "冬は省エネの名人なのに、ツバだけは、泡になるまで大量生産です。",
+    "kana": "フユ'ワ、ショオエネノ'/メエジ'ンナノニ、ツバダケワ'、アワ'ニ/ナ'ルマデ、タイリョオ'/セエサンデ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "rspb",
+     "laf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_94",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.65,
+       0.5
+      ],
+      "start": 81.33333333333333,
+      "end": 84.0,
+      "source": "https://www.inaturalist.org/observations/372620198"
+     },
+     {
+      "kind": "photo",
+      "asset": "hr_103",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.7,
+       0.5
+      ],
+      "at": 2.65,
+      "start": 84.0,
+      "end": 86.43333333333334,
+      "source": "https://www.inaturalist.org/observations/414027350"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 86.431,
+    "end": 90.431,
+    "narration": "よりによって、身を守るための背中に、ツバを塗る、生き物がいます。",
+    "subtitle": "よりによって、身を守るための背中に、ツバを塗る生き物がいます。",
+    "kana": "ヨリ'ニヨッテ、ミオ'/マモ'ル/タメ'ノ/セナカニ'、ツ'バオ/ヌル'、イキ'モノガ/イマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_128",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 86.43333333333334,
+      "end": 88.73333333333333,
+      "source": "https://www.inaturalist.org/observations/162842161"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_3914",
+      "ss": 4,
+      "zoom": [
+       1.25,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.31,
+      "start": 88.73333333333333,
+      "end": 90.86666666666666,
+      "source": "https://pixabay.com/videos/id-3914/"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 90.881,
+    "end": 96.331,
+    "narration": "それが、かわいいのは顔だけで、背中はツバでベトベトの、残念すぎる、変わり者、",
+    "subtitle": "それが、かわいいのは顔だけで、背中はツバでベトベトの、残念すぎる変わり者、",
+    "kana": "ソレガ'、カワイ'イ/ノワ'/カオダケデ'、セナカワ'/ツ'バデ/ベ'トベトノ、ザンネ'ン/スギ'ル、カワリモノ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_133",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 90.86666666666666,
+      "end": 93.93333333333334,
+      "source": "https://www.inaturalist.org/observations/290429413"
+     },
+     {
+      "kind": "photo",
+      "asset": "hr_73",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.04,
+      "start": 93.93333333333334,
+      "end": 96.73333333333333,
+      "source": "https://www.inaturalist.org/observations/220848924"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 96.731,
+    "end": 97.681,
+    "narration": "ハリネズミです。",
+    "subtitle": "ハリネズミです。",
+    "kana": "ハリネ'ズミデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_102",
+      "zoom": [
+       1.6,
+       1.75
+      ],
+      "focus": [
+       0.7,
+       0.8
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ハリネズミです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 215
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 96.73333333333333,
+      "end": 99.06666666666666,
+      "source": "https://www.inaturalist.org/observations/414027350"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.62,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.168,
+    "narration": "ハリネズミの恋が、しつこすぎる。",
+    "subtitle": "ハリネズミの恋がしつこすぎる。",
+    "kana": "ハリネ'ズミノ/コ'イガ、_シツコスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_75",
+      "zoom": [
+       1.35,
+       1.42
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ハリネズミの恋が",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "しつこすぎる",
+        "x": 0.5,
+        "y": 0.8099999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.066666666666667,
+      "source": "https://www.inaturalist.org/observations/220848924"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.068,
+    "end": 8.743,
+    "narration": "この、丸い生き物は、ハリネズミで、普段は、1匹だけで暮らし、夜に、歩き回ります。",
+    "subtitle": "この丸い生き物はハリネズミで、ふだんは1匹だけで暮らし、夜に歩き回ります。",
+    "kana": "コノ'、マルイ'/イキ'モノワ、ハリネ'ズミデ、フ'ダンワ、イッ_ピキダケデ'/クラシ'、ヨ'ルニ、アルキマワリマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "hs",
+     "rspb"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_4250",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ハリネズミ",
+        "x": 0.29,
+        "y": 0.2
+       }
+      ],
+      "start": 3.066666666666667,
+      "end": 6.0,
+      "source": "https://pixabay.com/videos/id-4250/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hr_96",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.93,
+      "start": 6.0,
+      "end": 8.933333333333334,
+      "source": "https://www.inaturalist.org/observations/286969803"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.923,
+    "end": 14.043,
+    "narration": "ところが、恋の季節になると、オスは、メスの前で、急に、様子がおかしくなります。",
+    "subtitle": "ところが恋の季節になると、オスはメスの前で、急に様子がおかしくなります。",
+    "kana": "トコロ'ガ、コ'イノ/キ'セツニ/ナ'ルト、オス'ワ、メ'スノ/マ'エデ、キュウニ'、ヨオスガ'/オカ_シクナリマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "hs"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_40",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 8.933333333333334,
+      "end": 11.666666666666666,
+      "source": "https://www.inaturalist.org/observations/75452190"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_3867",
+      "ss": 8.9,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.76,
+       0.6
+      ],
+      "at": 2.76,
+      "start": 11.666666666666666,
+      "end": 14.433333333333334,
+      "source": "https://pixabay.com/videos/id-3867/"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 14.443,
+    "end": 15.904,
+    "narration": "求愛で1時間回る。",
+    "subtitle": "求愛で1時間回る。",
+    "kana": "キュウアイデ'/イチジ'カン/マワル'",
+    "purpose": "特大テロップ",
+    "references": [
+     "bre",
+     "hs"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_138",
+      "zoom": [
+       1.1,
+       1.22
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "求愛で",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 220
+       },
+       {
+        "type": "impact",
+        "text": "1時間回る",
+        "x": 0.5,
+        "y": 0.73,
+        "size": 200
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 14.433333333333334,
+      "end": 16.6,
+      "source": "http://www.inaturalist.org/observations/4080069"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 16.604,
+    "end": 22.972,
+    "narration": "長いと1時間以上、メスのまわりを、グルグル。鼻息や、ずつきで怒られても、なかなか、やめません。",
+    "subtitle": "長いと1時間以上、メスの周りをグルグル。鼻息や頭突きで怒られても、なかなかやめません。",
+    "kana": "ナガ'イト/イチジ'カン/イ'ジョオ、メ'スノ/マワリオ'、グ'ルグル、ハナイキヤ'、ズ'_ツ/キ'デ/オコ'ラレテモ、ナカナカ'、ヤメマセ'ン",
+    "purpose": "短所1",
+    "references": [
+     "bre",
+     "hs"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hzround",
+      "start": 16.6,
+      "end": 20.933333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "hr_59",
+      "zoom": [
+       1.6,
+       1.8
+      ],
+      "focus": [
+       0.5,
+       0.47
+      ],
+      "at": 4.32,
+      "start": 20.933333333333334,
+      "end": 23.166666666666668,
+      "source": "https://www.inaturalist.org/observations/285438472"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 23.152,
+    "end": 26.715,
+    "narration": "嫌われているのに気付かず、空気の読めなさだけは、一流です。",
+    "subtitle": "嫌われているのに気付かず、空気の読めなさだけは一流です。",
+    "kana": "キラワレテ'/イル'/ノニ'/キズカ'ズ、ク'ウキノ/ヨメナサダケワ'、イチリュウデ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_82",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 23.166666666666668,
+      "end": 25.066666666666666,
+      "source": "https://www.inaturalist.org/observations/108408844"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_4251",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.93,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "空気ゼロ",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 160
+       }
+      ],
+      "start": 25.066666666666666,
+      "end": 27.0,
+      "source": "https://pixabay.com/videos/id-4251/"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 27.015,
+    "end": 32.103,
+    "narration": "しかも、騒がしいせいで、別のオスまで寄って来て、恋が、中断することもあります。",
+    "subtitle": "しかも、騒がしいせいで別のオスまで寄って来て、恋が中断することもあります。",
+    "kana": "_シカ'モ、サワガシ'イ/セ'イデ、ベツノ'/オス'マデ/ヨッテ'/キ'テ、コ'イガ、チュウダン'/スル'/コト'モ/アリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "bre",
+     "hs"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hzrival",
+      "start": 27.0,
+      "end": 30.8,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "hr_119",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 3.77,
+      "start": 30.8,
+      "end": 32.4,
+      "source": "https://www.inaturalist.org/observations/412687955"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 32.403,
+    "end": 37.171,
+    "narration": "それが、怒られても、グルグル回り続ける、話の通じない、恋愛べた、",
+    "subtitle": "それが、怒られてもグルグル回り続ける、話の通じない恋愛下手、",
+    "kana": "ソレガ'、オコ'ラレテモ、グ'ルグル/マワリツズケ'ル、ハナシ'ノ/ツウジナイ'、レンアイ'ベタ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_3914",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.32,
+       0.5
+      ],
+      "start": 32.4,
+      "end": 35.03333333333333,
+      "source": "https://pixabay.com/videos/id-3914/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hr_84",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.64,
+      "start": 35.03333333333333,
+      "end": 37.46666666666667,
+      "source": "https://www.inaturalist.org/observations/108408844"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 37.471,
+    "end": 38.42,
+    "narration": "ハリネズミです。",
+    "subtitle": "ハリネズミです。",
+    "kana": "ハリネ'ズミデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hr_75",
+      "zoom": [
+       1.45,
+       1.6
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ハリネズミです",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 37.46666666666667,
+      "end": 39.63333333333333,
+      "source": "https://www.inaturalist.org/observations/220848924"
+     }
+    ]
+   }
+  ]
+ }
+}

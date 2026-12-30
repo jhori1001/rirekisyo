@@ -1,0 +1,1558 @@
+{
+ "main": {
+  "duration": 101.18,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.275,
+    "narration": "カラスが、根に、持ちすぎる。",
+    "subtitle": "カラスが根に持ちすぎる。",
+    "kana": "カ'ラスガ、ネ'ニ、モ_チスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ks_11",
+      "zoom": [
+       1.05,
+       1.1
+      ],
+      "focus": [
+       0.62,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カラスが",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "根に持ちすぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 220,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.1666666666666665,
+      "source": "https://www.inaturalist.org/observations/153160834"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.175,
+    "end": 12.028,
+    "narration": "この、愛想のない鳥は、カラスと言い、体長は、約、50センチ、翼を広げると、1メートル以上。見た目が、真っ黒な鳥です。",
+    "subtitle": "この愛想のない鳥はカラスと言い、体長は約50センチ、翼を広げると1メートル以上。見た目が真っ黒な鳥です。",
+    "kana": "コノ'、アイソ'ノ/ナ'イ/トリワ'、カ'ラ_スト/イイ'、タイチョオワ'、ヤ'ク、ゴジュッセ'ンチ、ツバサオ'/ヒロゲルト'、イチメ'エトル/イ'ジョオ、ミタメガ'、マック'ロナ/トリデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "wk"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_285973",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：カラス",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 3.1666666666666665,
+      "end": 6.966666666666667,
+      "source": "https://pixabay.com/videos/id-285973/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_48",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 3.79,
+      "start": 6.966666666666667,
+      "end": 9.3,
+      "source": "https://www.inaturalist.org/observations/369908842"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_285973",
+      "ss": 12,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 6.14,
+      "start": 9.3,
+      "end": 12.2,
+      "source": "https://pixabay.com/videos/id-285973/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 12.208,
+    "end": 17.211,
+    "narration": "頭が良く、硬いクルミを、車道に置いて、車に割らせたとされる、記録まであります。",
+    "subtitle": "頭が良く、硬いクルミを車道に置いて車に割らせたとされる記録まであります。",
+    "kana": "アタマ'ガ/ヨ'ク、カタイ'/クルミ'オ、シャドオニ'/オイテ'、クルマニ'/ワラセタ'ト/サレル'、キロクマ'デ/アリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "nut"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ks_107",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 12.2,
+      "end": 13.966666666666667,
+      "source": "https://www.inaturalist.org/observations/370167695"
+     },
+     {
+      "kind": "gfx",
+      "name": "krnut",
+      "at": 1.76,
+      "start": 13.966666666666667,
+      "end": 17.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 17.391,
+    "end": 22.404,
+    "narration": "ニューカレドニアの仲間は、実験で、針金を曲げて、餌を釣る道具まで、作りました。",
+    "subtitle": "ニューカレドニアの仲間は、実験で針金を曲げて、餌を釣る道具まで作りました。",
+    "kana": "ニュウカレドニアノ'/ナカマ'ワ、ジッケンデ'、ハリガネオ'/マゲテ'、エサ'オ/ツル'/ドオグ'マデ、_ツクリマ'_シタ",
+    "purpose": "長所",
+    "references": [
+     "ox"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "krhook",
+      "start": 17.4,
+      "end": 20.833333333333332,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_98",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 3.43,
+      "start": 20.833333333333332,
+      "end": 22.6,
+      "source": "https://www.inaturalist.org/observations/344968586"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 22.584,
+    "end": 26.776,
+    "narration": "同じ課題は、人間の子供でも、8歳ごろまで、なかなか解けないそうです。",
+    "subtitle": "同じ課題は、人間の子供でも8歳ごろまでなかなか解けないそうです。",
+    "kana": "オナジ'/カダイワ'、ニンゲンノ'/コドモデモ'、ハッサイ'ゴロマデ、ナカナカ'/トケ'ナイ/ソオデ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ox"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_207155",
+      "ss": 20,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 22.6,
+      "end": 24.766666666666666,
+      "source": "https://pixabay.com/videos/id-207155/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_36",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 2.19,
+      "start": 24.766666666666666,
+      "end": 26.966666666666665,
+      "source": "https://www.inaturalist.org/observations/153160696"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 26.956,
+    "end": 31.607,
+    "narration": "そんな、天才のカラスですが、その頭の使いみちが、だいぶ、残念です。",
+    "subtitle": "そんな天才のカラスですが、その頭の使い道が、だいぶ残念です。",
+    "kana": "ソンナ'、テンサイノ'/カ'ラスデ_スガ、ソノ'/アタマ'ノ/_ツカイミチガ'、ダイブ'、ザンネ'ンデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "mz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ks_83",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 26.966666666666665,
+      "end": 28.633333333333333,
+      "source": "https://www.inaturalist.org/observations/143336363"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_182946",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.67,
+      "start": 28.633333333333333,
+      "end": 30.4,
+      "source": "https://pixabay.com/videos/id-182946/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_38",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 3.43,
+      "start": 30.4,
+      "end": 32.0,
+      "source": "https://www.inaturalist.org/observations/106474198"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 32.007,
+    "end": 33.447,
+    "narration": "人の顔を覚えて怒鳴る。",
+    "subtitle": "人の顔を覚えて怒鳴る。",
+    "kana": "_ヒトノ'/カオオ'/オボエ'テ/ドナ'ル",
+    "purpose": "特大テロップ1",
+    "references": [
+     "pmc",
+     "mz"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_189421",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "人の顔を覚えて怒鳴る",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 175
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 32.0,
+      "end": 34.13333333333333,
+      "source": "https://pixabay.com/videos/id-189421/"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 34.147,
+    "end": 40.077,
+    "narration": "2006年、アメリカガラスの研究者が、お面をかぶって、7羽を捕まえ、その後、逃がしました。",
+    "subtitle": "2006年、アメリカガラスの研究者がお面をかぶって7羽を捕まえ、その後、逃がしました。",
+    "kana": "ニセ'ン/ロク'ネン、アメリカガ'ラスノ/ケンキュウシャガ'、オ'メンオ/カブ'ッテ、ナナ'ワオ/_ツカマエ'、ソノゴ'、ニガシマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "mz",
+     "gr"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ks_100",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 34.13333333333333,
+      "end": 35.733333333333334,
+      "source": "https://www.inaturalist.org/observations/344968586"
+     },
+     {
+      "kind": "gfx",
+      "name": "krnet",
+      "at": 1.59,
+      "start": 35.733333333333334,
+      "end": 39.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_33",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 5.25,
+      "start": 39.4,
+      "end": 40.266666666666666,
+      "source": "https://www.inaturalist.org/observations/50964363"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 40.257,
+    "end": 46.209,
+    "narration": "すると、同じお面で歩くたびに、カラスが、大騒ぎするようになりました。執念深さが、キモいです。",
+    "subtitle": "すると、同じお面で歩くたびに、カラスが大騒ぎするようになりました。執念深さがキモいです。",
+    "kana": "スルト'、オナジ'/オ'メンデ/アル'_ク/タビ'ニ、カ'ラスガ、オオサ'ワギ/スル'/ヨ'オニ/ナリマ'_シタ、シュウネンブカ'サガ、キモ'イデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "gr",
+     "nwf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "krscold",
+      "start": 40.266666666666666,
+      "end": 43.93333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_135785",
+      "ss": 0,
+      "zoom": [
+       1.35,
+       1.404
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 3.66,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "しつこい",
+        "at": 0.3,
+        "x": 0.26,
+        "y": 0.27,
+        "size": 150
+       }
+      ],
+      "start": 43.93333333333333,
+      "end": 46.56666666666667,
+      "source": "https://pixabay.com/videos/id-135785/"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 46.559,
+    "end": 52.639,
+    "narration": "しかも、捕まっていないカラスまで怒りだし、ある日は、53羽のうち、47羽に、怒鳴られました。",
+    "subtitle": "しかも、捕まっていないカラスまで怒りだし、ある日は53羽のうち47羽に怒鳴られました。",
+    "kana": "_シカ'モ、_ツカマ'ッテ/イナイ'/カ'ラスマデ/オコリ'ダシ、ア'ル/ヒワ'、ゴジュウ'/サン'ワノ/ウチ'、ヨ'ンジュウ/ナナ'ワニ、ドナラレマ'_シタ",
+    "purpose": "短所2",
+    "references": [
+     "nwf",
+     "gr"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_21944",
+      "ss": 2,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 46.56666666666667,
+      "end": 48.8,
+      "source": "https://pixabay.com/videos/id-21944/"
+     },
+     {
+      "kind": "gfx",
+      "name": "kr47",
+      "at": 2.25,
+      "start": 48.8,
+      "end": 51.56666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_31",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "at": 5.01,
+      "start": 51.56666666666667,
+      "end": 52.833333333333336,
+      "source": "https://www.inaturalist.org/observations/414452782"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 52.819,
+    "end": 55.859,
+    "narration": "何もされていないのに怒るとは、ただの、やじうまです。",
+    "subtitle": "何もされていないのに怒るとは、ただの野次馬です。",
+    "kana": "ナ'ニモ/サレテ'/イナイ'ノニ/オコ'ルトワ、タ'ダノ、ヤジウマデ'_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_2260",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "start": 52.833333333333336,
+      "end": 54.53333333333333,
+      "source": "https://pixabay.com/videos/id-2260/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_95",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.75,
+       0.55
+      ],
+      "at": 1.7,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "部外者",
+        "at": 0.3,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 170
+       }
+      ],
+      "start": 54.53333333333333,
+      "end": 56.2,
+      "source": "https://www.inaturalist.org/observations/191830420"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 56.209,
+    "end": 62.087,
+    "narration": "危ない顔は、親から子供にも伝わります。恨みを相続させるとは、教育方針が、終わっています。",
+    "subtitle": "危ない顔は、親から子供にも伝わります。恨みを相続させるとは、教育方針が終わっています。",
+    "kana": "アブナイ'/カオワ'、オヤ'カラ/コドモニモ'/_ツタワリマ'_ス、ウラミ'オ/ソオゾ_ク'/サセルトワ'、キョオイ_クホ'オシンガ、オワッテ'/イマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "pmc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "krheir",
+      "start": 56.2,
+      "end": 59.36666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_27",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 3.15,
+      "start": 59.36666666666667,
+      "end": 62.266666666666666,
+      "source": "https://www.inaturalist.org/observations/218405121"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 62.267,
+    "end": 68.912,
+    "narration": "7年ほどで、怒る数は減り始め、一度も怒鳴られない散歩ができたのは、17年たった、2023年でした。",
+    "subtitle": "7年ほどで怒る数は減り始め、一度も怒鳴られない散歩ができたのは、17年たった2023年でした。",
+    "kana": "ナナネンホドデ'、オコ'ル/カ'ズワ/ヘリハジメ'、イチ'ドモ/ドナラレ'ナイ/サンポガ'/デキ'タ/ノワ'、ジュウ'/ナナ'ネン/タッタ'、ニセ'ン/ニ'ジュウ/サン'ネンデ_シタ",
+    "purpose": "短所4",
+    "references": [
+     "mz",
+     "gr"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ks_37",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 62.266666666666666,
+      "end": 64.03333333333333,
+      "source": "https://www.inaturalist.org/observations/285626316"
+     },
+     {
+      "kind": "gfx",
+      "name": "kryears",
+      "at": 1.77,
+      "start": 64.03333333333333,
+      "end": 67.73333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_208240",
+      "ss": 36,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 5.46,
+      "start": 67.73333333333333,
+      "end": 69.1,
+      "source": "https://pixabay.com/videos/id-208240/"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 69.092,
+    "end": 70.543,
+    "narration": "群れで恨んで17年。",
+    "subtitle": "群れで恨んで17年。",
+    "kana": "ムレ'デ/ウラ'ンデ/ジュウ'/ナナ'ネン",
+    "purpose": "特大テロップ2",
+    "references": [
+     "mz",
+     "gr"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ks_61",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "群れで恨んで17年",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 205
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 69.1,
+      "end": 71.23333333333333,
+      "source": "https://www.inaturalist.org/observations/243765966"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 71.243,
+    "end": 74.667,
+    "narration": "お面1枚で、ここまで騒ぐのは、普通に、迷惑です。",
+    "subtitle": "お面1枚でここまで騒ぐのは、普通に迷惑です。",
+    "kana": "オ'メン/イチ'マイデ、ココマ'デ/サワ'グ/ノワ'、_フツウニ'、メ'エワクデ_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_208240",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 71.23333333333333,
+      "end": 73.2,
+      "source": "https://pixabay.com/videos/id-208240/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_75",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1.96,
+      "start": 73.2,
+      "end": 75.03333333333333,
+      "source": "https://www.inaturalist.org/observations/144110183"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 75.017,
+    "end": 79.465,
+    "narration": "針金まで曲げる仲間がいるのに、やることは、顔の悪口の、言いふらしです。",
+    "subtitle": "針金まで曲げる仲間がいるのに、やることは、顔の悪口の言いふらしです。",
+    "kana": "ハリガネマ'デ/マゲル'/ナカマ'ガ/イル'ノニ、ヤル'/コト'ワ、カオノ'/ワル'グチノ、イイフラ'シデ_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "ox",
+     "nwf"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_43258",
+      "ss": 2,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "start": 75.03333333333333,
+      "end": 77.33333333333333,
+      "source": "https://pixabay.com/videos/id-43258/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_10",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "at": 2.32,
+      "start": 77.33333333333333,
+      "end": 79.66666666666667,
+      "source": "https://www.inaturalist.org/observations/153160834"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 79.665,
+    "end": 84.561,
+    "narration": "捕まったのは7羽だけなのに、47羽が文句を言うとは、話を、盛りすぎです。",
+    "subtitle": "捕まったのは7羽だけなのに、47羽が文句を言うとは、話を盛りすぎです。",
+    "kana": "_ツカマ'ッタ/ノワ'/ナナワダケナ'ノニ、ヨ'ンジュウ/ナナ'ワガ/モ'ンクオ/イウトワ'、ハナシ'オ、モリスギデ_ス'",
+    "purpose": "たたみかけ2",
+    "references": [
+     "nwf",
+     "mz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ks_93",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 79.66666666666667,
+      "end": 82.2,
+      "source": "https://www.inaturalist.org/observations/385108202"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_237806",
+      "ss": 25.4,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.55,
+      "start": 82.2,
+      "end": 84.76666666666667,
+      "source": "https://pixabay.com/videos/id-237806/"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 84.761,
+    "end": 88.633,
+    "narration": "立派な翼があるのだから、黙って、飛んで行けば、いいだけです。",
+    "subtitle": "立派な翼があるのだから、黙って飛んで行けばいいだけです。",
+    "kana": "リッパナ'/ツバサガ'/ア'ル/ノダ'カラ、ダマ'ッテ、トンデ'/イケ'バ、イ'イダケデ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "wk"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ks_48",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 84.76666666666667,
+      "end": 86.86666666666666,
+      "source": "https://www.inaturalist.org/observations/369908842"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_127",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.12,
+      "start": 86.86666666666666,
+      "end": 88.83333333333333,
+      "source": "https://www.inaturalist.org/observations/366171866"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 88.833,
+    "end": 93.686,
+    "narration": "よりによって、鳥の中の天才が、お面を見るたびに、群れで、怒鳴っていました。",
+    "subtitle": "よりによって鳥の中の天才が、お面を見るたびに、群れで怒鳴っていました。",
+    "kana": "ヨリ'ニヨッテ、トリノ'/ナ'カノ/テンサイガ'、オ'メンオ/ミ'ル/タビ'ニ、ムレ'デ、ドナ'ッテ/イマ'_シタ",
+    "purpose": "たたみかけ4",
+    "references": [
+     "mz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_208239",
+      "ss": 8,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 88.83333333333333,
+      "end": 91.76666666666667,
+      "source": "https://pixabay.com/videos/id-208239/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_34",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.92,
+      "start": 91.76666666666667,
+      "end": 94.13333333333334,
+      "source": "https://www.inaturalist.org/observations/351461995"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 94.136,
+    "end": 98.627,
+    "narration": "それが、頭は良いのに、心がせますぎる、黒ずくめの、クレーマー、",
+    "subtitle": "それが、頭は良いのに心がせますぎる、黒ずくめのクレーマー、",
+    "kana": "ソレガ'、アタマ'ワ/ヨ'イノニ、ココ'ロガ/セマスギ'ル、クロズ'クメノ、クレエマア'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_182946",
+      "ss": 5,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 94.13333333333334,
+      "end": 96.66666666666667,
+      "source": "https://pixabay.com/videos/id-182946/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_122",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 2.54,
+      "start": 96.66666666666667,
+      "end": 99.03333333333333,
+      "source": "https://www.inaturalist.org/observations/338707319"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 99.027,
+    "end": 99.784,
+    "narration": "カラスです。",
+    "subtitle": "カラスです。",
+    "kana": "カ'ラスデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ks_11",
+      "zoom": [
+       1.12,
+       1.28
+      ],
+      "focus": [
+       0.62,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カラスです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 250
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 99.03333333333333,
+      "end": 101.2,
+      "source": "https://www.inaturalist.org/observations/153160834"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 37.36,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.499,
+    "narration": "カラスの嫌がらせが、しょうもなさすぎる。",
+    "subtitle": "カラスの嫌がらせがしょうもなさすぎる。",
+    "kana": "カ'ラスノ/イヤガラセガ'、ショオモナ'サ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ks_61",
+      "zoom": [
+       1.35,
+       1.42
+      ],
+      "focus": [
+       0.37,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カラスの嫌がらせが",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "しょうもなさすぎる",
+        "x": 0.5,
+        "y": 0.7899999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.4,
+      "source": "https://www.inaturalist.org/observations/243765966"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.399,
+    "end": 9.265,
+    "narration": "この、悪そうな顔は、カラスで、道具まで作る仲間もいる、鳥の中でも、指折りの天才です。",
+    "subtitle": "この悪そうな顔はカラスで、道具まで作る仲間もいる、鳥の中でも指折りの天才です。",
+    "kana": "コノ'、ワル'ソオナ/カオワ'、カ'ラスデ、ドオグ'マデ/_ツク'ル/ナカマ'モ/イル'、トリノ'/ナ'カデモ、ユビオリノ'/テンサイデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "ox"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_285973",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：カラス",
+        "x": 0.27,
+        "y": 0.2
+       }
+      ],
+      "start": 3.4,
+      "end": 6.433333333333334,
+      "source": "https://pixabay.com/videos/id-285973/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_98",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.02,
+      "start": 6.433333333333334,
+      "end": 9.433333333333334,
+      "source": "https://www.inaturalist.org/observations/344968586"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 9.445,
+    "end": 14.672,
+    "narration": "その頭脳で、自分より強い、ワシやオオカミに挑みますが、作戦の中身が、ひどいです。",
+    "subtitle": "その頭脳で、自分より強いワシやオオカミに挑みますが、作戦の中身がひどいです。",
+    "kana": "ソノ'/ズ'ノオデ、ジブンヨ'リ/ツヨ'イ、ワシヤ'/オ'オカミニ/イドミマ'_スガ、サ_クセンノ'/ナカ'ミガ、ヒド'イデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "tail"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ks_130",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.62,
+       0.5
+      ],
+      "start": 9.433333333333334,
+      "end": 12.133333333333333,
+      "source": "https://www.inaturalist.org/observations/251137955"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_207155",
+      "ss": 21,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 2.7,
+      "start": 12.133333333333333,
+      "end": 15.066666666666666,
+      "source": "https://pixabay.com/videos/id-207155/"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 15.072,
+    "end": 16.075,
+    "narration": "しっぽを引っ張る。",
+    "subtitle": "しっぽを引っ張る。",
+    "kana": "シッポ'オ/ヒッパ'ル",
+    "purpose": "特大テロップ",
+    "references": [
+     "tail"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ks_13",
+      "zoom": [
+       1.05,
+       1.18
+      ],
+      "focus": [
+       0.72,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "しっぽを",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 220
+       },
+       {
+        "type": "impact",
+        "text": "引っ張る",
+        "x": 0.5,
+        "y": 0.73,
+        "size": 240
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 15.066666666666666,
+      "end": 16.766666666666666,
+      "source": "https://www.inaturalist.org/observations/186211432"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 16.775,
+    "end": 21.564,
+    "narration": "相手が振り向いたすきに、もう1羽が餌を盗むこともある、セコい、連携プレーです。",
+    "subtitle": "相手が振り向いた隙に、もう1羽が餌を盗むこともある、セコい連携プレーです。",
+    "kana": "アイテ'ガ/フリム'イタ/_スキニ'、モ'オ/イチ'ワガ/エサ'オ/ヌス'ム/コト'モ/ア'ル、セコ'イ、レンケエプレ'エデ_ス",
+    "purpose": "短所1",
+    "references": [
+     "tail"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "krtail",
+      "start": 16.766666666666666,
+      "end": 20.766666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_65",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 3.98,
+      "start": 20.766666666666666,
+      "end": 21.733333333333334,
+      "source": "https://www.inaturalist.org/observations/67045782"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 21.744,
+    "end": 25.349,
+    "narration": "天才が本気で考えた作戦が、いたずら小僧と、同じです。",
+    "subtitle": "天才が本気で考えた作戦が、いたずら小僧と同じです。",
+    "kana": "テンサイガ'/ホンキデ'/カンガ'エタ/サ_クセンガ'、イタズラコ'ゾオト、オナジデ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_393",
+      "ss": 8.5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.68,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ワタリガラス",
+        "size": 40,
+        "x": 0.247,
+        "y": 0.185
+       }
+      ],
+      "start": 21.733333333333334,
+      "end": 23.7,
+      "source": "https://pixabay.com/videos/id-393/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_64",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.95,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "暇なの?",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 170
+       }
+      ],
+      "start": 23.7,
+      "end": 25.633333333333333,
+      "source": "https://www.inaturalist.org/observations/168626369"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 25.649,
+    "end": 30.588,
+    "narration": "しかも、餌が無くても引っ張ることがあり、その理由は、はっきり、分かっていません。",
+    "subtitle": "しかも、餌が無くても引っ張ることがあり、その理由ははっきり分かっていません。",
+    "kana": "_シカ'モ、エサ'ガ/ナ'_クテモ/ヒッパ'ル/コト'ガ/ア'リ、ソノ'/リユウワ'、ハッキ'リ、ワカ'ッテ/イマセ'ン",
+    "purpose": "短所2",
+    "references": [
+     "tail",
+     "tail2"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "krwolf",
+      "start": 25.633333333333333,
+      "end": 28.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_47",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 3.25,
+      "start": 28.9,
+      "end": 30.9,
+      "source": "https://www.inaturalist.org/observations/149399197"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 30.888,
+    "end": 35.101,
+    "narration": "それが、頭脳の無駄遣いが止まらない、しっぽ専門の、めいわくどり、",
+    "subtitle": "それが、頭脳の無駄遣いが止まらない、しっぽ専門の迷惑鳥、",
+    "kana": "ソレガ'、ズ'ノオノ/ムダズ'カイガ/トマラナイ'、シッポセ'ンモンノ、メ'イワク/ドリ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_237806",
+      "ss": 25.4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.38,
+       0.5
+      ],
+      "start": 30.9,
+      "end": 33.233333333333334,
+      "source": "https://pixabay.com/videos/id-237806/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ks_38",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.35,
+      "start": 33.233333333333334,
+      "end": 35.4,
+      "source": "https://www.inaturalist.org/observations/106474198"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 35.401,
+    "end": 36.159,
+    "narration": "カラスです。",
+    "subtitle": "カラスです。",
+    "kana": "カ'ラスデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ks_61",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.37,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カラスです",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 190
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 35.4,
+      "end": 37.36666666666667,
+      "source": "https://www.inaturalist.org/observations/243765966"
+     }
+    ]
+   }
+  ]
+ }
+}

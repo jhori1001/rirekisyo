@@ -1,0 +1,1612 @@
+{
+ "main": {
+  "duration": 102.77,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.616,
+    "narration": "カメレオンが、隠れる気、なさすぎる。",
+    "subtitle": "カメレオンが隠れる気なさすぎる。",
+    "kana": "カメレ'オンガ、カクレ'ル/キ'、ナ'サ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_8",
+      "zoom": [
+       1.05,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.3
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カメレオンが",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "隠れる気なさすぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 175,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.5,
+      "source": "https://www.inaturalist.org/observations/90574328"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.516,
+    "end": 12.071,
+    "narration": "この、怪しい目つきの生き物は、パンサーカメレオンと言い、オスは、尻尾まで、40から、50センチ。左右の目を、別々に動かします。",
+    "subtitle": "この怪しい目つきの生き物はパンサーカメレオンと言い、オスは尻尾まで40から50センチ。左右の目を別々に動かします。",
+    "kana": "コノ'、アヤシイ'/メ'_ツキノ/イキ'モノワ、パンサアカメレ'オント/イイ'、オス'ワ、シッポ'マデ、ヨ'ンジュウカラ、ゴジュッセ'ンチ、サ'ユウノ/メ'オ、ベツベツニ'/ウゴカシマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "sdz",
+     "len"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_219153",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：カメレオン",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 3.5,
+      "end": 6.666666666666667,
+      "source": "https://pixabay.com/videos/id-219153/"
+     },
+     {
+      "kind": "gfx",
+      "name": "cxeye",
+      "at": 3.14,
+      "start": 6.666666666666667,
+      "end": 10.166666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_233037",
+      "ss": 14,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 6.64,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：エボシカメレオン",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 10.166666666666666,
+      "end": 12.266666666666667,
+      "source": "https://pixabay.com/videos/id-233037/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 12.251,
+    "end": 17.019,
+    "narration": "皮膚には、小さな結晶が並び、その間隔を変えるだけで、体の色が変わります。",
+    "subtitle": "皮膚には小さな結晶が並び、その間隔を変えるだけで、体の色が変わります。",
+    "kana": "ヒ'フニワ、チ'イサナ/ケッショオガ'/ナラビ'、ソノ'/カンカクオ'/カエルダケデ'、カラダノ'/イロ'ガ/カワリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "tey"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_12",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "start": 12.266666666666667,
+      "end": 13.533333333333333,
+      "source": "https://www.inaturalist.org/observations/110248146"
+     },
+     {
+      "kind": "gfx",
+      "name": "cxcry",
+      "at": 1.29,
+      "start": 13.533333333333333,
+      "end": 17.2,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 17.199,
+    "end": 22.841,
+    "narration": "緑から、きいろやオレンジまで、わずか数分で、着替え完了。服を買う必要も、ありません。",
+    "subtitle": "緑から黄色やオレンジまで、わずか数分で着替え完了。服を買う必要もありません。",
+    "kana": "ミ'ドリカラ、キイロヤ'/オレ'ンジマデ、ワ'ズカ/スウフンデ'、キガエカ'ンリョオ、_フク'オ/カウ'/_ヒツヨオモ'、アリマセ'ン",
+    "purpose": "長所",
+    "references": [
+     "tey"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_11",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 17.2,
+      "end": 19.166666666666668,
+      "source": "https://www.inaturalist.org/observations/110248146"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_80",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.98,
+      "start": 19.166666666666668,
+      "end": 21.166666666666668,
+      "source": "https://www.inaturalist.org/observations/17409991"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_16",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 3.96,
+      "start": 21.166666666666668,
+      "end": 23.033333333333335,
+      "source": "https://www.inaturalist.org/observations/111698001"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 23.021,
+    "end": 27.181,
+    "narration": "この能力のおかげで、世間では、隠れ身の達人だと、思われています。",
+    "subtitle": "この能力のおかげで、世間では隠れ身の達人だと思われています。",
+    "kana": "コノ'/ノ'オリョクノ/オカゲデ'、セ'ケンデワ、カクレ'ミノ/タツジンダト'、オモ'ワレテ/イマ'_ス",
+    "purpose": "長所",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_67502",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別のカメレオン",
+        "size": 40,
+        "x": 0.146,
+        "y": 0.075
+       }
+      ],
+      "start": 23.033333333333335,
+      "end": 25.266666666666666,
+      "source": "https://pixabay.com/videos/id-67502/"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_18",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 2.26,
+      "start": 25.266666666666666,
+      "end": 27.366666666666667,
+      "source": "https://www.inaturalist.org/observations/209806366"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 27.361,
+    "end": 33.143,
+    "narration": "そんな、忍者のような生き物ですが、ライバルに会った時の、色の使い方が、完全に、逆です。",
+    "subtitle": "そんな忍者のような生き物ですが、ライバルに会った時の色の使い方が、完全に逆です。",
+    "kana": "ソンナ'、ニ'ンジャノ/ヨ'オナ/イキ'モノデ_スガ、ラ'イバルニ/ア'ッタ/トキ'ノ、イロ'ノ/_ツカイカタガ'、カンゼンニ'、ギャクデ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "tey"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_87",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "start": 27.366666666666667,
+      "end": 29.4,
+      "source": "https://www.inaturalist.org/observations/330113566"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_219153",
+      "ss": 2,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.04,
+      "start": 29.4,
+      "end": 31.566666666666666,
+      "source": "https://pixabay.com/videos/id-219153/"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_25",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 4.2,
+      "start": 31.566666666666666,
+      "end": 33.53333333333333,
+      "source": "https://www.inaturalist.org/observations/364254476"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 33.543,
+    "end": 34.983,
+    "narration": "ライバルの前で派手になる。",
+    "subtitle": "ライバルの前で派手になる。",
+    "kana": "ラ'イバルノ/マ'エデ/ハデ'ニ/ナ'ル",
+    "purpose": "特大テロップ1",
+    "references": [
+     "tey"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_21",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ライバルの前で派手になる",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 145
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 33.53333333333333,
+      "end": 35.666666666666664,
+      "source": "https://www.inaturalist.org/observations/64815715"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 35.683,
+    "end": 41.293,
+    "narration": "オスは、ライバルを見つけると、隠れるどころか、きいろやオレンジに変わって、自分から、目立ちます。",
+    "subtitle": "オスはライバルを見つけると、隠れるどころか、黄色やオレンジに変わって自分から目立ちます。",
+    "kana": "オス'ワ、ラ'イバルオ/ミ_ツケルト'、カクレ'ルドコロカ、キイロヤ'/オレ'ンジニ/カワッテ'、ジブンカラ'、メダチマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "tey"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "cxrival",
+      "start": 35.666666666666664,
+      "end": 39.266666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_5",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 3.59,
+      "start": 39.266666666666666,
+      "end": 41.46666666666667,
+      "source": "https://www.inaturalist.org/observations/148812284"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 41.473,
+    "end": 45.388,
+    "narration": "忍者が、電飾を着けるような物で、やることが、しりめつれつです。",
+    "subtitle": "忍者が電飾を着けるような物で、やることが支離滅裂です。",
+    "kana": "ニ'ンジャガ、デンショクオ'/_ツケ'ル/ヨ'オナ/モノ'デ、ヤル'/コト'ガ、シリメツレツデ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "cxninja",
+      "start": 41.46666666666667,
+      "end": 44.266666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_56",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 2.81,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "丸見え",
+        "at": 0.3,
+        "x": 0.27,
+        "y": 0.25,
+        "size": 170
+       }
+      ],
+      "start": 44.266666666666666,
+      "end": 45.733333333333334,
+      "source": "https://www.inaturalist.org/observations/143073347"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 45.738,
+    "end": 51.957,
+    "narration": "敵から隠れるために、色を変える仲間もいますが、派手に変わる力は、どうやら、目立つために、育ったようです。",
+    "subtitle": "敵から隠れるために色を変える仲間もいますが、派手に変わる力は、どうやら目立つために育ったようです。",
+    "kana": "テ_キカラ'/カクレ'ル/タメ'ニ、イロ'オ/カエル'/ナカマ'モ/イマ'_スガ、ハデ'ニ/カワル'/_チカラ'ワ、ド'オヤラ、メダ'_ツ/タメ'ニ、ソダ'ッタ/ヨ'オデ_ス",
+    "purpose": "短所2",
+    "references": [
+     "sf",
+     "cam"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_268193",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：エボシカメレオン",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 45.733333333333334,
+      "end": 47.93333333333333,
+      "source": "https://pixabay.com/videos/id-268193/"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_38",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 2.18,
+      "start": 47.93333333333333,
+      "end": 50.1,
+      "source": "https://www.inaturalist.org/observations/304739866"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_2",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 4.35,
+      "start": 50.1,
+      "end": 52.13333333333333,
+      "source": "https://www.inaturalist.org/observations/146254339"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 52.137,
+    "end": 55.507,
+    "narration": "自分から目立ちに行くとは、判断能力が、絶望的です。",
+    "subtitle": "自分から目立ちに行くとは、判断能力が絶望的です。",
+    "kana": "ジブンカラ'/メダチニ'/イ_クトワ'、ハンダンノ'オリョクガ、ゼツボオ'テキデ_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_4",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 52.13333333333333,
+      "end": 54.0,
+      "source": "https://www.inaturalist.org/observations/148812284"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_37",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.86,
+      "start": 54.0,
+      "end": 55.86666666666667,
+      "source": "https://www.inaturalist.org/observations/227318545"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 55.857,
+    "end": 61.543,
+    "narration": "仲間のエボシカメレオンの勝負では、頭の色が、明るく、速く変わるオスほど、勝ちやすいそうです。",
+    "subtitle": "仲間のエボシカメレオンの勝負では、頭の色が明るく、速く変わるオスほど、勝ちやすいそうです。",
+    "kana": "ナカマ'ノ/エボ_シカメレ'オンノ/ショ'オブデワ、アタマ'ノ/イロ'ガ、アカルク'、ハヤ'_クカワル/オ_スホド'、カチヤスイ'ソオデ_ス",
+    "purpose": "短所3",
+    "references": [
+     "lig"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_72394",
+      "ss": 8,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：エボシカメレオン",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 55.86666666666667,
+      "end": 57.733333333333334,
+      "source": "https://pixabay.com/videos/id-72394/"
+     },
+     {
+      "kind": "gfx",
+      "name": "cxduel",
+      "at": 1.88,
+      "start": 57.733333333333334,
+      "end": 61.733333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 61.723,
+    "end": 65.605,
+    "narration": "頭の色に、勝負の勢いが出るとは、隠し事が、下手すぎます。",
+    "subtitle": "頭の色に勝負の勢いが出るとは、隠し事が下手すぎます。",
+    "kana": "アタマ'ノ/イロ'ニ、ショ'オブノ/イキオ'イガ/デ'ルトワ、カ_クシゴトガ'、ヘタ'/スギマ'_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_82",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 61.733333333333334,
+      "end": 63.93333333333333,
+      "source": "https://www.inaturalist.org/observations/90464601"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_76",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "at": 2.2,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "顔芸対決",
+        "at": 0.75,
+        "x": 0.27,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 63.93333333333333,
+      "end": 65.96666666666667,
+      "source": "https://www.inaturalist.org/observations/373052042"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 65.955,
+    "end": 71.406,
+    "narration": "しかも、このエボシカメレオン、勝てないと、体を、暗い色に変えて、降参を知らせます。",
+    "subtitle": "しかも、このエボシカメレオン、勝てないと体を暗い色に変えて、降参を知らせます。",
+    "kana": "_シカ'モ、コノ'/エボ_シカメレ'オン、カテ'ナイト、カラダオ'、クライ'/イロ'ニ/カエテ'、コオサンオ'/シラセマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "lig2"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "cxlose",
+      "start": 65.96666666666667,
+      "end": 69.8,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_77",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 3.83,
+      "start": 69.8,
+      "end": 71.6,
+      "source": "https://www.inaturalist.org/observations/90574331"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 71.586,
+    "end": 72.557,
+    "narration": "負けると黒ずむ。",
+    "subtitle": "負けると黒ずむ。",
+    "kana": "マケルト'/クロズ'ム",
+    "purpose": "特大テロップ2",
+    "references": [
+     "lig2"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_106",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "負けると黒ずむ",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 230
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 71.6,
+      "end": 73.26666666666667,
+      "source": "https://www.inaturalist.org/observations/123801911"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 73.257,
+    "end": 76.681,
+    "narration": "負けを認めたのが、丸分かりで、見ていて、情けないです。",
+    "subtitle": "負けを認めたのが丸分かりで、見ていて情けないです。",
+    "kana": "マケオ'/ミトメタ'/ノガ'、マルワカリデ'、ミ'テ/イテ'、ナサケナ'イデ_ス",
+    "purpose": "悪口4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_36",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.35,
+       0.45
+      ],
+      "start": 73.26666666666667,
+      "end": 75.13333333333334,
+      "source": "https://www.inaturalist.org/observations/12084050"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_109",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.3
+      ],
+      "at": 1.89,
+      "start": 75.13333333333334,
+      "end": 77.03333333333333,
+      "source": "https://www.inaturalist.org/observations/123801911"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 77.031,
+    "end": 81.788,
+    "narration": "左右別々に動く目まであるのに、ライバルを見ると、われを忘れて、派手な色です。",
+    "subtitle": "左右別々に動く目まであるのに、ライバルを見ると我を忘れて派手な色です。",
+    "kana": "サ'ユウ/ベツベツニ'/ウゴ'ク/メ'マデ/ア'ルノニ、ラ'イバルオ/ミ'ルト、ワ'レオ/ワスレテ'、ハデ'ナ/イロ'デ_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "sdz",
+     "tey"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_233037",
+      "ss": 20,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：エボシカメレオン",
+        "size": 40,
+        "x": 0.156,
+        "y": 0.075
+       }
+      ],
+      "start": 77.03333333333333,
+      "end": 79.5,
+      "source": "https://pixabay.com/videos/id-233037/"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_8",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.65,
+       0.25
+      ],
+      "at": 2.48,
+      "start": 79.5,
+      "end": 82.0,
+      "source": "https://www.inaturalist.org/observations/90574328"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 81.988,
+    "end": 85.316,
+    "narration": "結晶入りの、高級な皮膚を、見栄を張るために使います。",
+    "subtitle": "結晶入りの高級な皮膚を、見栄を張るために使います。",
+    "kana": "ケッショオ'イリノ、コオキュウナ'/ヒ'フオ、ミエ'オ/ハル'/タメ'ニ/_ツカイマ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "tey"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_16",
+      "zoom": [
+       1.4,
+       1.6
+      ],
+      "focus": [
+       0.4,
+       0.35
+      ],
+      "start": 82.0,
+      "end": 83.73333333333333,
+      "source": "https://www.inaturalist.org/observations/111698001"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_3",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 1.76,
+      "start": 83.73333333333333,
+      "end": 85.5,
+      "source": "https://www.inaturalist.org/observations/146254339"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 85.516,
+    "end": 90.007,
+    "narration": "数分で着替える早業も、使い道がケンカでは、宝の、もちぐされです。",
+    "subtitle": "数分で着替える早業も、使い道がケンカでは宝の持ち腐れです。",
+    "kana": "スウフンデ'/キガエ'ル/ハヤワザ'モ、_ツカイミチガ'/ケンカデワ'、タカラ'ノ、モチグサレデ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "tey"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_118",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 85.5,
+      "end": 87.86666666666666,
+      "source": "https://www.inaturalist.org/observations/307043139"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_99",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.35,
+      "start": 87.86666666666666,
+      "end": 90.2,
+      "source": "https://www.inaturalist.org/observations/331679244"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 90.207,
+    "end": 95.252,
+    "narration": "よりによって、隠れ身の達人が、ライバルの前で、自分から、目立ちに行きます。",
+    "subtitle": "よりによって隠れ身の達人が、ライバルの前で、自分から目立ちに行きます。",
+    "kana": "ヨリ'ニヨッテ、カクレ'ミノ/タツジンガ'、ラ'イバルノ/マ'エデ、ジブンカラ'、メダチニ'/イキマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "tey"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_2019",
+      "ss": 2,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 90.2,
+      "end": 93.06666666666666,
+      "source": "https://pixabay.com/videos/id-2019/"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_10",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 2.86,
+      "start": 93.06666666666666,
+      "end": 95.7,
+      "source": "https://www.inaturalist.org/observations/33845569"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 95.702,
+    "end": 100.011,
+    "narration": "それが、忍者のふりをして、全部顔に出る、歩く、信号機、",
+    "subtitle": "それが、忍者のふりをして全部顔に出る、歩く信号機、",
+    "kana": "ソレガ'、ニ'ンジャノ/フリオ'/_シテ'、ゼ'ンブ/カオニ'/デ'ル、アル'ク、シンゴオ'キ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_17",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 95.7,
+      "end": 98.06666666666666,
+      "source": "https://www.inaturalist.org/observations/111698001"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_219153",
+      "ss": 3,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.35,
+      "start": 98.06666666666666,
+      "end": 100.4,
+      "source": "https://pixabay.com/videos/id-219153/"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 100.411,
+    "end": 101.371,
+    "narration": "カメレオンです。",
+    "subtitle": "カメレオンです。",
+    "kana": "カメレ'オンデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_8",
+      "zoom": [
+       1.12,
+       1.28
+      ],
+      "focus": [
+       0.58,
+       0.3
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カメレオンです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 215
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 100.4,
+      "end": 102.76666666666667,
+      "source": "https://www.inaturalist.org/observations/90574328"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.37,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.019,
+    "narration": "カメレオンの舌が、長すぎる。",
+    "subtitle": "カメレオンの舌が長すぎる。",
+    "kana": "カメレ'オンノ/_シタ'ガ、ナガスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_12",
+      "zoom": [
+       1.2,
+       1.26
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カメレオンの舌が",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "長すぎる",
+        "x": 0.5,
+        "y": 0.7899999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.933333333333333,
+      "source": "https://www.inaturalist.org/observations/110248146"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.919,
+    "end": 9.116,
+    "narration": "この、怪しい顔の生き物は、カメレオンで、歩く速さは、とにかく遅い。追いかけっこは、苦手そうです。",
+    "subtitle": "この怪しい顔の生き物はカメレオンで、歩く速さはとにかく遅い。追いかけっこは苦手そうです。",
+    "kana": "コノ'、アヤシイ'/カオノ'/イキ'モノワ、カメレ'オンデ、アル'_ク/ハヤ'サワ、ト'ニカク/オソイ'、オイ'/カケ'ッコワ、ニガテ'ソオデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "wl"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_219153",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：カメレオン",
+        "x": 0.29,
+        "y": 0.2
+       }
+      ],
+      "start": 2.933333333333333,
+      "end": 5.6,
+      "source": "https://pixabay.com/videos/id-219153/"
+     },
+     {
+      "kind": "gfx",
+      "name": "cxslow",
+      "at": 2.68,
+      "start": 5.6,
+      "end": 9.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 9.296,
+    "end": 13.883,
+    "narration": "足が遅いなら、諦めればいいのに、カメレオンは、別の所を、伸ばします。",
+    "subtitle": "足が遅いなら諦めればいいのに、カメレオンは別の所を伸ばします。",
+    "kana": "アシ'ガ/オソイナラ'、アキラメ'レバ/イ'イノニ、カメレ'オンワ、ベツノ'/トコロオ'、ノバシマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "tg"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_56",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.35,
+       0.45
+      ],
+      "start": 9.3,
+      "end": 11.8,
+      "source": "https://www.inaturalist.org/observations/143073347"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_72394",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 2.49,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：エボシカメレオン",
+        "size": 40,
+        "x": 0.284,
+        "y": 0.185
+       }
+      ],
+      "start": 11.8,
+      "end": 14.266666666666667,
+      "source": "https://pixabay.com/videos/id-72394/"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 14.283,
+    "end": 15.648,
+    "narration": "舌が体の約2倍。",
+    "subtitle": "舌が体の約2倍。",
+    "kana": "_シタ'ガ/カラダノ'/ヤ'ク/ニ'バイ",
+    "purpose": "特大テロップ",
+    "references": [
+     "tg",
+     "tg2"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_82",
+      "zoom": [
+       1.1,
+       1.22
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "舌が体の",
+        "x": 0.5,
+        "y": 0.61,
+        "size": 200
+       },
+       {
+        "type": "impact",
+        "text": "約2倍",
+        "x": 0.5,
+        "y": 0.735,
+        "size": 250
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 14.266666666666667,
+      "end": 16.333333333333332,
+      "source": "https://www.inaturalist.org/observations/90464601"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 16.348,
+    "end": 23.761,
+    "narration": "その舌を、約、0.07秒で伸ばし、人間のツバの、約、400倍粘る液で、虫を、くっつけます。",
+    "subtitle": "その舌を約0.07秒で伸ばし、人間のツバの約400倍粘る液で虫をくっつけます。",
+    "kana": "ソノ'/_シタ'オ、ヤ'ク、レ'エテン/ゼロ'/ナナ'ビョオデ/ノバ'シ、ニンゲンノ'/ツ'バノ、ヤ'ク、ヨンヒャク'バイ/ネバ'ル/エ'キデ、ムシオ'、クッ_ツケマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "tg2",
+     "np"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "cxshot",
+      "start": 16.333333333333332,
+      "end": 20.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_59",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 4.56,
+      "start": 20.9,
+      "end": 23.933333333333334,
+      "source": "https://www.inaturalist.org/observations/109547948"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 23.941,
+    "end": 26.512,
+    "narration": "歩く気はないのに、ベロだけは、全力です。",
+    "subtitle": "歩く気はないのに、ベロだけは全力です。",
+    "kana": "アル'_ク/キワナイ'ノニ、ベロダケワ'、ゼンリョクデ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_2019",
+      "ss": 9,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "手抜き狩り",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 150
+       }
+      ],
+      "start": 23.933333333333334,
+      "end": 26.8,
+      "source": "https://pixabay.com/videos/id-2019/"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 26.812,
+    "end": 32.071,
+    "narration": "虫から見れば、遠くから、ベトベトの舌が飛んで来るわけで、気色悪いにも、程があります。",
+    "subtitle": "虫から見れば、遠くからベトベトの舌が飛んで来るわけで、気色悪いにも程があります。",
+    "kana": "ム_シカラ'/ミ'レバ、トオ_クカラ'、ベ'トベトノ/_シタ'ガ/トンデ'/ク'ル/ワ'ケデ、_キショ'クワルイニモ、ホドガ'/アリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "np"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "cxbug",
+      "start": 26.8,
+      "end": 30.266666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "cm_60",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 3.45,
+      "start": 30.266666666666666,
+      "end": 32.36666666666667,
+      "source": "https://www.inaturalist.org/observations/109547948"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 32.371,
+    "end": 36.915,
+    "narration": "それが、歩くのをサボって、飯だけは食べる、ベロ頼みの、おうちゃくもの、",
+    "subtitle": "それが、歩くのをサボって飯だけは食べる、ベロ頼みの横着者、",
+    "kana": "ソレガ'、アル'ク/ノオ'/サボ'ッテ、メシダケワ'/タベ'ル、ベロタ'ノミノ、オオチャクモノ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_5",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.62,
+       0.42
+      ],
+      "start": 32.36666666666667,
+      "end": 34.8,
+      "source": "https://www.inaturalist.org/observations/148812284"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_268193",
+      "ss": 12,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.42,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：エボシカメレオン",
+        "size": 40,
+        "x": 0.284,
+        "y": 0.185
+       }
+      ],
+      "start": 34.8,
+      "end": 37.2,
+      "source": "https://pixabay.com/videos/id-268193/"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 37.215,
+    "end": 38.175,
+    "narration": "カメレオンです。",
+    "subtitle": "カメレオンです。",
+    "kana": "カメレ'オンデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "cm_12",
+      "zoom": [
+       1.32,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カメレオンです",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 37.2,
+      "end": 39.36666666666667,
+      "source": "https://www.inaturalist.org/observations/110248146"
+     }
+    ]
+   }
+  ]
+ }
+}

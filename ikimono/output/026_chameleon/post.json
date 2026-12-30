@@ -1,0 +1,98 @@
+{
+ "pid": "026_chameleon",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "026_chameleon-main",
+   "type": "regularVideo",
+   "title": "カメレオンが隠れる気なさすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/026_chameleon/main.mp4",
+    "bytes": 39716110,
+    "sha256": "15056cb562295b5ca8f2c86b4aadea2b20ce3b4e8058ae90fc7614322b64e367"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/026_chameleon/thumbnail_01.png",
+    "bytes": 1349476,
+    "sha256": "66b28a90104010b0aedd023351c59ae01eb2ae1349e01772a175d6169dc432d7"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/026_chameleon/description.txt",
+   "description": "皮膚の結晶を動かして、数分で体の色を変えるカメレオン。世間では隠れ身の達人だと思われています。\nところがライバルを見つけると、隠れるどころか黄色やオレンジに大変身。負けたら黒ずんで降参です。\n忍者のふりをした歩く信号機を解説しました。\n\n※カメレオンは、敵から隠れるために背景に似た色に変えることも、南アフリカのスミスコビトカメレオンで確かめられています。南アフリカの仲間を比べた研究では、色を大きく変える力は目立つ合図のために進化したと考えられています。頭の明るさと降参の話はエボシカメレオンの研究で、負けの場面の写真は暗い色のカメレオンを使ったイメージです。別の種類の映像には札を付けています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カメレオン #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "カメレオン",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "026_chameleon-shorts",
+   "type": "short",
+   "title": "カメレオンの舌が長すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/026_chameleon/shorts.mp4",
+    "bytes": 12250621,
+    "sha256": "a27d78a18d685db377246a212f72fa9b7f0b5e263fbc2b39a487d7d029b50c7d"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/026_chameleon/description_shorts.txt",
+   "description": "カメレオンの舌は体の約2倍。約0.07秒で伸ばし、人間のツバの約400倍も粘る液でくっつけます。\n\n※舌の長さは平均、0.07秒はエボシカメレオンの数字です。種類や温度によって差があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カメレオン #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "カメレオン",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "026_chameleon-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/026_chameleon/shorts.mp4",
+    "bytes": 12250621,
+    "sha256": "a27d78a18d685db377246a212f72fa9b7f0b5e263fbc2b39a487d7d029b50c7d"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/026_chameleon/cover_shorts.png",
+    "bytes": 3385284,
+    "sha256": "9ea6c0c458caf9789fd6f1fcbbcddc0e49f2706907c7a86d9aeb7b4178f6b690"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/026_chameleon/caption_sns.txt",
+   "caption": "カメレオンの舌が長すぎる\n\nカメレオンの舌は体の約2倍。約0.07秒で伸ばし、人間のツバの約400倍も粘る液でくっつけます。\n\n※舌の長さは平均、0.07秒はエボシカメレオンの数字です。種類や温度によって差があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カメレオン #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "026_chameleon-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/026_chameleon/shorts.mp4",
+    "bytes": 12250621,
+    "sha256": "a27d78a18d685db377246a212f72fa9b7f0b5e263fbc2b39a487d7d029b50c7d"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/026_chameleon/cover_shorts.png",
+    "bytes": 3385284,
+    "sha256": "9ea6c0c458caf9789fd6f1fcbbcddc0e49f2706907c7a86d9aeb7b4178f6b690"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/026_chameleon/caption_sns.txt",
+   "caption": "カメレオンの舌が長すぎる\n\nカメレオンの舌は体の約2倍。約0.07秒で伸ばし、人間のツバの約400倍も粘る液でくっつけます。\n\n※舌の長さは平均、0.07秒はエボシカメレオンの数字です。種類や温度によって差があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カメレオン #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}
