@@ -2,14 +2,11 @@
 
 1台目のClaude Codeが12題材を作りながら、チャンネル主の指摘で固めたやり方。**この通りに作れば同じ品質になる。** 作業前に、この文書・`planning/style_guide.md`・`planning/goi.md` を全部読む。
 
-## 1. 2台で作る時の決まり
-- 2台目は `gaming-pc` ブランチだけに保存する。`claude/elegant-pascal-mqnyvw`(1台目)と `main` には書き込まない。
-- 題材は `planning/ideas.tsv` の**行番号が偶数のものが2台目、奇数が1台目**。着手前に `git fetch origin` し、`git ls-tree --name-only origin/claude/elegant-pascal-mqnyvw ikimono/projects/` で、同じ動物が作られていないか確かめる(過去の題材は使わない)。
-- 番号は2台目が101番から。`config.local.json`(Gitに入らない)を作る:
-```json
-{"id_start":101,"publish_base":"https://raw.githubusercontent.com/jhori1001/rirekisyo/gaming-pc/ikimono/output"}
-```
-- 悪口と落とし方は、**両方のPCの直近2本**とかぶらせない(1台目の台本は `git show origin/claude/elegant-pascal-mqnyvw:ikimono/projects/<ID>/script.py`)。
+## 1. 作る場所の決まり
+- **2026-12-30にチャンネル主が2台目(ゲーミングPC)での制作をやめると決めた。** 今は1台だけで作り、`claude/elegant-pascal-mqnyvw` に保存する。`gaming-pc` と `main` には書き込まない。
+- 題材は `planning/ideas.tsv` の全部から選んでよい(偶数・奇数の分担は廃止)。着手前に `projects/` を見て、同じ動物を作っていないか確かめる。番号は続きから。
+- 2台目が途中まで作った「ハチドリ」(101_trochilidae。台本とカット割りまで、未承認・動画なし)は `gaming-pc` ブランチに残っている。作る時は `git show origin/gaming-pc:ikimono/projects/101_trochilidae/script.py` などで取り出し、今の番号と今の基準(図解は動物の絵が芝居する)に合わせて直す。
+- 悪口と落とし方は、直近2本とかぶらせない。
 
 ## 2. 準備(Windows は WSL2 の Ubuntu の中で作業する)
 リポジトリは `/mnt/c` ではなく WSL のホームに置く(遅さと文字化けを避けるため)。
@@ -42,7 +39,7 @@ tools/render.sh 008_giraffe     # 素材は自動で取り直される。work/re
 7. **審査と尺**: `python tools/review.py <ID>` を `FATAL []` になるまで直してくり返す(台本・shots・meta を直したら必ずやり直す)。`python tools/timeline.py <ID>` で、本編90〜120秒、ショート40秒未満、各カット0.9〜4.6秒、読み間違いがないかを見る。
 8. **書き出し**: `tools/render.sh <ID>`(1本4〜7分。`work/render_<ID>.log` の最後が LOOK で成功、「失敗」なら途中で止まっている。同時に2本まで)。
 9. **目視**: `work/look/<ID>_main.jpg`、`_shorts.jpg`、`_th.jpg` を開き、**全カットを自分の目で見る**。直したら8へ戻る。
-10. **見せる**: 動画をチャンネル主に見せて待つ。**「承認」と言われるまで承認も投稿もしない。** 承認されたら `python run.py approve <ID>` → コミット → `gaming-pc` にプッシュ → `MUSE_PROMPT.md` の「今回の動画」と「予約の日時」を替えて(2台合わせて1日に本編2本・ショート2本。本編 12:00・19:00、ショート 17:00・21:00。ショートは同じ動物の本編の後に出し、関連動画に本編を設定する。空いている日時をチャンネル主に確認)、全文をチャットに出す。
+10. **見せる**: 動画をチャンネル主に見せて待つ。**「承認」と言われるまで承認も投稿もしない。** 承認されたら `python run.py approve <ID>` → コミット → `claude/elegant-pascal-mqnyvw` にプッシュ → `MUSE_PROMPT.md` の「今回の動画」と「予約の日時」を替えて(1日に本編2本・ショート2本。本編 12:00・19:00、ショート 17:00・21:00。ショートは同じ動物の本編の後に出し、関連動画に本編を設定する。空いている日時をチャンネル主に確認)、全文をチャットに出す。
 
 ## 4. 目視で必ず見る所(実際に失敗したもの)
 - 最初の画面(=サムネ): 題の文言+何の動物か分かる顔のドアップ。文字は下、目と顔にかぶせない。
