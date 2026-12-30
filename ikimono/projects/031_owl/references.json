@@ -1,0 +1,69 @@
+{
+ "mdc": {
+  "title": "Owl facts",
+  "url": "https://mdc.mo.gov/wildlife/wildlife-facts/bird-facts/owl-facts",
+  "publisher": "Missouri Department of Conservation",
+  "facts": [
+   "目玉を動かせないので、首を最大で約270度回す",
+   "ぐるっと1周は回らない"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "jhu": {
+  "title": "Owls rotate heads without injury",
+  "url": "https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury",
+  "publisher": "Johns Hopkins University (2013) de Kok-Mercado et al.",
+  "facts": [
+   "首の骨の穴に、血管のためのゆとりがある",
+   "頭の付け根の血管が広がり、血をためられる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "adfg": {
+  "title": "Owl features",
+  "url": "https://www.adfg.alaska.gov/index.cfm?adfg=owls.features",
+  "publisher": "Alaska Department of Fish and Game",
+  "facts": [
+   "羽の作りのおかげで、ほとんど音を立てずに飛ぶ",
+   "メンフクロウは真っ暗でも音だけで獲物を捕まえられる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ath": {
+  "title": "Are owls actually wise?",
+  "url": "https://www.mentalfloss.com/animals/birds/are-owls-actually-wise",
+  "publisher": "Mental Floss",
+  "facts": [
+   "フクロウは古代ギリシャの女神アテナの鳥で、知恵の象徴とされた",
+   "カラスやオウムのほうが賢いとされる"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ob": {
+  "title": "Do Great Grey Owls Comprehend Means-end Relationships?",
+  "url": "https://escholarship.org/uc/item/4p1405mv",
+  "publisher": "International Journal of Comparative Psychology 26, 197-201 (2013) Obozova & Zorina",
+  "facts": [
+   "カラフトフクロウ12羽のうち6羽が、1本のひもを引いて餌を取った",
+   "2本から餌付きを選ぶ課題では、ほとんどの鳥が偶然と同じ水準で、仕組みは理解していないと考えられる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "dung": {
+  "title": "Use of dung as a tool by burrowing owls",
+  "url": "https://doi.org/10.1038/431039a",
+  "publisher": "Nature (2004) Levey et al.",
+  "facts": [
+   "アナホリフクロウは巣穴の入り口に牛などのフンを置く",
+   "フンがあると、ない時の10倍のフンコロガシを食べた",
+   "狙ってやっているかどうかは分かっていない"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}
