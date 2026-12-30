@@ -1,0 +1,1630 @@
+{
+ "main": {
+  "duration": 96.63,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.2,
+    "narration": "ライオンのオスが、働かなすぎる。",
+    "subtitle": "ライオンのオスが働かなすぎる。",
+    "kana": "ライオンノ'/オス'ガ、ハタラカナ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_21",
+      "zoom": [
+       1.45,
+       1.52
+      ],
+      "focus": [
+       0.51,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ライオンのオスが",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "働かなすぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 220,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.1,
+      "source": "https://www.inaturalist.org/observations/148231852"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.1,
+    "end": 8.7,
+    "narration": "この、顔だけ立派な生き物は、ライオンのオスと言い、体重は最大で、250キロにもなります。",
+    "subtitle": "この顔だけ立派な生き物はライオンのオスと言い、体重は最大で250キロにもなります。",
+    "kana": "コノ'、カオダケ'/リッパナ'/イキ'モノワ、ライオンノ'/オス'ト/イイ'、タイジュウワ'/サイダイデ'、ニヒャク'/ゴジュッ'キロニモ/ナリマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "bf"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_303922",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ライオン",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 3.1,
+      "end": 5.166666666666667,
+      "source": "https://pixabay.com/videos/id-303922/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_84",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 2.08,
+      "start": 5.166666666666667,
+      "end": 7.033333333333333,
+      "source": "https://www.inaturalist.org/observations/154740108"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_328182",
+      "ss": 2,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.93,
+      "start": 7.033333333333333,
+      "end": 8.866666666666667,
+      "source": "https://pixabay.com/videos/id-328182/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 8.88,
+    "end": 14.704,
+    "narration": "ほえる声は、8キロ先まで届き、大きさは、114デシベル。雷に近い、うるささです。",
+    "subtitle": "ほえる声は8キロ先まで届き、大きさは114デシベル。雷に近いうるささです。",
+    "kana": "ホエ'ル/コ'エワ、ハ_チキロサキマ'デ/トド'キ、オオキ'サワ、ヒャ'クジュウ/ヨンデ'シベル、カミナ'リニ/_チカ'イ、ウルサ'サデ_ス",
+    "purpose": "長所",
+    "references": [
+     "si"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_74",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 8.866666666666667,
+      "end": 10.966666666666667,
+      "source": "https://www.inaturalist.org/observations/264082407"
+     },
+     {
+      "kind": "gfx",
+      "name": "lroar",
+      "at": 2.1,
+      "start": 10.966666666666667,
+      "end": 14.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 14.884,
+    "end": 19.855,
+    "narration": "胃袋も規格外で、一度に、約、40キロの肉を、平らげることもあります。",
+    "subtitle": "胃袋も規格外で、一度に約40キロの肉を平らげることもあります。",
+    "kana": "イブ'クロモ/_キカク'ガイデ、イチ'ドニ、ヤ'ク、ヨンジュッ'キロノ/ニク'オ、タイラゲ'ル/コト'モ/アリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "sdeat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_29044",
+      "ss": 8,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 14.9,
+      "end": 16.733333333333334,
+      "source": "https://pixabay.com/videos/id-29044/"
+     },
+     {
+      "kind": "gfx",
+      "name": "leat",
+      "at": 1.85,
+      "start": 16.733333333333334,
+      "end": 20.033333333333335,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 20.035,
+    "end": 22.979,
+    "narration": "この迫力なので、ひゃくじゅうの王と、呼ばれています。",
+    "subtitle": "この迫力なので、百獣の王と呼ばれています。",
+    "kana": "コノ'/ハクリョクナ'ノデ、ヒャクジュウノ'/オ'オト、ヨバレテ'/イマ'_ス",
+    "purpose": "長所",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_94831",
+      "ss": 2,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 20.033333333333335,
+      "end": 21.6,
+      "source": "https://pixabay.com/videos/id-94831/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_88",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.56,
+      "start": 21.6,
+      "end": 23.166666666666668,
+      "source": "https://www.inaturalist.org/observations/392770673"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 23.159,
+    "end": 28.268,
+    "narration": "そんな、迫力満点のライオンですが、群れの中での暮らしぶりは、情けないの、一言です。",
+    "subtitle": "そんな迫力満点のライオンですが、群れの中での暮らしぶりは、情けないの一言です。",
+    "kana": "ソンナ'、ハクリョクマンテ'ンノ/ライオンデ'_スガ、ムレ'ノ/ナ'カデノ/クラシブリワ'、ナサケナ'イ/ノ'、_ヒト'コトデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "sdb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_18",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 23.166666666666668,
+      "end": 24.966666666666665,
+      "source": "https://www.inaturalist.org/observations/148231852"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_82311",
+      "ss": 14,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.82,
+      "start": 24.966666666666665,
+      "end": 27.033333333333335,
+      "source": "https://pixabay.com/videos/id-82311/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_68",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 3.86,
+      "start": 27.033333333333335,
+      "end": 28.666666666666668,
+      "source": "https://www.inaturalist.org/observations/88166867"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 28.668,
+    "end": 30.065,
+    "narration": "狩りは、メス任せ。",
+    "subtitle": "狩りはメス任せ。",
+    "kana": "カ'リワ、メ'ス/マカ'セ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "sdb"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_199221",
+      "ss": 8,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "狩りはメス任せ",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 220
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 28.666666666666668,
+      "end": 30.766666666666666,
+      "source": "https://pixabay.com/videos/id-199221/"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 30.765,
+    "end": 34.584,
+    "narration": "群れの狩りは、ほとんどがメスの担当。メスたちが、獲物を仕留めます。",
+    "subtitle": "群れの狩りは、ほとんどがメスの担当。メスたちが獲物を仕留めます。",
+    "kana": "ムレ'ノ/カ'リワ、ホト'ンドガ/メ'スノ/タントオ'、メス'タチガ、エモノオ'/_シトメマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "sdb",
+     "ng"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_30",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 30.766666666666666,
+      "end": 32.03333333333333,
+      "source": "https://www.inaturalist.org/observations/264696483"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_199221",
+      "ss": 16,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.28,
+      "start": 32.03333333333333,
+      "end": 33.56666666666667,
+      "source": "https://pixabay.com/videos/id-199221/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_42",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.8,
+      "start": 33.56666666666667,
+      "end": 34.766666666666666,
+      "source": "https://www.inaturalist.org/observations/304245771"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 34.764,
+    "end": 38.529,
+    "narration": "ずうたいだけは立派で、狩りもできるくせに、だいたい、人任せです。",
+    "subtitle": "図体だけは立派で、狩りもできるくせに、だいたい人任せです。",
+    "kana": "ズウタイダケワ'/リッパデ'、カ'リモ/デキ'ル/_クセ'ニ、ダイタイ'、_ヒトマ'カセデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "sdb",
+     "mh"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_94169",
+      "ss": 8,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 34.766666666666666,
+      "end": 36.833333333333336,
+      "source": "https://pixabay.com/videos/id-94169/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_116",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "at": 2.06,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "戦力外",
+        "at": 0.3,
+        "x": 0.27,
+        "y": 0.25,
+        "size": 110
+       }
+      ],
+      "start": 36.833333333333336,
+      "end": 38.86666666666667,
+      "source": "https://www.inaturalist.org/observations/69175491"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 38.879,
+    "end": 45.055,
+    "narration": "しかも、獲物が取れると、真っ先に食べるのは、たいていオス。メスはあとまわし、子供は、最後です。",
+    "subtitle": "しかも、獲物が取れると、真っ先に食べるのはたいていオス。メスは後回し、子供は最後です。",
+    "kana": "_シカ'モ、エモノガ'/トレ'ルト、マッサ'キニ/タベ'ル/ノワ'、タイテエ'/オス'、メ'スワ/アトマ'ワシ、コドモワ'、サ'イゴデ_ス",
+    "purpose": "短所2",
+    "references": [
+     "sdb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "lqueue",
+      "start": 38.86666666666667,
+      "end": 42.2,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_29044",
+      "ss": 30,
+      "zoom": [
+       1.25,
+       1.3
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 3.31,
+      "start": 42.2,
+      "end": 43.833333333333336,
+      "source": "https://pixabay.com/videos/id-29044/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_141",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 4.96,
+      "start": 43.833333333333336,
+      "end": 45.233333333333334,
+      "source": "https://www.inaturalist.org/observations/281389596"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 45.235,
+    "end": 49.107,
+    "narration": "手ぶらで来て、一番乗りとは、ずうずうしさだけは、王様級です。",
+    "subtitle": "手ぶらで来て一番乗りとは、図々しさだけは王様級です。",
+    "kana": "テブラデ'/キ'テ、イチバ'ンノリトワ、ズウズウ_シサダケワ'、オオサマ'キュウデ_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_167882",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 45.233333333333334,
+      "end": 47.333333333333336,
+      "source": "https://pixabay.com/videos/id-167882/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_51",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 2.11,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "手ぶら",
+        "at": 0.3,
+        "x": 0.78,
+        "y": 0.27,
+        "size": 160
+       }
+      ],
+      "start": 47.333333333333336,
+      "end": 49.46666666666667,
+      "source": "https://www.inaturalist.org/observations/67580444"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 49.457,
+    "end": 55.495,
+    "narration": "縄張りを守るのがオスの仕事ですが、メスと同じく、1日約20時間も、寝るか、休むかしています。",
+    "subtitle": "縄張りを守るのがオスの仕事ですが、メスと同じく、1日約20時間も寝るか休むかしています。",
+    "kana": "ナワバリオ'/マモ'ル/ノガ'/オス'ノ/シゴトデ'_スガ、メ'_スト/オナ'ジク、イチニチ'/ヤ'ク/ニジュウジ'カンモ、ネル'カ、ヤス'ムカ/_シテ'/イマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "ng",
+     "sdb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_20",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 49.46666666666667,
+      "end": 51.7,
+      "source": "https://www.inaturalist.org/observations/148231852"
+     },
+     {
+      "kind": "gfx",
+      "name": "lsleep",
+      "at": 2.24,
+      "start": 51.7,
+      "end": 54.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_66",
+      "zoom": [
+       1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 4.85,
+      "start": 54.3,
+      "end": 55.666666666666664,
+      "source": "https://www.inaturalist.org/observations/88166867"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 55.675,
+    "end": 58.448,
+    "narration": "それで狩りまで任せるとは、やる気のかけらもありません。",
+    "subtitle": "それで狩りまで任せるとは、やる気のかけらもありません。",
+    "kana": "ソレデ'/カ'リマデ/マカセ'ルトワ、ヤルキノ'/カケラモアリマセ'ン",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_117",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 55.666666666666664,
+      "end": 57.166666666666664,
+      "source": "https://www.inaturalist.org/observations/69175491"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_221469",
+      "ss": 2,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.5,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "起きる気ゼロ",
+        "at": 0.3,
+        "x": 0.27,
+        "y": 0.24,
+        "size": 120
+       }
+      ],
+      "start": 57.166666666666664,
+      "end": 58.8,
+      "source": "https://pixabay.com/videos/id-221469/"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 58.798,
+    "end": 64.579,
+    "narration": "働かないだけならまだしも、ハイエナが自分で仕留めた獲物まで、オスが、力ずくで奪い取ることがあります。",
+    "subtitle": "働かないだけならまだしも、ハイエナが自分で仕留めた獲物まで、オスが力ずくで奪い取ることがあります。",
+    "kana": "ハタラカナイダケナラ'/マ'ダシモ、ハイエナガ'/ジブンデ'/_シトメ'タ/エモノマ'デ、オス'ガ、_チカラズクデ'/ウバイト'ル/コト'ガ/アリマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "hy",
+     "hy2"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_53",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 58.8,
+      "end": 60.46666666666667,
+      "source": "https://www.inaturalist.org/observations/67580444"
+     },
+     {
+      "kind": "gfx",
+      "name": "lsteal",
+      "at": 1.67,
+      "start": 60.46666666666667,
+      "end": 63.233333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_94",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.38
+      ],
+      "at": 4.45,
+      "start": 63.233333333333334,
+      "end": 64.96666666666667,
+      "source": "https://www.inaturalist.org/observations/38650707"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 64.979,
+    "end": 66.611,
+    "narration": "ハイエナから、横取り。",
+    "subtitle": "ハイエナから横取り。",
+    "kana": "ハイエナカラ'、ヨコドリ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "hy",
+     "hy2"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_75",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ハイエナから横取り",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 190
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 64.96666666666667,
+      "end": 67.3,
+      "source": "https://www.inaturalist.org/observations/264082407"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 67.311,
+    "end": 70.725,
+    "narration": "真面目に働いた相手から奪うとは、しょうねが、腐っています。",
+    "subtitle": "真面目に働いた相手から奪うとは、性根が腐っています。",
+    "kana": "マジメニ'/ハタライタ'/アイテ'カラ/ウバ'ウトワ、ショオネガ'、_クサ'ッテ/イマ'_ス",
+    "purpose": "悪口4",
+    "references": [
+     "hy"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_94169",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 67.3,
+      "end": 69.2,
+      "source": "https://pixabay.com/videos/id-94169/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_114",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.88,
+      "start": 69.2,
+      "end": 71.06666666666666,
+      "source": "https://www.inaturalist.org/observations/69175491"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 71.075,
+    "end": 74.915,
+    "narration": "8キロ先まで届く声があっても、手伝うの一言は、出てきません。",
+    "subtitle": "8キロ先まで届く声があっても、手伝うの一言は出てきません。",
+    "kana": "ハ_チキロサキマ'デ/トド'_ク/コ'エガ/ア'ッテモ、テツダ'ウノ/_ヒト'コトワ、デテ'/キマセ'ン",
+    "purpose": "たたみかけ1",
+    "references": [
+     "si"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_49",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 71.06666666666666,
+      "end": 73.1,
+      "source": "https://www.inaturalist.org/observations/315879220"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_328182",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.02,
+      "start": 73.1,
+      "end": 75.1,
+      "source": "https://pixabay.com/videos/id-328182/"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 75.115,
+    "end": 79.083,
+    "narration": "250キロの体も、普段の狩りでは、だいたい、置物です。",
+    "subtitle": "250キロの体も、ふだんの狩りではだいたい置物です。",
+    "kana": "ニヒャク'/ゴジュッ'キロノ/カラダモ'、フ'ダンノ/カ'リデワ、ダイタイ'、オキモノデ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "bf",
+     "sdb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_303920",
+      "ss": 2,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 75.1,
+      "end": 77.2,
+      "source": "https://pixabay.com/videos/id-303920/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_68",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.08,
+      "start": 77.2,
+      "end": 79.26666666666667,
+      "source": "https://www.inaturalist.org/observations/88166867"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 79.283,
+    "end": 82.333,
+    "narration": "40キロ入る胃袋だけが、無駄に、優秀です。",
+    "subtitle": "40キロ入る胃袋だけが、無駄に優秀です。",
+    "kana": "ヨンジュッ'キロ/ハ'イル/イブクロダケガ'、ムダニ'、ユウシュウデ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "sdeat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_74",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "start": 79.26666666666667,
+      "end": 80.96666666666667,
+      "source": "https://www.inaturalist.org/observations/264082407"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_72",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 1.69,
+      "start": 80.96666666666667,
+      "end": 82.53333333333333,
+      "source": "https://www.inaturalist.org/observations/264082407"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 82.533,
+    "end": 87.728,
+    "narration": "よりによって、ひゃくじゅうの王が、嫁の取った肉と、他人の獲物を、当てにしています。",
+    "subtitle": "よりによって百獣の王が、嫁の取った肉と他人の獲物を当てにしています。",
+    "kana": "ヨリ'ニヨッテ、ヒャクジュウノ'/オ'オガ、ヨメノ'/ト'ッタ/ニク'ト、タニンノ'/エモノオ'、アテニ'/_シテ'/イマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "sdb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_5",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.35
+      ],
+      "start": 82.53333333333333,
+      "end": 85.36666666666666,
+      "source": "https://www.inaturalist.org/observations/95286309"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_66",
+      "zoom": [
+       1.4,
+       1.6
+      ],
+      "focus": [
+       0.52,
+       0.55
+      ],
+      "at": 2.82,
+      "start": 85.36666666666666,
+      "end": 88.16666666666667,
+      "source": "https://www.inaturalist.org/observations/88166867"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 88.178,
+    "end": 93.309,
+    "narration": "それが、寝て、食べて、他人の飯まで奪う、たてがみ付きの、ヒモ、",
+    "subtitle": "それが、寝て、食べて、他人の飯まで奪うたてがみ付きのヒモ、",
+    "kana": "ソレガ'、ネ'テ、タベ'テ、タニンノ'/メシ'マデ/ウバ'ウ、タテガミ_ツキノ'、ヒモ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_162629",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 88.16666666666667,
+      "end": 91.23333333333333,
+      "source": "https://pixabay.com/videos/id-162629/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_107",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 3.04,
+      "start": 91.23333333333333,
+      "end": 93.7,
+      "source": "https://www.inaturalist.org/observations/10522489"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 93.709,
+    "end": 95.234,
+    "narration": "ライオンの、オスです。",
+    "subtitle": "ライオンのオスです。",
+    "kana": "ライオンノ'、オス'デ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_21",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.51,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ライオンのオスです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 195
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 93.7,
+      "end": 96.63333333333334,
+      "source": "https://www.inaturalist.org/observations/148231852"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.05,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.115,
+    "narration": "ライオンのたてがみが、暑すぎる。",
+    "subtitle": "ライオンのたてがみが暑すぎる。",
+    "kana": "ライオンノ'/タテ'ガミガ、ア_ツスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_88",
+      "zoom": [
+       1.4,
+       1.48
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ライオンのたてがみが",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "暑すぎる",
+        "x": 0.5,
+        "y": 0.7899999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.0,
+      "source": "https://www.inaturalist.org/observations/392770673"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.015,
+    "end": 7.943,
+    "narration": "この、毛に埋もれた顔は、ライオンのオスで、たてがみの色が黒いほど、メスにモテます。",
+    "subtitle": "この毛に埋もれた顔はライオンのオスで、たてがみの色が黒いほどメスにモテます。",
+    "kana": "コノ'、ケニ'/ウズモレタ'/カオワ'、ライオンノ'/オス'デ、タテ'ガミノ/イロ'ガ/クロ'イホド、メ'スニ/モテマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "mane"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_82311",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ライオン",
+        "x": 0.27,
+        "y": 0.2
+       }
+      ],
+      "start": 3.0,
+      "end": 5.566666666666666,
+      "source": "https://pixabay.com/videos/id-82311/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_20",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.55,
+      "start": 5.566666666666666,
+      "end": 8.133333333333333,
+      "source": "https://www.inaturalist.org/observations/148231852"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.123,
+    "end": 14.352,
+    "narration": "等身大の人形で試しても、メスは10回のうち9回、黒いほうへ。ただし、大きな代償が付きます。",
+    "subtitle": "等身大の人形で試しても、メスは10回のうち9回、黒いほうへ。ただし、大きな代償が付きます。",
+    "kana": "トオシンダイノ'/ニンギョオデ'/タメシ'テモ、メ'スワ/ジュッ'カイノ/ウ_チ'/キュウ'カイ、クロ'イ/ホ'オエ、タ'ダシ、オ'オキナ/ダイショオガ'/_ツキマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "mane"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "lmane",
+      "start": 8.133333333333333,
+      "end": 12.233333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_126680",
+      "ss": 8,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.1,
+      "start": 12.233333333333333,
+      "end": 14.533333333333333,
+      "source": "https://pixabay.com/videos/id-126680/"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 14.532,
+    "end": 16.143,
+    "narration": "モテるほど、暑苦しい。",
+    "subtitle": "モテるほど暑苦しい。",
+    "kana": "モテ'ルホド、ア_ツクルシ'イ",
+    "purpose": "特大テロップ",
+    "references": [
+     "mane"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_21",
+      "zoom": [
+       1.3,
+       1.4
+      ],
+      "focus": [
+       0.52,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "モテるほど",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 180
+       },
+       {
+        "type": "impact",
+        "text": "暑苦しい",
+        "x": 0.5,
+        "y": 0.73,
+        "size": 210
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 14.533333333333333,
+      "end": 16.833333333333332,
+      "source": "https://www.inaturalist.org/observations/148231852"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 16.843,
+    "end": 22.005,
+    "narration": "黒いほど、体の表面の温度は高いとされ、暑い季節は、食べる量まで減ると言います。",
+    "subtitle": "黒いほど体の表面の温度は高いとされ、暑い季節は食べる量まで減ると言います。",
+    "kana": "クロ'イホド、カラダノ'/ヒョオメ'ンノ/オ'ンドワ/タカ'イト/サレ'、アツ'イ/キ'セツワ、タベ'ル/リョ'オマデ/ヘルト'/イイマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "mane",
+     "mane2"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_328182",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 16.833333333333332,
+      "end": 18.866666666666667,
+      "source": "https://pixabay.com/videos/id-328182/"
+     },
+     {
+      "kind": "gfx",
+      "name": "lhot",
+      "at": 2.03,
+      "start": 18.866666666666667,
+      "end": 22.2,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 22.185,
+    "end": 26.473,
+    "narration": "アフリカの炎天下で、毛皮のマフラーとは、見栄の張り方が、アホです。",
+    "subtitle": "アフリカの炎天下で毛皮のマフラーとは、見栄の張り方がアホです。",
+    "kana": "アフリカノ'/エンテ'ンカデ、ケガワノ'/マ'フラアトワ、ミエ'ノ/ハリ'カタガ、ア'ホデ_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_72",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.62,
+       0.45
+      ],
+      "start": 22.2,
+      "end": 24.466666666666665,
+      "source": "https://www.inaturalist.org/observations/264082407"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_94169",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.29,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "我慢大会",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 150
+       }
+      ],
+      "start": 24.466666666666665,
+      "end": 26.766666666666666,
+      "source": "https://pixabay.com/videos/id-94169/"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 26.773,
+    "end": 32.213,
+    "narration": "しかも、黒いたてがみのオスほど、精子の異常も多いとされ、モテる代償が、大きすぎます。",
+    "subtitle": "しかも、黒いたてがみのオスほど精子の異常も多いとされ、モテる代償が大きすぎます。",
+    "kana": "_シカ'モ、クロ'イ/タテ'ガミノ/オ_スホド'、セ'エシノ/イジョオモ'/オ'オイト/サレ'、モテ'ル/ダイショオガ'、オオ_キスギマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "mane2"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_133",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 26.766666666666666,
+      "end": 29.633333333333333,
+      "source": "https://www.inaturalist.org/observations/188210160"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_114",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.87,
+      "start": 29.633333333333333,
+      "end": 32.5,
+      "source": "https://www.inaturalist.org/observations/69175491"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 32.513,
+    "end": 36.62,
+    "narration": "それが、涼しさを捨てて黒髪を選んだ、やせ我慢の、王様、",
+    "subtitle": "それが、涼しさを捨てて黒髪を選んだやせ我慢の王様、",
+    "kana": "ソレガ'、スズシ'サオ/_ステテ'/クロ'カミオ/エラ'ンダ、ヤセ'/ガ'マンノ、オオサマ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_167882",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 32.5,
+      "end": 34.8,
+      "source": "https://pixabay.com/videos/id-167882/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ra_75",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 2.29,
+      "start": 34.8,
+      "end": 36.93333333333333,
+      "source": "https://www.inaturalist.org/observations/264082407"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 36.92,
+    "end": 37.848,
+    "narration": "ライオンです。",
+    "subtitle": "ライオンです。",
+    "kana": "ライオンデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ra_88",
+      "zoom": [
+       1.5,
+       1.65
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ライオンです",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 165
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 36.93333333333333,
+      "end": 39.03333333333333,
+      "source": "https://www.inaturalist.org/observations/392770673"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "bf": {
+  "title": "20 interesting lion facts",
+  "url": "https://www.bornfree.org.uk/news/20-interesting-lion-facts-for-adults-and-kids-alike/",
+  "publisher": "Born Free",
+  "facts": [
+   "体重は最大250kgになる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "si": {
+  "title": "Do Lions Actually Purr?",
+  "url": "https://nationalzoo.si.edu/animals/news/do-lions-actually-purr-and-other-questions-answered",
+  "publisher": "Smithsonian's National Zoo",
+  "facts": [
+   "ある実験でオスのほえる声は114デシベル、雷鳴に近い大きさ",
+   "開けた草原では8km以上先でも聞こえる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sdeat": {
+  "title": "Lion",
+  "url": "https://animals.sandiegozoo.org/node/101",
+  "publisher": "San Diego Zoo",
+  "facts": [
+   "大人のオスは一度に90ポンド近く(約40kg)の肉を食べられる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sdb": {
+  "title": "Lion Fact Sheet: Behavior & Ecology",
+  "url": "https://ielc.libguides.com/sdzg/factsheets/lions/behavior",
+  "publisher": "San Diego Zoo Wildlife Alliance",
+  "facts": [
+   "1日の約20時間を寝るか休んで過ごす",
+   "狩りの大半はメスが行う",
+   "獲物はオス、メス、子供の順に食べることが多い"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mh": {
+  "title": "Lion hunting behaviour and vegetation structure in an African savanna",
+  "url": "https://repository.up.ac.za/items/d917f0d1-3c74-4ac6-8525-fd4584cc4c79",
+  "publisher": "Animal Behaviour (2013) Loarie et al. / Carnegie Institution",
+  "facts": [
+   "オスのライオンも、見通しの悪い茂みで待ち伏せて狩りを成功させている"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ng": {
+  "title": "African lion",
+  "url": "https://education.nationalgeographic.org/resource/carnivore-lions/",
+  "publisher": "National Geographic",
+  "facts": [
+   "オスは群れの縄張りを守る",
+   "メスが狩りの大半を行う"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "hy": {
+  "title": "New data flips the narrative on how lions and hyenas interact in the wild",
+  "url": "https://www.popsci.com/environment/lions-hyeneas-interact-wild/",
+  "publisher": "Popular Science",
+  "facts": [
+   "ハイエナは食べ物の大半を自分で狩る",
+   "オスのライオンはハイエナの獲物を奪う"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "hy2": {
+  "title": "Scavenging",
+  "url": "https://blog.snapshotserengeti.org/tag/scavenging/",
+  "publisher": "Snapshot Serengeti",
+  "facts": [
+   "ライオンは食べ物の少なくとも3割を他の動物の獲物などから得る",
+   "ハイエナが仕留めた獲物をライオンが奪うことがある"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mane": {
+  "title": "Mane research",
+  "url": "https://lioncenter.umn.edu/our-work/mane-research",
+  "publisher": "University of Minnesota Lion Center",
+  "facts": [
+   "等身大の人形の実験で、メスは10回中9回、黒いたてがみに近づいた",
+   "黒いたてがみのオスは体の表面温度が高い"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mane3": {
+  "title": "Getting to the core: Internal body temperatures help reveal the ecological function and thermal implications of the lions' mane",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5214092/",
+  "publisher": "Ecology and Evolution (2017)",
+  "facts": [
+   "体の内側の温度を測ると、たてがみの色や長さによる差は見られなかった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mane2": {
+  "title": "Sexual selection, temperature, and the lion's mane",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12193785/",
+  "publisher": "Science (2002) West & Packer",
+  "facts": [
+   "黒いたてがみのオスは体の表面温度が高く、精子の異常が多く、暑い時期の食べる量が少ない"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

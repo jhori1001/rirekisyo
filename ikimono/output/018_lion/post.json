@@ -1,0 +1,98 @@
+{
+ "pid": "018_lion",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "018_lion-main",
+   "type": "regularVideo",
+   "title": "ライオンのオスが働かなすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/018_lion/main.mp4",
+    "bytes": 52318937,
+    "sha256": "acf0f6ca77fb3613d7b6ad4ab0f753c7ef49429e1cfd3d2b93af0fa4a4d5ecfb"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/018_lion/thumbnail_01.png",
+    "bytes": 1634887,
+    "sha256": "6a12ec0cab4075fc53d2b01ff6f6dc9e48a87195e78ab547864addeef7f7848c"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/018_lion/description.txt",
+   "description": "体重は最大250キロ、ほえる声は8キロ先まで届く百獣の王、ライオン。\nところがオスの働きぶりは、狩りはほとんどメス任せ、食べるのは一番乗り、あとはほとんど寝るか休むか。\n挙げ句の果てに、ハイエナの獲物まで横取りします。王様の実態を解説しました。\n\n※オスには縄張りと群れを守る役目があり、オスが自分で狩りをすることもあります。食べる順番や休む時間には、群れや場所による差があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ライオン #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ライオン",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "018_lion-shorts",
+   "type": "short",
+   "title": "ライオンのたてがみが暑すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/018_lion/shorts.mp4",
+    "bytes": 18736637,
+    "sha256": "794cdd51f8ab60501d609ceda100cc3832ace8b3b99ea40142e8eacc153613a8"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/018_lion/description_shorts.txt",
+   "description": "黒いたてがみのライオンはメスにモテます。その代わり、暑い。暑い季節は食べる量まで減るとされます。\n\n※2002年に発表されたセレンゲティでの研究をもとにしています。たてがみと体温の関係には、差がなかったとする研究(Trethowan他、2017年)もあります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ライオン #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ライオン",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "018_lion-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/018_lion/shorts.mp4",
+    "bytes": 18736637,
+    "sha256": "794cdd51f8ab60501d609ceda100cc3832ace8b3b99ea40142e8eacc153613a8"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/018_lion/cover_shorts.png",
+    "bytes": 3222179,
+    "sha256": "4d49e8cab8562bf1bc24e6a8484e33f4f71eee3a87caeb961aedbbd5f9827017"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/018_lion/caption_sns.txt",
+   "caption": "ライオンのたてがみが暑すぎる\n\n黒いたてがみのライオンはメスにモテます。その代わり、暑い。暑い季節は食べる量まで減るとされます。\n\n※2002年に発表されたセレンゲティでの研究をもとにしています。たてがみと体温の関係には、差がなかったとする研究(Trethowan他、2017年)もあります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ライオン #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "018_lion-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/018_lion/shorts.mp4",
+    "bytes": 18736637,
+    "sha256": "794cdd51f8ab60501d609ceda100cc3832ace8b3b99ea40142e8eacc153613a8"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/018_lion/cover_shorts.png",
+    "bytes": 3222179,
+    "sha256": "4d49e8cab8562bf1bc24e6a8484e33f4f71eee3a87caeb961aedbbd5f9827017"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/018_lion/caption_sns.txt",
+   "caption": "ライオンのたてがみが暑すぎる\n\n黒いたてがみのライオンはメスにモテます。その代わり、暑い。暑い季節は食べる量まで減るとされます。\n\n※2002年に発表されたセレンゲティでの研究をもとにしています。たてがみと体温の関係には、差がなかったとする研究(Trethowan他、2017年)もあります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ライオン #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}
