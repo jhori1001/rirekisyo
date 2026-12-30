@@ -255,7 +255,7 @@
    {
     "kind": "gfx",
     "name": "rdulla",
-    "at": 1.7
+    "at": 1.71
    },
    {
     "kind": "photo",
@@ -622,7 +622,7 @@
      0.4,
      0.5
     ],
-    "at": 2.42,
+    "at": 2.43,
     "overlay": [
      {
       "type": "tag",
