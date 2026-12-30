@@ -1,0 +1,100 @@
+{
+ "wk": {
+  "title": "Large-billed crow",
+  "url": "https://en.wikipedia.org/wiki/Large-billed_crow",
+  "publisher": "Wikipedia",
+  "facts": [
+   "ハシブトガラスの体長は46〜59cm、翼を広げると100〜130cm"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nut": {
+  "title": "When and where did crows learn to use automobiles as nutcrackers?",
+  "url": "https://tohoku.repo.nii.ac.jp/record/1503/files/0040-8743-2001-60-93.pdf",
+  "publisher": "Tohoku Psychologica Folia (2001) Nihei & Higuchi",
+  "facts": [
+   "仙台で、ハシボソガラスが硬いクルミを車道に置いて車に割らせる行動が何度も観察されている",
+   "アメリカの別の研究は、偶然だとして意図的な利用を否定している"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ox": {
+  "title": "Tool use in New Caledonian crows",
+  "url": "https://users.ox.ac.uk/~kgroup/tools/introduction.shtml",
+  "publisher": "University of Oxford Behavioural Ecology Research Group",
+  "facts": [
+   "ニューカレドニアのカラスは針金を曲げて餌の入った小さなバケツを釣り上げた",
+   "同じ種類の課題は、人間の子供では8歳ごろまで解けないことが多い"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "pmc": {
+  "title": "Social learning spreads knowledge about dangerous humans among American crows",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3234554/",
+  "publisher": "Proceedings of the Royal Society B (2012) Cornell, Marzluff & Pecoraro",
+  "facts": [
+   "捕まった時に見たお面を、捕まっていないカラスや子供も怒鳴るようになった",
+   "危険な顔の情報は親から子へ、仲間どうしでも伝わる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mz": {
+  "title": "If you think you can hold a grudge, consider the crow",
+  "url": "https://www.startribune.com/if-you-think-you-can-hold-a-grudge-consider-the-crow/601184711",
+  "publisher": "The New York Times (Star Tribune転載)",
+  "facts": [
+   "2006年にアメリカガラス7羽をお面をかぶって捕まえ、足輪を付けて放した",
+   "2023年9月、始めてから17年で、お面の散歩で一度も怒鳴られなかった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "gr": {
+  "title": "Crows hold grudges against individual humans for up to 17 years",
+  "url": "https://urban.uw.edu/news/crows-hold-grudges-against-individual-humans-for-up-to-17-years",
+  "publisher": "University of Washington",
+  "facts": [
+   "同じお面で歩くたびにカラスが怒鳴った",
+   "2013年(始めて7年ほど)が一番多く、その後少しずつ減った",
+   "2006年に7羽を一時的に捕まえて放した"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nwf": {
+  "title": "Crows recognizing faces",
+  "url": "https://www.nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces",
+  "publisher": "National Wildlife Federation",
+  "facts": [
+   "ある散歩では出会った53羽のうち47羽が怒鳴った",
+   "捕まっていないカラスも怒鳴った"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "tail": {
+  "title": "Why do crows pull other animals' tails?",
+  "url": "https://www.popsci.com/story/blogs/ask-us-anything/crow-raven-aggressive-behavior",
+  "publisher": "Popular Science",
+  "facts": [
+   "カラスの仲間はワシやオオカミなどのしっぽを引っ張る",
+   "相手の気をそらし、もう1羽が餌を奪う例がある"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "tail2": {
+  "title": "Crows pulling tails",
+  "url": "https://whyevolutionistrue.com/2018/02/17/crows-pulling-tails",
+  "publisher": "Why Evolution Is True",
+  "facts": [
+   "餌がない時にも引っ張ることがあり、目的がはっきりしない例もある"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

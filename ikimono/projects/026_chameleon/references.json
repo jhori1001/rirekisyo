@@ -1,0 +1,114 @@
+{
+ "len": {
+  "title": "Panther chameleon",
+  "url": "https://nausicaa.fr/en/my-visit/animals/panther-chameleon",
+  "publisher": "Nausicaá",
+  "facts": [
+   "パンサーカメレオンのオスは尻尾を含めて40〜50cm"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sdz": {
+  "title": "Chameleon",
+  "url": "https://animals.sandiegozoo.org/node/211",
+  "publisher": "San Diego Zoo",
+  "facts": [
+   "左右の目を別々に動かせる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "tey": {
+  "title": "Photonic crystals cause active colour change in chameleons",
+  "url": "https://www.nature.com/articles/ncomms7368",
+  "publisher": "Nature Communications (2015) Teyssier et al.",
+  "facts": [
+   "パンサーカメレオンの皮膚には小さな結晶が並び、その間隔が変わると色が変わる",
+   "オスはライバルに出会うと、数分で緑から黄色やオレンジに変わる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sf": {
+  "title": "Selection for social signalling drives the evolution of chameleon colour change",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2214820/",
+  "publisher": "PLoS Biology (2008) Stuart-Fox & Moussalli",
+  "facts": [
+   "南アフリカのカメレオン21系統を比べた",
+   "色を大きく変える力は、背景に合わせるためではなく、目立つ合図のために進化したと考えられる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "lig": {
+  "title": "Chameleons communicate with complex colour changes during contests",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871380",
+  "publisher": "Biology Letters (2013) Ligon & McGraw",
+  "facts": [
+   "エボシカメレオンのオスどうしの勝負で、頭が明るく、速く変わるほうが勝ちやすかった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "cam": {
+  "title": "Predator-specific camouflage in chameleons",
+  "url": "https://doi.org/10.1098/rsbl.2008.0173",
+  "publisher": "Biology Letters (2008) Stuart-Fox, Moussalli & Whiting",
+  "facts": [
+   "南アフリカのスミスコビトカメレオンは、敵に合わせて背景に似た色に変え、隠れる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "lig2": {
+  "title": "Social costs enforce honesty of a dynamic signal of motivation",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5095389",
+  "publisher": "Proceedings of the Royal Society B (2016) Ligon & McGraw",
+  "facts": [
+   "エボシカメレオンのオスどうしの勝負では、速く明るくなるのが攻撃の合図、速く暗くなるのが降参の合図"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "wl": {
+  "title": "Locomotion in chameleons",
+  "url": "https://core.ac.uk/download/478779918.pdf",
+  "publisher": "学術論文(CORE収録)",
+  "facts": [
+   "カメレオンは枝の上をゆっくり歩く"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "tg": {
+  "title": "Chameleon tongues among fastest on Earth, video reveals",
+  "url": "https://www.nationalgeographic.com/animals/article/160105-chameleons-tongue-speed-animals-science",
+  "publisher": "National Geographic",
+  "facts": [
+   "舌の長さは平均で体の約2倍"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "tg2": {
+  "title": "Chameleons' tongues still snappy in cool temperatures",
+  "url": "https://www.scientificamerican.com/blog/observations/chameleons-tongues-still-snappy-in-cool-temperatures/",
+  "publisher": "Scientific American",
+  "facts": [
+   "体の2倍の長さの舌を0.07秒で伸ばす(エボシカメレオン)"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "np": {
+  "title": "Dynamics of prey prehension by chameleons through viscous adhesion",
+  "url": "https://www.nature.com/articles/nphys3795",
+  "publisher": "Nature Physics (2016) Brau et al.",
+  "facts": [
+   "舌の先の粘液は、人間のツバの約400倍の粘り気がある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

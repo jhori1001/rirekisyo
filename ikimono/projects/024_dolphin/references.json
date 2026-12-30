@@ -1,0 +1,88 @@
+{
+ "ifaw": {
+  "title": "Bottlenose dolphins",
+  "url": "https://www.ifaw.org/animals/bottlenose-dolphins",
+  "publisher": "IFAW",
+  "facts": [
+   "体重は135〜300kgほど"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ga": {
+  "title": "Common bottlenose dolphin",
+  "url": "https://www.georgiaaquarium.org/animal/common-bottlenose-dolphin/",
+  "publisher": "Georgia Aquarium",
+  "facts": [
+   "最高時速は約29km"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "br": {
+  "title": "Dolphins recognize each other's whistles after more than 20 years apart",
+  "url": "https://news.uchicago.edu/story/dolphins-keep-lifelong-social-memories-longest-non-human-species",
+  "publisher": "University of Chicago / Bruck (2013)",
+  "facts": [
+   "イルカは名前のような自分だけの笛の音を持つ",
+   "20年以上離れていた仲間の笛の音を覚えていた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "pp": {
+  "title": "Evidence for infanticide in bottlenose dolphins: an explanation for violent interactions with harbour porpoises?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1689180/",
+  "publisher": "Proceedings of the Royal Society B (1998) Patterson et al.",
+  "facts": [
+   "スコットランド北東の海で、ネズミイルカにハンドウイルカに襲われた跡が見つかった",
+   "調べた子イルカ8頭のうち5頭に、仲間のイルカに命を奪われた跡があった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "dm": {
+  "title": "Killer dolphins",
+  "url": "https://www.discovermagazine.com/planet-earth/killer-dolphins",
+  "publisher": "Discover Magazine",
+  "facts": [
+   "襲ったネズミイルカを食べない",
+   "骨折や内臓のけがが見られ、理由は分かっていない",
+   "笑っているように見えるのは口の形"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "cbs": {
+  "title": "Dolphins: darling or deadly?",
+  "url": "https://www.cbsnews.com/news/dolphins-darling-or-deadly",
+  "publisher": "CBS News",
+  "facts": [
+   "研究者の話では、その海で見つかるネズミイルカの約60%にハンドウイルカに襲われた跡がある"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sb": {
+  "title": "Two levels of alliance formation among male bottlenose dolphins",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC48370/",
+  "publisher": "PNAS (1992) Connor et al.",
+  "facts": [
+   "オーストラリアのシャーク湾で、オスは2〜3頭で組み、メスを脅して一緒に行動させる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nbc": {
+  "title": "Do dolphins get high on puffer fish?",
+  "url": "https://www.nbcnews.com/sciencemain/dolphins-get-high-puffer-fish-maybe-not-2D11835153",
+  "publisher": "NBC News",
+  "facts": [
+   "テレビ番組が、若いイルカがフグをそっとくわえて仲間に回す様子を撮影した",
+   "遊びのような行動として紹介された",
+   "毒で酔うという説には疑問を示す研究者がいる"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}
