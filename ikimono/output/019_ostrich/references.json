@@ -1,0 +1,119 @@
+{
+ "ngk": {
+  "title": "Ostrich",
+  "url": "https://kids.nationalgeographic.com/animals/birds/ostrich/",
+  "publisher": "National Geographic Kids",
+  "facts": [
+   "背の高さは2.7mになる世界最大の鳥",
+   "ライオンの命を奪えるほどの力で蹴る",
+   "砂に頭を埋めるというのは俗説"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ifaw": {
+  "title": "Ostriches",
+  "url": "https://www.ifaw.org/uk/animals/ostriches",
+  "publisher": "IFAW",
+  "facts": [
+   "最高時速は69km"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sdz": {
+  "title": "Ostrich",
+  "url": "https://animals.sandiegozoo.org/node/118",
+  "publisher": "San Diego Zoo",
+  "facts": [
+   "目の直径は約5cmで、陸の動物で最大"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "brain": {
+  "title": "Is an ostrich's eye bigger than its brain?",
+  "url": "https://animal-world.com/is-ostrichs-eye-bigger-than-its-brain/",
+  "publisher": "Animal World",
+  "facts": [
+   "脳の重さは約40gで、クルミほどの大きさ",
+   "目のほうが脳より大きい"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "gw": {
+  "title": "Largest eyes for a bird",
+  "url": "https://www.guinnessworldrecords.com/world-records/516757-largest-eyes-for-a-bird",
+  "publisher": "Guinness World Records",
+  "facts": [
+   "目は前後の直径が最大50mmで、クルミほどしかない脳より大きい"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "dan": {
+  "title": "Animal Sex: How Ostriches Do It",
+  "url": "https://livescience.com/34493-animal-sex-ostriches.html",
+  "publisher": "Live Science",
+  "facts": [
+   "オスは体を低くし、左右の羽を交互に広げて踊り、メスに求愛する"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "bris": {
+  "title": "Palaeognath birds innovate to solve a novel foraging problem",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11842627/",
+  "publisher": "Scientific Reports (2025) University of Bristol",
+  "facts": [
+   "回すと餌に届く仕掛けを、エミュー3羽とレア1羽が回した",
+   "ダチョウは仕掛けを解かなかった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sci": {
+  "title": "Palaeognath Birds are Capable of Technical Innovation",
+  "url": "https://www.sci.news/biology/palaeognath-birds-technical-innovation-13694.html",
+  "publisher": "Sci.News",
+  "facts": [
+   "調べたのはエミュー3羽、レア2羽、ダチョウ4羽"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "va": {
+  "title": "Contents of an ostrich's stomach",
+  "url": "https://collections.vam.ac.uk/item/O1410687/contents-of-an-ostrichs-stomach-photograph-bond-f-w/",
+  "publisher": "Victoria and Albert Museum",
+  "facts": [
+   "1930年ごろ、ロンドン動物園のダチョウの胃から出てきた物の写真",
+   "4インチのクギが胃を突き破ったのが死因",
+   "手袋や硬貨は来園者の落とし物とみられる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "pdr": {
+  "title": "Contents of an Ostrich's Stomach (ca. 1930)",
+  "url": "https://publicdomainreview.org/collections/contents-of-an-ostrichs-stomach-ca-1930/",
+  "publisher": "The Public Domain Review",
+  "facts": [
+   "手袋、ハンカチ、硬貨、鉛筆などが入っていた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ig": {
+  "title": "Courtship behaviour of ostriches towards humans",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC137344",
+  "publisher": "BMJ (2002) / Bubier et al. 1998",
+  "facts": [
+   "イギリスの農場で、ダチョウは人間が近くにいると求愛が増えた",
+   "2002年イグノーベル生物学賞"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

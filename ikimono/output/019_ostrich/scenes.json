@@ -1,0 +1,1574 @@
+{
+ "main": {
+  "duration": 100.73,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 1.955,
+    "narration": "ダチョウの頭が、悪すぎる。",
+    "subtitle": "ダチョウの頭が悪すぎる。",
+    "kana": "ダチョオノ'/アタマ'ガ、ワルスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_20",
+      "zoom": [
+       1.05,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.38
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ダチョウの頭が",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "悪すぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 250,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.8666666666666667,
+      "source": "https://www.inaturalist.org/observations/68215135"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.855,
+    "end": 10.193,
+    "narration": "この、間抜けな顔の生き物は、ダチョウと言い、背の高さが、約、2.7メートルもある、世界で一番大きな鳥です。",
+    "subtitle": "この間抜けな顔の生き物はダチョウと言い、背の高さが約2.7メートルもある、世界で一番大きな鳥です。",
+    "kana": "コノ'、マヌケナ'/カオノ'/イキ'モノワ、ダチョオト'/イイ'、セ'ノ/タカ'サガ、ヤ'ク、ニ'イテン/ナナメ'エトルモ/ア'ル、セ'カイデ/イチ'バン/オ'オキナ/トリデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "ngk"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_127526",
+      "ss": 1,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ダチョウ",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 2.8666666666666667,
+      "end": 5.866666666666666,
+      "source": "https://pixabay.com/videos/id-127526/"
+     },
+     {
+      "kind": "photo",
+      "asset": "da_50",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 3.01,
+      "start": 5.866666666666666,
+      "end": 7.966666666666667,
+      "source": "https://www.inaturalist.org/observations/190372900"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_175029",
+      "ss": 2,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 5.11,
+      "start": 7.966666666666667,
+      "end": 10.366666666666667,
+      "source": "https://pixabay.com/videos/id-175029/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 10.373,
+    "end": 15.483,
+    "narration": "空は飛べませんが、時速、約、70キロで走れるので、車とも並べます。",
+    "subtitle": "空は飛べませんが、時速約70キロで走れるので、車とも並べます。",
+    "kana": "ソ'ラワ/トベマセ'ンガ、ジソク'、ヤ'ク、ナナジュッ'キロデ/ハシレ'ルノデ、クルマトモ'/ナラベマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ifaw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_5",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 10.366666666666667,
+      "end": 12.166666666666666,
+      "source": "https://www.inaturalist.org/observations/112650969"
+     },
+     {
+      "kind": "gfx",
+      "name": "drun",
+      "at": 1.8,
+      "start": 12.166666666666666,
+      "end": 15.666666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 15.663,
+    "end": 18.809,
+    "narration": "蹴る力も強く、ライオンの命を奪えるほどだとされます。",
+    "subtitle": "蹴る力も強く、ライオンの命を奪えるほどだとされます。",
+    "kana": "ケ'ル/_チカラ'モ/ツヨ'ク、ライオンノ'/イ'ノチオ/ウバエ'ルホドダト/サレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ngk"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_0",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 15.666666666666666,
+      "end": 17.333333333333332,
+      "source": "https://www.inaturalist.org/observations/35215841"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_85716",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.4,
+       0.6
+      ],
+      "at": 1.66,
+      "start": 17.333333333333332,
+      "end": 19.0,
+      "source": "https://pixabay.com/videos/id-85716/"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 18.989,
+    "end": 24.493,
+    "narration": "目玉は、直径、約、5センチもあって、陸の動物で、一番の大きさです。",
+    "subtitle": "目玉は直径約5センチもあって、陸の動物で一番の大きさです。",
+    "kana": "メダマ'ワ、チョッケエ'、ヤ'ク、ゴセ'ンチモ/ア'ッテ、リクノ'/ドオブツデ'、イチ'バンノ/オオキ'サデ_ス",
+    "purpose": "長所",
+    "references": [
+     "sdz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_44411",
+      "ss": 1,
+      "zoom": [
+       1.25,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "start": 19.0,
+      "end": 21.833333333333332,
+      "source": "https://pixabay.com/videos/id-44411/"
+     },
+     {
+      "kind": "photo",
+      "asset": "da_22",
+      "zoom": [
+       1.3,
+       1.6
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 2.84,
+      "start": 21.833333333333332,
+      "end": 24.666666666666668,
+      "source": "https://www.inaturalist.org/observations/68215135"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 24.673,
+    "end": 29.356,
+    "narration": "そんな、立派な足と目を持つダチョウですが、頭の中身だけは、どうしようもありません。",
+    "subtitle": "そんな立派な足と目を持つダチョウですが、頭の中身だけはどうしようもありません。",
+    "kana": "ソンナ'、リッパナ'/アシ'ト/メ'オ/モ'ツ/ダチョオデ'_スガ、アタマ'ノ/ナカミダケワ'、ド'オ/シヨオモアリマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "brain",
+     "gw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_237551",
+      "ss": 50,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 24.666666666666668,
+      "end": 26.6,
+      "source": "https://pixabay.com/videos/id-237551/"
+     },
+     {
+      "kind": "photo",
+      "asset": "da_137",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.2
+      ],
+      "at": 1.93,
+      "start": 26.6,
+      "end": 28.133333333333333,
+      "source": "https://www.inaturalist.org/observations/112709741"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_80296",
+      "ss": 2,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.46,
+      "start": 28.133333333333333,
+      "end": 29.766666666666666,
+      "source": "https://pixabay.com/videos/id-80296/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 29.756,
+    "end": 31.975,
+    "narration": "脳より、目玉が、大きい。",
+    "subtitle": "脳より目玉が大きい。",
+    "kana": "ノ'オヨリ、メダマ'ガ、オオキ'イ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "brain",
+     "gw"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_21",
+      "zoom": [
+       1.5,
+       1.7
+      ],
+      "focus": [
+       0.5,
+       0.38
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "脳より目玉が大きい",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 190
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 29.766666666666666,
+      "end": 32.666666666666664,
+      "source": "https://www.inaturalist.org/observations/68215135"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 32.675,
+    "end": 38.659,
+    "narration": "脳の重さは、約、40グラム、大きさは、クルミほどとされ、目玉いっこにも、負けています。",
+    "subtitle": "脳の重さは約40グラム、大きさはクルミほどとされ、目玉1個にも負けています。",
+    "kana": "ノ'オノ/オモ'サワ、ヤ'ク、ヨンジュウグ'ラム、オオキ'サワ、クルミホドト'/サレ'、メダマイ'ッコニモ、マケテ'/イマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "brain",
+     "gw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dbrain",
+      "start": 32.666666666666664,
+      "end": 36.6,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_237551",
+      "ss": 30,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.94,
+      "start": 36.6,
+      "end": 38.833333333333336,
+      "source": "https://pixabay.com/videos/id-237551/"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 38.839,
+    "end": 41.132,
+    "narration": "どうりで、顔に、知性がないわけです。",
+    "subtitle": "どうりで、顔に知性がないわけです。",
+    "kana": "ドオリ'デ、カオニ'、チ'セエガ/ナ'イ/ワ'ケデ_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_42",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.52,
+       0.4
+      ],
+      "start": 38.833333333333336,
+      "end": 40.166666666666664,
+      "source": "https://www.inaturalist.org/observations/271230409"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_127526",
+      "ss": 5,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.32,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "顔が間抜け",
+        "at": 0.35,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 40.166666666666664,
+      "end": 41.46666666666667,
+      "source": "https://pixabay.com/videos/id-127526/"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 41.482,
+    "end": 49.493,
+    "narration": "2025年のイギリスの研究で、回すと餌に届く仕掛けを見せると、エミューは3羽とも成功。ダチョウは、4羽とも、失敗でした。",
+    "subtitle": "2025年のイギリスの研究で、回すと餌に届く仕掛けを見せると、エミューは3羽とも成功。ダチョウは4羽とも失敗でした。",
+    "kana": "ニセ'ン/ニ'ジュウ/ゴ'ネンノ/イギリスノ'/ケンキュウデ'、マワ_スト'/エサ'ニ/トド'_ク/シカケオ'/ミセ'ルト、エ'ミュウワ/サン'ワトモ/セエコオ'、ダチョオワ'、ヨン'ワトモ、シッパイデ_シタ'",
+    "purpose": "短所2",
+    "references": [
+     "bris",
+     "sci"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_97",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 41.46666666666667,
+      "end": 43.46666666666667,
+      "source": "https://www.inaturalist.org/observations/320343776"
+     },
+     {
+      "kind": "gfx",
+      "name": "dpuzzle",
+      "at": 1.97,
+      "start": 43.46666666666667,
+      "end": 47.36666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "da_83",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.47,
+       0.4
+      ],
+      "at": 5.9,
+      "start": 47.36666666666667,
+      "end": 49.666666666666664,
+      "source": "https://www.inaturalist.org/observations/302994131"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 49.673,
+    "end": 52.361,
+    "narration": "残念ながら、考えることが、ガバガバです。",
+    "subtitle": "残念ながら、考えることがガバガバです。",
+    "kana": "ザンネンナ'ガラ、カンガ'エル/コト'ガ、ガ'バガバデ_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_175029",
+      "ss": 12,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 49.666666666666664,
+      "end": 51.06666666666667,
+      "source": "https://pixabay.com/videos/id-175029/"
+     },
+     {
+      "kind": "photo",
+      "asset": "da_87",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.4,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "ガバガバ",
+        "at": 0.3,
+        "x": 0.75,
+        "y": 0.24,
+        "size": 140
+       }
+      ],
+      "start": 51.06666666666667,
+      "end": 52.7,
+      "source": "https://www.inaturalist.org/observations/71505574"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 52.711,
+    "end": 59.623,
+    "narration": "昔、ロンドンの動物園にいた一羽は、なんでも口に入れてしまい、お腹から、手袋、ハンカチ、硬貨が出てきました。",
+    "subtitle": "昔ロンドンの動物園にいた1羽は、何でも口に入れてしまい、お腹から手袋、ハンカチ、硬貨が出てきました。",
+    "kana": "ムカシ'、ロ'ンドンノ/ドオブツ'エンニ/イタ'/イチ'ワワ、ナ'ンデモ/_クチニ'/イレテ'/シマイ'、オナカカラ'、テブ'クロ、ハンカチ'、コ'オカガ/デテ'/キマ'_シタ",
+    "purpose": "短所3",
+    "references": [
+     "va",
+     "pdr"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_79",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 52.7,
+      "end": 54.833333333333336,
+      "source": "https://www.inaturalist.org/observations/391401516"
+     },
+     {
+      "kind": "gfx",
+      "name": "dgulp",
+      "at": 2.13,
+      "start": 54.833333333333336,
+      "end": 58.1,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_85716",
+      "ss": 5,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "at": 5.39,
+      "start": 58.1,
+      "end": 59.8,
+      "source": "https://pixabay.com/videos/id-85716/"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 59.803,
+    "end": 61.915,
+    "narration": "もう、味覚が、終わっています。",
+    "subtitle": "もう味覚が終わっています。",
+    "kana": "モ'オ、ミカクガ'、オワッテ'/イマ'_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_2",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.7,
+       0.7
+      ],
+      "start": 59.8,
+      "end": 62.266666666666666,
+      "source": "https://www.inaturalist.org/observations/61012743"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 62.265,
+    "end": 66.617,
+    "narration": "しかも、そのおなかのなかには、もっと、とんでもない物まで、入っていました。",
+    "subtitle": "しかもそのお腹の中には、もっととんでもない物まで入っていました。",
+    "kana": "_シカ'モ、ソノ'/オナカノ'/ナ'カニワ、モ'ット、トンデモナイ'/モノ'マデ、ハ'イッテ/イマ'_シタ",
+    "purpose": "短所4",
+    "references": [
+     "va"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_80296",
+      "ss": 5,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "start": 62.266666666666666,
+      "end": 64.63333333333334,
+      "source": "https://pixabay.com/videos/id-80296/"
+     },
+     {
+      "kind": "photo",
+      "asset": "da_139",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.3,
+       0.65
+      ],
+      "at": 2.38,
+      "start": 64.63333333333334,
+      "end": 67.03333333333333,
+      "source": "https://www.inaturalist.org/observations/31202412"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 67.017,
+    "end": 68.361,
+    "narration": "クギを、丸飲み。",
+    "subtitle": "クギを丸飲み。",
+    "kana": "クギオ'、マルノミ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "va"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_237551",
+      "ss": 18,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "クギを丸飲み",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 240
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 67.03333333333333,
+      "end": 69.06666666666666,
+      "source": "https://pixabay.com/videos/id-237551/"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 69.061,
+    "end": 75.098,
+    "narration": "長さは、約、10センチもあり、これが、命取りになりました。判断能力が、絶望的です。",
+    "subtitle": "長さは約10センチもあり、これが命取りになりました。判断能力が絶望的です。",
+    "kana": "ナガ'サワ、ヤ'ク、ジュッセ'ンチモ/ア'リ、コレガ'、イノチ'トリニ/ナリマ'_シタ、ハンダンノ'オリョクガ、ゼツボオ'テキデ_ス",
+    "purpose": "悪口4",
+    "references": [
+     "va"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dnail",
+      "start": 69.06666666666666,
+      "end": 73.03333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "da_7",
+      "zoom": [
+       1,
+       1.15
+      ],
+      "focus": [
+       0.45,
+       0.28
+      ],
+      "at": 3.96,
+      "start": 73.03333333333333,
+      "end": 75.43333333333334,
+      "source": "https://www.inaturalist.org/observations/31826844"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 75.448,
+    "end": 80.067,
+    "narration": "時速70キロで走れる足も、持ち主がこれでは、宝の、持ち腐れです。",
+    "subtitle": "時速70キロで走れる足も、持ち主がこれでは宝の持ち腐れです。",
+    "kana": "ジソク'/ナナジュッ'キロデ/ハシレ'ル/アシ'モ、モチ'ヌシガ/コレデワ'、タカラ'ノ、モチグサレデ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "ifaw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_0",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 75.43333333333334,
+      "end": 77.76666666666667,
+      "source": "https://www.inaturalist.org/observations/35215841"
+     },
+     {
+      "kind": "photo",
+      "asset": "da_106",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.31,
+      "start": 77.76666666666667,
+      "end": 80.26666666666667,
+      "source": "https://www.inaturalist.org/observations/347692984"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 80.267,
+    "end": 84.203,
+    "narration": "陸で一番の目玉が付いていながら、あの一羽は、クギを飲み込みました。",
+    "subtitle": "陸で一番の目玉が付いていながら、あの1羽はクギを飲み込みました。",
+    "kana": "リクデ'/イチ'バンノ/メダマ'ガ/ツ'イテ/イナ'ガラ、アノ'/イチ'ワワ、クギオ'/ノミコミマ'_シタ",
+    "purpose": "たたみかけ2",
+    "references": [
+     "sdz",
+     "va"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_22",
+      "zoom": [
+       1.6,
+       1.8
+      ],
+      "focus": [
+       0.52,
+       0.42
+      ],
+      "start": 80.26666666666667,
+      "end": 82.33333333333333,
+      "source": "https://www.inaturalist.org/observations/68215135"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_175029",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.07,
+      "start": 82.33333333333333,
+      "end": 84.4,
+      "source": "https://pixabay.com/videos/id-175029/"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 84.403,
+    "end": 89.085,
+    "narration": "ライオンも倒す蹴りをお持ちですが、餌の仕掛けには、手も足も、出ませんでした。",
+    "subtitle": "ライオンも倒す蹴りをお持ちですが、餌の仕掛けには手も足も出ませんでした。",
+    "kana": "ライオンモ'/タオ'_ス/ケリ'オ/オモチデ_スガ'、エサ'ノ/_シカケニワ'、テ'モ/アシ'モ、デマセ'ンデ_シタ",
+    "purpose": "たたみかけ3",
+    "references": [
+     "ngk",
+     "bris"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_5",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.45,
+       0.65
+      ],
+      "start": 84.4,
+      "end": 86.83333333333333,
+      "source": "https://www.inaturalist.org/observations/112650969"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_171274",
+      "ss": 3,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.44,
+      "start": 86.83333333333333,
+      "end": 89.3,
+      "source": "https://pixabay.com/videos/id-171274/"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 89.285,
+    "end": 93.093,
+    "narration": "よりによって、世界一大きな鳥が、頭は、からっぽです。",
+    "subtitle": "よりによって世界一大きな鳥が、頭は空っぽです。",
+    "kana": "ヨリ'ニヨッテ、セカ'イイチ/オ'オキナ/トリガ'、アタマ'ワ、カラッポデ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "ngk",
+     "brain"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_45",
+      "zoom": [
+       1,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "start": 89.3,
+      "end": 91.4,
+      "source": "https://www.inaturalist.org/observations/67082290"
+     },
+     {
+      "kind": "photo",
+      "asset": "da_83",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.47,
+       0.25
+      ],
+      "at": 2.13,
+      "start": 91.4,
+      "end": 93.53333333333333,
+      "source": "https://www.inaturalist.org/observations/302994131"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 93.543,
+    "end": 98.141,
+    "narration": "それが、自分の目玉に、脳みそが負けている、筋金入りの、バカ、",
+    "subtitle": "それが、自分の目玉に脳みそが負けている筋金入りのバカ、",
+    "kana": "ソレガ'、ジブンノ'/メダマ'ニ、ノオミ'ソガ/マケテ'/イル'、スジガネイリノ'、バ'カ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_175027",
+      "ss": 17,
+      "zoom": [
+       1,
+       1.04
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 93.53333333333333,
+      "end": 96.03333333333333,
+      "source": "https://pixabay.com/videos/id-175027/"
+     },
+     {
+      "kind": "photo",
+      "asset": "da_107",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.5,
+      "start": 96.03333333333333,
+      "end": 98.53333333333333,
+      "source": "https://www.inaturalist.org/observations/347692984"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 98.541,
+    "end": 99.33,
+    "narration": "ダチョウです。",
+    "subtitle": "ダチョウです。",
+    "kana": "ダチョオデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_20",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.38
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ダチョウです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 240
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 98.53333333333333,
+      "end": 100.73333333333333,
+      "source": "https://www.inaturalist.org/observations/68215135"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.63,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.435,
+    "narration": "ダチョウの恋の相手が、間違いすぎる。",
+    "subtitle": "ダチョウの恋の相手が間違いすぎる。",
+    "kana": "ダチョオノ'/コ'イノ/アイテ'ガ、マチガイスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_22",
+      "zoom": [
+       1.15,
+       1.22
+      ],
+      "focus": [
+       0.52,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ダチョウの恋の相手が",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "間違いすぎる",
+        "x": 0.5,
+        "y": 0.7899999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.3333333333333335,
+      "source": "https://www.inaturalist.org/observations/68215135"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.335,
+    "end": 8.711,
+    "narration": "この、間の抜けた大きな鳥はダチョウで、オスは、羽を広げて踊り、好きな相手を口説きます。",
+    "subtitle": "この間の抜けた大きな鳥はダチョウで、オスは羽を広げて踊り、好きな相手を口説きます。",
+    "kana": "コノ'、アイダノ'/ヌケタ'/オ'オキナ/トリワ'/ダチョオデ'、オス'ワ、ハネオ'/ヒロゲテ'/オドリ'、_スキ'ナ/アイテ'オ/クドキマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "ig",
+     "dan"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_127526",
+      "ss": 3,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ダチョウ",
+        "x": 0.27,
+        "y": 0.2
+       }
+      ],
+      "start": 3.3333333333333335,
+      "end": 5.833333333333333,
+      "source": "https://pixabay.com/videos/id-127526/"
+     },
+     {
+      "kind": "photo",
+      "asset": "da_96",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.42,
+       0.4
+      ],
+      "at": 2.5,
+      "start": 5.833333333333333,
+      "end": 8.9,
+      "source": "https://www.inaturalist.org/observations/320343776"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.891,
+    "end": 13.211,
+    "narration": "ところが、イギリスの農場では、口説く相手が、とんでもないことになっていました。",
+    "subtitle": "ところがイギリスの農場では、口説く相手がとんでもないことになっていました。",
+    "kana": "トコロ'ガ、イギリスノ'/ノオジョオデワ'、クド'ク/アイテ'ガ、トンデモナイ'/コト'ニ/ナ'ッテ/イマ'_シタ",
+    "purpose": "長所から短所へ",
+    "references": [
+     "ig"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_175027",
+      "ss": 18,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 8.9,
+      "end": 11.333333333333334,
+      "source": "https://pixabay.com/videos/id-175027/"
+     },
+     {
+      "kind": "photo",
+      "asset": "da_76",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.35,
+       0.45
+      ],
+      "at": 2.45,
+      "start": 11.333333333333334,
+      "end": 13.6,
+      "source": "https://www.inaturalist.org/observations/391401516"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 13.611,
+    "end": 14.944,
+    "narration": "人間を、口説く。",
+    "subtitle": "人間を口説く。",
+    "kana": "ニンゲンオ'、クド'ク",
+    "purpose": "特大テロップ",
+    "references": [
+     "ig"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_21",
+      "zoom": [
+       1.25,
+       1.38
+      ],
+      "focus": [
+       0.5,
+       0.38
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "人間を",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 220
+       },
+       {
+        "type": "impact",
+        "text": "口説く",
+        "x": 0.5,
+        "y": 0.73,
+        "size": 260
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 13.6,
+      "end": 15.633333333333333,
+      "source": "https://www.inaturalist.org/observations/68215135"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 15.644,
+    "end": 20.753,
+    "narration": "研究者が調べると、ダチョウたちは、人間が近くにいる時のほうが、よく求愛していました。",
+    "subtitle": "研究者が調べると、ダチョウたちは人間が近くにいる時のほうがよく求愛していました。",
+    "kana": "ケンキュウシャガ'/シラベ'ルト、ダチョオ'タチワ、ニンゲンガ'/チ'カクニ/イル'/トキ'ノ/ホ'オガ、ヨ'_ク/キュウアイ'/_シテ'/イマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "ig"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_171274",
+      "ss": 2,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 15.633333333333333,
+      "end": 17.533333333333335,
+      "source": "https://pixabay.com/videos/id-171274/"
+     },
+     {
+      "kind": "gfx",
+      "name": "dlove",
+      "at": 1.9,
+      "start": 17.533333333333335,
+      "end": 20.933333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 20.933,
+    "end": 25.435,
+    "narration": "せっかくの踊りを、わざわざ、農場の人に見せるとは、見る目がなさすぎます。",
+    "subtitle": "せっかくの踊りをわざわざ農場の人に見せるとは、見る目がなさすぎます。",
+    "kana": "セッカク'ノ/オドリオ'、ワ'ザワザ、ノオジョオノ'/_ヒトニ'/ミセ'ルトワ、ミ'ル/メ'ガ/ナサスギマ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_58",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "start": 20.933333333333334,
+      "end": 23.333333333333332,
+      "source": "https://www.inaturalist.org/observations/394086801"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_237551",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.4,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "見る目ゼロ",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.27,
+        "size": 150
+       }
+      ],
+      "start": 23.333333333333332,
+      "end": 25.733333333333334,
+      "source": "https://pixabay.com/videos/id-237551/"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 25.735,
+    "end": 32.231,
+    "narration": "この研究は、笑える研究に贈られる、イグノーベル賞を受賞。恥ずかしい恋が、世界中に公開されました。",
+    "subtitle": "この研究は、笑える研究に贈られるイグノーベル賞を受賞。恥ずかしい恋が世界中に公開されました。",
+    "kana": "コノ'/ケンキュウワ'、ワラエル'/ケンキュウニ'/オクラレル'、イグノオベル'ショオオ/ジュショオ'、ハズカシ'イ/コ'イガ、セカイジュウニ'/コオカイ'/サレマ'_シタ",
+    "purpose": "短所2",
+    "references": [
+     "ig"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dig",
+      "start": 25.733333333333334,
+      "end": 29.266666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "da_126",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 3.53,
+      "start": 29.266666666666666,
+      "end": 32.53333333333333,
+      "source": "https://www.inaturalist.org/observations/255369706"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 32.531,
+    "end": 37.341,
+    "narration": "それが、あんなに大きな目玉で相手を間違える、救いようのない、恋愛べた、",
+    "subtitle": "それが、あんなに大きな目玉で相手を間違える救いようのない恋愛下手、",
+    "kana": "ソレガ'、アンナニ'/オ'オキナ/メダマ'デ/アイテ'オ/マチガ'エル、_スクイヨオノ'/ナ'イ、レンアイ'ベタ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_44411",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 32.53333333333333,
+      "end": 35.06666666666667,
+      "source": "https://pixabay.com/videos/id-44411/"
+     },
+     {
+      "kind": "photo",
+      "asset": "da_20",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 2.55,
+      "start": 35.06666666666667,
+      "end": 37.63333333333333,
+      "source": "https://www.inaturalist.org/observations/68215135"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 37.641,
+    "end": 38.431,
+    "narration": "ダチョウです。",
+    "subtitle": "ダチョウです。",
+    "kana": "ダチョオデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "da_22",
+      "zoom": [
+       1.25,
+       1.4
+      ],
+      "focus": [
+       0.52,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ダチョウです",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 165
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 37.63333333333333,
+      "end": 39.63333333333333,
+      "source": "https://www.inaturalist.org/observations/68215135"
+     }
+    ]
+   }
+  ]
+ }
+}
