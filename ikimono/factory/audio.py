@@ -50,7 +50,7 @@ def bgm(total,cues):
 def bgm_file(path,total,cues,start=0):
     """配布元から入手したBGMをループ再生。tense=こもらせて小さく、stop=無音。"""
     raw=subprocess.run(["ffmpeg","-loglevel","error","-i",str(path),"-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout
-    x=np.frombuffer(raw,np.float32).astype(float); n=int(total*SR); loud=np.flatnonzero(np.abs(x)>.01); x=x[int(start*SR):loud[-1]+1 if len(loud) else 0]  # 曲頭の指定と末尾の無音除去
+    x=np.frombuffer(raw,np.float32).astype(float); n=round(total*SR); loud=np.flatnonzero(np.abs(x)>.01); x=x[int(start*SR):loud[-1]+1 if len(loud) else 0]  # 曲頭の指定と末尾の無音除去
     if len(x)<SR*5: raise ValueError("BGMが短すぎる(5秒未満)")
     k=SR//2; r=np.linspace(0,1,k); body=x[:-k].copy(); body[:k]=body[:k]*r+x[-k:]*(1-r)  # 継ぎ目をなめらかに
     y=np.concatenate([x[:k],np.tile(body,n//len(body)+2)[k:]])[:n]
