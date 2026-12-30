@@ -1,0 +1,1515 @@
+{
+ "main": {
+  "duration": 97.4,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.019,
+    "narration": "ウサギの食べ物が、ひどすぎる。",
+    "subtitle": "ウサギの食べ物がひどすぎる。",
+    "kana": "ウサギノ'/タベモ'ノガ、ヒドスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_79",
+      "zoom": [
+       1.55,
+       1.65
+      ],
+      "focus": [
+       0.46,
+       0.54
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウサギの食べ物が",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "ひどすぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 225,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.933333333333333,
+      "source": "https://www.inaturalist.org/observations/342344106"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.919,
+    "end": 8.721,
+    "narration": "この、澄ました顔の生き物は、ウサギと言い、長い耳には、体の熱を逃がす、役目もあります。",
+    "subtitle": "この澄ました顔の生き物はウサギと言い、長い耳には体の熱を逃がす役目もあります。",
+    "kana": "コノ'、スマ_シタ'/カオノ'/イキ'モノワ、ウサギト'/イイ'、ナガ'イ/ミミ'ニワ、カラダノ'/ネツ'オ/ニガ'ス、ヤクメ'モ/アリマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "ear"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_142888",
+      "ss": 11,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ウサギ",
+        "x": 0.2,
+        "y": 0.1
+       }
+      ],
+      "start": 2.933333333333333,
+      "end": 5.666666666666667,
+      "source": "https://pixabay.com/videos/id-142888/"
+     },
+     {
+      "kind": "gfx",
+      "name": "rbear",
+      "at": 2.75,
+      "start": 5.666666666666667,
+      "end": 8.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 8.901,
+    "end": 14.939,
+    "narration": "目は、顔の横に付いていて、ほぼ、360度見渡せるので、後ろから来る敵も、丸見えです。",
+    "subtitle": "目は顔の横に付いていて、ほぼ360度見渡せるので、後ろから来る敵も丸見えです。",
+    "kana": "メ'ワ、カオノ'/ヨコニ'/ツ'イテ/イテ'、ホ'ボ、サ'ンビャク/ロクジュウ'ド/ミワタセル'ノデ、ウシロカラ'/ク'ル/テキモ'、マルミエデ'_ス",
+    "purpose": "長所",
+    "references": [
+     "eye"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_72",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 8.9,
+      "end": 10.633333333333333,
+      "source": "https://www.inaturalist.org/observations/60684567"
+     },
+     {
+      "kind": "gfx",
+      "name": "rbeye",
+      "at": 1.74,
+      "start": 10.633333333333333,
+      "end": 15.133333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 15.119,
+    "end": 19.812,
+    "narration": "うれしい時は、空中で体をひねって、跳ねます。見ているだけで、癒やされます。",
+    "subtitle": "うれしい時は、空中で体をひねって跳ねます。見ているだけで癒やされます。",
+    "kana": "ウレシ'イ/トキ'ワ、クウチュウデ'/カラダオ'/ヒネ'ッテ、ハネマ'_ス、ミ'テ/イルダケデ'、イヤサレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "bink"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rbbink",
+      "start": 15.133333333333333,
+      "end": 18.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "us_28",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 3.31,
+      "start": 18.433333333333334,
+      "end": 20.0,
+      "source": "https://www.inaturalist.org/observations/279731064"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 19.992,
+    "end": 23.331,
+    "narration": "食べる物は、草や葉っぱで、見るからに、健康的です。",
+    "subtitle": "食べる物は草や葉っぱで、見るからに健康的です。",
+    "kana": "タベ'ル/モノ'ワ、_クサ'ヤ/ハッパデ'、ミ'ルカラニ、ケンコオ'テキデ_ス",
+    "purpose": "長所",
+    "references": [
+     "poop"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_120231",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 20.0,
+      "end": 21.766666666666666,
+      "source": "https://pixabay.com/videos/id-120231/"
+     },
+     {
+      "kind": "photo",
+      "asset": "us_0",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 1.76,
+      "start": 21.766666666666666,
+      "end": 23.5,
+      "source": "https://www.inaturalist.org/observations/83624539"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 23.511,
+    "end": 28.129,
+    "narration": "そんな、清らかなウサギですが、草とは別に、とんでもない物も、食べています。",
+    "subtitle": "そんな清らかなウサギですが、草とは別に、とんでもない物も食べています。",
+    "kana": "ソンナ'、キヨ'ラカナ/ウサギデ'_スガ、_クサ'トワ/ベツニ'、トンデモナイ'/モノ'モ、タベ'テ/イマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "poop"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_3",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "start": 23.5,
+      "end": 26.033333333333335,
+      "source": "https://www.inaturalist.org/observations/126483868"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_172613",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.51,
+      "start": 26.033333333333335,
+      "end": 28.533333333333335,
+      "source": "https://pixabay.com/videos/id-172613/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 28.529,
+    "end": 29.767,
+    "narration": "自分のウンコを食べる。",
+    "subtitle": "自分のウンコを食べる。",
+    "kana": "ジブンノ'/ウ'ンコオ/タベ'ル",
+    "purpose": "特大テロップ1",
+    "references": [
+     "poop",
+     "vet"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_47",
+      "zoom": [
+       1.05,
+       1.18
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "自分のウンコを食べる",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 180
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 28.533333333333335,
+      "end": 30.466666666666665,
+      "source": "https://www.inaturalist.org/observations/50275066"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 30.467,
+    "end": 36.035,
+    "narration": "ウサギのウンコは、2種類あり、硬いコロコロとは別に、柔らかくて、湿ったほうを、食べています。",
+    "subtitle": "ウサギのウンコは2種類あり、硬いコロコロとは別に、柔らかくて湿ったほうを食べています。",
+    "kana": "ウサギノ'/ウ'ンコワ、ニ'シュルイ/ア'リ、カタイ'/コ'ロコロトワ/ベツニ'、ヤワラカ'_クテ、シメッタ'/ホ'オオ、タベ'テ/イマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "poop",
+     "vet"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_13",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "start": 30.466666666666665,
+      "end": 31.966666666666665,
+      "source": "https://www.inaturalist.org/observations/191733683"
+     },
+     {
+      "kind": "gfx",
+      "name": "rbtwo",
+      "at": 1.49,
+      "start": 31.966666666666665,
+      "end": 36.2,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 36.215,
+    "end": 39.287,
+    "narration": "草食動物のはずが、食の好みが、最悪です。",
+    "subtitle": "草食動物のはずが、食の好みが最悪です。",
+    "kana": "ソオショクド'オブツノ/ハズガ'、ショ'クノ/コ'ノミガ、サイアクデ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_70589",
+      "ss": 13,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.4,
+       0.65
+      ],
+      "start": 36.2,
+      "end": 37.93333333333333,
+      "source": "https://pixabay.com/videos/id-70589/"
+     },
+     {
+      "kind": "photo",
+      "asset": "us_124",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "at": 1.71,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "献立崩壊",
+        "at": 0.3,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 37.93333333333333,
+      "end": 39.63333333333333,
+      "source": "https://www.inaturalist.org/observations/336847425"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 39.637,
+    "end": 44.831,
+    "narration": "しかも、落ちた物を拾うのではなく、お尻に直接、口を付けて、出たそばから食べます。",
+    "subtitle": "しかも落ちた物を拾うのではなく、お尻に直接口を付けて、出たそばから食べます。",
+    "kana": "_シカ'モ、オチ'タ/モノ'オ/ヒロウ'/ノデ'ワナク、オ'シリニ/チョ_クセツ'、_クチオ'/_ツケ'テ、デタ'/ソ'バカラ/タベマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "poop",
+     "cec"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_108",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 39.63333333333333,
+      "end": 41.13333333333333,
+      "source": "https://www.inaturalist.org/observations/116221704"
+     },
+     {
+      "kind": "gfx",
+      "name": "rbbutt",
+      "at": 1.5,
+      "start": 41.13333333333333,
+      "end": 45.0,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 45.011,
+    "end": 47.614,
+    "narration": "産地直送にしても、距離が、近すぎます。",
+    "subtitle": "産地直送にしても、距離が近すぎます。",
+    "kana": "サン_チチョ'_クソオニ/_シテモ'、キョ'リガ、_チカスギマ'_ス",
+    "purpose": "悪口2",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_210384",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 45.0,
+      "end": 46.5,
+      "source": "https://pixabay.com/videos/id-210384/"
+     },
+     {
+      "kind": "photo",
+      "asset": "us_87",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.48,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "近すぎ",
+        "at": 0.3,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 170
+       }
+      ],
+      "start": 46.5,
+      "end": 47.96666666666667,
+      "source": "https://www.inaturalist.org/observations/408676170"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 47.964,
+    "end": 53.564,
+    "narration": "中身は、たんぱく質や、ビタミンが豊富で、食べられないと、いずれ、栄養不足になります。",
+    "subtitle": "中身はたんぱく質やビタミンが豊富で、食べられないと、いずれ栄養不足になります。",
+    "kana": "ナカ'ミワ、タンパク'_シツヤ、ビタ'ミンガ/ホオフデ'、タベラレ'ナイト、イズレ'、エエヨオフ'ソクニ/ナリマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "poop",
+     "vet"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rbnut",
+      "start": 47.96666666666667,
+      "end": 52.13333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "us_139",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.16,
+      "start": 52.13333333333333,
+      "end": 53.733333333333334,
+      "source": "https://www.inaturalist.org/observations/196292037"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 53.744,
+    "end": 57.328,
+    "narration": "体に必要なのは、分かりますが、普通に、気持ち悪いです。",
+    "subtitle": "体に必要なのは分かりますが、普通に気持ち悪いです。",
+    "kana": "カラダニ'/_ヒツヨオナ'/ノワ'、ワカリマ'_スガ、_フツウニ'、キモチ'/ワル'イデ_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_106",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 53.733333333333334,
+      "end": 55.7,
+      "source": "https://www.inaturalist.org/observations/331429229"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_72194",
+      "ss": 2,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.97,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "地獄絵図",
+        "at": 0.3,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 55.7,
+      "end": 57.666666666666664,
+      "source": "https://pixabay.com/videos/id-72194/"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 57.678,
+    "end": 62.606,
+    "narration": "そのうえ、ネバネバの膜に包まれたまま、ろくに噛みもせず、丸ごと、飲み込みます。",
+    "subtitle": "その上ネバネバの膜に包まれたまま、ろくに噛みもせず、丸ごと飲み込みます。",
+    "kana": "ソノウエ'、ネ'バネバノ/マク'ニ/_ツツ'マレタ/ママ'、ロクニ'/カ'ミモ/セ'ズ、マルゴト'、ノミコミマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "cec"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_75",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "start": 57.666666666666664,
+      "end": 59.1,
+      "source": "https://www.inaturalist.org/observations/175888660"
+     },
+     {
+      "kind": "gfx",
+      "name": "rbgulp",
+      "at": 1.43,
+      "start": 59.1,
+      "end": 62.8,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 62.786,
+    "end": 64.173,
+    "narration": "できたてウンコを丸飲み。",
+    "subtitle": "できたてウンコを丸飲み。",
+    "kana": "デキ'タテ/ウ'ンコオ/マルノミ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "cec"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_99",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.62,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "できたてウンコを丸飲み",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 165
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 62.8,
+      "end": 64.86666666666666,
+      "source": "https://www.inaturalist.org/observations/407532323"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 64.873,
+    "end": 67.646,
+    "narration": "味わう気すらないとは、食べ方まで、雑です。",
+    "subtitle": "味わう気すらないとは、食べ方まで雑です。",
+    "kana": "アジワ'ウ/_キス'ラ/ナ'イトワ、タベ'カタマデ、ザツデ'_ス",
+    "purpose": "悪口4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_204411",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 64.86666666666666,
+      "end": 66.5,
+      "source": "https://pixabay.com/videos/id-204411/"
+     },
+     {
+      "kind": "photo",
+      "asset": "us_126",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.62,
+      "start": 66.5,
+      "end": 68.0,
+      "source": "https://www.inaturalist.org/observations/105931741"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 67.996,
+    "end": 73.02,
+    "narration": "ほぼ、360度見える目があるのに、わざわざ見に行くのは、自分の、お尻です。",
+    "subtitle": "ほぼ360度見える目があるのに、わざわざ見に行くのは自分のお尻です。",
+    "kana": "ホ'ボ、サ'ンビャク/ロクジュウ'ド/ミエ'ル/メ'ガ/ア'ルノニ、ワ'ザワザ/ミニ'/イク'/ノワ'、ジブンノ'、オ'シリデ_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "eye"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_85",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 68.0,
+      "end": 70.6,
+      "source": "https://www.inaturalist.org/observations/408676170"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_74844",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.61,
+      "start": 70.6,
+      "end": 73.23333333333333,
+      "source": "https://pixabay.com/videos/id-74844/"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 73.22,
+    "end": 78.244,
+    "narration": "熱を逃がせる立派な耳より、ウンコを食べる所を見られて、赤くなる顔が、欲しいです。",
+    "subtitle": "熱を逃がせる立派な耳より、ウンコを食べる所を見られて赤くなる顔が欲しいです。",
+    "kana": "ネツ'オ/ニガセ'ル/リッパナ'/ミミ'ヨリ、ウ'ンコオ/タベ'ル/トコロオ'/ミ'ラレテ、アカクナル'/カオガ'、ホシ'イデ_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "ear"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_92",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 73.23333333333333,
+      "end": 75.83333333333333,
+      "source": "https://www.inaturalist.org/observations/147698249"
+     },
+     {
+      "kind": "photo",
+      "asset": "us_102",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 2.61,
+      "start": 75.83333333333333,
+      "end": 78.43333333333334,
+      "source": "https://www.inaturalist.org/observations/205863250"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 78.444,
+    "end": 83.585,
+    "narration": "空中でひねる、柔らかい体も、お尻に口を付ける、練習にしか、見えません。",
+    "subtitle": "空中でひねる柔らかい体も、お尻に口を付ける練習にしか見えません。",
+    "kana": "クウチュウデ'/ヒネ'ル、ヤワラカ'イ/カラダモ'、オ'シリニ/_クチオ'/_ツケ'ル、レンシュウニ_シカ'、ミエマセ'ン",
+    "purpose": "たたみかけ3",
+    "references": [
+     "bink"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_76",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.65,
+       0.5
+      ],
+      "start": 78.43333333333334,
+      "end": 81.1,
+      "source": "https://www.inaturalist.org/observations/175888660"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_200154",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.67,
+      "start": 81.1,
+      "end": 83.8,
+      "source": "https://pixabay.com/videos/id-200154/"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 83.785,
+    "end": 89.129,
+    "narration": "よりによって、絵本の人気者が、絵本には、絶対に描けない食事を、していました。",
+    "subtitle": "よりによって絵本の人気者が、絵本には絶対に描けない食事をしていました。",
+    "kana": "ヨリ'ニヨッテ、エホ'ンノ/ニンキモノガ'、エホ'ンニワ、ゼッタイニ'/エガケ'ナイ/ショクジオ'、_シテ'/イマ'_シタ",
+    "purpose": "たたみかけ4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_141719",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 83.8,
+      "end": 86.7,
+      "source": "https://pixabay.com/videos/id-141719/"
+     },
+     {
+      "kind": "photo",
+      "asset": "us_91",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.9,
+      "start": 86.7,
+      "end": 89.56666666666666,
+      "source": "https://www.inaturalist.org/observations/147698249"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 89.579,
+    "end": 94.859,
+    "narration": "それが、かわいい顔のまま、自分のウンコを丸飲みする、味覚の終わった、生き物、",
+    "subtitle": "それが、かわいい顔のまま自分のウンコを丸飲みする、味覚の終わった生き物、",
+    "kana": "ソレガ'、カワイ'イ/カオノ'/ママ'、ジブンノ'/ウ'ンコオ/マルノミ'/スル'、ミカクノ'/オワッタ'、イキ'モノ",
+    "purpose": "締め",
+    "references": [
+     "cec"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_63",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 89.56666666666666,
+      "end": 92.43333333333334,
+      "source": "https://www.inaturalist.org/observations/253596781"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_175382",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.84,
+      "start": 92.43333333333334,
+      "end": 95.26666666666667,
+      "source": "https://pixabay.com/videos/id-175382/"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 95.259,
+    "end": 95.995,
+    "narration": "ウサギです。",
+    "subtitle": "ウサギです。",
+    "kana": "ウサギデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_79",
+      "zoom": [
+       1.6,
+       1.75
+      ],
+      "focus": [
+       0.46,
+       0.52
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウサギです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 255
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 95.26666666666667,
+      "end": 97.4,
+      "source": "https://www.inaturalist.org/observations/342344106"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 38.85,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.307,
+    "narration": "ウサギの目の前が、見えなさすぎる。",
+    "subtitle": "ウサギの目の前が見えなさすぎる。",
+    "kana": "ウサギノ'/メノマ'エガ、ミエ'/ナ'サ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_111",
+      "zoom": [
+       1.25,
+       1.32
+      ],
+      "focus": [
+       0.52,
+       0.57
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウサギの目の前が",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "見えなさすぎる",
+        "x": 0.5,
+        "y": 0.8099999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.2,
+      "source": "https://www.inaturalist.org/observations/388698826"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.207,
+    "end": 9.201,
+    "narration": "この、鼻をヒクヒクさせた生き物は、ウサギで、目が顔の横にあり、ほぼ、360度を見渡せます。",
+    "subtitle": "この鼻をヒクヒクさせた生き物はウサギで、目が顔の横にあり、ほぼ360度を見渡せます。",
+    "kana": "コノ'、ハナオ'/ヒ'_クヒ_ク/サセタ'/イキ'モノワ、ウサギデ'、メ'ガ/カオノ'/ヨコニ'/ア'リ、ホ'ボ、サ'ンビャク/ロクジュウ'ドオ/ミワタセマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "eye"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_74844",
+      "ss": 9,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.62,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：ウサギ",
+        "x": 0.25,
+        "y": 0.2
+       }
+      ],
+      "start": 3.2,
+      "end": 6.433333333333334,
+      "source": "https://pixabay.com/videos/id-74844/"
+     },
+     {
+      "kind": "photo",
+      "asset": "us_5",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.35,
+       0.48
+      ],
+      "at": 3.21,
+      "start": 6.433333333333334,
+      "end": 9.366666666666667,
+      "source": "https://www.inaturalist.org/observations/126483868"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 9.381,
+    "end": 14.139,
+    "narration": "後ろの敵まで丸見えなので、見張りは得意ですが、一番近い所が、抜けています。",
+    "subtitle": "後ろの敵まで丸見えなので見張りは得意ですが、一番近い所が抜けています。",
+    "kana": "ウシロノ'/テキマ'デ/マルミエナ'ノデ、ミハリワ'/トク'イデ_スガ、イチ'バン/_チカ'イ/トコロガ'、ヌケテ'/イマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "eye"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_102",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.42
+      ],
+      "start": 9.366666666666667,
+      "end": 11.966666666666667,
+      "source": "https://www.inaturalist.org/observations/205863250"
+     },
+     {
+      "kind": "photo",
+      "asset": "us_29",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.68,
+       0.55
+      ],
+      "at": 2.58,
+      "start": 11.966666666666667,
+      "end": 14.533333333333333,
+      "source": "https://www.inaturalist.org/observations/279731064"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 14.539,
+    "end": 15.787,
+    "narration": "鼻の先が見えない。",
+    "subtitle": "鼻の先が見えない。",
+    "kana": "ハナノ'/サキガ'/ミエ'ナイ",
+    "purpose": "特大テロップ",
+    "references": [
+     "eye",
+     "see"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_204411",
+      "ss": 0,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.3,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "鼻の先が",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 220
+       },
+       {
+        "type": "impact",
+        "text": "見えない",
+        "x": 0.5,
+        "y": 0.73,
+        "size": 230
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 14.533333333333333,
+      "end": 16.5,
+      "source": "https://pixabay.com/videos/id-204411/"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 16.487,
+    "end": 21.148,
+    "narration": "顔のすぐ前だけは見えないので、目の前に置かれたおやつも、目では、見つけられません。",
+    "subtitle": "顔のすぐ前だけは見えないので、目の前に置かれたおやつも目では見つけられません。",
+    "kana": "カオノ'/ス'グ/マエダケワ'/ミエ'ナイノデ、メノマ'エニ/オカレタ'/オ'ヤツモ、メ'デワ、ミ_ツケラレマセ'ン",
+    "purpose": "短所1",
+    "references": [
+     "see"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rbnose",
+      "start": 16.5,
+      "end": 19.966666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "us_2",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "at": 3.49,
+      "start": 19.966666666666665,
+      "end": 21.333333333333332,
+      "source": "https://www.inaturalist.org/observations/126483868"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 21.328,
+    "end": 25.669,
+    "narration": "後ろは見えて、鼻先が見えないとは、目を付ける場所を、間違えています。",
+    "subtitle": "後ろは見えて鼻先が見えないとは、目を付ける場所を間違えています。",
+    "kana": "ウシロワ'/ミエ'テ、ハナサキガ'/ミエ'ナイトワ、メ'オ/_ツケ'ル/バショオ'、マチガエ'テ/イマ'_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_100",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 21.333333333333332,
+      "end": 23.633333333333333,
+      "source": "https://www.inaturalist.org/observations/407532323"
+     },
+     {
+      "kind": "photo",
+      "asset": "us_37",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 2.32,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "設置ミス",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.44,
+        "size": 165
+       }
+      ],
+      "start": 23.633333333333333,
+      "end": 25.966666666666665,
+      "source": "https://www.inaturalist.org/observations/142814290"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 25.969,
+    "end": 30.289,
+    "narration": "結局おやつは、匂いと、ヒゲで探します。自慢の目は、飾りです。",
+    "subtitle": "結局おやつは、匂いとヒゲで探します。自慢の目は飾りです。",
+    "kana": "ケッキョク'/オヤ'ツワ、ニオ'イト、ヒゲデ'/サガシマ'_ス、ジマンノ'/メ'ワ、カザリデ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "see"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rbsniff",
+      "start": 25.966666666666665,
+      "end": 29.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_210384",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.33,
+      "start": 29.3,
+      "end": 30.6,
+      "source": "https://pixabay.com/videos/id-210384/"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 30.589,
+    "end": 36.616,
+    "narration": "それが、遠くの敵は見えるのに、鼻先のニンジンは見えない、肝心な所が抜けた、監視カメラ、",
+    "subtitle": "それが、遠くの敵は見えるのに鼻先のニンジンは見えない、肝心な所が抜けた監視カメラ、",
+    "kana": "ソレガ'、トオクノ'/テキワ'/ミエ'ルノニ、ハナサキノ'/ニンジンワ'/ミエ'ナイ、カンジンナ'/トコロガ'/ヌケタ'、カン_シカ'メラ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_150423",
+      "ss": 2,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 30.6,
+      "end": 33.733333333333334,
+      "source": "https://pixabay.com/videos/id-150423/"
+     },
+     {
+      "kind": "photo",
+      "asset": "us_107",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 3.16,
+      "start": 33.733333333333334,
+      "end": 36.9,
+      "source": "https://www.inaturalist.org/observations/331429229"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 36.916,
+    "end": 37.652,
+    "narration": "ウサギです。",
+    "subtitle": "ウサギです。",
+    "kana": "ウサギデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "us_111",
+      "zoom": [
+       1.35,
+       1.5
+      ],
+      "focus": [
+       0.52,
+       0.57
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウサギです",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 195
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 36.9,
+      "end": 38.86666666666667,
+      "source": "https://www.inaturalist.org/observations/388698826"
+     }
+    ]
+   }
+  ]
+ }
+}

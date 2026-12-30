@@ -1,0 +1,98 @@
+{
+ "pid": "032_rabbit",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "032_rabbit-main",
+   "type": "regularVideo",
+   "title": "ウサギの食べ物がひどすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/032_rabbit/main.mp4",
+    "bytes": 49214910,
+    "sha256": "3833d893033b85d5293d122e7c4cd2b6bc4a1b483c971e73826457894ac6b772"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/032_rabbit/thumbnail_01.png",
+    "bytes": 2112858,
+    "sha256": "84f0d009e0a80e2aaf8dacbd3b3973bb344390838a2f81aa404c5c2a54bc2358"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/032_rabbit/description.txt",
+   "description": "ほぼ360度見渡せる目に、熱を逃がす長い耳。うれしいと空中で体をひねる、かわいいウサギ。\nところが草とは別に、自分のお尻に口を付けて柔らかいウンコを食べています。\n\n※食べているのは盲腸便と呼ばれる栄養たっぷりのもので、ウサギの健康に欠かせない正常な行動です。飼っているウサギが食べていても、止めないでください。逆に食べ残しが続く時は、動物病院に相談してください。\n※写真と映像には、飼いウサギと野生のウサギの両方が出てきます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウサギ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ウサギ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "032_rabbit-shorts",
+   "type": "short",
+   "title": "ウサギの目の前が見えなさすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/032_rabbit/shorts.mp4",
+    "bytes": 16762003,
+    "sha256": "8b0eb8111e752a0c3a4e60a2bf5793fd97a3b4367a3074a9556fb76c885ab29b"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/032_rabbit/description_shorts.txt",
+   "description": "ウサギは後ろまでほぼ360度見渡せますが、鼻のすぐ前だけは見えません。目の前のおやつは、匂いとヒゲで探します。\n\n※見えない範囲の広さは、種類や顔の形によって差があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウサギ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ウサギ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "032_rabbit-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/032_rabbit/shorts.mp4",
+    "bytes": 16762003,
+    "sha256": "8b0eb8111e752a0c3a4e60a2bf5793fd97a3b4367a3074a9556fb76c885ab29b"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/032_rabbit/cover_shorts.png",
+    "bytes": 3762563,
+    "sha256": "20c00716793e3cc553fa784d1ac6965800fb727794ca06db053f333c6348b748"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/032_rabbit/caption_sns.txt",
+   "caption": "ウサギの目の前が見えなさすぎる\n\nウサギは後ろまでほぼ360度見渡せますが、鼻のすぐ前だけは見えません。目の前のおやつは、匂いとヒゲで探します。\n\n※見えない範囲の広さは、種類や顔の形によって差があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウサギ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "032_rabbit-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/032_rabbit/shorts.mp4",
+    "bytes": 16762003,
+    "sha256": "8b0eb8111e752a0c3a4e60a2bf5793fd97a3b4367a3074a9556fb76c885ab29b"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/032_rabbit/cover_shorts.png",
+    "bytes": 3762563,
+    "sha256": "20c00716793e3cc553fa784d1ac6965800fb727794ca06db053f333c6348b748"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/032_rabbit/caption_sns.txt",
+   "caption": "ウサギの目の前が見えなさすぎる\n\nウサギは後ろまでほぼ360度見渡せますが、鼻のすぐ前だけは見えません。目の前のおやつは、匂いとヒゲで探します。\n\n※見えない範囲の広さは、種類や顔の形によって差があります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウサギ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

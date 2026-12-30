@@ -1,0 +1,76 @@
+{
+ "ear": {
+  "title": "Why do rabbits have such long ears?",
+  "url": "https://www.discoverwildlife.com/mammals/why-do-rabbits-have-such-long-ears",
+  "publisher": "BBC Wildlife / Discover Wildlife",
+  "facts": [
+   "長い耳は、音を集めるほか、血管から熱を逃がして体温を調節する"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "eye": {
+  "title": "The rabbit eye: a complete guide",
+  "url": "https://rabbit.org/health/the-rabbit-eye-a-complete-guide",
+  "publisher": "House Rabbit Society",
+  "facts": [
+   "目が顔の横にあり、ほぼ360度見渡せる",
+   "顔のすぐ前に約10度の見えない場所がある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "see": {
+  "title": "Rabbits have a blind spot right in front of them",
+  "url": "https://mcgill.ca/oss/node/6980",
+  "publisher": "McGill University Office for Science and Society",
+  "facts": [
+   "鼻先のすぐ前は見えず、目の前の食べ物は匂いとヒゲで探す"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "bink": {
+  "title": "What does my rabbit's body language mean?",
+  "url": "https://kb.rspca.org.au/knowledge-base/what-does-my-rabbits-body-language-mean",
+  "publisher": "RSPCA Australia",
+  "facts": [
+   "うれしい時や興奮した時に、空中で体をひねって跳ねる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "poop": {
+  "title": "The scoop on poop",
+  "url": "https://rabbit.org/the-scoop-on-poop/",
+  "publisher": "House Rabbit Society",
+  "facts": [
+   "ウンコは硬い丸い粒と、柔らかく湿った盲腸便の2種類",
+   "盲腸便は栄養が豊富で、お尻から直接食べる",
+   "草や葉などを主に食べる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "vet": {
+  "title": "Why do rabbits eat their own faeces?",
+  "url": "https://www.petplan.co.uk/blog/why-do-rabbits-eat-their-own-faeces/",
+  "publisher": "Petplan",
+  "facts": [
+   "たんぱく質やビタミンBなどの栄養を取り直すために盲腸便を食べる",
+   "食べられないと栄養不足になる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "cec": {
+  "title": "Cecotrope",
+  "url": "https://en.wikipedia.org/wiki/Cecotrope",
+  "publisher": "Wikipedia",
+  "facts": [
+   "粘液の膜に包まれた盲腸便を、お尻から直接、ほとんど噛まずに丸ごと飲み込む"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}
