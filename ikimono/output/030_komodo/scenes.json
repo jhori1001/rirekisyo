@@ -1,0 +1,1559 @@
+{
+ "main": {
+  "duration": 96.54,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.499,
+    "narration": "コモドオオトカゲの食事が、汚すぎる。",
+    "subtitle": "コモドオオトカゲの食事が汚すぎる。",
+    "kana": "コモドオオ'トカゲノ/ショクジガ'、_キタナスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_44",
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "focus": [
+       0.52,
+       0.62
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "コモドオオトカゲの",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "食事が汚すぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 190,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.4,
+      "source": "https://www.inaturalist.org/observations/259738154"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.399,
+    "end": 10.972,
+    "narration": "この、目つきの悪い生き物は、コモドオオトカゲと言い、大きいオスは、全長、約、3メートル、世界最大のトカゲです。",
+    "subtitle": "この目つきの悪い生き物はコモドオオトカゲと言い、大きいオスは全長約3メートル、世界最大のトカゲです。",
+    "kana": "コノ'、メ'_ツキノ/ワル'イ/イキ'モノワ、コモドオオ'トカゲト/イイ'、オオキ'イ/オス'ワ、ゼンチョオ'、ヤ'ク、サンメ'エトル、セカイサ'イダイノ/トカゲデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "zoo"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_110536",
+      "ss": 6,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：コモドオオトカゲ",
+        "x": 0.17,
+        "y": 0.1
+       }
+      ],
+      "start": 3.4,
+      "end": 6.2,
+      "source": "https://pixabay.com/videos/id-110536/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_30",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "at": 2.79,
+      "start": 6.2,
+      "end": 8.033333333333333,
+      "source": "https://www.inaturalist.org/observations/250235003"
+     },
+     {
+      "kind": "gfx",
+      "name": "kdsize",
+      "at": 4.65,
+      "start": 8.033333333333333,
+      "end": 11.166666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 11.152,
+    "end": 15.696,
+    "narration": "あごに、毒を隠し持っていて、シカや、大きな水牛まで、獲物にします。",
+    "subtitle": "あごに毒を隠し持っていて、シカや大きな水牛まで獲物にします。",
+    "kana": "アゴ'ニ、ドク'オ/カ_クシモ'ッテ/イテ'、_シカヤ'、オ'オキナ/スイギュウマ'デ、エモノニ'/シマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ng"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_52",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 11.166666666666666,
+      "end": 12.566666666666666,
+      "source": "https://www.inaturalist.org/observations/341853813"
+     },
+     {
+      "kind": "gfx",
+      "name": "kdvenom",
+      "at": 1.42,
+      "start": 12.566666666666666,
+      "end": 15.866666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 15.876,
+    "end": 19.588,
+    "narration": "噛まれた獲物が逃げても、匂いをたどって、何キロも、追いかけます。",
+    "subtitle": "噛まれた獲物が逃げても、匂いをたどって何キロも追いかけます。",
+    "kana": "カ'マレタ/エモノガ'/ニゲ'テモ、ニオ'イオ/タド'ッテ、ナン'キロモ、オイカケマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ng"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "kdtrack",
+      "start": 15.866666666666667,
+      "end": 18.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_62",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.65,
+       0.45
+      ],
+      "at": 2.57,
+      "start": 18.433333333333334,
+      "end": 19.766666666666666,
+      "source": "https://www.inaturalist.org/observations/263268417"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 19.768,
+    "end": 23.917,
+    "narration": "恐竜のような見た目で、住んでいる島では、一番強い、捕食者です。",
+    "subtitle": "恐竜のような見た目で、住んでいる島では一番強い捕食者です。",
+    "kana": "キョオリュウノ'/ヨ'オナ/ミタメデ'、ス'ンデ/イル'/シマ'デワ、イチ'バン/ツヨ'イ、ホショ_クシャデ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ng"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "kdking",
+      "start": 19.766666666666666,
+      "end": 22.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_3",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "at": 2.68,
+      "start": 22.433333333333334,
+      "end": 24.1,
+      "source": "https://www.inaturalist.org/observations/333369842"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 24.097,
+    "end": 28.492,
+    "narration": "そんな、最強の王者ですが、腹に入れた物の扱いが、とにかく汚いです。",
+    "subtitle": "そんな最強の王者ですが、腹に入れた物の扱いが、とにかく汚いです。",
+    "kana": "ソンナ'、サイキョオノ'/オ'オジャデ_スガ、ハラ'ニ/イレタ'/モノ'ノ/ア_ツカイガ'、ト'ニカ_ク/キタナ'イデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "zoo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_134",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 24.1,
+      "end": 26.5,
+      "source": "https://www.inaturalist.org/observations/263875187"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_108",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.4,
+      "start": 26.5,
+      "end": 28.9,
+      "source": "https://www.inaturalist.org/observations/401815010"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 28.892,
+    "end": 30.129,
+    "narration": "危ないと吐いて逃げる。",
+    "subtitle": "危ないと吐いて逃げる。",
+    "kana": "アブナイト'/ハ'イテ/ニゲ'ル",
+    "purpose": "特大テロップ1",
+    "references": [
+     "zoo"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_110536",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "危ないと吐いて逃げる",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 180
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 28.9,
+      "end": 30.833333333333332,
+      "source": "https://pixabay.com/videos/id-110536/"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 30.829,
+    "end": 37.517,
+    "narration": "一度に、体重の、8割も食べられますが、その体で危険を感じると、腹の中身を吐いて、身軽になって逃げます。",
+    "subtitle": "一度に体重の8割も食べられますが、その体で危険を感じると、腹の中身を吐いて、身軽になって逃げます。",
+    "kana": "イチ'ドニ、タイジュウノ'、ハチ'ワリモ/タベラレマ'_スガ、ソノ'/カラダデ'/_キケンオ'/カンジルト'、ハラ'ノ/ナカ'ミオ/ハ'イテ、ミガルニ'/ナ'ッテ/ニゲマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "zoo",
+     "ng"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_61",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 30.833333333333332,
+      "end": 32.46666666666667,
+      "source": "https://www.inaturalist.org/observations/420960672"
+     },
+     {
+      "kind": "gfx",
+      "name": "kdpuke",
+      "at": 1.65,
+      "start": 32.46666666666667,
+      "end": 36.6,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_77",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 5.77,
+      "start": 36.6,
+      "end": 37.7,
+      "source": "https://www.inaturalist.org/observations/420958709"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 37.697,
+    "end": 40.129,
+    "narration": "王者のくせに、逃げ方が、情けないです。",
+    "subtitle": "王者のくせに、逃げ方が情けないです。",
+    "kana": "オ'オジャノ/_クセ'ニ、ニゲ'カタガ、ナサケナ'イデ_ス",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_87",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 37.7,
+      "end": 39.1,
+      "source": "https://www.inaturalist.org/observations/363007679"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_46",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 1.39,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "だっさ",
+        "at": 0.25,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 170
+       }
+      ],
+      "start": 39.1,
+      "end": 40.46666666666667,
+      "source": "https://www.inaturalist.org/observations/259738154"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 40.479,
+    "end": 46.367,
+    "narration": "毛や、歯や、ひづめは、消化できず、臭い粘液まみれの、かたまりにして、あとから吐き出します。",
+    "subtitle": "毛や歯やひづめは消化できず、臭い粘液まみれの塊にして後から吐き出します。",
+    "kana": "ケヤ'、ハ'ヤ、ヒズメ'ワ、ショオカ'/デキ'ズ、_クサ'イ/ネンエキ'マミレノ、カタマリニ'/_シテ'、ア'トカラ/ハキダシマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "sdz",
+     "fz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_85",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "start": 40.46666666666667,
+      "end": 42.166666666666664,
+      "source": "https://www.inaturalist.org/observations/363007674"
+     },
+     {
+      "kind": "gfx",
+      "name": "kdpellet",
+      "at": 1.7,
+      "start": 42.166666666666664,
+      "end": 46.53333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 46.547,
+    "end": 51.934,
+    "narration": "本人も臭いのか、その後、顔を地面にこすり付けるそうで、清潔感のかけらも、ありません。",
+    "subtitle": "本人も臭いのか、その後顔を地面にこすり付けるそうで、清潔感のかけらもありません。",
+    "kana": "ホ'ンニンモ/_クサ'イ/ノカ'、ソノゴ'、カオオ'/ジ'メンニ/コスリ_ツケ'ル/ソオデ'、セエケツ'カンノ/カケラモ'、アリマセ'ン",
+    "purpose": "悪口2",
+    "references": [
+     "fz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "kdrub",
+      "start": 46.53333333333333,
+      "end": 50.233333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_47",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "at": 3.67,
+      "start": 50.233333333333334,
+      "end": 52.3,
+      "source": "https://www.inaturalist.org/observations/259738154"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 52.284,
+    "end": 56.369,
+    "narration": "しかも、食い意地が張りすぎて、同じ仲間の子供まで、食べてしまいます。",
+    "subtitle": "しかも食い意地が張りすぎて、同じ仲間の子供まで食べてしまいます。",
+    "kana": "_シカ'モ、クイイジガ'/ハリスギテ'、オナジ'/ナカマ'ノ/コドモマ'デ、タベ'テ/シマイマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "zoo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_78",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 52.3,
+      "end": 54.4,
+      "source": "https://www.inaturalist.org/observations/41113848"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_99",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "at": 2.13,
+      "start": 54.4,
+      "end": 56.53333333333333,
+      "source": "https://www.inaturalist.org/observations/233022333"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 56.549,
+    "end": 60.165,
+    "narration": "身内と、飯の区別もつかないとは、見境が、なさすぎます。",
+    "subtitle": "身内と飯の区別もつかないとは、見境がなさすぎます。",
+    "kana": "ミウ_チト'、メシ'ノ/ク'ベツモ/_ツカ'ナイトワ、ミサカイガ'、ナサスギマ'_ス",
+    "purpose": "悪口3",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_35",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "start": 56.53333333333333,
+      "end": 58.53333333333333,
+      "source": "https://www.inaturalist.org/observations/244517845"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_36",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "at": 1.98,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "見境なし",
+        "at": 0.3,
+        "x": 0.26,
+        "y": 0.25,
+        "size": 160
+       }
+      ],
+      "start": 58.53333333333333,
+      "end": 60.5,
+      "source": "https://www.inaturalist.org/observations/244517845"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 60.515,
+    "end": 64.835,
+    "narration": "おかげで子供は、最初の数年の多くを、大人を避けて、木の上で過ごします。",
+    "subtitle": "おかげで子供は、最初の数年の多くを、大人を避けて木の上で過ごします。",
+    "kana": "オカゲデ'/コドモワ'、サイショノ'/スウ'ネンノ/オ'オクオ、オトナオ'/サケ'テ、キ'ノ/ウエデ'/スゴシマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "ima"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "kdtree",
+      "start": 60.5,
+      "end": 63.5,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_103967",
+      "ss": 5,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 2.97,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ミズオオトカゲ",
+        "size": 40,
+        "x": 0.146,
+        "y": 0.075
+       }
+      ],
+      "start": 63.5,
+      "end": 65.0,
+      "source": "https://pixabay.com/videos/id-103967/"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 65.015,
+    "end": 66.445,
+    "narration": "大人が怖くて木で暮らす。",
+    "subtitle": "大人が怖くて木で暮らす。",
+    "kana": "オトナガ'/コワ'_クテ/キ'デ/クラス'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "ima",
+     "zoo"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_1",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "大人が怖くて木で暮らす",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 165
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 65.0,
+      "end": 67.13333333333334,
+      "source": "https://www.inaturalist.org/observations/34524037"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 67.145,
+    "end": 70.814,
+    "narration": "子供に、避難生活をさせるとは、親としても、失格です。",
+    "subtitle": "子供に避難生活をさせるとは、親としても失格です。",
+    "kana": "コドモニ'、ヒナンセ'エカツオ/サセルトワ'、オヤ'ト/_シテモ'、シッカクデ'_ス",
+    "purpose": "悪口4",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_21",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 67.13333333333334,
+      "end": 69.16666666666667,
+      "source": "https://www.inaturalist.org/observations/259851971"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_104",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.01,
+      "start": 69.16666666666667,
+      "end": 71.16666666666667,
+      "source": "https://www.inaturalist.org/observations/341673497"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 71.164,
+    "end": 75.473,
+    "narration": "水牛まで食べる王者なのに、危なくなったら、ゲロを置いて、逃走です。",
+    "subtitle": "水牛まで食べる王者なのに、危なくなったらゲロを置いて逃走です。",
+    "kana": "スイギュウマ'デ/タベ'ル/オ'オジャナノニ、アブナクナッタ'ラ、ゲ'ロオ/オイテ'、トオソオデ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "ng",
+     "zoo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_4",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 71.16666666666667,
+      "end": 73.4,
+      "source": "https://www.inaturalist.org/observations/333369842"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_130",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.25,
+      "start": 73.4,
+      "end": 75.66666666666667,
+      "source": "https://www.inaturalist.org/observations/38121331"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 75.673,
+    "end": 79.951,
+    "narration": "何キロも、匂いを追えるのに、自分の口の後始末は、地面まかせです。",
+    "subtitle": "何キロも匂いを追えるのに、自分の口の後始末は地面まかせです。",
+    "kana": "ナン'キロモ、ニオ'イオ/オエル'ノニ、ジブンノ'/_クチノ'/アトシ'マツワ、ジ'メン/マカセ'デ_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "ng",
+     "fz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_5",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "start": 75.66666666666667,
+      "end": 77.9,
+      "source": "https://www.inaturalist.org/observations/333369842"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_110",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "at": 2.24,
+      "start": 77.9,
+      "end": 80.16666666666667,
+      "source": "https://www.inaturalist.org/observations/9257941"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 80.151,
+    "end": 83.5,
+    "narration": "3メートルの巨体があるのに、子供まで、飯扱いです。",
+    "subtitle": "3メートルの巨体があるのに、子供まで飯扱いです。",
+    "kana": "サンメ'エトルノ/キョタイガ'/ア'ルノニ、コドモマ'デ、メシア'_ツカイデ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "zoo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_69",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 80.16666666666667,
+      "end": 81.93333333333334,
+      "source": "https://www.inaturalist.org/observations/233253834"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_64",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.77,
+      "start": 81.93333333333334,
+      "end": 83.7,
+      "source": "https://www.inaturalist.org/observations/233035880"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 83.7,
+    "end": 88.447,
+    "narration": "よりによって、島の王者が、仲間の子供から、全力で、避けられています。",
+    "subtitle": "よりによって島の王者が、仲間の子供から全力で避けられています。",
+    "kana": "ヨリ'ニヨッテ、シマ'ノ/オ'オジャガ、ナカマ'ノ/コドモカラ'、ゼンリョクデ'、サケ'ラレテ/イマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "ima"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_101",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "start": 83.7,
+      "end": 86.3,
+      "source": "https://www.inaturalist.org/observations/20528925"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_110536",
+      "ss": 9,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.6,
+      "start": 86.3,
+      "end": 88.9,
+      "source": "https://pixabay.com/videos/id-110536/"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 88.897,
+    "end": 93.483,
+    "narration": "それが、食って吐いて、身内にまで嫌われる、胃袋だけの、王様、",
+    "subtitle": "それが、食って吐いて身内にまで嫌われる、胃袋だけの王様、",
+    "kana": "ソレガ'、ク'ッテ/ハ'イテ、ミウチニマデ'/キラワレル'、イブクロダケノ'、オオサマ'",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_139",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 88.9,
+      "end": 91.4,
+      "source": "https://www.inaturalist.org/observations/321975663"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_65",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 2.49,
+      "start": 91.4,
+      "end": 93.86666666666666,
+      "source": "https://www.inaturalist.org/observations/363007681"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 93.883,
+    "end": 95.142,
+    "narration": "コモドオオトカゲです。",
+    "subtitle": "コモドオオトカゲです。",
+    "kana": "コモドオオ'トカゲデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_44",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.52,
+       0.6
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "コモドオオトカゲです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 175
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 93.86666666666666,
+      "end": 96.53333333333333,
+      "source": "https://www.inaturalist.org/observations/259738154"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 35.64,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.36,
+    "narration": "コモドオオトカゲの子供が、臭すぎる。",
+    "subtitle": "コモドオオトカゲの子供が臭すぎる。",
+    "kana": "コモドオオ'トカゲノ/コドモガ'、_クサスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_22",
+      "zoom": [
+       1.75,
+       1.85
+      ],
+      "focus": [
+       0.36,
+       0.52
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "コモドオオトカゲの",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "子供が臭すぎる",
+        "x": 0.5,
+        "y": 0.7899999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.2666666666666666,
+      "source": "https://www.inaturalist.org/observations/259851971"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.26,
+    "end": 8.807,
+    "narration": "この、生意気な顔のトカゲは、コモドオオトカゲで、生まれた時は、約、40センチです。",
+    "subtitle": "この生意気な顔のトカゲはコモドオオトカゲで、生まれた時は約40センチです。",
+    "kana": "コノ'、ナマイキナ'/カオノ'/トカゲワ'、コモドオオ'トカゲデ、ウマレタ'/トキ'ワ、ヤ'ク、ヨンジュッセ'ンチデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "baby"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_21",
+      "zoom": [
+       1.1,
+       1.22
+      ],
+      "focus": [
+       0.25,
+       0.3
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "対象：コモドオオトカゲ",
+        "x": 0.38,
+        "y": 0.42
+       }
+      ],
+      "start": 3.2666666666666666,
+      "end": 6.133333333333334,
+      "source": "https://www.inaturalist.org/observations/259851971"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_64",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.77,
+       0.47
+      ],
+      "at": 2.86,
+      "start": 6.133333333333334,
+      "end": 9.0,
+      "source": "https://www.inaturalist.org/observations/233035880"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 8.987,
+    "end": 13.456,
+    "narration": "最強の王者の子なので、安泰かと思えば、怖い敵は、仲間の大人です。",
+    "subtitle": "最強の王者の子なので安泰かと思えば、怖い敵は仲間の大人です。",
+    "kana": "サイキョオノ'/オ'オジャノ/コナ'ノデ、アンタイカト'/オモ'エバ、コワ'イ/テキワ'、ナカマ'ノ/オトナデ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "zoo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_78",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 9.0,
+      "end": 11.433333333333334,
+      "source": "https://www.inaturalist.org/observations/41113848"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_99",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.3,
+       0.45
+      ],
+      "at": 2.43,
+      "start": 11.433333333333334,
+      "end": 13.866666666666667,
+      "source": "https://www.inaturalist.org/observations/233022333"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 13.856,
+    "end": 15.051,
+    "narration": "ウンコの上を転がる。",
+    "subtitle": "ウンコの上を転がる。",
+    "kana": "ウ'ンコノ/ウエオ'/コロガル'",
+    "purpose": "特大テロップ",
+    "references": [
+     "zoo"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_1",
+      "zoom": [
+       1.2,
+       1.32
+      ],
+      "focus": [
+       0.38,
+       0.52
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウンコの上を",
+        "x": 0.5,
+        "y": 0.62,
+        "size": 170
+       },
+       {
+        "type": "impact",
+        "text": "転がる",
+        "x": 0.5,
+        "y": 0.73,
+        "size": 250
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 13.866666666666667,
+      "end": 15.766666666666667,
+      "source": "https://www.inaturalist.org/observations/34524037"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 15.751,
+    "end": 20.529,
+    "narration": "食べられないように、わざと、ウンコの匂いを体に付けて、大人をやり過ごすことがあります。",
+    "subtitle": "食べられないように、わざとウンコの匂いを体に付けて、大人をやり過ごすことがあります。",
+    "kana": "タベラレ'ナイ/ヨ'オニ、ワ'ザト、ウ'ンコノ/ニオ'イオ/カラダニ'/_ツケ'テ、オトナオ'/ヤリスゴ'_ス/コト'ガ/アリマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "zoo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "kdroll",
+      "start": 15.766666666666667,
+      "end": 19.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_59",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.67,
+      "start": 19.433333333333334,
+      "end": 20.7,
+      "source": "https://www.inaturalist.org/observations/394143250"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 20.709,
+    "end": 23.749,
+    "narration": "命がけなのは分かりますが、プライドが、見当たりません。",
+    "subtitle": "命がけなのは分かりますが、プライドが見当たりません。",
+    "kana": "イノチガケナ'/ノワ'/ワカリマ'_スガ、プライドガ'、ミアタリマセ'ン",
+    "purpose": "悪口1",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_103967",
+      "ss": 20,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ミズオオトカゲ",
+        "size": 40,
+        "x": 0.266,
+        "y": 0.185
+       }
+      ],
+      "start": 20.7,
+      "end": 22.366666666666667,
+      "source": "https://pixabay.com/videos/id-103967/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_76",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.66,
+       0.5
+      ],
+      "at": 1.67,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "誇りゼロ",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.46,
+        "size": 165
+       }
+      ],
+      "start": 22.366666666666667,
+      "end": 24.033333333333335,
+      "source": "https://www.inaturalist.org/observations/262136742"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 24.049,
+    "end": 28.135,
+    "narration": "大人が食事をしているそばでは、機嫌を取るような、妙な動きまでします。",
+    "subtitle": "大人が食事をしているそばでは、機嫌を取るような妙な動きまでします。",
+    "kana": "オトナガ'/ショクジオ'/_シテ'/イル'/ソ'バデワ、キゲンオ'/ト'ル/ヨ'オナ、ミョ'オナ/ウゴキ'マデ/シマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "wk"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "kdbow",
+      "start": 24.033333333333335,
+      "end": 27.033333333333335,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_108",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.98,
+      "start": 27.033333333333335,
+      "end": 28.433333333333334,
+      "source": "https://www.inaturalist.org/observations/401815010"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 28.435,
+    "end": 32.883,
+    "narration": "それが、ウンコの匂いと、ごますりで生き延びる、王者の、恥さらし、",
+    "subtitle": "それが、ウンコの匂いとごますりで生き延びる、王者の恥さらし、",
+    "kana": "ソレガ'、ウ'ンコノ/ニオ'イト、ゴマスリデ'/イキノビ'ル、オ'オジャノ、ハジサ'ラシ",
+    "purpose": "締め",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_103967",
+      "ss": 40,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ミズオオトカゲ",
+        "size": 40,
+        "x": 0.266,
+        "y": 0.185
+       }
+      ],
+      "start": 28.433333333333334,
+      "end": 30.8,
+      "source": "https://pixabay.com/videos/id-103967/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kd2_21",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.25,
+       0.4
+      ],
+      "at": 2.37,
+      "start": 30.8,
+      "end": 33.166666666666664,
+      "source": "https://www.inaturalist.org/observations/259851971"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 33.183,
+    "end": 34.441,
+    "narration": "コモドオオトカゲです。",
+    "subtitle": "コモドオオトカゲです。",
+    "kana": "コモドオオ'トカゲデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kd2_22",
+      "zoom": [
+       1.85,
+       2
+      ],
+      "focus": [
+       0.36,
+       0.52
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "コモドオオトカゲ",
+        "x": 0.5,
+        "y": 0.66,
+        "size": 125
+       },
+       {
+        "type": "impact",
+        "text": "です",
+        "x": 0.5,
+        "y": 0.75,
+        "size": 170
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 33.166666666666664,
+      "end": 35.63333333333333,
+      "source": "https://www.inaturalist.org/observations/259851971"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "pid": "030_komodo",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "030_komodo-main",
+   "type": "regularVideo",
+   "title": "コモドオオトカゲの食事が汚すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/030_komodo/main.mp4",
+    "bytes": 46098187,
+    "sha256": "65394e9549059b8e6786a02b5001db3d53f8f4894314ab5052d9c6080988f9fa"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/030_komodo/thumbnail_01.png",
+    "bytes": 2071444,
+    "sha256": "fb1ae24561dff2b6b1d089a42c06a97ef7058dc4fe7cdb85eab357773ea693b1"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/030_komodo/description.txt",
+   "description": "全長約3メートル、毒を持ち、水牛まで獲物にする世界最大のトカゲ、コモドオオトカゲ。\nところが危険を感じると腹の中身を吐いて逃げ、消化できない毛やひづめは臭い塊にして吐き出します。仲間の子供まで食べてしまいます。\n\n※3メートルは大きいオスの場合です。体重の8割というのは一度に食べられる最大の目安です。\n※木の上の映像の一部は、近い仲間のミズオオトカゲです(画面に表示)。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#コモドオオトカゲ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "コモドオオトカゲ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "030_komodo-shorts",
+   "type": "short",
+   "title": "コモドオオトカゲの子供が臭すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/030_komodo/shorts.mp4",
+    "bytes": 12713440,
+    "sha256": "a7c55d1d37bdefbbe6c2735a193623036d5581680987cc64ec22ed74d860ae9a"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/030_komodo/description_shorts.txt",
+   "description": "コモドオオトカゲの子供にとって、怖い敵は仲間の大人です。食べられないように木の上で暮らし、フンの上を転がって匂いで身を守ると言われています。\n\n※映像の一部は近い仲間のミズオオトカゲです(画面に表示)。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#コモドオオトカゲ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "コモドオオトカゲ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "030_komodo-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/030_komodo/shorts.mp4",
+    "bytes": 12713440,
+    "sha256": "a7c55d1d37bdefbbe6c2735a193623036d5581680987cc64ec22ed74d860ae9a"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/030_komodo/cover_shorts.png",
+    "bytes": 3356341,
+    "sha256": "be2c02ceb80912ff7864a87ea27e0414e38316d9cda4a2072a1af023555fbc0f"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/030_komodo/caption_sns.txt",
+   "caption": "コモドオオトカゲの子供が臭すぎる\n\nコモドオオトカゲの子供にとって、怖い敵は仲間の大人です。食べられないように木の上で暮らし、フンの上を転がって匂いで身を守ると言われています。\n\n※映像の一部は近い仲間のミズオオトカゲです(画面に表示)。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#コモドオオトカゲ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "030_komodo-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/030_komodo/shorts.mp4",
+    "bytes": 12713440,
+    "sha256": "a7c55d1d37bdefbbe6c2735a193623036d5581680987cc64ec22ed74d860ae9a"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/030_komodo/cover_shorts.png",
+    "bytes": 3356341,
+    "sha256": "be2c02ceb80912ff7864a87ea27e0414e38316d9cda4a2072a1af023555fbc0f"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/030_komodo/caption_sns.txt",
+   "caption": "コモドオオトカゲの子供が臭すぎる\n\nコモドオオトカゲの子供にとって、怖い敵は仲間の大人です。食べられないように木の上で暮らし、フンの上を転がって匂いで身を守ると言われています。\n\n※映像の一部は近い仲間のミズオオトカゲです(画面に表示)。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#コモドオオトカゲ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

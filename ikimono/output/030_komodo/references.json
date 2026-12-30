@@ -1,0 +1,82 @@
+{
+ "zoo": {
+  "title": "Komodo dragon",
+  "url": "https://www.nationalzoo.si.edu/node/6852",
+  "publisher": "Smithsonian's National Zoo",
+  "facts": [
+   "下あごに毒を出す所がある",
+   "オスは平均で全長2.4〜2.7m、最大で約3m",
+   "一度に体重の80%まで食べられる",
+   "危険を感じると胃の中身を吐き、体を軽くして逃げる",
+   "大人は小さい仲間も食べる。子供は匂いを避けられるようフンの上を転がることがある",
+   "生まれた時は約40cm"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ng": {
+  "title": "Komodo dragon",
+  "url": "https://www.nationalgeographic.com/animals/reptiles/facts/komodo-dragon",
+  "publisher": "National Geographic",
+  "facts": [
+   "シカ、ブタ、大きな水牛まで食べる",
+   "住んでいる島では一番の捕食者",
+   "噛んだ後に逃げた獲物を、匂いを頼りに何マイルも追う",
+   "毒を持つことが2009年に確かめられた",
+   "一度に体重の80%を食べられる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sdz": {
+  "title": "Komodo Dragon Fact Sheet: Diet & Feeding",
+  "url": "https://ielc.libguides.com/sdzg/factsheets/komododragon/diet",
+  "publisher": "San Diego Zoo Wildlife Alliance",
+  "facts": [
+   "吐き出す塊の中身は毛、羽、消化しきれない骨、ひづめ、歯、爪"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "fz": {
+  "title": "The Largest Living Lizard",
+  "url": "https://fresnochaffeezoo.org/?p=448",
+  "publisher": "Fresno Chaffee Zoo",
+  "facts": [
+   "臭い粘液に包まれた塊を吐き、その後で顔を地面や草にこすり付ける"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ima": {
+  "title": "Arboreal behaviour of hatchling Komodo dragons",
+  "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+  "publisher": "Imansyah et al. (2008) / Wikipedia",
+  "facts": [
+   "子供は最初の数年の多くを木の上で過ごし、共食いする大人を避ける"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "baby": {
+  "title": "Komodo dragon",
+  "url": "https://columbuszoo.org/animals/komodo-dragon",
+  "publisher": "Columbus Zoo and Aquarium",
+  "facts": [
+   "生まれた時は全長約40cm(16インチ前後)",
+   "子供は木の上で暮らし、フンの上を転がって匂いで身を守る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "wk": {
+  "title": "Komodo dragon",
+  "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+  "publisher": "Wikipedia (Auffenberg 1981 などによる)",
+  "facts": [
+   "子供は大人の食事のそばで、尾を伸ばし体をくねらせてゆっくり歩き回る、なだめるような動きをする"
+  ],
+  "confidence": "medium",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}
