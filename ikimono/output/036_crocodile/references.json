@@ -1,0 +1,78 @@
+{
+ "nile": {
+  "title": "Nile Crocodile",
+  "url": "https://www.nationalgeographic.com/animals/reptiles/facts/nile-crocodile",
+  "publisher": "National Geographic",
+  "facts": [
+   "ナイルワニは最大で全長約6m、体重約750kg。平均は約5m、225kgほど",
+   "主な餌は魚だが、水辺に来たほとんど何でも襲う",
+   "目と鼻だけ水面に出し、何時間も獲物を待ち伏せすることがある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "bite": {
+  "title": "Crocodiles Have Strongest Bite Ever Measured",
+  "url": "https://www.nationalgeographic.com/animals/article/120315-crocodiles-bite-force-erickson-science-plos-one-strongest",
+  "publisher": "National Geographic / PLoS ONE (2012)",
+  "facts": [
+   "イリエワニの噛む力は約3700ポンド(約1.7トン)で、直接測った動物の中で最強"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "open": {
+  "title": "Crocodiles: Facts and photos of some of the toothiest reptiles",
+  "url": "https://www.livescience.com/28306-crocodiles.html",
+  "publisher": "Live Science",
+  "facts": [
+   "閉じる筋肉はとても強いが、口を開ける筋肉はとても弱く、輪ゴム1本で口を閉じたままにできるとされる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "roll": {
+  "title": "Study: Infamous 'Death Roll' Almost Universal Among Crocodile Species",
+  "url": "https://eeps.utk.edu/?p=9157",
+  "publisher": "University of Tennessee / Ethology Ecology & Evolution (2019)",
+  "facts": [
+   "ワニは食べ物を噛み砕いて食べることができない",
+   "大きな獲物は、くわえたまま体ごと回転(デスロール)してちぎる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "stone": {
+  "title": "Lithophagy Prolongs Voluntary Dives in American alligators",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7671140/",
+  "publisher": "Integrative Organismal Biology (2018)",
+  "facts": [
+   "ワニの仲間は石を飲み込む",
+   "子どものアメリカアリゲーター7頭の実験で、石を飲んだ後は潜水時間が平均88%伸びた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "tongue": {
+  "title": "Only one of alligators and crocodiles can stick its tongue out",
+  "url": "https://www.iflscience.com/there-are-many-differences-between-alligators-and-crocs-but-only-one-can-stick-its-tongue-out-76621",
+  "publisher": "IFLScience ほか",
+  "facts": [
+   "クロコダイルの舌は膜で口の中(底)に固定されていて、口の外へ突き出せない(アリゲーターは出せる)"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "tear": {
+  "title": "Researchers: No faking it, crocodile tears are real",
+  "url": "https://archive.news.ufl.edu/articles/2007/10/researchers-no-faking-it-crocodile-tears-are-real.html",
+  "publisher": "University of Florida (2007)",
+  "facts": [
+   "アリゲーターとカイマン合わせて7頭の食事を撮影し、5頭が食べながら涙を出した。目に泡が出た個体もいた",
+   "英語の「ワニの涙(crocodile tears)」は、うその涙や偽りの悲しみを指す言葉",
+   "食べる時に荒い鼻息(ヒスやハフという息)で空気が副鼻腔を通り、涙が押し出されるという説がある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

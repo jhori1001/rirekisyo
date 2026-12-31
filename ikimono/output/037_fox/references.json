@@ -1,0 +1,68 @@
+{
+ "size": {
+  "title": "Red Fox",
+  "url": "https://kids.nationalgeographic.com/animals/mammals/facts/red-fox",
+  "publisher": "National Geographic Kids ほか",
+  "facts": [
+   "アカギツネの体重は約2〜10kg(資料により差)",
+   "イヌ科の動物"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "snow": {
+  "title": "How a fox skull shape conquers the snow",
+  "url": "https://www.npr.org/2024/12/27/nx-s1-5233363/how-a-fox-skull-shape-conquers-the-snow",
+  "publisher": "NPR / コーネル大学の研究(PNAS 2024)",
+  "facts": [
+   "アカギツネは雪の下で動く獲物のかすかな音を聞き取り、飛び上がって頭から雪に突っ込んで捕まえる",
+   "とがった鼻先の形は、雪に突っ込む時の抵抗を小さくしている"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "urine": {
+  "title": "The Use of Urine Marking in the Scavenging Behavior of the Red Fox",
+  "url": "https://scilit.com/publications/0fa46959483532cda3c128ab8e64dc8a",
+  "publisher": "Behaviour (1977) J. David Henry",
+  "facts": [
+   "アカギツネは餌をあさりながら、多い時で1時間に70回おしっこの印を付けた(3600秒÷70=約51秒に1回)",
+   "骨や鳥の羽、皮など食べられない残り物に印を付け、後で来た時は調べる時間が短くなる。「食べ物なし」の印と考えられる",
+   "おしっこの印を付ける姿勢を9種類見分けた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "scat": {
+  "title": "Why ARE foxes so smelly? (Part 3)",
+  "url": "https://www.wildlifeonline.me.uk/questions/answer/why-are-foxes-so-smelly-part-3",
+  "publisher": "Wildlife Online",
+  "facts": [
+   "縄張りの印として、石や切り株など目立つ物の上にフンを置く",
+   "庭では靴や置物の上に置かれることもある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "shoe": {
+  "title": "Fox Snags and Stores More Than 100 Shoes",
+  "url": "https://www.smithsonianmag.com/smart-news/fox-snags-and-stores-more-100-shoes-180975528/",
+  "publisher": "Smithsonian Magazine (2020)",
+  "facts": [
+   "2020年、ベルリンの住宅地で庭先のサンダルや運動靴が次々に消え、靴は夜の間に消え、キツネが100個以上集めていたのが見つかった",
+   "キツネは街の中にも住み着いている"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "shoe2": {
+  "title": "Sly fox steals 100 shoes in Berlin, and he's not the first",
+  "url": "https://livescience.com/fox-steals-100-shoes.html",
+  "publisher": "Live Science (2020)",
+  "facts": [
+   "2009年にもドイツのフェーレンという町で、メスのキツネが100個以上の靴を盗んでいた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

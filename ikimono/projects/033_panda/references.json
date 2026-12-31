@@ -1,0 +1,100 @@
+{
+ "gut": {
+  "title": "Giant pandas may not be well adapted to digest bamboo",
+  "url": "https://www.sciencedaily.com/releases/2015/05/150519105703.htm",
+  "publisher": "ScienceDaily / mBio (2015)",
+  "facts": [
+   "パンダは1日に最大14時間、最大12.5kgの竹を食べるが、消化できるのは約17%とされる(残り約8割は消化されない)",
+   "14時間は1日24時間の約58%",
+   "クマの仲間で、肉食動物のような短く単純な腸を持つ",
+   "腸内の菌も肉食・雑食のクマに近い型だった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "pmc": {
+  "title": "Why Does the Giant Panda Eat Bamboo?",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3144909/",
+  "publisher": "PLoS ONE (2011)",
+  "facts": [
+   "1日に10〜40kgの生の竹を食べると言われる",
+   "体の作りは肉食動物に近い消化管のまま"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "taste": {
+  "title": "Why Does the Giant Panda Eat Bamboo? A Comparative Analysis of Appetite-Reward-Related Genes",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3144909/",
+  "publisher": "PLoS ONE (2011)",
+  "facts": [
+   "肉などのうまみを感じるための遺伝子TAS1R1が、パンダでは壊れて働かなくなっている(機能していない)"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "thumb": {
+  "title": "Pandas: bamboo, bacteria, plants, meat, bears",
+  "url": "https://www.nationalgeographic.com/science/article/111017-pandas-bamboo-bacteria-plants-meat-bears-animals-science",
+  "publisher": "National Geographic (2011)",
+  "facts": [
+   "手首の骨の一つが大きくなって親指のように働き、竹をつかめる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nz": {
+  "title": "50 Panda Facts to Celebrate 50 Years of Giant Pandas",
+  "url": "https://nationalzoo.si.edu/animals/news/50-panda-facts-celebrate-50-years-giant-pandas-smithsonians-national-zoo",
+  "publisher": "Smithsonian's National Zoo",
+  "facts": [
+   "竹を噛み砕けるだけの強いアゴの力を持つ"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "estrus": {
+  "title": "Giant Panda Estrus FAQs",
+  "url": "https://nationalzoo.si.edu/animals/giant-panda-estrus-faqs",
+  "publisher": "Smithsonian's National Zoo",
+  "facts": [
+   "メスが妊娠できるのは年に1回、24〜72時間(1日から3日)だけ"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ifaw": {
+  "title": "15 fascinating facts about giant pandas",
+  "url": "https://www.ifaw.org/international/journal/15-fascinating-facts-giant-pandas",
+  "publisher": "International Fund for Animal Welfare",
+  "facts": [
+   "1日に約100回フンをすると紹介している",
+   "寝ている間もフンをし続けるので、研究者は周りのフンの量から寝ていた時間を推定できる",
+   "大量の竹をうまく処理できないため、たくさんフンをする"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "hand": {
+  "title": "Real pandas do handstands",
+  "url": "https://www.sciencenews.org/article/real-pandas-do-handstands",
+  "publisher": "Science News",
+  "facts": [
+   "オスは逆立ちしておしっこを高い所にかける(4つある姿勢の一つ)",
+   "匂いの高さは体の大きさ、つまり競争の強さを示す可能性がある",
+   "おとなになりかけの若いオスは、高い所に付いたおとなのオスの匂いの場所を避ける傾向があった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nose": {
+  "title": "The Nose Knows: The Perceptual World of the Giant Panda",
+  "url": "https://www.giantpandaglobal.com/en/news/the-nose-knows-the-perceptual-world-of-the-giant-panda-2012-02-23",
+  "publisher": "Giant Panda Global",
+  "facts": [
+   "パンダは匂いの印を使って仲間とやり取りする"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

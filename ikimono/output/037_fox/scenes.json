@@ -1,0 +1,1611 @@
+{
+ "main": {
+  "duration": 93.97,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.04,
+    "narration": "キツネのおしっこが、多すぎる。",
+    "subtitle": "キツネのおしっこが多すぎる。",
+    "kana": "_キツネノ'/オシ'ッコガ、オオスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_114",
+      "zoom": [
+       1.05,
+       1.11
+      ],
+      "focus": [
+       0.42,
+       0.48
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "キツネの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "おしっこが多すぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 180,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.933333333333333,
+      "source": "https://www.inaturalist.org/observations/402187737"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.94,
+    "end": 8.967,
+    "narration": "この、何かたくらんでいそうな生き物は、アカギツネと言い、体重は、2から10キロほどの、イヌのなかまです。",
+    "subtitle": "この何か企んでいそうな生き物はアカギツネと言い、体重は2から10キロほどのイヌの仲間です。",
+    "kana": "コノ'、ナ'ニカ/タクラ'ンデ/イ'ソオナ/イキ'モノワ、アカギ'/ツ'ネト/イイ'、タイジュウワ'、ニ'カラ/ジュッキロホドノ'、イヌ'ノ/ナカマデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "size"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_130",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 2.933333333333333,
+      "end": 5.433333333333334,
+      "source": "https://www.inaturalist.org/observations/107652340"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_303762",
+      "ss": 0.5,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.48,
+      "start": 5.433333333333334,
+      "end": 7.4,
+      "source": "https://pixabay.com/videos/id-303762/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_82",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 4.47,
+      "start": 7.4,
+      "end": 9.133333333333333,
+      "source": "https://www.inaturalist.org/observations/193271760"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 9.147,
+    "end": 12.645,
+    "narration": "耳がとてもよく、雪の下で動くネズミのかすかな音まで聞き取ります。",
+    "subtitle": "耳がとてもよく、雪の下で動くネズミのかすかな音まで聞き取ります。",
+    "kana": "ミミ'ガ/トテモ'/ヨ'ク、ユキノ'_シタデ/ウゴ'ク/ネズミノ'/カ'_スカナ/オト'マデ/_キキトリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "snow"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "fxear",
+      "start": 9.133333333333333,
+      "end": 11.733333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_110",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.57,
+      "start": 11.733333333333333,
+      "end": 12.833333333333334,
+      "source": "https://www.inaturalist.org/observations/309523400"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 12.825,
+    "end": 16.196,
+    "narration": "狙いを定めると飛び上がり、頭から雪に突っ込んで捕まえます。",
+    "subtitle": "狙いを定めると飛び上がり、頭から雪に突っ込んで捕まえます。",
+    "kana": "ネライオ'/サダメ'ルト/トビアガリ'、アタマ'カラ/ユキ'ニ/ツッコ'ンデ/_ツカマエマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "snow"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_70862",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 12.833333333333334,
+      "end": 14.3,
+      "source": "https://pixabay.com/videos/id-70862/"
+     },
+     {
+      "kind": "gfx",
+      "name": "fxdive",
+      "at": 1.49,
+      "start": 14.3,
+      "end": 16.366666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 16.376,
+    "end": 20.792,
+    "narration": "とがった顔は、雪の抵抗を受けにくい形だとアメリカの大学の研究で分かりました。",
+    "subtitle": "とがった顔は、雪の抵抗を受けにくい形だとアメリカの大学の研究で分かりました。",
+    "kana": "トガ'ッタ/カオワ'、ユキ'ノ/テエコオオ'/ウケニク'イ/カタチダト'/アメリカノ'/ダイガクノ'/ケンキュウデ'/ワカリマ'_シタ",
+    "purpose": "長所",
+    "references": [
+     "snow"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "fxnose",
+      "start": 16.366666666666667,
+      "end": 19.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_81",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 3.03,
+      "start": 19.4,
+      "end": 20.966666666666665,
+      "source": "https://www.inaturalist.org/observations/193271760"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 20.972,
+    "end": 24.844,
+    "narration": "そんな狩りの名人ですが、食べ物を探して歩く時の行儀が最低です。",
+    "subtitle": "そんな狩りの名人ですが、食べ物を探して歩く時の行儀が最低です。",
+    "kana": "ソンナ'/カ'リノ/メエジ'ンデ_スガ、タベモ'ノオ/サガ_シテ'/アル'_ク/トキ'ノ/ギョオギガ'/サイテエデ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "urine"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_273307",
+      "ss": 2,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "start": 20.966666666666665,
+      "end": 23.1,
+      "source": "https://pixabay.com/videos/id-273307/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_111",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.35,
+       0.45
+      ],
+      "at": 2.14,
+      "start": 23.1,
+      "end": 25.233333333333334,
+      "source": "https://www.inaturalist.org/observations/309523400"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 25.244,
+    "end": 27.164,
+    "narration": "1時間におしっこ70回。",
+    "subtitle": "1時間におしっこ70回。",
+    "kana": "イチジ'カンニ/オシ'ッコ/ナナジュッ'カイ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "urine"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_156",
+      "zoom": [
+       1.15,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "1時間におしっこ70回",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 185
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 25.233333333333334,
+      "end": 27.866666666666667,
+      "source": "https://www.inaturalist.org/observations/200573143"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 27.864,
+    "end": 33.165,
+    "narration": "アカギツネの観察では、餌をあさりながら、多い時で1時間に70回もおしっこをかけていました。",
+    "subtitle": "アカギツネの観察では、餌をあさりながら、多い時で1時間に70回もおしっこをかけていました。",
+    "kana": "アカギ'/ツ'ネノ/カンサツデワ'、エサ'オ/アサリナ'ガラ、オ'オイ/トキ'デ/イチジ'カンニ/ナナジュッ'カイモ/オシ'ッコオ/カケ'テ/イマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "urine"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_319743",
+      "ss": 2,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 27.866666666666667,
+      "end": 29.5,
+      "source": "https://pixabay.com/videos/id-319743/"
+     },
+     {
+      "kind": "gfx",
+      "name": "fxpee",
+      "at": 1.64,
+      "start": 29.5,
+      "end": 33.333333333333336,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 33.345,
+    "end": 36.172,
+    "narration": "およそ50秒に1回とは、蛇口が壊れています。",
+    "subtitle": "およそ50秒に1回とは、蛇口が壊れています。",
+    "kana": "オヨソ'/ゴジュウ'ビョオニ/イッ'カイトワ、ジャグチガ'/コワレ'テ/イマ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "urine"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_98",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "start": 33.333333333333336,
+      "end": 34.93333333333333,
+      "source": "https://www.inaturalist.org/observations/301768846"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_113",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "at": 1.59,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "出しすぎ",
+        "at": 0.3,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 160
+       }
+      ],
+      "start": 34.93333333333333,
+      "end": 36.53333333333333,
+      "source": "https://www.inaturalist.org/observations/402187737"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 36.522,
+    "end": 40.543,
+    "narration": "しかもかける相手は、ほねや鳥の羽など、食べる所のない残り物です。",
+    "subtitle": "しかもかける相手は、骨や鳥の羽など、食べる所のない残り物です。",
+    "kana": "_シカ'モ/カケ'ル/アイテ'ワ、ホネ'ヤ/トリノ'/ハネナ'ド、タベ'ル/トコロノ'/ナ'イ/ノコリモノデ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "urine"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_127",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "start": 36.53333333333333,
+      "end": 38.63333333333333,
+      "source": "https://www.inaturalist.org/observations/13163516"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_129",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.1,
+      "start": 38.63333333333333,
+      "end": 40.733333333333334,
+      "source": "https://www.inaturalist.org/observations/13163516"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 40.723,
+    "end": 43.315,
+    "narration": "食べ残しに小便とは、清潔感がゼロです。",
+    "subtitle": "食べ残しに小便とは、清潔感がゼロです。",
+    "kana": "タベノコシニ'/ショオベ'ントワ、セエケツ'カンガ/ゼ'ロデ_ス",
+    "purpose": "悪口2",
+    "references": [
+     "urine"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_209818",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.25
+      ],
+      "start": 40.733333333333334,
+      "end": 42.2,
+      "source": "https://pixabay.com/videos/id-209818/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_109",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.65,
+       0.5
+      ],
+      "at": 1.47,
+      "start": 42.2,
+      "end": 43.666666666666664,
+      "source": "https://www.inaturalist.org/observations/309523400"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 43.665,
+    "end": 48.892,
+    "narration": "実はこれ、食べ物なしのメモだと考えられていて、次に来た時は調べる時間が短くなります。",
+    "subtitle": "実はこれ、「食べ物なし」のメモだと考えられていて、次に来た時は調べる時間が短くなります。",
+    "kana": "ジツ'ワ/コレ'、タベモ'ノ/ナ'シノ/メ'モダト/カンガ'エラレテ/イテ'、ツギ'ニ/キ'タ/トキ'ワ/シラベ'ル/ジカンガ'/ミジカクナリマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "urine"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "fxsign",
+      "start": 43.666666666666664,
+      "end": 47.666666666666664,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_273307",
+      "ss": 6,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 4.0,
+      "start": 47.666666666666664,
+      "end": 49.06666666666667,
+      "source": "https://pixabay.com/videos/id-273307/"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 49.072,
+    "end": 51.365,
+    "narration": "賢いようですが、発想がきたなすぎます。",
+    "subtitle": "賢いようですが、発想が汚すぎます。",
+    "kana": "カ_シコ'イ/ヨ'オデ_スガ、ハッソオガ'/_キタナスギマ'_ス",
+    "purpose": "悪口3",
+    "references": [
+     "urine"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_83",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.42,
+       0.4
+      ],
+      "start": 49.06666666666667,
+      "end": 50.4,
+      "source": "https://www.inaturalist.org/observations/193271760"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_104",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "at": 1.32,
+      "start": 50.4,
+      "end": 51.7,
+      "source": "https://www.inaturalist.org/observations/300508043"
+     }
+    ]
+   },
+   {
+    "id": "m13a",
+    "start": 51.715,
+    "end": 56.067,
+    "narration": "しかも、かける時の姿勢は、研究者が見分けたところ、9種類もありました。",
+    "subtitle": "しかも、かける時の姿勢は、研究者が見分けたところ、9種類もありました。",
+    "kana": "_シカ'モ、カケ'ル/トキ'ノ/_シセエワ'、ケンキュウシャガ'/ミワケ'タ/トコロ'、キュウ'シュルイモ/アリマ'_シタ",
+    "purpose": "短所5",
+    "references": [
+     "urine"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_150",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 51.7,
+      "end": 52.9,
+      "source": "https://www.inaturalist.org/observations/123220953"
+     },
+     {
+      "kind": "gfx",
+      "name": "fxpose",
+      "at": 1.18,
+      "start": 52.9,
+      "end": 56.233333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13b",
+    "start": 56.247,
+    "end": 59.703,
+    "narration": "そんな所に工夫をこらす、あたまのなかまでおしっこな生き物です。",
+    "subtitle": "そんな所に工夫をこらす、頭の中までおしっこな生き物です。",
+    "kana": "ソンナ'/トコロニ'/_クフウオ'/コラ'ス、アタマ'ノ/ナ'カマデ/オシ'ッコナ/イキ'モノデ_ス",
+    "purpose": "悪口5",
+    "references": [
+     "urine"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_212540",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "start": 56.233333333333334,
+      "end": 58.13333333333333,
+      "source": "https://pixabay.com/videos/id-212540/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_116",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.42,
+       0.35
+      ],
+      "at": 1.9,
+      "start": 58.13333333333333,
+      "end": 60.06666666666667,
+      "source": "https://www.inaturalist.org/observations/402187737"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 60.053,
+    "end": 64.661,
+    "narration": "さらに縄張りを示すため、石や切り株など目立つ物におしっこよりひどい物を残します。",
+    "subtitle": "さらに縄張りを示すため、石や切り株など目立つ物におしっこよりひどい物を残します。",
+    "kana": "サ'ラニ/ナワバリオ'/シメ'_ス/タメ'、イシ'ヤ/キリカブナ'ド/メダ'ツ/モノ'ニ/オシ'ッコヨリ/ヒド'イ/モノ'オ/ノコシマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "scat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_45",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 60.06666666666667,
+      "end": 61.766666666666666,
+      "source": "https://www.inaturalist.org/observations/268381799"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_57",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.72,
+      "start": 61.766666666666666,
+      "end": 63.3,
+      "source": "https://www.inaturalist.org/observations/117676724"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_53",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 3.26,
+      "start": 63.3,
+      "end": 64.83333333333333,
+      "source": "https://www.inaturalist.org/observations/327531235"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 64.841,
+    "end": 66.1,
+    "narration": "靴の上にウンコする。",
+    "subtitle": "靴の上にウンコする。",
+    "kana": "_クツ'ノ/ウエニ'/ウ'ンコ/スル'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "scat"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_97",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "靴の上にウンコする",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 205
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 64.83333333333333,
+      "end": 66.8,
+      "source": "https://www.inaturalist.org/observations/301768846"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 66.8,
+    "end": 70.363,
+    "narration": "靴や庭の置物の上に置かれることがあり、嫌がらせの天才です。",
+    "subtitle": "靴や庭の置物の上に置かれることがあり、嫌がらせの天才です。",
+    "kana": "_クツ'ヤ/ニワノ'/オキモノノ'/ウエニ'/オカレル'/コト'ガ/ア'リ、イヤガラセノ'/テンサイデ'_ス",
+    "purpose": "悪口4",
+    "references": [
+     "scat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "fxshoe",
+      "start": 66.8,
+      "end": 69.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_99",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "at": 2.5,
+      "start": 69.3,
+      "end": 70.7,
+      "source": "https://www.inaturalist.org/observations/301768846"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 70.713,
+    "end": 74.307,
+    "narration": "雪の下の音まで聞き取る耳に、靴の持ち主の苦情は届きません。",
+    "subtitle": "雪の下の音まで聞き取る耳に、靴の持ち主の苦情は届きません。",
+    "kana": "ユキノ'_シタノ/オト'マデ/_キキト'ル/ミミ'ニ、_クツ'ノ/モチ'ヌシノ/クジョオワ'/トドキマセ'ン",
+    "purpose": "たたみかけ1",
+    "references": [
+     "snow",
+     "scat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_157",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 70.7,
+      "end": 72.6,
+      "source": "https://www.inaturalist.org/observations/200573143"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_215932",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.36
+      ],
+      "at": 1.9,
+      "start": 72.6,
+      "end": 74.5,
+      "source": "https://pixabay.com/videos/id-215932/"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 74.507,
+    "end": 78.145,
+    "narration": "雪に頭から突っ込むほど潔いくせに、あと始末は最悪です。",
+    "subtitle": "雪に頭から突っ込むほど潔いくせに、後始末は最悪です。",
+    "kana": "ユキ'ニ/アタマ'カラ/ツッコ'ムホド/イサギヨ'イ/_クセ'ニ、アトシマツワ'/サイアクデ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "snow",
+     "scat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_287503",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 74.5,
+      "end": 76.43333333333334,
+      "source": "https://pixabay.com/videos/id-287503/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_79",
+      "zoom": [
+       1.0,
+       1.15
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 1.92,
+      "start": 76.43333333333334,
+      "end": 78.33333333333333,
+      "source": "https://www.inaturalist.org/observations/229453389"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 78.345,
+    "end": 81.651,
+    "narration": "狩りの名人があさった残り物は、おしっこの印だらけです。",
+    "subtitle": "狩りの名人があさった残り物は、おしっこの印だらけです。",
+    "kana": "カ'リノ/メエジ'ンガ/アサッタ'/ノコリモノワ'、オシ'ッコノ/シルシダ'ラケデ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "urine",
+     "snow"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_106",
+      "zoom": [
+       1.6,
+       1.9
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 78.33333333333333,
+      "end": 80.1,
+      "source": "https://www.inaturalist.org/observations/300508043"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_142",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 1.75,
+      "start": 80.1,
+      "end": 81.86666666666666,
+      "source": "https://www.inaturalist.org/observations/208980501"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 81.851,
+    "end": 85.659,
+    "narration": "よりによって、食べ物探しの大事なメモが、全部おしっこです。",
+    "subtitle": "よりによって、食べ物探しの大事なメモが、全部おしっこです。",
+    "kana": "ヨリ'ニヨッテ、タベモ'ノ/サガシ'ノ/ダイジナ'/メ'モガ、ゼ'ンブ/オシ'ッコデ_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "urine"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_56",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "start": 81.86666666666666,
+      "end": 83.96666666666667,
+      "source": "https://www.inaturalist.org/observations/117676724"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_28480",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.13,
+      "start": 83.96666666666667,
+      "end": 86.1,
+      "source": "https://pixabay.com/videos/id-28480/"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 86.109,
+    "end": 91.411,
+    "narration": "それが、残り物には引っかけ、時には靴の上にも置く、しつけ失敗の常習犯、",
+    "subtitle": "それが、残り物には引っかけ、時には靴の上にも置く、しつけ失敗の常習犯、",
+    "kana": "ソレガ'、ノコリモノニワ'/ヒッカケ'、トキ'ニワ/_クツ'ノ/ウエニモ'/オク'、_シツケシ'ッパイノ/ジョオシュ'ウハン",
+    "purpose": "締め",
+    "references": [
+     "urine",
+     "scat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_319743",
+      "ss": 7,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 86.1,
+      "end": 89.06666666666666,
+      "source": "https://pixabay.com/videos/id-319743/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_110",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.97,
+      "start": 89.06666666666666,
+      "end": 91.8,
+      "source": "https://www.inaturalist.org/observations/309523400"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 91.811,
+    "end": 92.568,
+    "narration": "キツネです。",
+    "subtitle": "キツネです。",
+    "kana": "_キツネデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_114",
+      "zoom": [
+       1.05,
+       1.13
+      ],
+      "focus": [
+       0.42,
+       0.48
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "キツネです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 250
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 91.8,
+      "end": 93.96666666666667,
+      "source": "https://www.inaturalist.org/observations/402187737"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 34.95,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.125,
+    "narration": "キツネのくつどろぼうが、ひどすぎる。",
+    "subtitle": "キツネの靴泥棒がひどすぎる。",
+    "kana": "_キツネノ'/_クツド'ロボオガ、ヒドスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_114",
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "キツネの靴泥棒が",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "ひどすぎる",
+        "x": 0.5,
+        "y": 0.8099999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.033333333333333,
+      "source": "https://www.inaturalist.org/observations/402187737"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.025,
+    "end": 7.185,
+    "narration": "このかわいい顔の生き物はキツネで、野山だけでなく街の中にも住み着いています。",
+    "subtitle": "このかわいい顔の生き物はキツネで、野山だけでなく街の中にも住み着いています。",
+    "kana": "コノ'/カワイ'イ/カオノ'/イキ'モノワ/_キツネデ'、ノヤマダケデナク'/マチ'ノ/ナ'カニモ/スミツ'イテ/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "shoe"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_8",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "start": 3.033333333333333,
+      "end": 5.2,
+      "source": "https://www.inaturalist.org/observations/36315268"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_303762",
+      "ss": 0.5,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.2,
+       0.45
+      ],
+      "at": 2.17,
+      "start": 5.2,
+      "end": 7.366666666666666,
+      "source": "https://pixabay.com/videos/id-303762/"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.365,
+    "end": 11.109,
+    "narration": "愛らしいご近所さんかと思えば、ドイツのベルリンで大事件を起こしました。",
+    "subtitle": "愛らしいご近所さんかと思えば、ドイツのベルリンで大事件を起こしました。",
+    "kana": "アイラシ'イ/ゴキ'ンジョサンカト/オモ'エバ、ド'イツノ/ベルリンデ'/ダイジ'ケンオ/オコシマ'_シタ",
+    "purpose": "長所から短所へ",
+    "references": [
+     "shoe"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_209818",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 7.366666666666666,
+      "end": 9.433333333333334,
+      "source": "https://pixabay.com/videos/id-209818/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_97",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.58,
+       0.4
+      ],
+      "at": 2.07,
+      "start": 9.433333333333334,
+      "end": 11.5,
+      "source": "https://www.inaturalist.org/observations/301768846"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 11.509,
+    "end": 12.949,
+    "narration": "靴を100個以上盗む。",
+    "subtitle": "靴を100個以上盗む。",
+    "kana": "_クツ'オ/ヒャ'ッコ/イ'ジョオ/ヌス'ム",
+    "purpose": "特大テロップ",
+    "references": [
+     "shoe"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_156",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.48,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "靴を100個以上盗む",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 120
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 11.5,
+      "end": 13.633333333333333,
+      "source": "https://www.inaturalist.org/observations/200573143"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 13.649,
+    "end": 19.281,
+    "narration": "2020年、庭先のサンダルや運動靴が次々に消え、犯人を追うと靴の山が見つかりました。",
+    "subtitle": "2020年、庭先のサンダルや運動靴が次々に消え、犯人を追うと靴の山が見つかりました。",
+    "kana": "ニセ'ン/ニジュウ'ネン、ニワサキノ'/サンダルヤ'/ウンドオ'_クツガ/ツギ'ツギニ/キエ'、ハ'ンニンオ/オウト'/_クツ'ノ/ヤマ'ガ/ミ_ツカリマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "shoe"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_130",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 13.633333333333333,
+      "end": 15.266666666666667,
+      "source": "https://www.inaturalist.org/observations/107652340"
+     },
+     {
+      "kind": "gfx",
+      "name": "fxsteal",
+      "at": 1.63,
+      "start": 15.266666666666667,
+      "end": 19.466666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 19.461,
+    "end": 21.947,
+    "narration": "足は4本しかないのに、欲張りすぎです。",
+    "subtitle": "足は4本しかないのに、欲張りすぎです。",
+    "kana": "アシ'ワ/ヨン'ホン_シカ/ナ'イノニ、ヨクバリスギデ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "shoe"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_116",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.42,
+       0.4
+      ],
+      "start": 19.466666666666665,
+      "end": 20.866666666666667,
+      "source": "https://www.inaturalist.org/observations/402187737"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_127",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.43,
+       0.4
+      ],
+      "at": 1.39,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "欲張り",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.12,
+        "size": 160
+       }
+      ],
+      "start": 20.866666666666667,
+      "end": 22.233333333333334,
+      "source": "https://www.inaturalist.org/observations/13163516"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 22.247,
+    "end": 27.847,
+    "narration": "実は2009年にも、ドイツの別の町で同じような事件が起きています。犯人はメスのキツネでした。",
+    "subtitle": "実は2009年にも、ドイツの別の町で同じような事件が起きています。犯人はメスのキツネでした。",
+    "kana": "ジツ'ワ/ニセ'ン/キュウ'ネンニモ、ド'イツノ/ベツノ'/マチ'デ/オナジ'/ヨ'オナ/ジ'ケンガ/オキ'テ/イマ'_ス、ハ'ンニンワ/メ'スノ/_キツネデ_シタ'",
+    "purpose": "短所2",
+    "references": [
+     "shoe2"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_212540",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 22.233333333333334,
+      "end": 24.033333333333335,
+      "source": "https://pixabay.com/videos/id-212540/"
+     },
+     {
+      "kind": "gfx",
+      "name": "fxpile",
+      "at": 1.77,
+      "start": 24.033333333333335,
+      "end": 28.133333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 28.147,
+    "end": 32.691,
+    "narration": "それが、履けもしない靴を夜のうちに盗んで集める、足グセの悪い泥棒、",
+    "subtitle": "それが、履けもしない靴を夜のうちに盗んで集める、足グセの悪い泥棒、",
+    "kana": "ソレガ'、ハケ'モ/シナイ'/_クツ'オ/ヨ'ルノ/ウチニ'/ヌス'ンデ/アツメ'ル、アシグセノ'/ワル'イ/ドロボオ'",
+    "purpose": "締め",
+    "references": [
+     "shoe"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_273307",
+      "ss": 3,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 28.133333333333333,
+      "end": 30.566666666666666,
+      "source": "https://pixabay.com/videos/id-273307/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fx_83",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.41,
+       0.4
+      ],
+      "at": 2.42,
+      "start": 30.566666666666666,
+      "end": 33.0,
+      "source": "https://www.inaturalist.org/observations/193271760"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 32.991,
+    "end": 33.748,
+    "narration": "キツネです。",
+    "subtitle": "キツネです。",
+    "kana": "_キツネデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fx_114",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "キツネです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 180
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 33.0,
+      "end": 34.93333333333333,
+      "source": "https://www.inaturalist.org/observations/402187737"
+     }
+    ]
+   }
+  ]
+ }
+}

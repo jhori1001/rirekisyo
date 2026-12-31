@@ -1,0 +1,91 @@
+{
+ "nz": {
+  "title": "Why Do Cheetahs Have Spots? And Other Cheetah Facts",
+  "url": "https://nationalzoo.si.edu/node/10504",
+  "publisher": "Smithsonian's National Zoo",
+  "facts": [
+   "地上で最も速い動物。約2.5秒で時速約72kmまで加速し、最高は時速約97〜113km(資料により差)",
+   "のどの骨(舌骨)の作りのため吠える(roar)ことができず、ゴロゴロ鳴らすことができる",
+   "鳥のような高い声(チャープ)でも鳴く",
+   "ライオンと同じネコ科"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "pbs": {
+  "title": "Cheetah fact sheet",
+  "url": "https://www.pbs.org/wnet/nature/blog/cheetah-fact-sheet",
+  "publisher": "PBS Nature",
+  "facts": [
+   "爪は完全には引っ込まず、走る時に地面をつかむスパイクの役をする",
+   "戦いより速さに向いた体で、獲物をライオンやハイエナに取られることが多い",
+   "鳥のさえずりのような声で仲間とやり取りする"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "agile": {
+  "title": "Locomotion dynamics of hunting in wild cheetahs",
+  "url": "https://www.nature.com/articles/nature12295",
+  "publisher": "Nature (2013)",
+  "facts": [
+   "ボツワナの野生チーターに首輪を付けた調査。367回の走りのうち狩りに成功したのは約26%(約4回に1回)",
+   "最高速度だけでなく、急な減速や方向転換の能力が狩りの決め手になっていた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "steal": {
+  "title": "Cheetahs and kleptoparasitism in the Serengeti (Hilborn et al. 2018)",
+  "url": "https://doi.org/10.1007/s00265-018-2481-y",
+  "publisher": "Behavioral Ecology and Sociobiology (2018)",
+  "facts": [
+   "タンザニアのセレンゲティで、仕留めた獲物の約11%がハイエナやライオンなどに横取りされた",
+   "獲物を守って戦うことはめったになく、その場を離れる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ng": {
+  "title": "Cheetahs prosper: new study debunks more old myths",
+  "url": "https://www.nationalgeographic.com/science/article/cheetahs-prosper-new-study-debunks-more-old-myths",
+  "publisher": "National Geographic",
+  "facts": [
+   "獲物の約10分の1をライオンやハイエナに取られる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "tear": {
+  "title": "Cheetah",
+  "url": "https://www.nationalzoo.si.edu/node/6886",
+  "publisher": "Smithsonian's National Zoo",
+  "facts": [
+   "両目の下に、涙の跡のような黒い筋模様(ティアマーク)がある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "heat": {
+  "title": "Cheetah do not abandon hunts because they overheat",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971684/",
+  "publisher": "Biology Letters (2013)",
+  "facts": [
+   "典型的な追跡は300m未満",
+   "狩りの後は長く休み、2時間休んだ記録もある。食べ始めるのが遅れることもある(疲れだけが理由とは限らない)"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "dog": {
+  "title": "Cheetah-Dog Friendship Isn't As Strange As It Sounds",
+  "url": "https://www.nationalgeographic.com/news/2015/10/151007-cheetahs-dogs-animals-science-zoos/",
+  "publisher": "National Geographic (2015)",
+  "facts": [
+   "生まれつき臆病なチーターに、動物園が犬を相棒として付けることがある",
+   "チーターは犬の落ち着いた様子を手本にして安心する"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

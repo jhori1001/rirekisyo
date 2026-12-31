@@ -1,0 +1,106 @@
+{
+ "white": {
+  "title": "White rhino",
+  "url": "https://www.savetherhino.org/rhino-info/species/white-rhinos/",
+  "publisher": "Save the Rhino",
+  "facts": [
+   "シロサイの体重は1800〜2500kg",
+   "目は悪いが、耳と鼻は鋭い"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "black": {
+  "title": "Black rhino",
+  "url": "https://www.savetherhino.org/rhino-info/rhino-species/black-rhino",
+  "publisher": "Save the Rhino",
+  "facts": [
+   "クロサイのオスは最大で約1350kg",
+   "時速55kmで走った記録がある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "horn": {
+  "title": "Black rhino",
+  "url": "https://animals.sandiegozoo.org/node/109",
+  "publisher": "San Diego Zoo Wildlife Alliance",
+  "facts": [
+   "角は骨ではなく、人間の爪や髪と同じケラチンでできている"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mud": {
+  "title": "Rhinos revel in mud baths for ultimate spa day",
+  "url": "https://www.zoo.org.au/werribee/whats-on/news/rhinos-revel-in-mud-baths-for-ultimate-spa-day/",
+  "publisher": "Zoos Victoria",
+  "facts": [
+   "泥浴びで体に付いた泥が、日焼けや虫から皮膚を守る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "kids": {
+  "title": "Black rhino",
+  "url": "https://kids.nationalgeographic.com/animals/mammals/black-rhino/",
+  "publisher": "National Geographic Kids",
+  "facts": [
+   "目があまりよくないため、木や岩を敵と間違えて突進することがある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mound": {
+  "title": "Black rhinoceros fact sheet: behavior",
+  "url": "https://ielc.libguides.com/sdzg/factsheets/blackrhino/behavior",
+  "publisher": "San Diego Zoo Wildlife Alliance",
+  "facts": [
+   "木の幹やシロアリの塚に突進する姿が観察されている"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "bird": {
+  "title": "Hitchhiking oxpeckers warn endangered rhinos when people are nearby",
+  "url": "https://www.sciencenews.org/article/oxpecker-birds-warn-endangered-black-rhinos-people-near-poaching",
+  "publisher": "Science News / Current Biology (2020)",
+  "facts": [
+   "人間が歩いて近付く実験で、ウシツツキが乗っていないクロサイは23%しか気付かなかった",
+   "ウシツツキが乗っているクロサイは、鳥の警告の声を聞いて100%気付いた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "dung": {
+  "title": "Rhinoceroses' poop middens: communication",
+  "url": "https://www.nationalgeographic.com/animals/article/rhinoceroses-poop-middens-communication",
+  "publisher": "National Geographic (2017)",
+  "facts": [
+   "シロサイは決まった場所にみんなでフンをする(共同トイレ)",
+   "フンの匂いから年齢、性別、メスの繁殖の準備ができているかなどが伝わる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "boss": {
+  "title": "Rhinoceroses' poop middens: communication",
+  "url": "https://www.nationalgeographic.com/news/2017/01/rhinoceroses-poop-middens-communication/",
+  "publisher": "National Geographic (2017)",
+  "facts": [
+   "縄張りを持つオスは共同トイレの真ん中にフンをする"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "kick": {
+  "title": "Rhinoceroses' poop middens: communication",
+  "url": "https://www.nationalgeographic.com/animals/article/rhinoceroses-poop-middens-communication",
+  "publisher": "National Geographic (2017)",
+  "facts": [
+   "縄張りを持つオスはフンを足で蹴り散らし、匂いを広げて強める"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

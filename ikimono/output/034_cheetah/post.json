@@ -1,0 +1,98 @@
+{
+ "pid": "034_cheetah",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "034_cheetah-main",
+   "type": "regularVideo",
+   "title": "チーターの根性がなさすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/034_cheetah/main.mp4",
+    "bytes": 42310128,
+    "sha256": "210a1d80f435e0b22bb91c50f794ffaa0172581454c45abab0d8c67f9bb5ebb5"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/034_cheetah/thumbnail_01.png",
+    "bytes": 1426371,
+    "sha256": "4443a1affad61be1eca424313e826d0b924f1613eb26462fbde25685ae10e475"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/034_cheetah/description.txt",
+   "description": "2.5秒で時速約72キロまで加速する、地上最速の動物チーター。\nところが、仕留めた獲物を横取りされてもほとんど戦わず、動物園では犬に付き添ってもらうこともあります。\n\n※戦わないのは、速さに向いた細い体で、戦いには向いていないためとされています。数字は目安で、最高速度は資料によって違います。横取りの割合はタンザニアでの調査結果です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#チーター #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "チーター",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "034_cheetah-shorts",
+   "type": "short",
+   "title": "チーターの鳴き声が弱そうすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/034_cheetah/shorts.mp4",
+    "bytes": 10677667,
+    "sha256": "e3ed1af722aeae28d1fc8a138b439a6c1a425dce9179573d745f8b5c57faa478"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/034_cheetah/description_shorts.txt",
+   "description": "猛獣の顔をしたチーターは、のどの骨の作りのせいでライオンのように吠えられません。代わりに鳥のような高い声で鳴きます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#チーター #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "チーター",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "034_cheetah-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/034_cheetah/shorts.mp4",
+    "bytes": 10677667,
+    "sha256": "e3ed1af722aeae28d1fc8a138b439a6c1a425dce9179573d745f8b5c57faa478"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/034_cheetah/cover_shorts.png",
+    "bytes": 2842665,
+    "sha256": "83fd365f883bfc8bfe375ccf2b01cebe40854a322cc9c655e5f0dd7e400d14fe"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/034_cheetah/caption_sns.txt",
+   "caption": "チーターの鳴き声が弱そうすぎる\n\n猛獣の顔をしたチーターは、のどの骨の作りのせいでライオンのように吠えられません。代わりに鳥のような高い声で鳴きます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#チーター #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "034_cheetah-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/034_cheetah/shorts.mp4",
+    "bytes": 10677667,
+    "sha256": "e3ed1af722aeae28d1fc8a138b439a6c1a425dce9179573d745f8b5c57faa478"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/034_cheetah/cover_shorts.png",
+    "bytes": 2842665,
+    "sha256": "83fd365f883bfc8bfe375ccf2b01cebe40854a322cc9c655e5f0dd7e400d14fe"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/034_cheetah/caption_sns.txt",
+   "caption": "チーターの鳴き声が弱そうすぎる\n\n猛獣の顔をしたチーターは、のどの骨の作りのせいでライオンのように吠えられません。代わりに鳥のような高い声で鳴きます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#チーター #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "footage": {
+  "ct_103": {
+   "file": "ct_103.jpeg",
+   "kind": "photo",
+   "author": "Darren Obbard",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/154740072",
+   "title": "Acinonyx jubatus jubatus obs 154740072",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267399922/original.jpeg",
+   "sha1": "8ac85f67a1344abbd5d0f88265006a1563fec6ac"
+  },
+  "ct_108": {
+   "file": "ct_108.jpeg",
+   "kind": "photo",
+   "author": "Summer J. Smentek",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/231746347",
+   "title": "Acinonyx jubatus jubatus obs 231746347",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411642896/original.jpeg",
+   "sha1": "b439c68d3328fc76e9efc94ae5c1ac39f7215d48"
+  },
+  "ct_116": {
+   "file": "ct_116.jpeg",
+   "kind": "photo",
+   "author": "Sameer Shaik",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/233191223",
+   "title": "Acinonyx jubatus jubatus obs 233191223",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414393246/original.jpeg",
+   "sha1": "89674d5dc52ee78a41e41d0c7cf6e38d51c1cbcd"
+  },
+  "ct_120": {
+   "file": "ct_120.jpg",
+   "kind": "photo",
+   "author": "William Stephens",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/249233971",
+   "title": "Acinonyx jubatus jubatus obs 249233971",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445484294/original.jpg",
+   "sha1": "29ef3f1825f7d70e6f7dd099f1de4f6d1a9d01a7"
+  },
+  "ct_149": {
+   "file": "ct_149.jpeg",
+   "kind": "photo",
+   "author": "Tim",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/256179765",
+   "title": "Acinonyx jubatus jubatus obs 256179765",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459246960/original.jpeg",
+   "sha1": "63e72cfe4ccc714f2555275b0c2ba2fde1f1d8ba"
+  },
+  "ct_151": {
+   "file": "ct_151.jpeg",
+   "kind": "photo",
+   "author": "Tim",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/256179765",
+   "title": "Acinonyx jubatus jubatus obs 256179765",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459248883/original.jpeg",
+   "sha1": "a97d120918ac49695968977424a7b11b8ebf6dac"
+  },
+  "ct_154": {
+   "file": "ct_154.jpeg",
+   "kind": "photo",
+   "author": "Tim",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/256266121",
+   "title": "Acinonyx jubatus jubatus obs 256266121",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459426848/original.jpeg",
+   "sha1": "2670765b79cca4529c6d1bf3d82967b496fad44f"
+  },
+  "ct_17": {
+   "file": "ct_17.jpg",
+   "kind": "photo",
+   "author": "Adrien Jailloux",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/335219786",
+   "title": "Acinonyx jubatus jubatus obs 335219786",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608931005/original.jpg",
+   "sha1": "d29a22fbd6e2bd43fb74aa64fc0cbac25abd1359"
+  },
+  "ct_26": {
+   "file": "ct_26.jpg",
+   "kind": "photo",
+   "author": "Tom Heijnen",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/322346042",
+   "title": "Acinonyx jubatus jubatus obs 322346042",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583109245/original.jpg",
+   "sha1": "bdb521c400d681b806d54f07a2db169e322f709b"
+  },
+  "ct_27": {
+   "file": "ct_27.jpg",
+   "kind": "photo",
+   "author": "Tom Heijnen",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/322346042",
+   "title": "Acinonyx jubatus jubatus obs 322346042",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583109309/original.jpg",
+   "sha1": "dc5b6506032dbf9f23b6391f5034feb52b0c25e7"
+  },
+  "ct_29": {
+   "file": "ct_29.jpeg",
+   "kind": "photo",
+   "author": "Justin Ponder",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/104758896",
+   "title": "Acinonyx jubatus jubatus obs 104758896",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175608488/original.jpeg",
+   "sha1": "ff253562aadaba29eb9f97e9c5d53df953ddf025"
+  },
+  "ct_39": {
+   "file": "ct_39.jpg",
+   "kind": "photo",
+   "author": "Paula Zermoglio",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/277532626",
+   "title": "Acinonyx jubatus jubatus obs 277532626",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498329250/original.jpg",
+   "sha1": "b41743b4c0b510e041edaa0b59df87f580eb5634"
+  },
+  "ct_42": {
+   "file": "ct_42.jpg",
+   "kind": "photo",
+   "author": "Paula Zermoglio",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/277532626",
+   "title": "Acinonyx jubatus jubatus obs 277532626",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498329302/original.jpg",
+   "sha1": "d32931b311ebc7b9ed66743eca83d1554a5d7db0"
+  },
+  "ct_51": {
+   "file": "ct_51.jpg",
+   "kind": "photo",
+   "author": "Christine Stone",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/295043279",
+   "title": "Acinonyx jubatus jubatus obs 295043279",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/531115249/original.jpg",
+   "sha1": "a853352ba851fe5b0562bc49dc65fe905d1a12f7"
+  },
+  "ct_60": {
+   "file": "ct_60.jpg",
+   "kind": "photo",
+   "author": "66dodge",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "http://www.inaturalist.org/observations/163265",
+   "title": "Acinonyx jubatus jubatus obs 163265",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261659/original.jpg",
+   "sha1": "df30eadab46957276289845720c338f259063d92"
+  },
+  "ct_9": {
+   "file": "ct_9.jpg",
+   "kind": "photo",
+   "author": "martin ingemansson",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/264485960",
+   "title": "Acinonyx jubatus jubatus obs 264485960",
+   "species": "Acinonyx jubatus jubatus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474922873/original.jpg",
+   "sha1": "9725713c0086dd1484e5ca6e5fc7f3fb2edfa180"
+  },
+  "gv_119527": {
+   "file": "gv_119527.mp4",
+   "kind": "video",
+   "author": "NickyPe",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-119527/",
+   "title": "cheetah, predator, feline",
+   "species": "Acinonyx jubatus",
+   "download_url": "https://cdn.pixabay.com/video/2022/06/07/119527-718118183_large.mp4",
+   "sha1": "5e4d0aaba2e84b621229974070a9240bd1290ce0"
+  },
+  "gv_134362": {
+   "file": "gv_134362.mp4",
+   "kind": "video",
+   "author": "NickyPe",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-134362/",
+   "title": "cheetah, feline, predator",
+   "species": "Acinonyx jubatus",
+   "download_url": "https://cdn.pixabay.com/video/2022/10/11/134362-759233665_medium.mp4",
+   "sha1": "f4b1cadb8ca258273311ad2b246eae9b86fd8bd4"
+  },
+  "gv_180698": {
+   "file": "gv_180698.mp4",
+   "kind": "video",
+   "author": "tahagem_nin",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-180698/",
+   "title": "cheetah, big cat, wild animal",
+   "species": "Acinonyx jubatus",
+   "download_url": "https://cdn.pixabay.com/video/2023/09/15/180698-864967757_large.mp4",
+   "sha1": "326fdbcb11a6c9e2a12be3535cbce9daec8e145f"
+  },
+  "gv_202278": {
+   "file": "gv_202278.mp4",
+   "kind": "video",
+   "author": "NickyPe",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-202278/",
+   "title": "cheetah, big cat, wildcat",
+   "species": "Acinonyx jubatus",
+   "download_url": "https://cdn.pixabay.com/video/2024/02/28/202278-917699849_medium.mp4",
+   "sha1": "075df6c6a2b42e23edd34ec00f2b64f7f842c1e0"
+  },
+  "gv_249452": {
+   "file": "gv_249452.mp4",
+   "kind": "video",
+   "author": "Thamtb_MOONLIGHT",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-249452/",
+   "title": "cheetah, animal, wildlife",
+   "species": "Acinonyx jubatus",
+   "download_url": "https://cdn.pixabay.com/video/2024/12/29/249452_medium.mp4",
+   "sha1": "ecbed5b68f35934582126b6c4ae89c2b51ec3655"
+  },
+  "gv_337903": {
+   "file": "gv_337903.mp4",
+   "kind": "video",
+   "author": "makabera",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-337903/",
+   "title": "cheetah, wildcat, Namibia",
+   "species": "Acinonyx jubatus",
+   "download_url": "https://cdn.pixabay.com/video/2026/03/03/337903_large.mp4",
+   "sha1": "cb0c39dda38907f6606d34f52b037aa92085dcf2"
+  },
+  "gv_80680": {
+   "file": "gv_80680.mp4",
+   "kind": "video",
+   "author": "NickyPe",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-80680/",
+   "title": "cheetah, mammal, predator",
+   "species": "Acinonyx jubatus",
+   "download_url": "https://cdn.pixabay.com/video/2021/07/08/80680-572853724_large.mp4",
+   "sha1": "7ef9b4c322cb34e266610c07b2f4038d842d180b"
+  },
+  "gv_81785": {
+   "file": "gv_81785.mp4",
+   "kind": "video",
+   "author": "juwelfahim48",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-81785/",
+   "title": "cheetah, feline, mammal",
+   "species": "Acinonyx jubatus",
+   "download_url": "https://cdn.pixabay.com/video/2021/07/17/81785-577017359_medium.mp4",
+   "sha1": "920560ce2bd5f952f70280b44a576b2a51028435"
+  },
+  "gv_91079": {
+   "file": "gv_91079.mp4",
+   "kind": "video",
+   "author": "NickyPe",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-91079/",
+   "title": "cheetah, big cat, mammal",
+   "species": "Acinonyx jubatus",
+   "download_url": "https://cdn.pixabay.com/video/2021/10/06/91079-625091888_medium.mp4",
+   "sha1": "50019db5625fdf060c0b96256590595da22dfe5a"
+  }
+ },
+ "audio": {
+  "narration": {
+   "credit": "VOICEVOX:青山龍星",
+   "terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+   "note": "個人利用はクレジット表記で商用可。企業が関わる場合は「ななはぴ」への事前確認が必要"
+  },
+  "bgm": {
+   "file": "Shake.mp3",
+   "title": "Shake",
+   "author": "Anno Domini Beats",
+   "start": 18.93,
+   "source_url": "https://www.youtube.com/watch?v=y-kREhscl-I",
+   "terms_url": "https://studio.youtube.com/",
+   "license": "YouTube オーディオ ライブラリのライセンス(帰属表示不要・収益化動画を含むあらゆる動画で使用可。曲ファイル単体の配布は禁止)",
+   "checked": "ライセンス画面のスクリーンショットをユーザーが確認"
+  },
+  "sfx": {
+   "synth": "factory/audio.py による自作合成音",
+   "provided": {
+    "impact": {
+     "file": "impact.mp3",
+     "gain": 2.2,
+     "title": "衝撃音",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)"
+    }
+   }
+  }
+ },
+ "graphics": "factory/graphics.html による自作図解。国境線は Natural Earth(パブリックドメイン)",
+ "fonts": "Noto Sans JP / Dela Gothic One (SIL OFL 1.1)"
+}

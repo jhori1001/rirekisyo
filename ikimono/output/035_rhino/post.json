@@ -1,0 +1,98 @@
+{
+ "pid": "035_rhino",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "035_rhino-main",
+   "type": "regularVideo",
+   "title": "サイの突進が雑すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/035_rhino/main.mp4",
+    "bytes": 50851006,
+    "sha256": "989efd1094f80adb7bad51844951f8b86d268032ecfd0fc4c40d191a533c8970"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/035_rhino/thumbnail_01.png",
+    "bytes": 1362205,
+    "sha256": "c6fe74982eee6f1dc15924c0413882f2b8fe85e418623424cdb26b096f6acfab"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/035_rhino/description.txt",
+   "description": "2トン前後の巨体に、時速55キロの足。戦車のようなサイ。\nところが、木や岩に突っ込み、背中に鳥がいないと、人間が近付いてもなかなか気付きません。\n\n※時速55キロ、体重1.3トン、木や岩への突進、人間が近付く実験の話はクロサイ、体重2トン前後の話はシロサイです。写真と映像には両方が出てきます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#サイ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "サイ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "035_rhino-shorts",
+   "type": "short",
+   "title": "サイのウンコが個人情報すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/035_rhino/shorts.mp4",
+    "bytes": 15093435,
+    "sha256": "ffe69cc335171fe9c373be16ddf9f77eb8ea0e4dc4b2f92c24ea063aabc4ec77"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/035_rhino/description_shorts.txt",
+   "description": "シロサイの共同トイレでは、フンの匂いで年齢や性別、恋の準備ができているかまで伝わります。真ん中に出すのは縄張りのボスです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#サイ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "サイ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "035_rhino-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/035_rhino/shorts.mp4",
+    "bytes": 15093435,
+    "sha256": "ffe69cc335171fe9c373be16ddf9f77eb8ea0e4dc4b2f92c24ea063aabc4ec77"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/035_rhino/cover_shorts.png",
+    "bytes": 3025703,
+    "sha256": "739c7e74c5d6f29b92033b0acf5372699be05cd98f9ed4cb4c19cf47951a5e72"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/035_rhino/caption_sns.txt",
+   "caption": "サイのウンコが個人情報すぎる\n\nシロサイの共同トイレでは、フンの匂いで年齢や性別、恋の準備ができているかまで伝わります。真ん中に出すのは縄張りのボスです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#サイ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "035_rhino-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/035_rhino/shorts.mp4",
+    "bytes": 15093435,
+    "sha256": "ffe69cc335171fe9c373be16ddf9f77eb8ea0e4dc4b2f92c24ea063aabc4ec77"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/035_rhino/cover_shorts.png",
+    "bytes": 3025703,
+    "sha256": "739c7e74c5d6f29b92033b0acf5372699be05cd98f9ed4cb4c19cf47951a5e72"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/035_rhino/caption_sns.txt",
+   "caption": "サイのウンコが個人情報すぎる\n\nシロサイの共同トイレでは、フンの匂いで年齢や性別、恋の準備ができているかまで伝わります。真ん中に出すのは縄張りのボスです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#サイ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

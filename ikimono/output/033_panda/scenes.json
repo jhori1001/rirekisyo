@@ -1,0 +1,1602 @@
+{
+ "main": {
+  "duration": 94.87,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.435,
+    "narration": "パンダの食生活が、間違いすぎる。",
+    "subtitle": "パンダの食生活が間違いすぎる。",
+    "kana": "パ'ンダノ/ショ_クセ'エカツガ、マチガイスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_50",
+      "zoom": [
+       1.2,
+       1.27
+      ],
+      "focus": [
+       0.42,
+       0.54
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "パンダの",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "食生活が間違いすぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 165,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.3333333333333335,
+      "source": "https://www.inaturalist.org/observations/290623791"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.335,
+    "end": 8.188,
+    "narration": "この、めのくまがひどい生き物は、パンダと言い、たけばかり食べている、クマのなかまです。",
+    "subtitle": "この目のクマがひどい生き物はパンダと言い、竹ばかり食べているクマの仲間です。",
+    "kana": "コノ'、メ'ノ/ク'マガ/ヒド'イ/イキ'モノワ、パ'ンダト/イイ'、タケ'バカリ/タベ'テ/イル'、ク'マノ/ナカマデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "gut"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_110",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 3.3333333333333335,
+      "end": 5.433333333333334,
+      "source": "https://www.inaturalist.org/observations/197106175"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_136771",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.11,
+      "start": 5.433333333333334,
+      "end": 7.1,
+      "source": "https://pixabay.com/videos/id-136771/"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_3",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.47,
+       0.4
+      ],
+      "at": 3.77,
+      "start": 7.1,
+      "end": 8.366666666666667,
+      "source": "https://www.inaturalist.org/observations/199176824"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 8.368,
+    "end": 12.123,
+    "narration": "アゴの力が強く、人間なら歯が折れそうなたけをバリバリ噛み砕きます。",
+    "subtitle": "アゴの力が強く、人間なら歯が折れそうな竹をバリバリ噛み砕きます。",
+    "kana": "アゴ'ノ/_チカラ'ガ/ツヨ'ク、ニンゲンナラ'/ハ'ガ/オレ'ソオナ/タケ'オ/バ'リバリ/カミクダキマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "nz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_137015",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 8.366666666666667,
+      "end": 9.8,
+      "source": "https://pixabay.com/videos/id-137015/"
+     },
+     {
+      "kind": "gfx",
+      "name": "pnbite",
+      "at": 1.42,
+      "start": 9.8,
+      "end": 12.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 12.303,
+    "end": 16.644,
+    "narration": "手首のほねの一つが、親指のように大きくなっていて、たけをしっかり握れます。",
+    "subtitle": "手首の骨の一つが、親指のように大きくなっていて、竹をしっかり握れます。",
+    "kana": "テ'クビノ/ホネ'ノ/_ヒト'ツガ、オヤユビノ'/ヨ'オニ/オ'オ_キクナッテ/イテ'、タケ'オ/シッカ'リ/ニギレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "thumb"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pnthumb",
+      "start": 12.3,
+      "end": 15.566666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_51",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.26,
+      "start": 15.566666666666666,
+      "end": 16.833333333333332,
+      "source": "https://www.inaturalist.org/observations/290623791"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 16.824,
+    "end": 21.421,
+    "narration": "食べる時間は1日に最大14時間、量は生のたけで10から40キロと言われます。",
+    "subtitle": "食べる時間は1日に最大14時間、量は生の竹で10から40キロと言われます。",
+    "kana": "タベ'ル/ジカンワ'/イチニチ'ニ/サイダイジュウ'/ヨジ'カン、リョ'オワ/ナ'マノ/タケ'デ/ジュ'ウカラ/ヨンジュッ'キロト/イワレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "gut",
+     "pmc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pnday",
+      "start": 16.833333333333332,
+      "end": 20.166666666666668,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_136771",
+      "ss": 20,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.34,
+      "start": 20.166666666666668,
+      "end": 21.6,
+      "source": "https://pixabay.com/videos/id-136771/"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 21.601,
+    "end": 25.591,
+    "narration": "そんなたけの専門家のパンダですが、肝心のはらはたけに向いていないとされます。",
+    "subtitle": "そんな竹の専門家のパンダですが、肝心の腹は竹に向いていないとされます。",
+    "kana": "ソンナ'/タケ'ノ/センモン'カノ/パ'ンダデ_スガ、カンジン'/ノ'ハラワ/タケ'ニ/ムイテ'/イナイト'/サレマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "gut"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_81457",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 21.6,
+      "end": 23.8,
+      "source": "https://pixabay.com/videos/id-81457/"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_111",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 2.2,
+      "start": 23.8,
+      "end": 26.0,
+      "source": "https://www.inaturalist.org/observations/197106114"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 25.991,
+    "end": 27.516,
+    "narration": "食べたたけの8割が無駄。",
+    "subtitle": "食べた竹の8割が無駄。",
+    "kana": "タベ'タ/タケ'ノ/ハチ'ワリガ/ムダ'",
+    "purpose": "特大テロップ1",
+    "references": [
+     "gut"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_53",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.52,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "食べた竹の8割が無駄",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 185
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 26.0,
+      "end": 28.2,
+      "source": "https://www.inaturalist.org/observations/290623790"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 28.216,
+    "end": 32.141,
+    "narration": "消化できるのは約17パーセントだけと言われ、残りはしりから出て行きます。",
+    "subtitle": "消化できるのは約17%だけと言われ、残りは尻から出て行きます。",
+    "kana": "ショオカ'/デキ'ル/ノワ'/ヤ'クジュウ/ナナパアセントダケト'/イワレ'、ノコリ'ワ/シリ'カラ/デテ'/イキマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "gut"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_137015",
+      "ss": 14,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 28.2,
+      "end": 29.433333333333334,
+      "source": "https://pixabay.com/videos/id-137015/"
+     },
+     {
+      "kind": "gfx",
+      "name": "pngut",
+      "at": 1.23,
+      "start": 29.433333333333334,
+      "end": 32.333333333333336,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 32.321,
+    "end": 35.756,
+    "narration": "いちにちじゅう食べてこの結果とは、食べ方が致命的に下手くそです。",
+    "subtitle": "一日中食べてこの結果とは、食べ方が致命的に下手くそです。",
+    "kana": "イチニチジュウ'/タベ'テ/コノ'/ケッカトワ'、タベ'カタガ/チメエ'テキニ/ヘタ_クソ'デ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "gut"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_30",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "start": 32.333333333333336,
+      "end": 34.2,
+      "source": "https://www.inaturalist.org/observations/370542903"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_102",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 1.89,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "下手くそ",
+        "at": 0.3,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 34.2,
+      "end": 36.1,
+      "source": "https://www.inaturalist.org/observations/244739060"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 36.106,
+    "end": 41.557,
+    "narration": "それもそのはず、腸は肉食動物のような短さで、はらの中の菌まで肉も食べるクマに近い型でした。",
+    "subtitle": "それもそのはず、腸は肉食動物のような短さで、腹の中の菌まで肉も食べるクマに近い型でした。",
+    "kana": "ソレモ'/ソノ'/ハズ'、チョ'オワ/ニ_クショクド'オブツノ/ヨ'オナ/ミジカ'サデ、ハラノ'/ナ'カノ/キ'ンマデ/ニク'モ/タベ'ル/ク'マニ/_チカ'イ/カタ'デ_シタ",
+    "purpose": "短所2",
+    "references": [
+     "gut",
+     "pmc"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pnint",
+      "start": 36.1,
+      "end": 40.166666666666664,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_107",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 4.05,
+      "start": 40.166666666666664,
+      "end": 41.733333333333334,
+      "source": "https://www.inaturalist.org/observations/239818398"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 41.737,
+    "end": 44.851,
+    "narration": "ほぼたけしか食べないくせに、見通しの甘さが絶望的です。",
+    "subtitle": "ほぼ竹しか食べないくせに、見通しの甘さが絶望的です。",
+    "kana": "ホ'ボ/タケ'_シカ/タベ'ナイ/_クセ'ニ、ミトオシノ'/アマ'サガ/ゼツボオ'テキデ_ス",
+    "purpose": "悪口2",
+    "references": [
+     "gut"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_105",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "start": 41.733333333333334,
+      "end": 43.46666666666667,
+      "source": "https://www.inaturalist.org/observations/239818398"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_113",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.73,
+      "start": 43.46666666666667,
+      "end": 45.2,
+      "source": "https://www.inaturalist.org/observations/197105964"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 45.201,
+    "end": 49.084,
+    "narration": "それでいて、肉のうまみを感じるための遺伝子は、とっくに壊れています。",
+    "subtitle": "それでいて、肉のうまみを感じるための遺伝子は、とっくに壊れています。",
+    "kana": "ソレデイテ'、ニク'ノ/ウマミ'オ/カンジル'/タメ'ノ/イデ'ンシワ、トック'ニ/コワレ'テ/イマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "taste"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pntaste",
+      "start": 45.2,
+      "end": 48.2,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_54",
+      "zoom": [
+       1,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.01,
+      "start": 48.2,
+      "end": 49.266666666666666,
+      "source": "https://www.inaturalist.org/observations/290623789"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 49.264,
+    "end": 53.317,
+    "narration": "はらは肉食向き、したは肉のうまみが分からないので、取り柄が見当たりません。",
+    "subtitle": "腹は肉食向き、舌は肉のうまみが分からないので、取り柄が見当たりません。",
+    "kana": "ハラワ'/ニ_クショクムキ'、_シタ'/ハ'ニクノ/ウマミ'ガ/ワカラ'ナイノデ、トリエ'ガ/ミアタリマセ'ン",
+    "purpose": "悪口3",
+    "references": [
+     "taste",
+     "gut"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_44",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 49.266666666666666,
+      "end": 51.46666666666667,
+      "source": "https://www.inaturalist.org/observations/309831990"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_81457",
+      "ss": 5,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.2,
+      "start": 51.46666666666667,
+      "end": 53.666666666666664,
+      "source": "https://pixabay.com/videos/id-81457/"
+     }
+    ]
+   },
+   {
+    "id": "m13a",
+    "start": 53.667,
+    "end": 58.435,
+    "narration": "最大14時間ということは、1日の半分以上が、たけをかじって終わる計算です。",
+    "subtitle": "最大14時間ということは、1日の半分以上が、竹をかじって終わる計算です。",
+    "kana": "サイダイジュウ'/ヨジ'カント/イウ'/コト'ワ、イチニチ'ノ/ハンブ'ン/イ'ジョオガ、タケ'オ/カジ'ッテ/オワル'/ケエサンデ'_ス",
+    "purpose": "短所5",
+    "references": [
+     "gut"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pnhalf",
+      "start": 53.666666666666664,
+      "end": 57.13333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_55",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 3.46,
+      "start": 57.13333333333333,
+      "end": 58.6,
+      "source": "https://www.inaturalist.org/observations/290623789"
+     }
+    ]
+   },
+   {
+    "id": "m13b",
+    "start": 58.615,
+    "end": 61.485,
+    "narration": "そこまでして8割を捨てるとは、燃費がバカすぎます。",
+    "subtitle": "そこまでして8割を捨てるとは、燃費がバカすぎます。",
+    "kana": "ソコマ'デ/_シテ'/ハチ'ワリオ/_ステルトワ'、ネンピガ'/バ'カ/スギマ'_ス",
+    "purpose": "悪口5",
+    "references": [
+     "gut"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_93",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 58.6,
+      "end": 60.233333333333334,
+      "source": "https://www.inaturalist.org/observations/256689164"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_56",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.61,
+      "start": 60.233333333333334,
+      "end": 61.833333333333336,
+      "source": "https://www.inaturalist.org/observations/290623789"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 61.835,
+    "end": 66.496,
+    "narration": "食べてもほとんど出るので、1日に約100回もウンコをすると紹介する保護団体もあります。",
+    "subtitle": "食べてもほとんど出るので、1日に約100回もウンコをすると紹介する保護団体もあります。",
+    "kana": "タベ'テモ/ホト'ンド/デ'ルノデ、イチニチ'ニ/ヤ'_ク/ヒャッ'カイモ/ウ'ンコオ/スルト'/ショオカイ'/スル'/ホゴダ'ンタイモ/アリマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "ifaw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_136771",
+      "ss": 46,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 61.833333333333336,
+      "end": 63.3,
+      "source": "https://pixabay.com/videos/id-136771/"
+     },
+     {
+      "kind": "gfx",
+      "name": "pnpoo",
+      "at": 1.45,
+      "start": 63.3,
+      "end": 66.66666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 66.676,
+    "end": 67.785,
+    "narration": "寝ながらウンコする。",
+    "subtitle": "寝ながらウンコする。",
+    "kana": "ネナ'ガラ/ウ'ンコ/スル'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "ifaw"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_116",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "寝ながらウンコする",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 205
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 66.66666666666667,
+      "end": 68.5,
+      "source": "https://www.inaturalist.org/observations/176676090"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 68.485,
+    "end": 73.008,
+    "narration": "寝床の周りのウンコの量で、寝ていた時間がバレるので、だらしないにも程があります。",
+    "subtitle": "寝床の周りのウンコの量で、寝ていた時間がバレるので、だらしないにも程があります。",
+    "kana": "ネドコノ'/マワリノ'/ウ'ンコノ/リョ'オデ、ネ'テ/イタ'/ジカンガ'/バレ'ルノデ、ダラシナ'イニモ/ホドガ'/アリマ'_ス",
+    "purpose": "悪口4",
+    "references": [
+     "ifaw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pnsleep",
+      "start": 68.5,
+      "end": 72.0,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_101",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "at": 3.51,
+      "start": 72.0,
+      "end": 73.36666666666666,
+      "source": "https://www.inaturalist.org/observations/250267262"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 73.358,
+    "end": 76.483,
+    "narration": "たけを噛み砕くアゴがあっても、噛んだたけはほぼ素通りです。",
+    "subtitle": "竹を噛み砕くアゴがあっても、噛んだ竹はほぼ素通りです。",
+    "kana": "タケ'オ/カミクダ'ク/アゴ'ガ/ア'ッテモ、カ'ンダ/タケ'ワ/ホ'ボ/スドオリデ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "nz",
+     "gut"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_137015",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 73.36666666666666,
+      "end": 75.03333333333333,
+      "source": "https://pixabay.com/videos/id-137015/"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_31",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "at": 1.66,
+      "start": 75.03333333333333,
+      "end": 76.66666666666667,
+      "source": "https://www.inaturalist.org/observations/370542903"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 76.683,
+    "end": 80.374,
+    "narration": "親指のようなほねで握り締めているのは、ろくに栄養にならない棒です。",
+    "subtitle": "親指のような骨で握り締めているのは、ろくに栄養にならない棒です。",
+    "kana": "オヤユビノ'/ヨ'オナ/ホネ'デ/ニギリシメ'テ/イル'/ノワ'、ロクニ'/エエヨオニ'/ナラ'ナイ/ボオデ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "thumb",
+     "gut"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_50",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "start": 76.66666666666667,
+      "end": 78.63333333333334,
+      "source": "https://www.inaturalist.org/observations/290623791"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_108",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.95,
+      "start": 78.63333333333334,
+      "end": 80.56666666666666,
+      "source": "https://www.inaturalist.org/observations/239818398"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 80.574,
+    "end": 84.169,
+    "narration": "最大14時間かけた食事の成果は、しりの下に山積みです。",
+    "subtitle": "最大14時間かけた食事の成果は、尻の下に山積みです。",
+    "kana": "サイダイジュウ'/ヨジ'カン/カケ'タ/ショクジノ'/セ'エカワ、シリ'ノ/_シタニ'/ヤマズミデ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "gut",
+     "ifaw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_81457",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 80.56666666666666,
+      "end": 82.53333333333333,
+      "source": "https://pixabay.com/videos/id-81457/"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_116",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 1.97,
+      "start": 82.53333333333333,
+      "end": 84.36666666666666,
+      "source": "https://www.inaturalist.org/observations/176676090"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 84.369,
+    "end": 87.803,
+    "narration": "よりによってクマのなかまが、食って出すだけで1日を終えています。",
+    "subtitle": "よりによってクマの仲間が、食って出すだけで1日を終えています。",
+    "kana": "ヨリ'ニヨッテ/ク'マノ/ナカマガ'、ク'ッテ/ダ'スダケデ/イチニチ'オ/オエテ'/イマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "gut",
+     "ifaw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_112",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 84.36666666666666,
+      "end": 85.63333333333334,
+      "source": "https://www.inaturalist.org/observations/197106034"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_104",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.28,
+      "start": 85.63333333333334,
+      "end": 86.93333333333334,
+      "source": "https://www.inaturalist.org/observations/239818398"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_103",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "at": 2.56,
+      "start": 86.93333333333334,
+      "end": 88.26666666666667,
+      "source": "https://www.inaturalist.org/observations/239818398"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 88.253,
+    "end": 92.328,
+    "narration": "それが、食っては出し、寝ながらも出す、胃腸ポンコツの大食い、",
+    "subtitle": "それが、食っては出し、寝ながらも出す、胃腸ポンコツの大食い、",
+    "kana": "ソレガ'、ク'ッテワ/ダ'シ、ネナ'ガラモ/ダ'ス、イチョオポ'ンコツノ/ダイクイ'",
+    "purpose": "締め",
+    "references": [
+     "gut",
+     "ifaw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_30",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 88.26666666666667,
+      "end": 90.5,
+      "source": "https://www.inaturalist.org/observations/370542903"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_111",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "at": 2.24,
+      "start": 90.5,
+      "end": 92.73333333333333,
+      "source": "https://www.inaturalist.org/observations/197106114"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 92.728,
+    "end": 93.475,
+    "narration": "パンダです。",
+    "subtitle": "パンダです。",
+    "kana": "パ'ンダデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_50",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.42,
+       0.54
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "パンダです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 250
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 92.73333333333333,
+      "end": 94.86666666666666,
+      "source": "https://www.inaturalist.org/observations/290623791"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 33.22,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.072,
+    "narration": "パンダのおしっこが、おかしすぎる。",
+    "subtitle": "パンダのおしっこがおかしすぎる。",
+    "kana": "パ'ンダノ/オシ'ッコガ、オカ_シスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_104",
+      "zoom": [
+       1.35,
+       1.45
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "パンダのおしっこが",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "おかしすぎる",
+        "x": 0.5,
+        "y": 0.8099999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.966666666666667,
+      "source": "https://www.inaturalist.org/observations/239818398"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.972,
+    "end": 6.695,
+    "narration": "このたれめ風の生き物はパンダで、なかまとはにおいを残してやり取りします。",
+    "subtitle": "このたれ目風の生き物はパンダで、仲間とは匂いを残してやり取りします。",
+    "kana": "コノ'/タレメ'フウノ/イキ'モノワ/パ'ンダデ、ナカマトワ'/ニオ'イオ/ノコ'_シテ/ヤリ'トリ/シマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "nose"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_108",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 2.966666666666667,
+      "end": 4.933333333333334,
+      "source": "https://www.inaturalist.org/observations/239818398"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_136771",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.66,
+       0.45
+      ],
+      "at": 1.95,
+      "start": 4.933333333333334,
+      "end": 6.866666666666666,
+      "source": "https://pixabay.com/videos/id-136771/"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 6.875,
+    "end": 11.077,
+    "narration": "オスがにおいを付ける姿勢はいくつかあるのですが、その一つが完全におかしいです。",
+    "subtitle": "オスが匂いを付ける姿勢はいくつかあるのですが、その一つが完全におかしいです。",
+    "kana": "オス'ガ/ニオ'イオ/_ツケ'ル/_シセエワ'/イ'_クツカ/ア'ル/ノデ'_スガ、ソノ'/_ヒト'ツガ/カンゼンニ'/オカシ'イデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "hand"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_81457",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 6.866666666666666,
+      "end": 9.166666666666666,
+      "source": "https://pixabay.com/videos/id-81457/"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_110",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.3,
+      "start": 9.166666666666666,
+      "end": 11.466666666666667,
+      "source": "https://www.inaturalist.org/observations/197106175"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 11.477,
+    "end": 12.683,
+    "narration": "逆立ちでおしっこ。",
+    "subtitle": "逆立ちでおしっこ。",
+    "kana": "サカダチデ'/オシ'ッコ",
+    "purpose": "特大テロップ",
+    "references": [
+     "hand"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_105",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "逆立ちでおしっこ",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 128
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 11.466666666666667,
+      "end": 13.366666666666667,
+      "source": "https://www.inaturalist.org/observations/239818398"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 13.383,
+    "end": 18.535,
+    "narration": "においを高く付けるためで、高いにおいほどからだの大きさや強さを示す可能性があるとされています。",
+    "subtitle": "匂いを高く付けるためで、高い匂いほど体の大きさや強さを示す可能性があるとされています。",
+    "kana": "ニオ'イオ/タカ'_クツケル/タメ'デ、タカ'イ/ニオイホドカラダノ'/オオキ'サヤ/ツヨ'サオ/シメ'_ス/カノオセエガ'/ア'ルト/サレテ'/イマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "hand"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pnhand",
+      "start": 13.366666666666667,
+      "end": 17.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_53",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.54,
+       0.45
+      ],
+      "at": 4.05,
+      "start": 17.433333333333334,
+      "end": 18.7,
+      "source": "https://www.inaturalist.org/observations/290623790"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 18.715,
+    "end": 21.861,
+    "narration": "おしっこの高さで強そうに見せるとは、しょうもないオスです。",
+    "subtitle": "おしっこの高さで強そうに見せるとは、しょうもないオスです。",
+    "kana": "オシ'ッコノ/タカ'サデ/キョオソオニ'/ミセ'ルトワ、ショオモナ'イ/オス'デ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "hand"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_102",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.42,
+       0.5
+      ],
+      "start": 18.7,
+      "end": 20.433333333333334,
+      "source": "https://www.inaturalist.org/observations/244739060"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_107",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 1.72,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "強がり",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.15,
+        "size": 140
+       }
+      ],
+      "start": 20.433333333333334,
+      "end": 22.166666666666668,
+      "source": "https://www.inaturalist.org/observations/239818398"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 22.161,
+    "end": 26.588,
+    "narration": "しかも若いオスは、その高いにおいを嗅ぐと、本当に避ける傾向がありました。",
+    "subtitle": "しかも若いオスは、その高い匂いを嗅ぐと、本当に避ける傾向がありました。",
+    "kana": "_シカ'モ/ワカ'イ/オス'ワ、ソノ'/タカ'イ/ニオ'イオ/カグト'、ホントオニ'/サケ'ル/ケエコオガ'/アリマ'_シタ",
+    "purpose": "短所2",
+    "references": [
+     "hand"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pnrun",
+      "start": 22.166666666666668,
+      "end": 25.666666666666668,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_112",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 3.5,
+      "start": 25.666666666666668,
+      "end": 26.9,
+      "source": "https://www.inaturalist.org/observations/197106034"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 26.888,
+    "end": 30.973,
+    "narration": "それが、逆立ちしておしっこを飛ばす、プライドだけ高い迷惑男、",
+    "subtitle": "それが、逆立ちしておしっこを飛ばす、プライドだけ高い迷惑男、",
+    "kana": "ソレガ'、サカダチ'/_シテ'/オシ'ッコオ/トバス'、プライドダケ'/タカ'イ/メ'エワク/オトコ'",
+    "purpose": "締め",
+    "references": [
+     "hand"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_137015",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 26.9,
+      "end": 29.066666666666666,
+      "source": "https://pixabay.com/videos/id-137015/"
+     },
+     {
+      "kind": "photo",
+      "asset": "pn_103",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.51,
+       0.4
+      ],
+      "at": 2.19,
+      "start": 29.066666666666666,
+      "end": 31.266666666666666,
+      "source": "https://www.inaturalist.org/observations/239818398"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 31.273,
+    "end": 32.02,
+    "narration": "パンダです。",
+    "subtitle": "パンダです。",
+    "kana": "パ'ンダデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "pn_50",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "パンダです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 180
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 31.266666666666666,
+      "end": 33.233333333333334,
+      "source": "https://www.inaturalist.org/observations/290623791"
+     }
+    ]
+   }
+  ]
+ }
+}

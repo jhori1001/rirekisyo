@@ -1,0 +1,1608 @@
+{
+ "main": {
+  "duration": 94.25,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.147,
+    "narration": "チーターの根性が、なさすぎる。",
+    "subtitle": "チーターの根性がなさすぎる。",
+    "kana": "チ'イタアノ/コ'ンジョオガ、ナ'サ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_29",
+      "zoom": [
+       1.3,
+       1.37
+      ],
+      "focus": [
+       0.47,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "チーターの",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "根性がなさすぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 200,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.033333333333333,
+      "source": "https://www.inaturalist.org/observations/104758896"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.047,
+    "end": 7.228,
+    "narration": "この泣いた跡みたいな模様の生き物はチーターと言い、地上でいちばん速い動物です。",
+    "subtitle": "この泣いた跡みたいな模様の生き物はチーターと言い、地上で一番速い動物です。",
+    "kana": "コノ'/ナイタ'/ア'トミタイナ/モヨオノ'/イキ'モノワ/チ'イタアト/イイ'、チジョオデ'/イチ'バン/ハヤ'イ/ドオブツデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "nz",
+     "tear"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_119527",
+      "ss": 2,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 3.033333333333333,
+      "end": 4.866666666666666,
+      "source": "https://pixabay.com/videos/id-119527/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_9",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "at": 1.83,
+      "start": 4.866666666666666,
+      "end": 6.2,
+      "source": "https://www.inaturalist.org/observations/264485960"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_151",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.3
+      ],
+      "at": 3.14,
+      "start": 6.2,
+      "end": 7.4,
+      "source": "https://www.inaturalist.org/observations/256179765"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 7.408,
+    "end": 12.88,
+    "narration": "止まった状態から2.5秒で時速約72キロまで加速し、最高で時速100キロ前後も出します。",
+    "subtitle": "止まった状態から2.5秒で時速約72キロまで加速し、最高で時速100キロ前後も出します。",
+    "kana": "トマッタ'/ジョオタイカラ'/ニ'イテン/ゴ'ビョオデ/ジソク'/ヤ'ク/ナ'ナジュウ/ニ'キロマデ/カソ_ク'/シ'、サイコオデ'/ジソ_ク'/ヒャッ'キロゼンゴモ/ダシマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "nz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "ctrun",
+      "start": 7.4,
+      "end": 11.366666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_80680",
+      "ss": 3,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.96,
+      "start": 11.366666666666667,
+      "end": 13.066666666666666,
+      "source": "https://pixabay.com/videos/id-80680/"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 13.06,
+    "end": 16.281,
+    "narration": "つめはしまいきれない作りで、スパイクのように地面をつかみます。",
+    "subtitle": "爪はしまいきれない作りで、スパイクのように地面をつかみます。",
+    "kana": "ツメ'ワ/シマイキレナイ'/_ツクリ'デ、_スパ'イクノ/ヨ'オニ/ジ'メンオ/_ツカミマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "pbs"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "ctclaw",
+      "start": 13.066666666666666,
+      "end": 15.366666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_149",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.31,
+      "start": 15.366666666666667,
+      "end": 16.466666666666665,
+      "source": "https://www.inaturalist.org/observations/256179765"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 16.461,
+    "end": 20.035,
+    "narration": "曲がるのも得意で、逃げる獲物の急な方向転換にも付いて行きます。",
+    "subtitle": "曲がるのも得意で、逃げる獲物の急な方向転換にも付いて行きます。",
+    "kana": "マガル'/ノモ'/トク'イデ、ニゲ'ル/エモノノ'/キュウナ'/ホオコオテ'ンカンニモ/ツイテイキマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "agile"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_80680",
+      "ss": 12,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 16.466666666666665,
+      "end": 17.8,
+      "source": "https://pixabay.com/videos/id-80680/"
+     },
+     {
+      "kind": "gfx",
+      "name": "ctturn",
+      "at": 1.35,
+      "start": 17.8,
+      "end": 20.2,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 20.215,
+    "end": 24.417,
+    "narration": "そんな最速のハンターですが、速いのは足だけで、中身が情けなさすぎます。",
+    "subtitle": "そんな最速のハンターですが、速いのは足だけで、中身が情けなさすぎます。",
+    "kana": "ソンナ'/サイソクノ'/ハ'ンタアデ_スガ、ハヤ'イ/ノワ'/アシダケデ'、ナカ'ミガ/ナサケナ'サ/スギマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "pbs"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_180698",
+      "ss": 2,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 20.2,
+      "end": 22.5,
+      "source": "https://pixabay.com/videos/id-180698/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_60",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.3,
+       0.45
+      ],
+      "at": 2.3,
+      "start": 22.5,
+      "end": 24.833333333333332,
+      "source": "http://www.inaturalist.org/observations/163265"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 24.817,
+    "end": 26.044,
+    "narration": "獲物を取られて逃げる。",
+    "subtitle": "獲物を取られて逃げる。",
+    "kana": "エモノオ'/ト'ラレテ/ニゲ'ル",
+    "purpose": "特大テロップ1",
+    "references": [
+     "steal",
+     "pbs"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_17",
+      "zoom": [
+       1.5,
+       1.7
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "獲物を取られて逃げる",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 185
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 24.833333333333332,
+      "end": 26.733333333333334,
+      "source": "https://www.inaturalist.org/observations/335219786"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 26.744,
+    "end": 31.107,
+    "narration": "せっかく仕留めた獲物も、ライオンやハイエナが来ると、ほとんど戦わずに譲ります。",
+    "subtitle": "せっかく仕留めた獲物も、ライオンやハイエナが来ると、ほとんど戦わずに譲ります。",
+    "kana": "セッカク'/_シトメ'タ/エモノモ'、ライオンヤ'/ハイエナガ'/ク'ルト、ホト'ンド/タタカワズニ'/ユズリマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "steal",
+     "pbs"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_39",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 26.733333333333334,
+      "end": 28.0,
+      "source": "https://www.inaturalist.org/observations/277532626"
+     },
+     {
+      "kind": "gfx",
+      "name": "ctsteal",
+      "at": 1.27,
+      "start": 28.0,
+      "end": 31.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 31.287,
+    "end": 34.529,
+    "narration": "からだが細くて戦いに向かないとはいえ、見事な腰抜けです。",
+    "subtitle": "体が細くて戦いに向かないとはいえ、見事な腰抜けです。",
+    "kana": "カラ'ダガ/ホソ'_クテ/タタカイニ'/ムカナイトワ'/イ'エ、ミ'ゴトナ/コシヌケデ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "pbs"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_108",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.4,
+       0.35
+      ],
+      "start": 31.3,
+      "end": 33.1,
+      "source": "https://www.inaturalist.org/observations/231746347"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_180698",
+      "ss": 14,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.8,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "腰抜け",
+        "at": 0.3,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 170
+       }
+      ],
+      "start": 33.1,
+      "end": 34.86666666666667,
+      "source": "https://pixabay.com/videos/id-180698/"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 34.879,
+    "end": 39.135,
+    "narration": "タンザニアの調査では、仕留めた獲物を、10回に1回ほど横取りされていました。",
+    "subtitle": "タンザニアの調査では、仕留めた獲物を、10回に1回ほど横取りされていました。",
+    "kana": "タンザニアノ'/チョ'オサデワ、_シトメ'タ/エモノオ'、ジュッ'カイニ/イッカイホド'/ヨコドリ'/サレテ'/イマ'_シタ",
+    "purpose": "短所2",
+    "references": [
+     "steal",
+     "ng"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "ctten",
+      "start": 34.86666666666667,
+      "end": 38.0,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_154",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.7,
+       0.45
+      ],
+      "at": 3.11,
+      "start": 38.0,
+      "end": 39.3,
+      "source": "https://www.inaturalist.org/observations/256266121"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 39.315,
+    "end": 42.942,
+    "narration": "自分のめしを取られて引き下がるとは、負け犬根性が染み付いています。",
+    "subtitle": "自分の飯を取られて引き下がるとは、負け犬根性が染み付いています。",
+    "kana": "ジブンノ'/メシ'オ/ト'ラレテ/_ヒキサガ'ルトワ、マケイヌコ'ンジョオガ/シミツ'イテ/イマ'_ス",
+    "purpose": "悪口2",
+    "references": [
+     "steal"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_337903",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 39.3,
+      "end": 41.3,
+      "source": "https://pixabay.com/videos/id-337903/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_42",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.35,
+       0.45
+      ],
+      "at": 1.99,
+      "start": 41.3,
+      "end": 43.3,
+      "source": "https://www.inaturalist.org/observations/277532626"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 43.292,
+    "end": 47.644,
+    "narration": "しかも、獲物を追いかけるのは多くが300メートル未満で、長くは走りません。",
+    "subtitle": "しかも、獲物を追いかけるのは多くが300メートル未満で、長くは走りません。",
+    "kana": "_シカ'モ、エモノオ'/オイカケ'ル/ノワ'/オ'オクガ/サンビャクメエトルミ'マンデ、ナガ'クワ/ハシリマセ'ン",
+    "purpose": "短所3",
+    "references": [
+     "heat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_119527",
+      "ss": 12,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 43.3,
+      "end": 45.56666666666667,
+      "source": "https://pixabay.com/videos/id-119527/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_91079",
+      "ss": 3,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.27,
+      "start": 45.56666666666667,
+      "end": 47.833333333333336,
+      "source": "https://pixabay.com/videos/id-91079/"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 47.824,
+    "end": 50.139,
+    "narration": "スタートだけ立派で、スタミナがお粗末です。",
+    "subtitle": "スタートだけ立派で、スタミナがお粗末です。",
+    "kana": "_スタアトダケ'/リッパデ'、_スタミナガ'/オソ'マツデ_ス",
+    "purpose": "悪口3",
+    "references": [
+     "heat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_116",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.65,
+       0.6
+      ],
+      "start": 47.833333333333336,
+      "end": 49.166666666666664,
+      "source": "https://www.inaturalist.org/observations/233191223"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_120",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 1.33,
+      "start": 49.166666666666664,
+      "end": 50.5,
+      "source": "https://www.inaturalist.org/observations/249233971"
+     }
+    ]
+   },
+   {
+    "id": "m13a",
+    "start": 50.489,
+    "end": 56.057,
+    "narration": "捕った獲物もすぐには食べず、まずひと休みすることがあります。狩りのあとに2時間休んだ例もあります。",
+    "subtitle": "捕った獲物もすぐには食べず、まずひと休みすることがあります。狩りの後に2時間休んだ例もあります。",
+    "kana": "ト'ッタ/エモノモ'/ス'グニワ/タベ'ズ、マ'ズ/_ヒト'ヤスミ/スル'/コト'ガ/アリマ'_ス、カ'リノ/ア'トニ/ニジ'カン/ヤス'ンダ/レ'エモ/アリマ'_ス",
+    "purpose": "短所5",
+    "references": [
+     "heat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_154",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.7,
+       0.45
+      ],
+      "start": 50.5,
+      "end": 51.733333333333334,
+      "source": "https://www.inaturalist.org/observations/256266121"
+     },
+     {
+      "kind": "gfx",
+      "name": "ctwait",
+      "at": 1.26,
+      "start": 51.733333333333334,
+      "end": 54.166666666666664,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "gfx",
+      "name": "ctnap",
+      "at": 3.68,
+      "start": 54.166666666666664,
+      "end": 56.233333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13b",
+    "start": 56.237,
+    "end": 59.138,
+    "narration": "そのあいだに敵が来たら台無しで、要領が悪すぎます。",
+    "subtitle": "その間に敵が来たら台無しで、要領が悪すぎます。",
+    "kana": "ソノ'/アイダニ'/テキガ'/キ'タラ/ダイナシデ'、ヨオリョ'オガ/ワルスギマ'_ス",
+    "purpose": "悪口5",
+    "references": [
+     "steal",
+     "heat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_27",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 56.233333333333334,
+      "end": 57.86666666666667,
+      "source": "https://www.inaturalist.org/observations/322346042"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_81785",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.63,
+      "start": 57.86666666666667,
+      "end": 59.5,
+      "source": "https://pixabay.com/videos/id-81785/"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 59.488,
+    "end": 64.512,
+    "narration": "さらに動物園では、怖がりなチーターを落ち着かせるため、意外な相棒を付けることがあります。",
+    "subtitle": "さらに動物園では、怖がりなチーターを落ち着かせるため、意外な相棒を付けることがあります。",
+    "kana": "サ'ラニ/ドオブツ'エンデワ、コワガリ'ナ/チ'イタアオ/オ_チツカセル'/タメ'、イガイナ'/アイボオオ'/_ツケ'ル/コト'ガ/アリマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "dog"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_337903",
+      "ss": 6,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 59.5,
+      "end": 61.266666666666666,
+      "source": "https://pixabay.com/videos/id-337903/"
+     },
+     {
+      "kind": "gfx",
+      "name": "ctdog",
+      "at": 1.77,
+      "start": 61.266666666666666,
+      "end": 64.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 64.692,
+    "end": 65.951,
+    "narration": "犬に付き添ってもらう。",
+    "subtitle": "犬に付き添ってもらう。",
+    "kana": "イヌ'ニ/_ツキソ'ッテ/モラウ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "dog"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_51",
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.25
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "犬に付き添ってもらう",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 175
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 64.7,
+      "end": 66.66666666666667,
+      "source": "https://www.inaturalist.org/observations/295043279"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 66.651,
+    "end": 70.075,
+    "narration": "ネコのなかまが犬を見て安心するとは、プライドのかけらもありません。",
+    "subtitle": "ネコの仲間が犬を見て安心するとは、プライドのかけらもありません。",
+    "kana": "ネ'コノ/ナカマガ'/イヌ'オ/ミ'テ/アンシン'/スルトワ'、プライドノ'/カケラモアリマセ'ン",
+    "purpose": "悪口4",
+    "references": [
+     "dog"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "ctleash",
+      "start": 66.66666666666667,
+      "end": 69.0,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_202278",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.34,
+      "start": 69.0,
+      "end": 70.43333333333334,
+      "source": "https://pixabay.com/videos/id-202278/"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 70.425,
+    "end": 74.777,
+    "narration": "時速100キロ前後も出せるのに、捕まえた獲物は、敵が来ればあっさり譲ります。",
+    "subtitle": "時速100キロ前後も出せるのに、捕まえた獲物は、敵が来ればあっさり譲ります。",
+    "kana": "ジソ_ク'/ヒャッ'キロゼンゴモ/ダセ'ルノニ、_ツカマエタ'/エモノワ'、テキガ'/ク'レバ/アッサ'リ/ユズリマ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "nz",
+     "steal"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_80680",
+      "ss": 25,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 70.43333333333334,
+      "end": 72.7,
+      "source": "https://pixabay.com/videos/id-80680/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_17",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 2.28,
+      "start": 72.7,
+      "end": 74.96666666666667,
+      "source": "https://www.inaturalist.org/observations/335219786"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 74.977,
+    "end": 78.539,
+    "narration": "スパイクのようなつめも、横取り相手とのケンカではほぼ出番なしです。",
+    "subtitle": "スパイクのような爪も、横取り相手とのケンカではほぼ出番なしです。",
+    "kana": "_スパ'イクノ/ヨ'オナ/ツメ'モ、ヨコドリア'イテトノ/ケンカデワ'/ホ'ボ/デバ'ン/ナ'シデ_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "pbs",
+     "steal"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_149",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "start": 74.96666666666667,
+      "end": 76.86666666666666,
+      "source": "https://www.inaturalist.org/observations/256179765"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_103",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.88,
+      "start": 76.86666666666666,
+      "end": 78.73333333333333,
+      "source": "https://www.inaturalist.org/observations/154740072"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 78.739,
+    "end": 82.462,
+    "narration": "急な方向転換は得意なのに、情けない性格だけは変わりません。",
+    "subtitle": "急な方向転換は得意なのに、情けない性格だけは変わりません。",
+    "kana": "キュウナ'/ホオコオテ'ンカンワ/トク'イナノニ、ナサケナ'イ/セエカクダケワ'/カワリマセ'ン",
+    "purpose": "たたみかけ3",
+    "references": [
+     "agile"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_249452",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 78.73333333333333,
+      "end": 80.76666666666667,
+      "source": "https://pixabay.com/videos/id-249452/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_26",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "at": 2.04,
+      "start": 80.76666666666667,
+      "end": 82.66666666666667,
+      "source": "https://www.inaturalist.org/observations/322346042"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 82.662,
+    "end": 86.801,
+    "narration": "よりによって地上最速の動物が、動物園で犬に頼ることまであります。",
+    "subtitle": "よりによって地上最速の動物が、動物園で犬に頼ることまであります。",
+    "kana": "ヨリ'ニヨッテ/チジョオサ'イソクノ/ドオブツガ'、ドオブツ'エンデ/イヌ'ニ/タヨ'ル/コト'マデ/アリマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "nz",
+     "dog"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_180698",
+      "ss": 24,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 82.66666666666667,
+      "end": 84.96666666666667,
+      "source": "https://pixabay.com/videos/id-180698/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_51",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.25
+      ],
+      "at": 2.29,
+      "start": 84.96666666666667,
+      "end": 87.26666666666667,
+      "source": "https://www.inaturalist.org/observations/295043279"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 87.251,
+    "end": 91.539,
+    "narration": "それが、めしは取られ、犬には頼る、泣き顔がよく似合う弱虫、",
+    "subtitle": "それが、飯は取られ、犬には頼る、泣き顔がよく似合う弱虫、",
+    "kana": "ソレガ'、メシ'ワ/ト'ラレ、イヌ'ニワ/タヨ'ル、ナキガオガ'/ヨ'ク/ニア'ウ/ヨワ'ムシ",
+    "purpose": "締め",
+    "references": [
+     "steal",
+     "dog",
+     "tear"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_134362",
+      "ss": 17,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 87.26666666666667,
+      "end": 89.83333333333333,
+      "source": "https://pixabay.com/videos/id-134362/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_116",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.65,
+       0.6
+      ],
+      "at": 2.58,
+      "start": 89.83333333333333,
+      "end": 91.93333333333334,
+      "source": "https://www.inaturalist.org/observations/233191223"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 91.939,
+    "end": 92.845,
+    "narration": "チーターです。",
+    "subtitle": "チーターです。",
+    "kana": "チ'イタアデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_29",
+      "zoom": [
+       1.3,
+       1.4
+      ],
+      "focus": [
+       0.47,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "チーターです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 235
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 91.93333333333334,
+      "end": 94.23333333333333,
+      "source": "https://www.inaturalist.org/observations/104758896"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 29.53,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.456,
+    "narration": "チーターの鳴き声が、弱そうすぎる。",
+    "subtitle": "チーターの鳴き声が弱そうすぎる。",
+    "kana": "チ'イタアノ/ナキゴ'エガ、ヨワ'ソオ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_29",
+      "zoom": [
+       1.2,
+       1.28
+      ],
+      "focus": [
+       0.47,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "チーターの鳴き声が",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "弱そうすぎる",
+        "x": 0.5,
+        "y": 0.8099999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.3666666666666667,
+      "source": "https://www.inaturalist.org/observations/104758896"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.356,
+    "end": 7.068,
+    "narration": "この目つきのするどい生き物はチーターで、ライオンと同じネコのなかまです。",
+    "subtitle": "この目つきの鋭い生き物はチーターで、ライオンと同じネコの仲間です。",
+    "kana": "コノ'/メ'_ツキノ/スルド'イ/イキ'モノワ/チ'イタアデ、ライオント'/オナジ'/ネ'コノ/ナカマデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "nz"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_337903",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 3.3666666666666667,
+      "end": 5.3,
+      "source": "https://pixabay.com/videos/id-337903/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_9",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.52,
+       0.35
+      ],
+      "at": 1.95,
+      "start": 5.3,
+      "end": 7.233333333333333,
+      "source": "https://www.inaturalist.org/observations/264485960"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.248,
+    "end": 11.301,
+    "narration": "さぞ恐ろしい声で吠えるのかと思えば、のどのほねの作りのせいで吠えられません。",
+    "subtitle": "さぞ恐ろしい声で吠えるのかと思えば、のどの骨の作りのせいで吠えられません。",
+    "kana": "サ'ゾ/オソロシ'イ/コ'エデ/ホエ'ル/ノカト'/オモ'エバ、ノ'ドノ/ホネ'ノ/_ツクリ'ノ/セ'イデ/ホエラレマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "nz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_26",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 7.233333333333333,
+      "end": 8.833333333333334,
+      "source": "https://www.inaturalist.org/observations/322346042"
+     },
+     {
+      "kind": "gfx",
+      "name": "ctthro",
+      "at": 1.6,
+      "start": 8.833333333333334,
+      "end": 11.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 11.701,
+    "end": 12.736,
+    "narration": "小鳥みたいに鳴く。",
+    "subtitle": "小鳥みたいに鳴く。",
+    "kana": "コトリミ'タイニ/ナク'",
+    "purpose": "特大テロップ",
+    "references": [
+     "pbs",
+     "nz"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_51",
+      "zoom": [
+       1.1,
+       1.18
+      ],
+      "focus": [
+       0.43,
+       0.3
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "小鳥みたいに鳴く",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 130
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 11.7,
+      "end": 13.433333333333334,
+      "source": "https://www.inaturalist.org/observations/295043279"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 13.436,
+    "end": 16.86,
+    "narration": "チャープと呼ばれる声で、なかまとやり取りする時にピヨッと鳴きます。",
+    "subtitle": "チャープと呼ばれる声で、仲間とやり取りする時にピヨッと鳴きます。",
+    "kana": "チャ'ア_プト/ヨバレル'/コ'エデ、ナカマト'/ヤリ'トリ/スル'/トキ'ニ/ピ'ヨット/ナキマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "pbs",
+     "nz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "ctchirp",
+      "start": 13.433333333333334,
+      "end": 15.966666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_108",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.35,
+       0.35
+      ],
+      "at": 2.52,
+      "start": 15.966666666666667,
+      "end": 17.033333333333335,
+      "source": "https://www.inaturalist.org/observations/231746347"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 17.04,
+    "end": 19.44,
+    "narration": "その顔でその声とは、迫力がゼロです。",
+    "subtitle": "その顔でその声とは、迫力がゼロです。",
+    "kana": "ソノ'/カオデ'/ソノ'/コ'エトワ、ハクリョクガ'/ゼ'ロデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "pbs"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_149",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.12,
+       0.35
+      ],
+      "start": 17.033333333333335,
+      "end": 18.4,
+      "source": "https://www.inaturalist.org/observations/256179765"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_120",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.62,
+       0.4
+      ],
+      "at": 1.35,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "迫力ゼロ",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.15,
+        "size": 140
+       }
+      ],
+      "start": 18.4,
+      "end": 19.733333333333334,
+      "source": "https://www.inaturalist.org/observations/249233971"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 19.74,
+    "end": 22.951,
+    "narration": "おまけに、家のネコのようにゴロゴロと、のどまで鳴らします。",
+    "subtitle": "おまけに、家のネコのようにゴロゴロと、のどまで鳴らします。",
+    "kana": "オマケニ'、イエ'ノ/ネ'コノ/ヨ'オニ/ゴ'ロゴロト、ノ'ドマデ/ナラシマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "nz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "ctpurr",
+      "start": 19.733333333333334,
+      "end": 21.933333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_81785",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.18,
+      "start": 21.933333333333334,
+      "end": 23.266666666666666,
+      "source": "https://pixabay.com/videos/id-81785/"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 23.251,
+    "end": 27.123,
+    "narration": "それが、猛獣の顔をしてピヨピヨ鳴く、声だけ小鳥のデカいネコ、",
+    "subtitle": "それが、猛獣の顔をしてピヨピヨ鳴く、声だけ小鳥のデカいネコ、",
+    "kana": "ソレガ'、モオジュウノ'/カオオ'/_シテ'/ピ'ヨピヨ/ナク'、コエダケ'/コトリノ'/デカ'イ/ネ'コ",
+    "purpose": "締め",
+    "references": [
+     "pbs",
+     "nz"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_119527",
+      "ss": 8,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "start": 23.266666666666666,
+      "end": 25.333333333333332,
+      "source": "https://pixabay.com/videos/id-119527/"
+     },
+     {
+      "kind": "photo",
+      "asset": "ct_151",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.3
+      ],
+      "at": 2.09,
+      "start": 25.333333333333332,
+      "end": 27.433333333333334,
+      "source": "https://www.inaturalist.org/observations/256179765"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 27.423,
+    "end": 28.329,
+    "narration": "チーターです。",
+    "subtitle": "チーターです。",
+    "kana": "チ'イタアデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "ct_29",
+      "zoom": [
+       1.3,
+       1.4
+      ],
+      "focus": [
+       0.47,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "チーターです",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 160
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 27.433333333333334,
+      "end": 29.533333333333335,
+      "source": "https://www.inaturalist.org/observations/104758896"
+     }
+    ]
+   }
+  ]
+ }
+}

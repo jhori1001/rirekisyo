@@ -1,0 +1,350 @@
+{
+ "footage": {
+  "gv_136771": {
+   "file": "gv_136771.mp4",
+   "kind": "video",
+   "author": "素君",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-136771/",
+   "title": "panda, giant panda, rare animals",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://cdn.pixabay.com/video/2022/10/27/136771-764934451_large.mp4",
+   "sha1": "bb4815e832ab98d199a0897319e4274ad2d80ac1"
+  },
+  "gv_137015": {
+   "file": "gv_137015.mp4",
+   "kind": "video",
+   "author": "素君",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-137015/",
+   "title": "giant panda, panda, bamboo",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://cdn.pixabay.com/video/2022/10/29/137015-765458070_large.mp4",
+   "sha1": "ace0630d965c57fa358e082ad4bec362dd48ef92"
+  },
+  "gv_81457": {
+   "file": "gv_81457.mp4",
+   "kind": "video",
+   "author": "mds524680",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-81457/",
+   "title": "giant panda, panda bear, animal",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://cdn.pixabay.com/video/2021/07/14/81457-576317119_medium.mp4",
+   "sha1": "7e5779060d14d136b1e65a824eb9ff2e59a45ed8"
+  },
+  "pn_101": {
+   "file": "pn_101.jpeg",
+   "kind": "photo",
+   "author": "Huey",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/250267262",
+   "title": "Ailuropoda melanoleuca obs 250267262",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447556493/original.jpeg",
+   "sha1": "68be2784af8796f9bae1eb2cc63db4ebc9260cd6"
+  },
+  "pn_102": {
+   "file": "pn_102.jpeg",
+   "kind": "photo",
+   "author": "Bob",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/244739060",
+   "title": "Ailuropoda melanoleuca obs 244739060",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436603840/original.jpeg",
+   "sha1": "1011f7009a201898c46f2cdda8b03003c41207a6"
+  },
+  "pn_103": {
+   "file": "pn_103.jpg",
+   "kind": "photo",
+   "author": "Julien Lepage",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/239818398",
+   "title": "Ailuropoda melanoleuca obs 239818398",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427172499/original.jpg",
+   "sha1": "d4a05b3881b3952ad141766b36bb18d65b0d2a29"
+  },
+  "pn_104": {
+   "file": "pn_104.jpg",
+   "kind": "photo",
+   "author": "Julien Lepage",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/239818398",
+   "title": "Ailuropoda melanoleuca obs 239818398",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427172536/original.jpg",
+   "sha1": "98c7465e3e670c3e5813785fe5839c152f009fe1"
+  },
+  "pn_105": {
+   "file": "pn_105.jpg",
+   "kind": "photo",
+   "author": "Julien Lepage",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/239818398",
+   "title": "Ailuropoda melanoleuca obs 239818398",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427172607/original.jpg",
+   "sha1": "10c594d191244db3757f46731b197fb6204bd23d"
+  },
+  "pn_107": {
+   "file": "pn_107.jpg",
+   "kind": "photo",
+   "author": "Julien Lepage",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/239818398",
+   "title": "Ailuropoda melanoleuca obs 239818398",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427172599/original.jpg",
+   "sha1": "df4b2e9b555bba8ce59eba5762f4688b010e3e9d"
+  },
+  "pn_108": {
+   "file": "pn_108.jpg",
+   "kind": "photo",
+   "author": "Julien Lepage",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/239818398",
+   "title": "Ailuropoda melanoleuca obs 239818398",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427172644/original.jpg",
+   "sha1": "3e869aed1a0c2aa32078a59cbbb6c7a4095dc3e4"
+  },
+  "pn_110": {
+   "file": "pn_110.jpg",
+   "kind": "photo",
+   "author": "Jay Pruett",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/197106175",
+   "title": "Ailuropoda melanoleuca obs 197106175",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347071436/original.jpg",
+   "sha1": "fd368e4dfe0ee1ec9e8d16cecebf2decdd8edf8c"
+  },
+  "pn_111": {
+   "file": "pn_111.jpg",
+   "kind": "photo",
+   "author": "Jay Pruett",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/197106114",
+   "title": "Ailuropoda melanoleuca obs 197106114",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347071325/original.jpg",
+   "sha1": "f24a3228d6e9955f95f58be6be559a8833329ea2"
+  },
+  "pn_112": {
+   "file": "pn_112.jpg",
+   "kind": "photo",
+   "author": "Jay Pruett",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/197106034",
+   "title": "Ailuropoda melanoleuca obs 197106034",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347071239/original.jpg",
+   "sha1": "2cd46fc549e74ca23b756246850e532de15b72ae"
+  },
+  "pn_113": {
+   "file": "pn_113.jpg",
+   "kind": "photo",
+   "author": "Jay Pruett",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/197105964",
+   "title": "Ailuropoda melanoleuca obs 197105964",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347071046/original.jpg",
+   "sha1": "02d7a04460b9cba0f9837c49cb4527979b36164e"
+  },
+  "pn_116": {
+   "file": "pn_116.jpg",
+   "kind": "photo",
+   "author": "Matthew Inabinett",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/176676090",
+   "title": "Ailuropoda melanoleuca obs 176676090",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/307189225/original.jpg",
+   "sha1": "66051024f5187f0e26938396e49ae4bae08cdf46"
+  },
+  "pn_3": {
+   "file": "pn_3.jpeg",
+   "kind": "photo",
+   "author": "James Eaton",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/199176824",
+   "title": "Ailuropoda melanoleuca qinlingensis obs 199176824",
+   "species": "Ailuropoda melanoleuca qinlingensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351209016/original.jpeg",
+   "sha1": "69b047fd73ca296f972254dcdaebb60a07b78d18"
+  },
+  "pn_30": {
+   "file": "pn_30.jpg",
+   "kind": "photo",
+   "author": "Matthew Inabinett",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/370542903",
+   "title": "Ailuropoda melanoleuca obs 370542903",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/676922966/original.jpg",
+   "sha1": "8d734773b16f3882799a1c3e06575cfdf4a8a9fc"
+  },
+  "pn_31": {
+   "file": "pn_31.jpg",
+   "kind": "photo",
+   "author": "Matthew Inabinett",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/370542903",
+   "title": "Ailuropoda melanoleuca obs 370542903",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/676923131/original.jpg",
+   "sha1": "c22a7aaf245e48af54d4b9f11c3c465ca7e22919"
+  },
+  "pn_44": {
+   "file": "pn_44.jpg",
+   "kind": "photo",
+   "author": "Collier Sparks",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/309831990",
+   "title": "Ailuropoda melanoleuca obs 309831990",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559120351/original.jpg",
+   "sha1": "042ed82575e5ba1709e9273f4933ba975c3f231b"
+  },
+  "pn_50": {
+   "file": "pn_50.jpg",
+   "kind": "photo",
+   "author": "steve b",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/290623791",
+   "title": "Ailuropoda melanoleuca obs 290623791",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522833935/original.jpg",
+   "sha1": "cc2c1ba9544c399d4f484457defd80c61cb92c74"
+  },
+  "pn_51": {
+   "file": "pn_51.jpg",
+   "kind": "photo",
+   "author": "steve b",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/290623791",
+   "title": "Ailuropoda melanoleuca obs 290623791",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522833904/original.jpg",
+   "sha1": "6a61b210531758eda483ffdb88ca9758f8d82cee"
+  },
+  "pn_53": {
+   "file": "pn_53.jpg",
+   "kind": "photo",
+   "author": "steve b",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/290623790",
+   "title": "Ailuropoda melanoleuca obs 290623790",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522833623/original.jpg",
+   "sha1": "7b27615a9ed1e5f45ffa709b64ba270ce9f361a5"
+  },
+  "pn_54": {
+   "file": "pn_54.jpg",
+   "kind": "photo",
+   "author": "steve b",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/290623789",
+   "title": "Ailuropoda melanoleuca obs 290623789",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522833527/original.jpg",
+   "sha1": "76ef1ad32248340e5ca2b51baedb2a7e23c7e80f"
+  },
+  "pn_55": {
+   "file": "pn_55.jpg",
+   "kind": "photo",
+   "author": "steve b",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/290623789",
+   "title": "Ailuropoda melanoleuca obs 290623789",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522833701/original.jpg",
+   "sha1": "3c3bf9641732a5f8b7bc1916c3ba3f89dd2251fb"
+  },
+  "pn_56": {
+   "file": "pn_56.jpg",
+   "kind": "photo",
+   "author": "steve b",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/290623789",
+   "title": "Ailuropoda melanoleuca obs 290623789",
+   "species": "Ailuropoda melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522833849/original.jpg",
+   "sha1": "62ff507f43c415c203bc0d7d7ca61e98a3e73207"
+  },
+  "pn_93": {
+   "file": "pn_93.jpeg",
+   "kind": "photo",
+   "author": "Bren Zo",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/256689164",
+   "title": "Ailuropoda melanoleuca melanoleuca obs 256689164",
+   "species": "Ailuropoda melanoleuca melanoleuca",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460279118/original.jpeg",
+   "sha1": "cd6bcb6bee7ed45011a7a5bddab0869af70ec02c"
+  }
+ },
+ "audio": {
+  "narration": {
+   "credit": "VOICEVOX:青山龍星",
+   "terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+   "note": "個人利用はクレジット表記で商用可。企業が関わる場合は「ななはぴ」への事前確認が必要"
+  },
+  "bgm": {
+   "file": "Shake.mp3",
+   "title": "Shake",
+   "author": "Anno Domini Beats",
+   "start": 18.93,
+   "source_url": "https://www.youtube.com/watch?v=y-kREhscl-I",
+   "terms_url": "https://studio.youtube.com/",
+   "license": "YouTube オーディオ ライブラリのライセンス(帰属表示不要・収益化動画を含むあらゆる動画で使用可。曲ファイル単体の配布は禁止)",
+   "checked": "ライセンス画面のスクリーンショットをユーザーが確認"
+  },
+  "sfx": {
+   "synth": "factory/audio.py による自作合成音",
+   "provided": {
+    "impact": {
+     "file": "impact.mp3",
+     "gain": 2.2,
+     "title": "衝撃音",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)"
+    }
+   }
+  }
+ },
+ "graphics": "factory/graphics.html による自作図解。国境線は Natural Earth(パブリックドメイン)",
+ "fonts": "Noto Sans JP / Dela Gothic One (SIL OFL 1.1)"
+}

@@ -1,0 +1,98 @@
+{
+ "pid": "033_panda",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "033_panda-main",
+   "type": "regularVideo",
+   "title": "パンダの食生活が間違いすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/033_panda/main.mp4",
+    "bytes": 38124518,
+    "sha256": "1851d5496436623de0ee1d25f6d3c9e5ef102c8dcc472c0fd4f0216c8541a759"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/033_panda/thumbnail_01.png",
+    "bytes": 1285548,
+    "sha256": "de711d84848a3c0c357f33a3e0282d1d04424ba8f9cedded2b245d0c4099492a"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/033_panda/description.txt",
+   "description": "竹を噛み砕くアゴに、親指のような骨。竹を食べるために生まれたようなパンダ。\nところが、食べた竹の約17%しか消化できず、寝ている間までウンコをしています。\n\n※1日に食べる量や回数は、季節や個体、資料によって差があります。腸の長さの図はイメージです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#パンダ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "パンダ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "033_panda-shorts",
+   "type": "short",
+   "title": "パンダのおしっこがおかしすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/033_panda/shorts.mp4",
+    "bytes": 12780489,
+    "sha256": "4fe889fd66c32f0aa4d9b77c97c416326f622ca4a27d3f463f5348ba0e37ca58"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/033_panda/description_shorts.txt",
+   "description": "オスのパンダは、匂いを高い所に残すために逆立ちでおしっこをすることがあります。\n\n※高さが体の大きさを伝えるというのは、研究にもとづく考え方です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#パンダ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "パンダ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "033_panda-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/033_panda/shorts.mp4",
+    "bytes": 12780489,
+    "sha256": "4fe889fd66c32f0aa4d9b77c97c416326f622ca4a27d3f463f5348ba0e37ca58"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/033_panda/cover_shorts.png",
+    "bytes": 2731217,
+    "sha256": "54838a7678c0a099ef86c72b4c47f3559e8191dd8eecdc82cc7e0d56dfcb9124"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/033_panda/caption_sns.txt",
+   "caption": "パンダのおしっこがおかしすぎる\n\nオスのパンダは、匂いを高い所に残すために逆立ちでおしっこをすることがあります。\n\n※高さが体の大きさを伝えるというのは、研究にもとづく考え方です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#パンダ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "033_panda-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/033_panda/shorts.mp4",
+    "bytes": 12780489,
+    "sha256": "4fe889fd66c32f0aa4d9b77c97c416326f622ca4a27d3f463f5348ba0e37ca58"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/033_panda/cover_shorts.png",
+    "bytes": 2731217,
+    "sha256": "54838a7678c0a099ef86c72b4c47f3559e8191dd8eecdc82cc7e0d56dfcb9124"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/033_panda/caption_sns.txt",
+   "caption": "パンダのおしっこがおかしすぎる\n\nオスのパンダは、匂いを高い所に残すために逆立ちでおしっこをすることがあります。\n\n※高さが体の大きさを伝えるというのは、研究にもとづく考え方です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#パンダ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

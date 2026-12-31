@@ -1,0 +1,98 @@
+{
+ "pid": "037_fox",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "037_fox-main",
+   "type": "regularVideo",
+   "title": "キツネのおしっこが多すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/037_fox/main.mp4",
+    "bytes": 42360732,
+    "sha256": "f3da0f6587d11c3a6b81408f8fb9ce073c78cbb604f81859969a8868b5542ec3"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/037_fox/thumbnail_01.png",
+    "bytes": 1310472,
+    "sha256": "4ab08caaeb7681f309c2db2ce012348420125dd467bd7a9fa7f54d6d082dc2ce"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/037_fox/description.txt",
+   "description": "雪の下のネズミの音まで聞き取る、狩りの名人キツネ。\nところが、食べる所のない残り物におしっこをかけて回り、多い時は1時間に70回。時には靴の上に、もっとひどい物を残します。\n\n※紹介しているのは、日本にもいるアカギツネです。おしっこは「ここに食べ物はない」という印だと考えられています。野生のキツネには触らず、餌も与えないでください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#キツネ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "キツネ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "037_fox-shorts",
+   "type": "short",
+   "title": "キツネの靴泥棒がひどすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/037_fox/shorts.mp4",
+    "bytes": 11793726,
+    "sha256": "ef3bc853839353a25daba7bfeff260052f6a528d132eb7d7da889ae81c1c28c3"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/037_fox/description_shorts.txt",
+   "description": "2020年、ドイツのベルリンで消えた靴を追うと、犯人はキツネでした。集めた靴は100個以上。2009年にも別の町で同じような事件が起きています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#キツネ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "キツネ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "037_fox-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/037_fox/shorts.mp4",
+    "bytes": 11793726,
+    "sha256": "ef3bc853839353a25daba7bfeff260052f6a528d132eb7d7da889ae81c1c28c3"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/037_fox/cover_shorts.png",
+    "bytes": 3398940,
+    "sha256": "31b13780c3004f3c867dc82e23d8f0dc6730afc058b8723473c2e3440b7d2310"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/037_fox/caption_sns.txt",
+   "caption": "キツネの靴泥棒がひどすぎる\n\n2020年、ドイツのベルリンで消えた靴を追うと、犯人はキツネでした。集めた靴は100個以上。2009年にも別の町で同じような事件が起きています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#キツネ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "037_fox-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/037_fox/shorts.mp4",
+    "bytes": 11793726,
+    "sha256": "ef3bc853839353a25daba7bfeff260052f6a528d132eb7d7da889ae81c1c28c3"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/037_fox/cover_shorts.png",
+    "bytes": 3398940,
+    "sha256": "31b13780c3004f3c867dc82e23d8f0dc6730afc058b8723473c2e3440b7d2310"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/037_fox/caption_sns.txt",
+   "caption": "キツネの靴泥棒がひどすぎる\n\n2020年、ドイツのベルリンで消えた靴を追うと、犯人はキツネでした。集めた靴は100個以上。2009年にも別の町で同じような事件が起きています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#キツネ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

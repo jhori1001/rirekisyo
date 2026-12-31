@@ -1,0 +1,1670 @@
+{
+ "main": {
+  "duration": 94.52,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.029,
+    "narration": "サイの突進が、雑すぎる。",
+    "subtitle": "サイの突進が雑すぎる。",
+    "kana": "サ'イノ/トッシンガ'、ザ_ツ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_83",
+      "zoom": [
+       1.25,
+       1.32
+      ],
+      "focus": [
+       0.4,
+       0.49
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "サイの",
+        "x": 0.5,
+        "y": 0.68,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "突進が雑すぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 220,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.933333333333333,
+      "source": "https://www.inaturalist.org/observations/334757873"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.929,
+    "end": 7.399,
+    "narration": "この鼻から凶器が生えた生き物はサイと言い、シロサイの体重は2トン前後にもなります。",
+    "subtitle": "この鼻から凶器が生えた生き物はサイと言い、シロサイの体重は2トン前後にもなります。",
+    "kana": "コノ'/ハナカラ'/キョ'オキガ/ハエ'タ/イキ'モノワ/サ'イト/イイ'、シロ'サイノ/タイジュウワ'/ニ'トンゼンゴニモ/ナリマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "white"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_49",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 2.933333333333333,
+      "end": 4.866666666666666,
+      "source": "https://www.inaturalist.org/observations/200407948"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_85697",
+      "ss": 1,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.95,
+      "start": 4.866666666666666,
+      "end": 6.266666666666667,
+      "source": "https://pixabay.com/videos/id-85697/"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_55",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 3.35,
+      "start": 6.266666666666667,
+      "end": 7.566666666666666,
+      "source": "https://www.inaturalist.org/observations/334761178"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 7.579,
+    "end": 11.888,
+    "narration": "重いくせに足も速く、なかまのクロサイは時速55キロで走った記録もあります。",
+    "subtitle": "重いくせに足も速く、仲間のクロサイは時速55キロで走った記録もあります。",
+    "kana": "オモイ'/_クセ'ニ/アシ'モ/ハヤ'ク、ナカマノ'/クロ'サイワ/ジソク'/ゴジュウ'/ゴ'キロデ/ハシ'ッタ/キロクモ'/アリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "black"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_619",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 7.566666666666666,
+      "end": 9.833333333333334,
+      "source": "https://www.inaturalist.org/observations/417948338"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_533",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 2.24,
+      "start": 9.833333333333334,
+      "end": 12.066666666666666,
+      "source": "https://www.inaturalist.org/observations/249706758"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 12.068,
+    "end": 15.972,
+    "narration": "自慢のつのはほねではなく、人間のつめや髪と同じ成分でできています。",
+    "subtitle": "自慢の角は骨ではなく、人間の爪や髪と同じ成分でできています。",
+    "kana": "ジマンノ'/ツノ'ワ/ホネ'デワナク、ニンゲンノ'/ツメ'ヤ/カミ'ト/オナジ'/セ'エブンデ/デキ'テ/イマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "horn"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "syhorn",
+      "start": 12.066666666666666,
+      "end": 14.933333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_41",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.65,
+       0.4
+      ],
+      "at": 2.86,
+      "start": 14.933333333333334,
+      "end": 16.166666666666668,
+      "source": "https://www.inaturalist.org/observations/44197823"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 16.152,
+    "end": 19.16,
+    "narration": "耳と鼻はするどく、周りの音やにおいには敏感です。",
+    "subtitle": "耳と鼻は鋭く、周りの音や匂いには敏感です。",
+    "kana": "ミミ'ト/ハナワ'/スルド'ク、マワリノ'/オト'ヤ/ニオ'イニワ/ビンカンデ'_ス",
+    "purpose": "長所",
+    "references": [
+     "white"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_306209",
+      "ss": 1,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 16.166666666666668,
+      "end": 17.733333333333334,
+      "source": "https://pixabay.com/videos/id-306209/"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_95",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "at": 1.59,
+      "start": 17.733333333333334,
+      "end": 19.333333333333332,
+      "source": "https://www.inaturalist.org/observations/339776729"
+     }
+    ]
+   },
+   {
+    "id": "m05b",
+    "start": 19.34,
+    "end": 22.561,
+    "narration": "泥を浴びるのも得意で、固まった泥で日焼けと虫を防ぎます。",
+    "subtitle": "泥を浴びるのも得意で、固まった泥で日焼けと虫を防ぎます。",
+    "kana": "ドロ'オ/アビル'/ノモ'/トク'イデ、カタマッタ'/ドロ'デ/ヒヤケト'/ムシオ'/_フセギマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "mud"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "symud",
+      "start": 19.333333333333332,
+      "end": 21.566666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_117",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.24,
+      "start": 21.566666666666666,
+      "end": 22.733333333333334,
+      "source": "https://www.inaturalist.org/observations/66523014"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 22.741,
+    "end": 26.848,
+    "narration": "そんな戦車のようなサイですが、時々、突っ込む相手を盛大に間違えます。",
+    "subtitle": "そんな戦車のようなサイですが、時々、突っ込む相手を盛大に間違えます。",
+    "kana": "ソンナ'/セ'ンシャノ/ヨ'オナ/サ'イデ_スガ、トキドキ'、ツッコ'ム/アイテ'オ/セエダイニ'/マチガエマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "kids"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_142964",
+      "ss": 1,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 22.733333333333334,
+      "end": 25.0,
+      "source": "https://pixabay.com/videos/id-142964/"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_16",
+      "zoom": [
+       1.15,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.25,
+      "start": 25.0,
+      "end": 27.233333333333334,
+      "source": "https://www.inaturalist.org/observations/266412158"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 27.248,
+    "end": 28.549,
+    "narration": "木や岩にケンカを売る。",
+    "subtitle": "木や岩にケンカを売る。",
+    "kana": "キ'ヤ/イワ'ニ/ケンカオ'/ウル'",
+    "purpose": "特大テロップ1",
+    "references": [
+     "kids"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_74",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "木や岩にケンカを売る",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 185
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 27.233333333333334,
+      "end": 29.233333333333334,
+      "source": "https://www.inaturalist.org/observations/264690461"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 29.249,
+    "end": 33.239,
+    "narration": "クロサイは目があまりよくなく、木や岩を敵と間違えて突撃することがあります。",
+    "subtitle": "クロサイは目があまりよくなく、木や岩を敵と間違えて突撃することがあります。",
+    "kana": "クロ'サイワ/メ'ガ/アマリ'/ヨ'クナク、キ'ヤ/イワ'オ/テ_キト'/マチガエ'テ/トツゲ_キ'/スル'/コト'ガ/アリマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "kids"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_619",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 29.233333333333334,
+      "end": 30.5,
+      "source": "https://www.inaturalist.org/observations/417948338"
+     },
+     {
+      "kind": "gfx",
+      "name": "sytree",
+      "at": 1.25,
+      "start": 30.5,
+      "end": 33.43333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 33.419,
+    "end": 36.117,
+    "narration": "相手は生えているだけなのに、言いがかりがひどすぎます。",
+    "subtitle": "相手は生えているだけなのに、言いがかりがひどすぎます。",
+    "kana": "アイテ'ワ/ハエ'テ/イルダケナ'ノニ、イイガカリガ'/ヒドスギマ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "kids"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_9",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 33.43333333333333,
+      "end": 34.93333333333333,
+      "source": "https://www.inaturalist.org/observations/330772156"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_92",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.52,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "言いがかり",
+        "at": 0.3,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 34.93333333333333,
+      "end": 36.46666666666667,
+      "source": "https://www.inaturalist.org/observations/185574162"
+     }
+    ]
+   },
+   {
+    "id": "m09a",
+    "start": 36.467,
+    "end": 41.193,
+    "narration": "クロサイは大きいオスで1.3トンほど。木から見れば、車が突っ込んで来るようなものです。",
+    "subtitle": "クロサイは大きいオスで1.3トンほど。木から見れば、車が突っ込んで来るようなものです。",
+    "kana": "クロ'サイワ/オオキ'イ/オス'デ/イ'ッテン/サントンホド'、キ'カラ/ミ'レバ、クルマガ'/ツッコ'ンデ/ク'ル/ヨ'オナ/モノ'デ_ス",
+    "purpose": "短所5",
+    "references": [
+     "black"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_572",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 36.46666666666667,
+      "end": 38.233333333333334,
+      "source": "https://www.inaturalist.org/observations/188189969"
+     },
+     {
+      "kind": "gfx",
+      "name": "sytruck",
+      "at": 1.77,
+      "start": 38.233333333333334,
+      "end": 41.36666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09b",
+    "start": 41.373,
+    "end": 44.765,
+    "narration": "なにも考えずに突っ込む、判断力が壊滅的な生き物です。",
+    "subtitle": "何も考えずに突っ込む、判断力が壊滅的な生き物です。",
+    "kana": "ナ'ニモ/カンガエズニ'/ツッコ'ム、ハンダンリョ'クガ/カイメツ'テキナ/イキ'モノデ_ス",
+    "purpose": "悪口5",
+    "references": [
+     "kids"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_122853",
+      "ss": 3,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：シロサイ",
+        "size": 40,
+        "x": 0.114,
+        "y": 0.075
+       }
+      ],
+      "start": 41.36666666666667,
+      "end": 43.233333333333334,
+      "source": "https://pixabay.com/videos/id-122853/"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_25",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1.87,
+      "start": 43.233333333333334,
+      "end": 45.1,
+      "source": "https://www.inaturalist.org/observations/153374865"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 45.115,
+    "end": 49.552,
+    "narration": "それだけでは足りないのか、シロアリのつかにまでクロサイが突っ込む姿が観察されています。",
+    "subtitle": "それだけでは足りないのか、シロアリの塚にまでクロサイが突っ込む姿が観察されています。",
+    "kana": "ソレダケデ'ワ/タリナイ'/ノカ'、シロアリノ'/_ツカ'ニマデ/クロ'サイガ/ツッコ'ム/ス'ガタガ/カンサ_ツ'/サレテ'/イマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "mound"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_581",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 45.1,
+      "end": 46.7,
+      "source": "https://www.inaturalist.org/observations/147763645"
+     },
+     {
+      "kind": "gfx",
+      "name": "symound",
+      "at": 1.57,
+      "start": 46.7,
+      "end": 49.733333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 49.732,
+    "end": 52.601,
+    "narration": "虫の家に本気を出す大人げのなさは、目に余ります。",
+    "subtitle": "虫の家に本気を出す大人げのなさは、目に余ります。",
+    "kana": "ムシノ'/イエ'ニ/ホンキオ'/ダ'ス/オトナゲノ'/ナ'サワ、メ'ニ/アマリマ'_ス",
+    "purpose": "悪口2",
+    "references": [
+     "mound"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_555",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.65,
+       0.55
+      ],
+      "start": 49.733333333333334,
+      "end": 51.333333333333336,
+      "source": "https://www.inaturalist.org/observations/332902566"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_85699",
+      "ss": 4,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.61,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：シロサイ",
+        "size": 40,
+        "x": 0.114,
+        "y": 0.075
+       }
+      ],
+      "start": 51.333333333333336,
+      "end": 52.96666666666667,
+      "source": "https://pixabay.com/videos/id-85699/"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 52.951,
+    "end": 59.394,
+    "narration": "そのくせ人間には鈍く、歩いて近付く実験では、鳥を乗せていないクロサイが気付いたのは23パーセントの回だけでした。",
+    "subtitle": "そのくせ人間には鈍く、歩いて近付く実験では、鳥を乗せていないクロサイが気付いたのは23%の回だけでした。",
+    "kana": "ソノ'/_クセニ'ンゲンニワ/ニブ'ク、アル'イテ/_チカズ'ク/ジッケンデワ'、トリオ'/ノセテ'/イナイ'/クロ'サイガ/キズ'イタ/ノワ'/ニ'ジュウ/サンパアセ'ントノ/カイダケデ_シタ'",
+    "purpose": "短所3",
+    "references": [
+     "bird"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_533",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 52.96666666666667,
+      "end": 54.93333333333333,
+      "source": "https://www.inaturalist.org/observations/249706758"
+     },
+     {
+      "kind": "gfx",
+      "name": "syexp",
+      "at": 1.99,
+      "start": 54.93333333333333,
+      "end": 59.56666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 59.574,
+    "end": 62.465,
+    "narration": "8割近くも見逃すとは、警備員ならそくクビです。",
+    "subtitle": "8割近くも見逃すとは、警備員なら即クビです。",
+    "kana": "ハチ'ワリ/チ'カクモ/ミノガ_ストワ'、ケエビ'インナラ/ソ'_ク/クビデ'_ス",
+    "purpose": "悪口3",
+    "references": [
+     "bird",
+     "white"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_555",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 59.56666666666667,
+      "end": 61.2,
+      "source": "https://www.inaturalist.org/observations/332902566"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_589",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.62,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "警備ザル",
+        "at": 0.3,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 61.2,
+      "end": 62.8,
+      "source": "https://www.inaturalist.org/observations/321625938"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 62.815,
+    "end": 67.967,
+    "narration": "ところが、背中にウシツツキという鳥が乗っていると、鳥の警告を聞いて毎回人間に気付きました。",
+    "subtitle": "ところが、背中にウシツツキという鳥が乗っていると、鳥の警告を聞いて毎回人間に気付きました。",
+    "kana": "トコロ'ガ、セナカニ'/ウ_シ'/ツ'/_ツキ'ト/イウ'/トリガ'/ノッテ'/イルト'、トリノ'/ケエコクオ'/キイテ'/マイカイ'/ニンゲンニ'/キズキマ'_シタ",
+    "purpose": "短所4",
+    "references": [
+     "bird"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_152",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 62.8,
+      "end": 64.4,
+      "source": "https://www.inaturalist.org/observations/190553391"
+     },
+     {
+      "kind": "gfx",
+      "name": "sybird",
+      "at": 1.6,
+      "start": 64.4,
+      "end": 68.13333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 68.147,
+    "end": 69.373,
+    "narration": "見張りは小鳥まかせ。",
+    "subtitle": "見張りは小鳥まかせ。",
+    "kana": "ミハリワ'/コトリ'/マカセ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "bird"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_152",
+      "zoom": [
+       1.8,
+       1.92
+      ],
+      "focus": [
+       0.58,
+       0.6
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "見張りは小鳥まかせ",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 205
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 68.13333333333334,
+      "end": 70.06666666666666,
+      "source": "https://www.inaturalist.org/observations/190553391"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 70.073,
+    "end": 72.836,
+    "narration": "巨体を小鳥に守ってもらうとは、おんぶにだっこです。",
+    "subtitle": "巨体を小鳥に守ってもらうとは、おんぶにだっこです。",
+    "kana": "キョタイオ'/コトリニ'/マモ'ッテ/モラウトワ'、オ'ンブニ/ダ'ッコデ_ス",
+    "purpose": "悪口4",
+    "references": [
+     "bird"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_67",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 70.06666666666666,
+      "end": 71.63333333333334,
+      "source": "https://www.inaturalist.org/observations/334281986"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_66",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.56,
+      "start": 71.63333333333334,
+      "end": 73.2,
+      "source": "https://www.inaturalist.org/observations/334281986"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 73.186,
+    "end": 76.909,
+    "narration": "時速55キロで走れても、行き先が間違っていては意味がありません。",
+    "subtitle": "時速55キロで走れても、行き先が間違っていては意味がありません。",
+    "kana": "ジソク'/ゴジュウ'/ゴ'キロデ/ハシレ'テモ、イ_キサキガ'/マチガ'ッテ/イテワ'/イ'ミガ/アリマセ'ン",
+    "purpose": "たたみかけ1",
+    "references": [
+     "black",
+     "kids"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_114303",
+      "ss": 4,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 73.2,
+      "end": 75.13333333333334,
+      "source": "https://pixabay.com/videos/id-114303/"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_85",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 1.96,
+      "start": 75.13333333333334,
+      "end": 77.1,
+      "source": "https://www.inaturalist.org/observations/334757873"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 77.109,
+    "end": 80.458,
+    "narration": "立派なつのがあるのに、木や岩や虫の家にまで突っ込んでいます。",
+    "subtitle": "立派な角があるのに、木や岩や虫の家にまで突っ込んでいます。",
+    "kana": "リッパナ'/ツノ'ガ/ア'ルノニ、キ'ヤ/イワ'ヤ/ムシノ'/イエ'ニマデ/ツッコ'ンデ/イマ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "horn",
+     "kids",
+     "mound"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_41",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.65,
+       0.4
+      ],
+      "start": 77.1,
+      "end": 78.86666666666666,
+      "source": "https://www.inaturalist.org/observations/44197823"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_74",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.77,
+      "start": 78.86666666666666,
+      "end": 80.66666666666667,
+      "source": "https://www.inaturalist.org/observations/264690461"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 80.658,
+    "end": 83.549,
+    "narration": "泥で肌の手入れはするのに、あたまのなかはてつかずです。",
+    "subtitle": "泥で肌の手入れはするのに、頭の中は手付かずです。",
+    "kana": "ドロ'デ/ハ'ダノ/テイレ'ワ/スル'ノニ、アタマ'ノ/ナ'カワ/テ'_ツカズデ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "mud",
+     "kids"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_85708",
+      "ss": 12,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 80.66666666666667,
+      "end": 82.2,
+      "source": "https://pixabay.com/videos/id-85708/"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_84",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.55,
+      "start": 82.2,
+      "end": 83.73333333333333,
+      "source": "https://www.inaturalist.org/observations/334757873"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 83.749,
+    "end": 87.269,
+    "narration": "よりによって、いちばん頼れる目は、背中に乗った鳥の目です。",
+    "subtitle": "よりによって、一番頼れる目は、背中に乗った鳥の目です。",
+    "kana": "ヨリ'ニヨッテ、イチ'バン/タヨレ'ル/メ'ワ、セナカニ'/ノッタ'/トリノ'/メ'デ_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "bird"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_111",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "start": 83.73333333333333,
+      "end": 85.73333333333333,
+      "source": "https://www.inaturalist.org/observations/264712178"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_152",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 1.98,
+      "start": 85.73333333333333,
+      "end": 87.73333333333333,
+      "source": "https://www.inaturalist.org/observations/190553391"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 87.719,
+    "end": 91.953,
+    "narration": "それが、鳥に見張りを任せて木とケンカする、図体だけ立派なポンコツ、",
+    "subtitle": "それが、鳥に見張りを任せて木とケンカする、図体だけ立派なポンコツ、",
+    "kana": "ソレガ'、トリニ'/ミハリオ'/マカセ'テ/キ'ト/ケンカ'/スル'、ズウタイダケ'/リッパナ'/ポンコツ'",
+    "purpose": "締め",
+    "references": [
+     "bird",
+     "kids"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_82312",
+      "ss": 3,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 87.73333333333333,
+      "end": 90.03333333333333,
+      "source": "https://pixabay.com/videos/id-82312/"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_90",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 2.32,
+      "start": 90.03333333333333,
+      "end": 92.36666666666666,
+      "source": "https://www.inaturalist.org/observations/194406614"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 92.353,
+    "end": 93.121,
+    "narration": "サイです。",
+    "subtitle": "サイです。",
+    "kana": "サ'イデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_83",
+      "zoom": [
+       1.25,
+       1.35
+      ],
+      "focus": [
+       0.4,
+       0.49
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "サイです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 260
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 92.36666666666666,
+      "end": 94.53333333333333,
+      "source": "https://www.inaturalist.org/observations/334757873"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 33.24,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.349,
+    "narration": "サイのウンコが、個人情報すぎる。",
+    "subtitle": "サイのウンコが個人情報すぎる。",
+    "kana": "サ'イノ/ウ'ンコガ、コジンジョ'オホオ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_84",
+      "zoom": [
+       1.35,
+       1.45
+      ],
+      "focus": [
+       0.52,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "サイのウンコが",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "個人情報すぎる",
+        "x": 0.5,
+        "y": 0.8099999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.2333333333333334,
+      "source": "https://www.inaturalist.org/observations/334757873"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.249,
+    "end": 7.185,
+    "narration": "この鼻息の荒そうな生き物はシロサイで、決まった場所にみんなでウンコをします。",
+    "subtitle": "この鼻息の荒そうな生き物はシロサイで、決まった場所にみんなでウンコをします。",
+    "kana": "コノ'/ハナイキノ'/アラ'ソオナ/イキ'モノワ/シロ'サイデ、キマッタ'/バショニ'/ミンナ'デ/ウ'ンコオ/シマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "dung"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_85708",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 3.2333333333333334,
+      "end": 5.3,
+      "source": "https://pixabay.com/videos/id-85708/"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_107",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.06,
+      "start": 5.3,
+      "end": 7.366666666666666,
+      "source": "https://www.inaturalist.org/observations/36133610"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.365,
+    "end": 10.853,
+    "narration": "ただのきたない共同トイレかと思えば、ウンコの中身が大問題です。",
+    "subtitle": "ただの汚い共同トイレかと思えば、ウンコの中身が大問題です。",
+    "kana": "タ'ダノ/_キタナ'イ/キョオドオト'イレカト/オモ'エバ、ウ'ンコノ/ナカ'ミガ/ダイモ'ンダイデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_16",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.47,
+       0.45
+      ],
+      "start": 7.366666666666666,
+      "end": 9.3,
+      "source": "https://www.inaturalist.org/observations/266412158"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_142964",
+      "ss": 2,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.22,
+       0.45
+      ],
+      "at": 1.94,
+      "start": 9.3,
+      "end": 11.266666666666667,
+      "source": "https://pixabay.com/videos/id-142964/"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 11.253,
+    "end": 12.373,
+    "narration": "ウンコで全部バレる。",
+    "subtitle": "ウンコで全部バレる。",
+    "kana": "ウ'ンコデ/ゼ'ンブ/バレ'ル",
+    "purpose": "特大テロップ",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_66",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウンコで全部バレる",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 118
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 11.266666666666667,
+      "end": 13.066666666666666,
+      "source": "https://www.inaturalist.org/observations/334281986"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 13.073,
+    "end": 18.492,
+    "narration": "研究では、年齢や性別、さらにメスの恋の準備ができているかまでにおいで伝わると分かりました。",
+    "subtitle": "研究では、年齢や性別、さらにメスの恋の準備ができているかまで匂いで伝わると分かりました。",
+    "kana": "ケンキュウデワ'、ネンレエヤ'/セエベツ'、サ'ラニ/メ'スノ/コ'イノ/ジュ'ンビガ/デキ'テ/イル'カマデ/ニオ'イデ/_ツタワルト'/ワカリマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "sydung",
+      "start": 13.066666666666666,
+      "end": 17.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_95",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "at": 4.37,
+      "start": 17.433333333333334,
+      "end": 18.666666666666668,
+      "source": "https://www.inaturalist.org/observations/339776729"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 18.672,
+    "end": 21.733,
+    "narration": "プロフィールをしりから公開する、恥じらいゼロの生き物です。",
+    "subtitle": "プロフィールを尻から公開する、恥じらいゼロの生き物です。",
+    "kana": "プロフィ'イルオ/シリ'カラ/コオカイ'/スル'、ハジラ'イ/ゼ'ロノ/イキ'モノデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_306209",
+      "ss": 5,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 18.666666666666668,
+      "end": 20.366666666666667,
+      "source": "https://pixabay.com/videos/id-306209/"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_9",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.68,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "丸見え",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.15,
+        "size": 140
+       }
+      ],
+      "start": 20.366666666666667,
+      "end": 22.033333333333335,
+      "source": "https://www.inaturalist.org/observations/330772156"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 22.033,
+    "end": 26.577,
+    "narration": "しかも縄張りのボスは、トイレの真ん中に出して、足で蹴り散らしてにおいを強めます。",
+    "subtitle": "しかも縄張りのボスは、トイレの真ん中に出して、足で蹴り散らして匂いを強めます。",
+    "kana": "_シカ'モ/ナワバリノ'/ボ'スワ、ト'イレノ/マンナカニ'/ダ'_シテ、アシ'デ/ケリチラ'_シテ/ニオ'イオ/ツヨメマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "boss",
+     "kick"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "syking",
+      "start": 22.033333333333335,
+      "end": 25.6,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_58",
+      "zoom": [
+       1.25,
+       1.4
+      ],
+      "focus": [
+       0.44,
+       0.45
+      ],
+      "at": 3.58,
+      "start": 25.6,
+      "end": 26.866666666666667,
+      "source": "https://www.inaturalist.org/observations/66830650"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 26.877,
+    "end": 30.973,
+    "narration": "それが、共同トイレを掲示板にして暮らす、情報ダダ漏れの巨体、",
+    "subtitle": "それが、共同トイレを掲示板にして暮らす、情報ダダ漏れの巨体、",
+    "kana": "ソレガ'、キョオドオト'イレオ/ケエジバンニ'/_シテ'/クラス'、ジョオホオダダモレノ'/キョタイ'",
+    "purpose": "締め",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_85700",
+      "ss": 3,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 26.866666666666667,
+      "end": 29.066666666666666,
+      "source": "https://pixabay.com/videos/id-85700/"
+     },
+     {
+      "kind": "photo",
+      "asset": "sy_85",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.35,
+       0.45
+      ],
+      "at": 2.2,
+      "start": 29.066666666666666,
+      "end": 31.266666666666666,
+      "source": "https://www.inaturalist.org/observations/334757873"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 31.273,
+    "end": 32.041,
+    "narration": "サイです。",
+    "subtitle": "サイです。",
+    "kana": "サ'イデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sy_83",
+      "zoom": [
+       1.4,
+       1.5
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "サイです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 210
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 31.266666666666666,
+      "end": 33.233333333333334,
+      "source": "https://www.inaturalist.org/observations/334757873"
+     }
+    ]
+   }
+  ]
+ }
+}

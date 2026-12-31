@@ -1,0 +1,338 @@
+{
+ "footage": {
+  "gv_136331": {
+   "file": "gv_136331.mp4",
+   "kind": "video",
+   "author": "alexman89",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-136331/",
+   "title": "crocodile, alligator, reptile",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://cdn.pixabay.com/video/2022/10/24/136331-764387848_medium.mp4",
+   "sha1": "6d359594c11e03ace9d4e9b68cc7757a904fe1f6"
+  },
+  "gv_173059": {
+   "file": "gv_173059.mp4",
+   "kind": "video",
+   "author": "VarietycinemaProduction",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-173059/",
+   "title": "crocodile, wildlife, reptile",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://cdn.pixabay.com/video/2023/07/24/173059-848531896_medium.mp4",
+   "sha1": "4585e0ce1820e08b8af613a8d3c004b1a809e162"
+  },
+  "gv_217510": {
+   "file": "gv_217510.mp4",
+   "kind": "video",
+   "author": "xBriantcx",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-217510/",
+   "title": "crocodiles, alligators, reptiles",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://cdn.pixabay.com/video/2024/06/20/217510_large.mp4",
+   "sha1": "27f353faa432e126f2c3dcf06ec329d6c17a4ca0"
+  },
+  "wn_0": {
+   "file": "wn_0.jpg",
+   "kind": "photo",
+   "author": "Tony King",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/341574883",
+   "title": "Crocodylus niloticus obs 341574883",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621846407/original.jpg",
+   "sha1": "e518b78295103de6d78ef61aa5e0384bd35548f7"
+  },
+  "wn_1": {
+   "file": "wn_1.jpg",
+   "kind": "photo",
+   "author": "Tony King",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/341574883",
+   "title": "Crocodylus niloticus obs 341574883",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621846426/original.jpg",
+   "sha1": "fb4436114f9010e4a9622a26b6f5b343892b3467"
+  },
+  "wn_10": {
+   "file": "wn_10.jpeg",
+   "kind": "photo",
+   "author": "anasacuta",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/99655733",
+   "title": "Crocodylus niloticus obs 99655733",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166172745/original.jpeg",
+   "sha1": "33ec48c58429b7e0a122a1444952812bfabdd000"
+  },
+  "wn_104": {
+   "file": "wn_104.jpg",
+   "kind": "photo",
+   "author": "Philipp",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/87184244",
+   "title": "Crocodylus niloticus obs 87184244",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143693998/original.jpg",
+   "sha1": "8b56f27d04da2ff3ad8ff30f60fae2cbe4bcc95e"
+  },
+  "wn_119": {
+   "file": "wn_119.jpeg",
+   "kind": "photo",
+   "author": "Andrew Deacon",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/41279238",
+   "title": "Crocodylus niloticus cowiei obs 41279238",
+   "species": "Crocodylus niloticus cowiei",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65470915/original.jpeg",
+   "sha1": "acc79f71517d20701f6dad21efe1853a8109aeec"
+  },
+  "wn_122": {
+   "file": "wn_122.jpg",
+   "kind": "photo",
+   "author": "martin ingemansson",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/261294613",
+   "title": "Crocodylus suchus obs 261294613",
+   "species": "Crocodylus suchus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469398041/original.jpg",
+   "sha1": "fee343f67c3a5208d7858eca5a50ff98ef0277a4"
+  },
+  "wn_124": {
+   "file": "wn_124.jpg",
+   "kind": "photo",
+   "author": "martin ingemansson",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/261294613",
+   "title": "Crocodylus suchus obs 261294613",
+   "species": "Crocodylus suchus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469398053/original.jpg",
+   "sha1": "9e7d0d69788d11c35db14f24219994296c257e75"
+  },
+  "wn_132": {
+   "file": "wn_132.jpg",
+   "kind": "photo",
+   "author": "Luis G Restrepo",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/286621374",
+   "title": "Crocodylus niloticus obs 286621374",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/515285652/original.jpg",
+   "sha1": "ae5147714e49fd114a300d226ff9e39bea87b611"
+  },
+  "wn_140": {
+   "file": "wn_140.jpg",
+   "kind": "photo",
+   "author": "Sunny Zhang 张迎新",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/393687952",
+   "title": "Crocodylus niloticus obs 393687952",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721636311/original.jpg",
+   "sha1": "60a20a751d56c0d65ad3fc06465e97266155a604"
+  },
+  "wn_149": {
+   "file": "wn_149.jpeg",
+   "kind": "photo",
+   "author": "Liliana Ramírez-Freire",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/199380571",
+   "title": "Crocodylus niloticus obs 199380571",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351596656/original.jpeg",
+   "sha1": "cd7e63c6ba25490e87b83f3ee10229a13e75e0d8"
+  },
+  "wn_151": {
+   "file": "wn_151.jpg",
+   "kind": "photo",
+   "author": "Dixie Sommers",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/385263142",
+   "title": "Crocodylus niloticus obs 385263142",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705302888/original.jpg",
+   "sha1": "fd418e6c06d1c3d83246c00c62ea3c48b2f059a8"
+  },
+  "wn_2": {
+   "file": "wn_2.jpg",
+   "kind": "photo",
+   "author": "Paulo Mascaretti",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/314228951",
+   "title": "Crocodylus niloticus obs 314228951",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567539543/original.jpg",
+   "sha1": "d61d3b3b89a644774b284ab3133e519e6f153ae8"
+  },
+  "wn_29": {
+   "file": "wn_29.jpg",
+   "kind": "photo",
+   "author": "William Stephens",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/40825016",
+   "title": "Crocodylus niloticus cowiei obs 40825016",
+   "species": "Crocodylus niloticus cowiei",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64719879/original.jpg",
+   "sha1": "d82fdd8c16843fcc084835927474c717b816e7e5"
+  },
+  "wn_33": {
+   "file": "wn_33.jpeg",
+   "kind": "photo",
+   "author": "Andrew Deacon",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/16019985",
+   "title": "Crocodylus niloticus cowiei obs 16019985",
+   "species": "Crocodylus niloticus cowiei",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23996444/original.jpeg",
+   "sha1": "197cc1b81976f7b1793419e6b9a15250684638de"
+  },
+  "wn_34": {
+   "file": "wn_34.jpeg",
+   "kind": "photo",
+   "author": "Andrew Deacon",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/16019985",
+   "title": "Crocodylus niloticus cowiei obs 16019985",
+   "species": "Crocodylus niloticus cowiei",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23996428/original.jpeg",
+   "sha1": "8dc3e9e3c2862db0ccb84e6fcbef6ab8c41896ab"
+  },
+  "wn_35": {
+   "file": "wn_35.jpeg",
+   "kind": "photo",
+   "author": "Andrew Deacon",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/16019985",
+   "title": "Crocodylus niloticus cowiei obs 16019985",
+   "species": "Crocodylus niloticus cowiei",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23996437/original.jpeg",
+   "sha1": "8361cad4387e1a36dfc788a2a7b332a6877e8a85"
+  },
+  "wn_36": {
+   "file": "wn_36.jpg",
+   "kind": "photo",
+   "author": "Luis G Restrepo",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/288601990",
+   "title": "Crocodylus niloticus obs 288601990",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519020337/original.jpg",
+   "sha1": "ba099e76018bc19a7c8dcc2046d0b8dd376d20be"
+  },
+  "wn_73": {
+   "file": "wn_73.jpg",
+   "kind": "photo",
+   "author": "Dirk Froebel",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/167008427",
+   "title": "Crocodylus niloticus cowiei obs 167008427",
+   "species": "Crocodylus niloticus cowiei",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289263580/original.jpg",
+   "sha1": "48d84027df5ab8a554e534a3259068e5e0d39750"
+  },
+  "wn_81": {
+   "file": "wn_81.jpg",
+   "kind": "photo",
+   "author": "Marius Burger",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/110439568",
+   "title": "Crocodylus niloticus obs 110439568",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186300612/original.jpg",
+   "sha1": "2c8cf6755d37e81ba8ec1f731932654654c51e8c"
+  },
+  "wn_87": {
+   "file": "wn_87.jpeg",
+   "kind": "photo",
+   "author": "n_armstrong",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/137598536",
+   "title": "Crocodylus niloticus obs 137598536",
+   "species": "Crocodylus niloticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235032908/original.jpeg",
+   "sha1": "4b050587d090d10d3ff184b6dbd5ea6b0e68ebbe"
+  },
+  "wn_97": {
+   "file": "wn_97.jpg",
+   "kind": "photo",
+   "author": "Nelson Balcar",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/145980443",
+   "title": "Crocodylus niloticus cowiei obs 145980443",
+   "species": "Crocodylus niloticus cowiei",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250871691/original.jpg",
+   "sha1": "06d90fe15f5ec286244a0d2c499c3eee6a6568d1"
+  },
+  "wn_98": {
+   "file": "wn_98.jpg",
+   "kind": "photo",
+   "author": "Nelson Balcar",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/145980443",
+   "title": "Crocodylus niloticus cowiei obs 145980443",
+   "species": "Crocodylus niloticus cowiei",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250871675/original.jpg",
+   "sha1": "673228b0eca43c377f970f0e32c761d288fbfeee"
+  }
+ },
+ "audio": {
+  "narration": {
+   "credit": "VOICEVOX:青山龍星",
+   "terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+   "note": "個人利用はクレジット表記で商用可。企業が関わる場合は「ななはぴ」への事前確認が必要"
+  },
+  "bgm": {
+   "file": "Shake.mp3",
+   "title": "Shake",
+   "author": "Anno Domini Beats",
+   "start": 18.93,
+   "source_url": "https://www.youtube.com/watch?v=y-kREhscl-I",
+   "terms_url": "https://studio.youtube.com/",
+   "license": "YouTube オーディオ ライブラリのライセンス(帰属表示不要・収益化動画を含むあらゆる動画で使用可。曲ファイル単体の配布は禁止)",
+   "checked": "ライセンス画面のスクリーンショットをユーザーが確認"
+  },
+  "sfx": {
+   "synth": "factory/audio.py による自作合成音",
+   "provided": {
+    "impact": {
+     "file": "impact.mp3",
+     "gain": 2.2,
+     "title": "衝撃音",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)"
+    }
+   }
+  }
+ },
+ "graphics": "factory/graphics.html による自作図解。国境線は Natural Earth(パブリックドメイン)",
+ "fonts": "Noto Sans JP / Dela Gothic One (SIL OFL 1.1)"
+}

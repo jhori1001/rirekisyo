@@ -1,0 +1,98 @@
+{
+ "pid": "036_crocodile",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "036_crocodile-main",
+   "type": "regularVideo",
+   "title": "ワニの口が不器用すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/036_crocodile/main.mp4",
+    "bytes": 52482875,
+    "sha256": "5eba9f6bb293046de3e499627f4681c0a53972bfa5e729ace828bcb845ece17c"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/036_crocodile/thumbnail_01.png",
+    "bytes": 2105351,
+    "sha256": "dcf5ae12aa716bad7af8266f82f7faa460b7031bf03e8aa2253987f2850e3d64"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/036_crocodile/description.txt",
+   "description": "噛む力は、測った動物の中で最強の約1.7トン。\nところがワニは、口を開ける力がとても弱く、食べ物をモグモグ噛むこともできないので、体ごと回ってちぎります。\n\n※輪ゴムの話は「押さえられるとされる」と紹介されているもので、ワニの種類や大きさによって違います。絶対に試さないでください。噛む力はイリエワニ、石の実験はアメリカアリゲーターの記録です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ワニ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ワニ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "036_crocodile-shorts",
+   "type": "short",
+   "title": "ワニの涙がうそくさすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/036_crocodile/shorts.mp4",
+    "bytes": 15355224,
+    "sha256": "c2c13a0bf221e28cf7596e94b6f1f0eb81981be5798c431529b6d2179074504a"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/036_crocodile/description_shorts.txt",
+   "description": "英語で「ワニの涙」はうその涙という意味。ところが研究者が撮影すると、ワニの仲間は本当に食べながら涙を流していました。\n\n※撮影されたのはアリゲーターとカイマンです。写真と映像にはほかのワニも出てきます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ワニ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ワニ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "036_crocodile-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/036_crocodile/shorts.mp4",
+    "bytes": 15355224,
+    "sha256": "c2c13a0bf221e28cf7596e94b6f1f0eb81981be5798c431529b6d2179074504a"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/036_crocodile/cover_shorts.png",
+    "bytes": 4160005,
+    "sha256": "ed72f8b8db120452671384338471aa3109e490d66c5f519ceac46eae1b411cf4"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/036_crocodile/caption_sns.txt",
+   "caption": "ワニの涙がうそくさすぎる\n\n英語で「ワニの涙」はうその涙という意味。ところが研究者が撮影すると、ワニの仲間は本当に食べながら涙を流していました。\n\n※撮影されたのはアリゲーターとカイマンです。写真と映像にはほかのワニも出てきます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ワニ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "036_crocodile-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/036_crocodile/shorts.mp4",
+    "bytes": 15355224,
+    "sha256": "c2c13a0bf221e28cf7596e94b6f1f0eb81981be5798c431529b6d2179074504a"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/036_crocodile/cover_shorts.png",
+    "bytes": 4160005,
+    "sha256": "ed72f8b8db120452671384338471aa3109e490d66c5f519ceac46eae1b411cf4"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/036_crocodile/caption_sns.txt",
+   "caption": "ワニの涙がうそくさすぎる\n\n英語で「ワニの涙」はうその涙という意味。ところが研究者が撮影すると、ワニの仲間は本当に食べながら涙を流していました。\n\n※撮影されたのはアリゲーターとカイマンです。写真と映像にはほかのワニも出てきます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ワニ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

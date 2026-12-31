@@ -1,0 +1,1612 @@
+{
+ "main": {
+  "duration": 93.79,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 1.859,
+    "narration": "ワニの口が、不器用すぎる。",
+    "subtitle": "ワニの口が不器用すぎる。",
+    "kana": "ワ'ニノ/_クチガ'、ブキ'ヨオ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_73",
+      "zoom": [
+       1.25,
+       1.32
+      ],
+      "focus": [
+       0.68,
+       0.12
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ワニの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "口が不器用すぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 210,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.7666666666666666,
+      "source": "https://www.inaturalist.org/observations/167008427"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.759,
+    "end": 8.817,
+    "narration": "この歯並びの悪い生き物はワニと言い、大きいナイルワニは全長約6メートル、体重700キロ以上にもなります。",
+    "subtitle": "この歯並びの悪い生き物はワニと言い、大きいナイルワニは全長約6メートル、体重700キロ以上にもなります。",
+    "kana": "コノ'/ハナ'ラビノ/ワル'イ/イキ'モノワ/ワ'ニト/イイ'、オオキ'イ/ナイル'ワニワ/ゼンチョオ'/ヤ'ク/ロクメ'エトル、タイジュウ'/ナナヒャッ'キロ/イ'ジョオニモ/ナリマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "nile"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_119",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 2.7666666666666666,
+      "end": 4.833333333333333,
+      "source": "https://www.inaturalist.org/observations/41279238"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_136331",
+      "ss": 2,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.06,
+      "start": 4.833333333333333,
+      "end": 6.866666666666666,
+      "source": "https://pixabay.com/videos/id-136331/"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_81",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 4.12,
+      "start": 6.866666666666666,
+      "end": 9.0,
+      "source": "https://www.inaturalist.org/observations/110439568"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 8.997,
+    "end": 12.763,
+    "narration": "水面に目と鼻だけを出して、獲物が来るのをなんじかんも待ち伏せします。",
+    "subtitle": "水面に目と鼻だけを出して、獲物が来るのを何時間も待ち伏せします。",
+    "kana": "スイメンニ'/メ'ト/ハナダケオ'/ダ'_シテ、エモノガ'/ク'ル/ノオ'/ナンジ'カンモ/マチブセシマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "nile"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "wnwait",
+      "start": 9.0,
+      "end": 11.766666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_140",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 2.76,
+      "start": 11.766666666666667,
+      "end": 12.933333333333334,
+      "source": "https://www.inaturalist.org/observations/393687952"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 12.943,
+    "end": 17.273,
+    "narration": "噛む力は、イリエワニで約1.7トン。測った動物の中で最強です。",
+    "subtitle": "噛む力は、イリエワニで約1.7トン。測った動物の中で最強です。",
+    "kana": "カ'ム/_チカラ'ワ、イリエ'/ワ'ニデ/ヤ'ク/イ'ッテン/ナナ'トン、ハカ'ッタ/ドオブツノ'/ナ'カデ/サイキョオデ'_ス",
+    "purpose": "長所",
+    "references": [
+     "bite"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "wnbite",
+      "start": 12.933333333333334,
+      "end": 16.1,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_149",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 3.16,
+      "start": 16.1,
+      "end": 17.466666666666665,
+      "source": "https://www.inaturalist.org/observations/199380571"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 17.453,
+    "end": 21.432,
+    "narration": "主な餌は魚ですが、水辺に来た動物なら、ほとんど何でも襲います。",
+    "subtitle": "主な餌は魚ですが、水辺に来た動物なら、ほとんど何でも襲います。",
+    "kana": "オ'モナ/エサ'ワ/サカナデ'_スガ、ミズベニ'/キ'タ/ドオブツナラ'、ホト'ンド/ナ'ニデモ/オソイマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "nile"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_173059",
+      "ss": 0.8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 17.466666666666665,
+      "end": 19.733333333333334,
+      "source": "https://pixabay.com/videos/id-173059/"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_132",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "at": 2.29,
+      "start": 19.733333333333334,
+      "end": 21.6,
+      "source": "https://www.inaturalist.org/observations/286621374"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 21.612,
+    "end": 25.068,
+    "narration": "そんな最強のアゴを持つワニですが、得意なのは閉じることだけです。",
+    "subtitle": "そんな最強のアゴを持つワニですが、得意なのは閉じることだけです。",
+    "kana": "ソンナ'/サイキョオノ'/アゴ'オ/モ'ツ/ワ'ニデ_スガ、トク'イナ/ノワ'/トジ'ル/コトダケデ_ス'",
+    "purpose": "長所から短所へ",
+    "references": [
+     "open"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_98",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 21.6,
+      "end": 23.533333333333335,
+      "source": "https://www.inaturalist.org/observations/145980443"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_151",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.75,
+       0.4
+      ],
+      "at": 1.93,
+      "start": 23.533333333333335,
+      "end": 25.466666666666665,
+      "source": "https://www.inaturalist.org/observations/385263142"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 25.468,
+    "end": 26.844,
+    "narration": "わゴムで口がひらかない。",
+    "subtitle": "輪ゴムで口が開かない。",
+    "kana": "ワ'ゴムデ/_クチガ'/ヒラカ'ナイ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "open"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_97",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "輪ゴムで口が開かない",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 185
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 25.466666666666665,
+      "end": 27.533333333333335,
+      "source": "https://www.inaturalist.org/observations/145980443"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 27.544,
+    "end": 31.469,
+    "narration": "口をあける筋肉がとても弱く、わゴム1本で押さえられると言われるほどです。",
+    "subtitle": "口を開ける筋肉がとても弱く、輪ゴム1本で押さえられると言われるほどです。",
+    "kana": "_クチオ'/アケル'/キ'ンニクガ/トテモ'/ヨワ'ク、ワ'ゴム/イッ'ポンデ/オサエラレ'ルト/イワレル'/ホドデ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "open"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_81",
+      "zoom": [
+       1.25,
+       1.4
+      ],
+      "focus": [
+       0.75,
+       0.4
+      ],
+      "start": 27.533333333333335,
+      "end": 28.766666666666666,
+      "source": "https://www.inaturalist.org/observations/110439568"
+     },
+     {
+      "kind": "gfx",
+      "name": "wnband",
+      "at": 1.23,
+      "start": 28.766666666666666,
+      "end": 31.633333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 31.649,
+    "end": 35.223,
+    "narration": "力を全部、閉じるほうに使った、配分がバカなからだです。",
+    "subtitle": "力を全部、閉じるほうに使った、配分がバカな体です。",
+    "kana": "_チカラ'オ/ゼ'ンブ、トジ'ル/ホ'オニ/_ツカッタ'、ハイブンガ'/バ'カナカラダデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "open"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "wnmus",
+      "start": 31.633333333333333,
+      "end": 34.166666666666664,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_104",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.51,
+      "start": 34.166666666666664,
+      "end": 35.56666666666667,
+      "source": "https://www.inaturalist.org/observations/87184244"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 35.573,
+    "end": 38.314,
+    "narration": "しかも、食べ物をモグモグと噛むことすらできません。",
+    "subtitle": "しかも、食べ物をモグモグと噛むことすらできません。",
+    "kana": "_シカ'モ、タベモ'ノオ/モ'グモグト/カ'ム/コト'スラ/デキマセ'ン",
+    "purpose": "短所2",
+    "references": [
+     "roll"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_136331",
+      "ss": 8,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 35.56666666666667,
+      "end": 37.03333333333333,
+      "source": "https://pixabay.com/videos/id-136331/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_217510",
+      "ss": 5,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.46,
+      "start": 37.03333333333333,
+      "end": 38.5,
+      "source": "https://pixabay.com/videos/id-217510/"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 38.494,
+    "end": 40.713,
+    "narration": "歯はやたらと立派なのに、見かけ倒しです。",
+    "subtitle": "歯はやたらと立派なのに、見かけ倒しです。",
+    "kana": "ハ'ワ/ヤタラト'/リッパナ'ノニ、ミカケダオ'シデ_ス",
+    "purpose": "悪口2",
+    "references": [
+     "roll"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_73",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.7,
+       0.4
+      ],
+      "start": 38.5,
+      "end": 39.766666666666666,
+      "source": "https://www.inaturalist.org/observations/167008427"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_149",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.7,
+       0.55
+      ],
+      "at": 1.28,
+      "start": 39.766666666666666,
+      "end": 41.06666666666667,
+      "source": "https://www.inaturalist.org/observations/199380571"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 41.063,
+    "end": 47.665,
+    "narration": "おまけに石まで飲み込みます。子どものアリゲーター7頭の実験では、おかげで潜る時間が平均88パーセント伸びました。",
+    "subtitle": "おまけに石まで飲み込みます。子どものアリゲーター7頭の実験では、おかげで潜る時間が平均88%伸びました。",
+    "kana": "オマケニ'/イシ'マデ/ノミコミマ'_ス、コドモノ'/アリゲ'エタア/ナナトオ'ノ/ジッケンデワ'、オカゲデ'/クグ'ル/ジカンガ'/ヘエキン'/ハチジュウ'/ハ_チパアセ'ント/ノビマ'_シタ",
+    "purpose": "短所3",
+    "references": [
+     "stone"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_33",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 41.06666666666667,
+      "end": 42.56666666666667,
+      "source": "https://www.inaturalist.org/observations/16019985"
+     },
+     {
+      "kind": "gfx",
+      "name": "wnstone",
+      "at": 1.49,
+      "start": 42.56666666666667,
+      "end": 46.63333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_10",
+      "zoom": [
+       1.4,
+       1.6
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 5.56,
+      "start": 46.63333333333333,
+      "end": 47.833333333333336,
+      "source": "https://www.inaturalist.org/observations/99655733"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 47.845,
+    "end": 50.96,
+    "narration": "いくら便利でも、石を飲み込む時点で食べ方が雑すぎます。",
+    "subtitle": "いくら便利でも、石を飲み込む時点で食べ方が雑すぎます。",
+    "kana": "イ'クラ/ベ'ンリデモ、イシ'オ/ノミコ'ム/ジ'テンデ/タベ'カタガ/ザ_ツ'/スギマ'_ス",
+    "purpose": "悪口3",
+    "references": [
+     "stone"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_29",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 47.833333333333336,
+      "end": 49.56666666666667,
+      "source": "https://www.inaturalist.org/observations/40825016"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_35",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1.73,
+      "start": 49.56666666666667,
+      "end": 51.3,
+      "source": "https://www.inaturalist.org/observations/16019985"
+     }
+    ]
+   },
+   {
+    "id": "m13a",
+    "start": 51.31,
+    "end": 56.035,
+    "narration": "しかも、したが口のそこにくっついているので、クロコダイルは、ベーッとだすこともできません。",
+    "subtitle": "しかも舌が口の底にくっついているので、クロコダイルはベーッと出すこともできません。",
+    "kana": "_シカ'モ、_シタ'ガ/_クチノ'/ソコニ'/クッツ'イテ/イル'ノデ、クロコダ'イルワ、ベ'エット/ダ'_ス/コト'モ/デキマセ'ン",
+    "purpose": "短所5",
+    "references": [
+     "tongue"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_87",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 51.3,
+      "end": 52.666666666666664,
+      "source": "https://www.inaturalist.org/observations/137598536"
+     },
+     {
+      "kind": "gfx",
+      "name": "wntongue",
+      "at": 1.37,
+      "start": 52.666666666666664,
+      "end": 56.2,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13b",
+    "start": 56.215,
+    "end": 59.49,
+    "narration": "クロコダイルの口は、アゴもしたも自由がきかない、ポンコツです。",
+    "subtitle": "クロコダイルの口は、アゴも舌も自由が利かないポンコツです。",
+    "kana": "クロコダ'イルノ/_クチワ'、アゴ'モ/_シタ'モ/ジユ'ウガ/_キカナイ'、ポンコツデ'_ス",
+    "purpose": "悪口5",
+    "references": [
+     "tongue",
+     "open"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_10",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "start": 56.2,
+      "end": 58.03333333333333,
+      "source": "https://www.inaturalist.org/observations/99655733"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_36",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1.81,
+      "start": 58.03333333333333,
+      "end": 59.833333333333336,
+      "source": "https://www.inaturalist.org/observations/288601990"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 59.84,
+    "end": 64.043,
+    "narration": "では、モグモグできないワニが大きな肉をどう食べるのかと言うと、力ずくです。",
+    "subtitle": "では、モグモグできないワニが大きな肉をどう食べるのかと言うと、力ずくです。",
+    "kana": "デ'ワ、モ'グモグ/デキ'ナイ/ワ'ニガ/オ'オキナ/ニク'オ/ド'オ/タベ'ル/ノカト'/イウト'、_チカラズクデ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "roll"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_217510",
+      "ss": 1,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 59.833333333333336,
+      "end": 62.03333333333333,
+      "source": "https://pixabay.com/videos/id-217510/"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_0",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "at": 2.19,
+      "start": 62.03333333333333,
+      "end": 64.23333333333333,
+      "source": "https://www.inaturalist.org/observations/341574883"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 64.223,
+    "end": 65.588,
+    "narration": "からだごと回ってちぎる。",
+    "subtitle": "体ごと回ってちぎる。",
+    "kana": "カラ'ダ/ゴト'/マワッテ'/チギ'ル",
+    "purpose": "特大テロップ2",
+    "references": [
+     "roll"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_122",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "体ごと回ってちぎる",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 205
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 64.23333333333333,
+      "end": 66.3,
+      "source": "https://www.inaturalist.org/observations/261294613"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 66.288,
+    "end": 69.851,
+    "narration": "肉をくわえてグルグル回る食事風景は、行儀が壊滅的です。",
+    "subtitle": "肉をくわえてグルグル回る食事風景は、行儀が壊滅的です。",
+    "kana": "ニク'オ/クワエ'テ/グ'ルグル/マワル'/ショクジフ'ウケエワ、ギョオギガ'/カイメツ'テキデ_ス",
+    "purpose": "悪口4",
+    "references": [
+     "roll"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "wnroll",
+      "start": 66.3,
+      "end": 68.93333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_2",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.35
+      ],
+      "at": 2.66,
+      "start": 68.93333333333334,
+      "end": 70.2,
+      "source": "https://www.inaturalist.org/observations/314228951"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 70.201,
+    "end": 74.905,
+    "narration": "約1.7トンで噛める生き物が、輪ゴムに負けると言われるとは、アゴの恥さらしです。",
+    "subtitle": "約1.7トンで噛める生き物が、輪ゴムに負けると言われるとは、アゴの恥さらしです。",
+    "kana": "ヤ'ク/イ'ッテン/ナナ'トンデ/カメ'ル/イキ'モノガ、ワゴムニ'/マケルト'/イワレルトワ'、アゴ'ノ/ハジサ'ラシデ_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "bite",
+     "open"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_119",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.65,
+       0.4
+      ],
+      "start": 70.2,
+      "end": 72.66666666666667,
+      "source": "https://www.inaturalist.org/observations/41279238"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_97",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.45,
+      "start": 72.66666666666667,
+      "end": 75.1,
+      "source": "https://www.inaturalist.org/observations/145980443"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 75.105,
+    "end": 78.721,
+    "narration": "なんじかんも待ってやっと捕まえた獲物を、味わう気配すらありません。",
+    "subtitle": "何時間も待ってやっと捕まえた獲物を、味わう気配すらありません。",
+    "kana": "ナンジ'カンモ/マ'ッテ/ヤ'ット/_ツカマエタ'/エモノオ'、アジワ'ウ/ケハイスラアリマセ'ン",
+    "purpose": "たたみかけ2",
+    "references": [
+     "nile",
+     "roll"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_140",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "start": 75.1,
+      "end": 77.0,
+      "source": "https://www.inaturalist.org/observations/393687952"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_34",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.91,
+      "start": 77.0,
+      "end": 78.93333333333334,
+      "source": "https://www.inaturalist.org/observations/16019985"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 78.921,
+    "end": 82.281,
+    "narration": "6メートルの巨体で、肉をちぎるためにドリルのように回ります。",
+    "subtitle": "6メートルの巨体で、肉をちぎるためにドリルのように回ります。",
+    "kana": "ロクメ'エトルノ/キョタイデ'、ニク'オ/チギ'ル/タメ'ニ/ド'リルノ/ヨ'オニ/マワリマ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "nile",
+     "roll"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_173059",
+      "ss": 1.5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 78.93333333333334,
+      "end": 80.7,
+      "source": "https://pixabay.com/videos/id-173059/"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_124",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.78,
+      "start": 80.7,
+      "end": 82.46666666666667,
+      "source": "https://www.inaturalist.org/observations/261294613"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 82.481,
+    "end": 86.459,
+    "narration": "よりによって、噛む力の王様が、めしの食い方でもたついています。",
+    "subtitle": "よりによって、噛む力の王様が、飯の食い方でもたついています。",
+    "kana": "ヨリ'ニヨッテ、カ'ム/_チカラ'ノ/オオサマガ'、メシ'ノ/クイ'カタデ/モタツイテ'/イマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "bite",
+     "roll"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_98",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 82.46666666666667,
+      "end": 84.7,
+      "source": "https://www.inaturalist.org/observations/145980443"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_36",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.25,
+       0.55
+      ],
+      "at": 2.21,
+      "start": 84.7,
+      "end": 86.9,
+      "source": "https://www.inaturalist.org/observations/288601990"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 86.909,
+    "end": 91.347,
+    "narration": "それが、噛む力だけ鍛えて噛み方を覚えなかった、力自慢の不器用、",
+    "subtitle": "それが、噛む力だけ鍛えて噛み方を覚えなかった、力自慢の不器用、",
+    "kana": "ソレガ'、カ'ム/_チカラダケ'/_キタエ'テ/カミ'カタオ/オボエ'ナカッタ、_チカラジ'マンノ/ブキ'ヨオ",
+    "purpose": "締め",
+    "references": [
+     "bite",
+     "roll"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_1",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 86.9,
+      "end": 89.33333333333333,
+      "source": "https://www.inaturalist.org/observations/341574883"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_151",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.7,
+       0.4
+      ],
+      "at": 2.42,
+      "start": 89.33333333333333,
+      "end": 91.73333333333333,
+      "source": "https://www.inaturalist.org/observations/385263142"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 91.747,
+    "end": 92.387,
+    "narration": "ワニです。",
+    "subtitle": "ワニです。",
+    "kana": "ワ'ニデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_73",
+      "zoom": [
+       1.25,
+       1.34
+      ],
+      "focus": [
+       0.68,
+       0.12
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ワニです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 260
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 91.73333333333333,
+      "end": 93.8,
+      "source": "https://www.inaturalist.org/observations/167008427"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 33.08,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.04,
+    "narration": "ワニの涙が、うそくさすぎる。",
+    "subtitle": "ワニの涙がうそくさすぎる。",
+    "kana": "ワ'ニノ/ナ'ミダガ、ウ'ソ/_クサスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_97",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.42,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ワニの涙が",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "うそくさすぎる",
+        "x": 0.5,
+        "y": 0.8099999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.933333333333333,
+      "source": "https://www.inaturalist.org/observations/145980443"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.94,
+    "end": 6.983,
+    "narration": "この冷たい目をした生き物はワニで、英語ではうその涙をワニの涙と呼びます。",
+    "subtitle": "この冷たい目をした生き物はワニで、英語ではうその涙を「ワニの涙」と呼びます。",
+    "kana": "コノ'/ツメタイ'/メ'オ/_シタ'/イキ'モノワ/ワ'ニデ、エエゴデワ'/ウ'ソノ/ナ'ミダオ/ワ'ニノ/ナ'ミダト/ヨビマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "tear"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_136331",
+      "ss": 3,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.68,
+       0.6
+      ],
+      "start": 2.933333333333333,
+      "end": 5.066666666666666,
+      "source": "https://pixabay.com/videos/id-136331/"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_34",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "at": 2.11,
+      "start": 5.066666666666666,
+      "end": 7.166666666666667,
+      "source": "https://www.inaturalist.org/observations/16019985"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.163,
+    "end": 12.187,
+    "narration": "ただの悪口かと思いきや、研究者が食事を撮影すると、本当に涙を流していました。",
+    "subtitle": "ただの悪口かと思いきや、研究者が食事を撮影すると、本当に涙を流していました。",
+    "kana": "タ'ダノ/ワル'グ_チカト/オモ'イキヤ、ケンキュウシャガ'/ショクジオ'/サツエエ'/スルト'、ホントオニ'/ナ'ミダオ/ナガシ'テ/イマ'_シタ",
+    "purpose": "長所から短所へ",
+    "references": [
+     "tear"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_98",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.35,
+       0.45
+      ],
+      "start": 7.166666666666667,
+      "end": 9.433333333333334,
+      "source": "https://www.inaturalist.org/observations/145980443"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_132",
+      "zoom": [
+       1.4,
+       1.55
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "at": 2.28,
+      "start": 9.433333333333334,
+      "end": 11.066666666666666,
+      "source": "https://www.inaturalist.org/observations/286621374"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_2",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.35
+      ],
+      "at": 3.91,
+      "start": 11.066666666666666,
+      "end": 12.6,
+      "source": "https://www.inaturalist.org/observations/314228951"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 12.587,
+    "end": 13.824,
+    "narration": "めしを食いながら泣く。",
+    "subtitle": "飯を食いながら泣く。",
+    "kana": "メシ'オ/クイナ'ガラ/ナク'",
+    "purpose": "特大テロップ",
+    "references": [
+     "tear"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_73",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.62,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "飯を食いながら泣く",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 118
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 12.6,
+      "end": 14.533333333333333,
+      "source": "https://www.inaturalist.org/observations/167008427"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 14.524,
+    "end": 19.004,
+    "narration": "アリゲーターとカイマン、合わせて7頭のうち5頭が、食べながら涙目になりました。",
+    "subtitle": "アリゲーターとカイマン、合わせて7頭のうち5頭が、食べながら涙目になりました。",
+    "kana": "アリゲ'エタアト/カ'イマン、アワセ'テ/ナナトオ'ノ/ウチ'/ゴトオ'ガ、タベナ'ガラ/ナミダ'メニ/ナリマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "tear"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "wntear",
+      "start": 14.533333333333333,
+      "end": 18.066666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_149",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "at": 3.54,
+      "start": 18.066666666666666,
+      "end": 19.2,
+      "source": "https://www.inaturalist.org/observations/199380571"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 19.184,
+    "end": 21.787,
+    "narration": "目から泡まで出す者もいて、普通にキモいです。",
+    "subtitle": "目から泡まで出す者もいて、普通にキモいです。",
+    "kana": "メ'カラ/アワ'マデ/ダ'ス/モノ'モ/イテ'、_フツウニ'/キモ'イデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "tear"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_87",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.3,
+       0.4
+      ],
+      "start": 19.2,
+      "end": 20.633333333333333,
+      "source": "https://www.inaturalist.org/observations/137598536"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_97",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 1.45,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "キモい",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.2,
+        "size": 170
+       }
+      ],
+      "start": 20.633333333333333,
+      "end": 22.1,
+      "source": "https://www.inaturalist.org/observations/145980443"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 22.087,
+    "end": 26.652,
+    "narration": "悲しいからではなく、食べる時の荒い鼻息で涙が押し出されるという説があります。",
+    "subtitle": "悲しいからではなく、食べる時の荒い鼻息で涙が押し出されるという説があります。",
+    "kana": "カナシ'イカラデワナク、タベ'ル/トキ'ノ/アライ'/ハナイキデ'/ナ'ミダガ/オシダ'サレルト/イウ'/セ'ツガ/アリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "tear"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "wnpuff",
+      "start": 22.1,
+      "end": 25.8,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_0",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.52,
+       0.55
+      ],
+      "at": 3.7,
+      "start": 25.8,
+      "end": 26.966666666666665,
+      "source": "https://www.inaturalist.org/observations/341574883"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 26.952,
+    "end": 30.941,
+    "narration": "それが、獲物をむさぼりながら涙を流す、反省ゼロの演技派、",
+    "subtitle": "それが、獲物をむさぼりながら涙を流す、反省ゼロの演技派、",
+    "kana": "ソレガ'、エモノオ'/ムサボリナ'ガラ/ナ'ミダオ/ナガ'ス、ハンセエ'ゼロノ/エンギハ'",
+    "purpose": "締め",
+    "references": [
+     "tear"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_173059",
+      "ss": 0.8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 26.966666666666665,
+      "end": 29.1,
+      "source": "https://pixabay.com/videos/id-173059/"
+     },
+     {
+      "kind": "photo",
+      "asset": "wn_124",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.35
+      ],
+      "at": 2.14,
+      "start": 29.1,
+      "end": 31.233333333333334,
+      "source": "https://www.inaturalist.org/observations/261294613"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 31.241,
+    "end": 31.881,
+    "narration": "ワニです。",
+    "subtitle": "ワニです。",
+    "kana": "ワ'ニデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "wn_73",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.62,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ワニです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 210
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 31.233333333333334,
+      "end": 33.06666666666667,
+      "source": "https://www.inaturalist.org/observations/167008427"
+     }
+    ]
+   }
+  ]
+ }
+}
