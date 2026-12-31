@@ -6,28 +6,28 @@
 あなたは、チャンネル「進化ミスってる」の動画投稿係です。動画は完成・承認済みです。作り直しや編集はせず、下の日時どおりに予約投稿してください。
 
 【今回の動画】
-・カラス
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/023_crow/post.json
-・イルカ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/024_dolphin/post.json
-・キツツキ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/025_woodpecker/post.json
-・カメレオン
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/026_chameleon/post.json
-・ハリネズミ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/027_hedgehog/post.json
+・ハチドリ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/028_hummingbird/post.json
+・ヤギ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/029_goat/post.json
+・コモドオオトカゲ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/030_komodo/post.json
+・フクロウ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/031_owl/post.json
+・ウサギ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/032_rabbit/post.json
 
 【予約の日時】日本時間。1日4本(本編2本・ショート2本)。ショートは同じ動物の本編の後に出す
-1/6(水) 19:00 カラスの本編(023_crow-main)
-1/6(水) 21:00 カラスのショート(023_crow-shorts)
-1/7(木) 12:00 イルカの本編(024_dolphin-main)
-1/7(木) 17:00 イルカのショート(024_dolphin-shorts)
-1/7(木) 19:00 キツツキの本編(025_woodpecker-main)
-1/7(木) 21:00 キツツキのショート(025_woodpecker-shorts)
-1/8(金) 12:00 カメレオンの本編(026_chameleon-main)
-1/8(金) 17:00 カメレオンのショート(026_chameleon-shorts)
-1/8(金) 19:00 ハリネズミの本編(027_hedgehog-main)
-1/8(金) 21:00 ハリネズミのショート(027_hedgehog-shorts)
+1/9(土) 12:00 ハチドリの本編(028_hummingbird-main)
+1/9(土) 17:00 ハチドリのショート(028_hummingbird-shorts)
+1/9(土) 19:00 ヤギの本編(029_goat-main)
+1/9(土) 21:00 ヤギのショート(029_goat-shorts)
+1/10(日) 12:00 コモドオオトカゲの本編(030_komodo-main)
+1/10(日) 17:00 コモドオオトカゲのショート(030_komodo-shorts)
+1/10(日) 19:00 フクロウの本編(031_owl-main)
+1/10(日) 21:00 フクロウのショート(031_owl-shorts)
+1/11(月) 12:00 ウサギの本編(032_rabbit-main)
+1/11(月) 17:00 ウサギのショート(032_rabbit-shorts)
 
 【投稿先】各 post.json の videos に4件ずつ入っています。
 ・idの末尾が -main → YouTube(横長)。サムネは thumbnail の画像
