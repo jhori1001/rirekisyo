@@ -1,0 +1,100 @@
+{
+ "pid": "039_cow",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "039_cow-main",
+   "type": "regularVideo",
+   "title": "ウシのゲップが多すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/039_cow/main.mp4",
+    "bytes": 56162548,
+    "sha256": "9beff6cc15f35fb00b23f3d860b955fa32fcf4726d1eaac4a1eeacf31ee12385"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/039_cow/thumbnail_01.png",
+    "bytes": 1787694,
+    "sha256": "668150b4aa78681d273ee81188cec0c534a2171df47685e92a162ab69d2a2d68"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/039_cow/description.txt",
+   "description": "4つの部屋に分かれた胃で、草を栄養に変える消化の達人ウシ。\nところが出すガスはメタンだけで1日150〜600リットル、そのほとんどがゲップです。舌で草をまとめて巻き取るため、混ざった釘や針金まで飲み込んでしまう事があります。\n\n※数字は大人のウシの目安で、体の大きさや餌で変わります。磁石は、飲み込んだ金属で胃を傷つけないための予防に使われています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウシ #牛 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ウシ",
+    "牛",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "039_cow-shorts",
+   "type": "short",
+   "title": "ウシの鼻掃除が汚すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/039_cow/shorts.mp4",
+    "bytes": 12104493,
+    "sha256": "eb474285022e3f58a90593d0c074628a52e88505519a425e35842c77403f6fb0"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/039_cow/description_shorts.txt",
+   "description": "おとなしそうなウシの、鼻の掃除のやり方。舌の長さは約30cmとも言われ、鼻の穴の中まで届きます。そして同じ舌で草を食べます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウシ #牛 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ウシ",
+    "牛",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "039_cow-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/039_cow/shorts.mp4",
+    "bytes": 12104493,
+    "sha256": "eb474285022e3f58a90593d0c074628a52e88505519a425e35842c77403f6fb0"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/039_cow/cover_shorts.png",
+    "bytes": 3296690,
+    "sha256": "dd377068f00c4d6c1f496a709e70161b9b32b6cca35005fa652f05792709ba82"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/039_cow/caption_sns.txt",
+   "caption": "ウシの鼻掃除が汚すぎる\n\nおとなしそうなウシの、鼻の掃除のやり方。舌の長さは約30cmとも言われ、鼻の穴の中まで届きます。そして同じ舌で草を食べます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウシ #牛 #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "039_cow-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/039_cow/shorts.mp4",
+    "bytes": 12104493,
+    "sha256": "eb474285022e3f58a90593d0c074628a52e88505519a425e35842c77403f6fb0"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/039_cow/cover_shorts.png",
+    "bytes": 3296690,
+    "sha256": "dd377068f00c4d6c1f496a709e70161b9b32b6cca35005fa652f05792709ba82"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/039_cow/caption_sns.txt",
+   "caption": "ウシの鼻掃除が汚すぎる\n\nおとなしそうなウシの、鼻の掃除のやり方。舌の長さは約30cmとも言われ、鼻の穴の中まで届きます。そして同じ舌で草を食べます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ウシ #牛 #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

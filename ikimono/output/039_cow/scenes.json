@@ -1,0 +1,1641 @@
+{
+ "main": {
+  "duration": 91.23,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 1.848,
+    "narration": "ウシのゲップが、多すぎる。",
+    "subtitle": "ウシのゲップが多すぎる。",
+    "kana": "ウシノ'/ゲップガ'、オオスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "uc_440",
+      "zoom": [
+       1.35,
+       1.43
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウシの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "ゲップが多すぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 185,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.7333333333333334,
+      "source": "https://www.inaturalist.org/observations/153181261"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.748,
+    "end": 6.993,
+    "narration": "この口がずっと動いている生き物はウシと言い、牛乳でおなじみの大型動物です。",
+    "subtitle": "この口がずっと動いている生き物はウシと言い、牛乳でおなじみの大型動物です。",
+    "kana": "コノ'/_クチガ'/ズット'/ウゴ'イテ/イル'/イキ'モノワ/ウ_シト'/イイ'、ギュウニュウデ'/オナジミノ'/オオガタド'オブツデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "cud"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_131551",
+      "ss": 3,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 2.7333333333333334,
+      "end": 4.6,
+      "source": "https://pixabay.com/videos/id-131551/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_93317",
+      "ss": 20,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.86,
+      "start": 4.6,
+      "end": 6.033333333333333,
+      "source": "https://pixabay.com/videos/id-93317/"
+     },
+     {
+      "kind": "photo",
+      "asset": "uc_407",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 3.27,
+      "start": 6.033333333333333,
+      "end": 7.166666666666667,
+      "source": "https://www.inaturalist.org/observations/88804793"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 7.173,
+    "end": 11.792,
+    "narration": "ウシの胃は4つの部屋に分かれ、いちばん大きい部屋には150リットル以上も入ります。",
+    "subtitle": "ウシの胃は4つの部屋に分かれ、一番大きい部屋には150リットル以上も入ります。",
+    "kana": "ウシノ'/イワ'/ヨッツ'ノ/ヘヤ'ニ/ワカレ'、イチ'バン/オオキ'イ/ヘヤ'ニワ/ヒャク'/ゴジュウリ'ットル/イ'ジョオモ/ハイリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "rumen"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_108077",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 7.166666666666667,
+      "end": 8.6,
+      "source": "https://pixabay.com/videos/id-108077/"
+     },
+     {
+      "kind": "gfx",
+      "name": "ucstom",
+      "at": 1.44,
+      "start": 8.6,
+      "end": 11.966666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 11.972,
+    "end": 15.833,
+    "narration": "中にすむ微生物の力で、人間には食べられない草を栄養に変えます。",
+    "subtitle": "中にすむ微生物の力で、人間には食べられない草を栄養に変えます。",
+    "kana": "ナ'カニ/ス'ム/ビセ'エブツノ/_チカラ'デ、ニンゲンニワ'/タベラレ'ナイ/_クサ'オ/エエヨオニ'/カエマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "rumen"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_53079",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "start": 11.966666666666667,
+      "end": 14.0,
+      "source": "https://pixabay.com/videos/id-53079/"
+     },
+     {
+      "kind": "photo",
+      "asset": "uc_380",
+      "zoom": [
+       1.05,
+       1.25
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "at": 2.02,
+      "start": 14.0,
+      "end": 16.0,
+      "source": "https://www.inaturalist.org/observations/247584892"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 16.013,
+    "end": 19.715,
+    "narration": "飲んだ草を口に戻し、1日8時間近くも噛み直す丁寧さです。",
+    "subtitle": "飲んだ草を口に戻し、1日8時間近くも噛み直す丁寧さです。",
+    "kana": "ノ'ンダ/_クサ'オ/_クチニ'/モド'シ、イチニチ'/ハチ'ジ/マジカ'クモ/カミナオ'_ス/テエネエ'サデ_ス",
+    "purpose": "長所",
+    "references": [
+     "cud"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "uccud",
+      "start": 16.0,
+      "end": 18.733333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_90301",
+      "ss": 10,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "at": 2.72,
+      "start": 18.733333333333334,
+      "end": 19.9,
+      "source": "https://pixabay.com/videos/id-90301/"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 19.895,
+    "end": 23.319,
+    "narration": "そんな消化の達人のウシですが、口から出る物がとんでもないです。",
+    "subtitle": "そんな消化の達人のウシですが、口から出る物がとんでもないです。",
+    "kana": "ソンナ'/ショオカノ'/タツジンノ'/ウシデ'_スガ、_クチカラ'/デ'ル/モノ'ガ/トンデモナイデ_ス'",
+    "purpose": "長所から短所へ",
+    "references": [
+     "burp"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "uc_51",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "start": 19.9,
+      "end": 21.8,
+      "source": "https://www.inaturalist.org/observations/151867937"
+     },
+     {
+      "kind": "photo",
+      "asset": "uc_441",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.42,
+       0.6
+      ],
+      "at": 1.91,
+      "start": 21.8,
+      "end": 23.733333333333334,
+      "source": "https://www.inaturalist.org/observations/153181261"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 23.719,
+    "end": 25.585,
+    "narration": "ゲップが1日数百リットル。",
+    "subtitle": "ゲップが1日数百リットル。",
+    "kana": "ゲップガ'/イチニチ'/スウヒャクリ'ットル",
+    "purpose": "特大テロップ1",
+    "references": [
+     "burp",
+     "burp2"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "uc_54",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.48,
+       0.6
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ゲップが1日数百リットル",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 148
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 23.733333333333334,
+      "end": 26.3,
+      "source": "https://www.inaturalist.org/observations/111531900"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 26.285,
+    "end": 30.349,
+    "narration": "出すガスはメタンだけで1日に150から600リットル。ほとんどがゲップです。",
+    "subtitle": "出すガスはメタンだけで1日に150から600リットル。ほとんどがゲップです。",
+    "kana": "ダ'ス/ガ'スワ/メタンダケデ'/イチニチ'ニ/ヒャク'/ゴ'ジュウカラ/ロッピャクリ'ットル、ホト'ンドガ/ゲップデ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "burp",
+     "burp2"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "ucburp",
+      "start": 26.3,
+      "end": 29.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_49297",
+      "ss": 3,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.14,
+      "start": 29.433333333333334,
+      "end": 30.533333333333335,
+      "source": "https://pixabay.com/videos/id-49297/"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 30.529,
+    "end": 33.548,
+    "narration": "草を食べているだけでこの量とは、行儀が壊滅的です。",
+    "subtitle": "草を食べているだけでこの量とは、行儀が壊滅的です。",
+    "kana": "_クサ'オ/タベ'テ/イルダケデ'/コノ'/リョ'オトワ、ギョオギガ'/カイメツ'テキデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "burp"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_118772",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "start": 30.533333333333335,
+      "end": 32.2,
+      "source": "https://pixabay.com/videos/id-118772/"
+     },
+     {
+      "kind": "photo",
+      "asset": "uc_71",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.6,
+       0.42
+      ],
+      "at": 1.68,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "行儀ゼロ",
+        "at": 0.3,
+        "x": 0.2,
+        "y": 0.25,
+        "size": 160
+       }
+      ],
+      "start": 32.2,
+      "end": 33.9,
+      "source": "https://www.inaturalist.org/observations/302237785"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 33.898,
+    "end": 38.847,
+    "narration": "しかも噛み直す回数は1日に約3万回。よだれは多いと180リットルにもなります。",
+    "subtitle": "しかも噛み直す回数は1日に約3万回。よだれは多いと180リットルにもなります。",
+    "kana": "_シカ'モ/カミナオ'_ス/カイス'ウワ/イチニチ'ニ/ヤ'_ク/サンマン'カイ、ヨダレワ'/オ'オイト/ヒャク'/ハチジュウリ'ットルニモ/ナリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "cud",
+     "saliva"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_131551",
+      "ss": 6,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "start": 33.9,
+      "end": 35.43333333333333,
+      "source": "https://pixabay.com/videos/id-131551/"
+     },
+     {
+      "kind": "gfx",
+      "name": "ucspit",
+      "at": 1.54,
+      "start": 35.43333333333333,
+      "end": 39.03333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 39.027,
+    "end": 42.227,
+    "narration": "よだれだけで風呂1杯に近いとは、口の中が大洪水です。",
+    "subtitle": "よだれだけで風呂1杯に近いとは、口の中が大洪水です。",
+    "kana": "ヨダレダケデ'/フロ'/イッ'パイニ/_チカ'イトワ、_クチノ'/ナ'カガ/ダイコ'オズイデ_ス",
+    "purpose": "悪口2",
+    "references": [
+     "saliva"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_186594",
+      "ss": 9,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 39.03333333333333,
+      "end": 40.86666666666667,
+      "source": "https://pixabay.com/videos/id-186594/"
+     },
+     {
+      "kind": "photo",
+      "asset": "uc_414",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.85,
+      "start": 40.86666666666667,
+      "end": 42.56666666666667,
+      "source": "https://www.inaturalist.org/observations/189464830"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 42.577,
+    "end": 46.844,
+    "narration": "それだけ噛むくせに、草をつかむ時は雑で、したで巻き取ってまとめて口に入れます。",
+    "subtitle": "それだけ噛むくせに、草をつかむ時は雑で、舌で巻き取ってまとめて口に入れます。",
+    "kana": "ソレダケ'/カ'ム/_クセ'ニ、_クサ'オ/_ツカ'ム/トキ'ワ/ザツデ'、_シタデ'/マ_キトッテ'/マトメテ'/_クチニ'/イレマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "hard"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "uc_37",
+      "zoom": [
+       1.3,
+       1.6
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 42.56666666666667,
+      "end": 43.833333333333336,
+      "source": "https://www.inaturalist.org/observations/245369837"
+     },
+     {
+      "kind": "gfx",
+      "name": "uctong",
+      "at": 1.25,
+      "start": 43.833333333333336,
+      "end": 47.03333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 47.024,
+    "end": 50.565,
+    "narration": "おかげで混ざった物をよけるのが下手です。食い意地だけは一流です。",
+    "subtitle": "おかげで混ざった物をよけるのが下手です。食い意地だけは一流です。",
+    "kana": "オカゲデ'/マザ'ッタ/モノ'オ/ヨケ'ル/ノガ'/ヘタ'デ_ス、クイイジダケワ'/イチリュウデ'_ス",
+    "purpose": "悪口3",
+    "references": [
+     "hard"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_172915",
+      "ss": 3,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 47.03333333333333,
+      "end": 48.96666666666667,
+      "source": "https://pixabay.com/videos/id-172915/"
+     },
+     {
+      "kind": "photo",
+      "asset": "uc_75",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "at": 1.95,
+      "start": 48.96666666666667,
+      "end": 50.9,
+      "source": "https://www.inaturalist.org/observations/301949175"
+     }
+    ]
+   },
+   {
+    "id": "m13a",
+    "start": 50.915,
+    "end": 54.745,
+    "narration": "ヒツジやヤギは唇で選んで食べるので、変な物は入りにくいと言われます。",
+    "subtitle": "ヒツジやヤギは唇で選んで食べるので、変な物は入りにくいと言われます。",
+    "kana": "_ヒツジヤ'/ヤ'ギワ/_クチビルデ'/エラ'ンデ/タベ'ルノデ、ヘ'ンナ/モノ'ワ/ハイリニク'イト/イワレマ'_ス",
+    "purpose": "短所5",
+    "references": [
+     "hard"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "uclip",
+      "start": 50.9,
+      "end": 53.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_118772",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.97,
+      "start": 53.9,
+      "end": 54.93333333333333,
+      "source": "https://pixabay.com/videos/id-118772/"
+     }
+    ]
+   },
+   {
+    "id": "m13b",
+    "start": 54.925,
+    "end": 58.21,
+    "narration": "唇でより分けるのが苦手とは、口の使い方が雑すぎます。",
+    "subtitle": "唇でより分けるのが苦手とは、口の使い方が雑すぎます。",
+    "kana": "_クチビルデ'/ヨリワケ'ル/ノガ'/ニガテトワ'、_クチノ'/_ツカイカタガ'/ザ_ツ'/スギマ'_ス",
+    "purpose": "悪口5",
+    "references": [
+     "hard"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "uc_335",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "start": 54.93333333333333,
+      "end": 56.93333333333333,
+      "source": "https://www.inaturalist.org/observations/153181257"
+     },
+     {
+      "kind": "photo",
+      "asset": "uc_381",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.0,
+      "start": 56.93333333333333,
+      "end": 58.56666666666667,
+      "source": "https://www.inaturalist.org/observations/247584892"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 58.56,
+    "end": 61.931,
+    "narration": "そうしてえさと一緒に飲み込む事があるのが、落ちている金属です。",
+    "subtitle": "そうして餌と一緒に飲み込む事があるのが、落ちている金属です。",
+    "kana": "ソオ_シテ'/エサ'ト/イッショニ'/ノミコ'ム/コト'ガ/ア'ル/ノガ'、オチ'テ/イル'/キ'ンゾクデ_ス",
+    "purpose": "短所4",
+    "references": [
+     "hard"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_108077",
+      "ss": 8,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "start": 58.56666666666667,
+      "end": 60.4,
+      "source": "https://pixabay.com/videos/id-108077/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_53079",
+      "ss": 12,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.6,
+       0.6
+      ],
+      "at": 1.85,
+      "start": 60.4,
+      "end": 62.1,
+      "source": "https://pixabay.com/videos/id-53079/"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 62.111,
+    "end": 63.113,
+    "narration": "くぎまで飲み込む。",
+    "subtitle": "釘まで飲み込む。",
+    "kana": "クギマ'デ/ノミコ'ム",
+    "purpose": "特大テロップ2",
+    "references": [
+     "hard"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "uc_441",
+      "zoom": [
+       1.3,
+       1.42
+      ],
+      "focus": [
+       0.4,
+       0.6
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "釘まで飲み込む",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 230
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 62.1,
+      "end": 63.8,
+      "source": "https://www.inaturalist.org/observations/153181261"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 63.813,
+    "end": 68.347,
+    "narration": "困った人間は、ウシに磁石を飲ませて、胃の中でくぎをくっつけておく事があります。",
+    "subtitle": "困った人間は、ウシに磁石を飲ませて、胃の中で釘をくっつけておく事があります。",
+    "kana": "コマ'ッタ/ニンゲンワ'、ウシニ'/ジ'シャクオ/ノ'マセテ、イノ'/ナ'カデ/クギオ'/クッ_ツケ'テ/オ_ク'/コト'ガ/アリマ'_ス",
+    "purpose": "悪口4",
+    "references": [
+     "hard"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_118895",
+      "ss": 5,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 63.8,
+      "end": 65.26666666666667,
+      "source": "https://pixabay.com/videos/id-118895/"
+     },
+     {
+      "kind": "gfx",
+      "name": "ucmag",
+      "at": 1.47,
+      "start": 65.26666666666667,
+      "end": 68.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 68.697,
+    "end": 71.939,
+    "narration": "4つの部屋の胃に、くぎや針金まで入ってくる事があります。",
+    "subtitle": "4つの部屋の胃に、釘や針金まで入ってくる事があります。",
+    "kana": "ヨッツ'ノ/ヘヤ'ノ/イニ'、クギヤ'/ハリガネマ'デ/ハ'イッテ/ク'ル/コト'ガ/アリマ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "rumen",
+     "hard"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_223249",
+      "ss": 2,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 68.7,
+      "end": 70.43333333333334,
+      "source": "https://pixabay.com/videos/id-223249/"
+     },
+     {
+      "kind": "photo",
+      "asset": "uc_407",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.55,
+       0.35
+      ],
+      "at": 1.72,
+      "start": 70.43333333333334,
+      "end": 72.13333333333334,
+      "source": "https://www.inaturalist.org/observations/88804793"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 72.139,
+    "end": 75.35,
+    "narration": "1日3万回も噛むのに、くぎごと飲み込む事があるのです。",
+    "subtitle": "1日3万回も噛むのに、釘ごと飲み込む事があるのです。",
+    "kana": "イチニチ'/サンマン'カイモ/カ'ムノニ、クギゴト'/ノミコ'ム/コト'ガ/ア'ル/ノデ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "cud",
+     "hard"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_131551",
+      "ss": 0.5,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "start": 72.13333333333334,
+      "end": 73.83333333333333,
+      "source": "https://pixabay.com/videos/id-131551/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_217743",
+      "ss": 2,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.71,
+      "start": 73.83333333333333,
+      "end": 75.53333333333333,
+      "source": "https://pixabay.com/videos/id-217743/"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 75.55,
+    "end": 78.707,
+    "narration": "器用なしたは草をつかみ、ついでに鼻のあなも掃除します。",
+    "subtitle": "器用な舌は草をつかみ、ついでに鼻の穴も掃除します。",
+    "kana": "キ'ヨオ/ナ_シタ'ワ/_クサ'オ/_ツカ'ミ、ツイデニ'/ハナノ'/ア'ナモ/ソオジ'/シマ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "nose",
+     "hard"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_64193",
+      "ss": 1,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 75.53333333333333,
+      "end": 77.3,
+      "source": "https://pixabay.com/videos/id-64193/"
+     },
+     {
+      "kind": "photo",
+      "asset": "uc_353",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.75,
+      "start": 77.3,
+      "end": 78.9,
+      "source": "https://www.inaturalist.org/observations/45279360"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 78.907,
+    "end": 83.473,
+    "narration": "ゲップ、よだれ、鼻掃除。くちまわりの品性が、全滅しています。",
+    "subtitle": "ゲップ、よだれ、鼻掃除。口まわりの品性が全滅しています。",
+    "kana": "ゲップ'、ヨダレ'、ハナソ'オジ、_クチ'/マワリノ'/ヒ'ンセエガ、ゼンメツ'/_シテ'/イマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "burp",
+     "saliva",
+     "nose"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "uc_440",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 78.9,
+      "end": 80.63333333333334,
+      "source": "https://www.inaturalist.org/observations/153181261"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_58820",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 1.71,
+      "start": 80.63333333333334,
+      "end": 82.33333333333333,
+      "source": "https://pixabay.com/videos/id-58820/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_64193",
+      "ss": 4,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 3.41,
+      "start": 82.33333333333333,
+      "end": 83.93333333333334,
+      "source": "https://pixabay.com/videos/id-64193/"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 83.923,
+    "end": 88.755,
+    "narration": "それが、草をまとめて飲み込み、ゲップを吐き続ける、顔だけ穏やかな大食い、",
+    "subtitle": "それが、草をまとめて飲み込み、ゲップを吐き続ける、顔だけ穏やかな大食い、",
+    "kana": "ソレガ'、_クサ'オ/マトメテ'/ノミコミ'、ゲップオ'/ハ_キツズケ'ル、カオダケ'/オダ'ヤカナ/ダイクイ'",
+    "purpose": "締め",
+    "references": [
+     "hard",
+     "burp"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_172915",
+      "ss": 12,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 83.93333333333334,
+      "end": 85.7,
+      "source": "https://pixabay.com/videos/id-172915/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_23547",
+      "ss": 10,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.78,
+      "start": 85.7,
+      "end": 87.56666666666666,
+      "source": "https://pixabay.com/videos/id-23547/"
+     },
+     {
+      "kind": "photo",
+      "asset": "uc_367",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 3.66,
+      "start": 87.56666666666666,
+      "end": 89.16666666666667,
+      "source": "https://www.inaturalist.org/observations/74744048"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 89.155,
+    "end": 89.827,
+    "narration": "ウシです。",
+    "subtitle": "ウシです。",
+    "kana": "ウシデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "uc_440",
+      "zoom": [
+       1.35,
+       1.45
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウシです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 250
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 89.16666666666667,
+      "end": 91.23333333333333,
+      "source": "https://www.inaturalist.org/observations/153181261"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 30.66,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.147,
+    "narration": "ウシの鼻掃除が、きたなすぎる。",
+    "subtitle": "ウシの鼻掃除が汚すぎる。",
+    "kana": "ウシノ'/ハナソ'オジガ、_キタナスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "uc_54",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "focus": [
+       0.48,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウシの鼻掃除が",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "汚すぎる",
+        "x": 0.5,
+        "y": 0.8099999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.033333333333333,
+      "source": "https://www.inaturalist.org/observations/111531900"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.047,
+    "end": 6.332,
+    "narration": "この間抜けな顔の生き物はウシと言い、おとなしく草を食べています。",
+    "subtitle": "この間抜けな顔の生き物はウシと言い、おとなしく草を食べています。",
+    "kana": "コノ'/マヌケナ'/カオノ'/イキ'モノワ/ウ_シト'/イイ'、オトナシ'_ク/クサ'オ/タベ'テ/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "hard"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_49297",
+      "ss": 5,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 3.033333333333333,
+      "end": 4.766666666666667,
+      "source": "https://pixabay.com/videos/id-49297/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_108077",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.68,
+       0.5
+      ],
+      "at": 1.73,
+      "start": 4.766666666666667,
+      "end": 6.5,
+      "source": "https://pixabay.com/videos/id-108077/"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 6.512,
+    "end": 9.989,
+    "narration": "穏やかで上品そうですが、鼻の掃除のやり方がとんでもないです。",
+    "subtitle": "穏やかで上品そうですが、鼻の掃除のやり方がとんでもないです。",
+    "kana": "オダ'ヤカデ/ジョオヒン'ソオデ_スガ、ハナノ'/ソオジノ'/ヤリカタガ'/トンデモナイデ_ス'",
+    "purpose": "長所から短所へ",
+    "references": [
+     "nose"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "uc_335",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.48,
+       0.5
+      ],
+      "start": 6.5,
+      "end": 8.466666666666667,
+      "source": "https://www.inaturalist.org/observations/153181257"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_118895",
+      "ss": 0.5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.78,
+       0.5
+      ],
+      "at": 1.94,
+      "start": 8.466666666666667,
+      "end": 10.4,
+      "source": "https://pixabay.com/videos/id-118895/"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 10.389,
+    "end": 11.765,
+    "narration": "したを鼻のあなに入れる。",
+    "subtitle": "舌を鼻の穴に入れる。",
+    "kana": "_シタオ'/ハナノ'/ア'ナニ/イレル'",
+    "purpose": "特大テロップ",
+    "references": [
+     "nose"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_64193",
+      "ss": 2,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.62,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "舌を鼻の穴に入れる",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 120
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 10.4,
+      "end": 12.466666666666667,
+      "source": "https://pixabay.com/videos/id-64193/"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 12.465,
+    "end": 17.201,
+    "narration": "舌の長さは、約さんじゅっセンチとも言われ、鼻の穴の中まで、ぺろりと届きます。",
+    "subtitle": "舌の長さは約30cmとも言われ、鼻の穴の中までぺろりと届きます。",
+    "kana": "_シタ'ノ/ナガ'サワ、ヤク'サン/ジュッセ'ン_チトモ/イワレ'、ハナノ'/アナ'ノ/ナ'カマデ、ペロ'リト/トドキマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "nose"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "ucnose",
+      "start": 12.466666666666667,
+      "end": 16.0,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "uc_353",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.54,
+      "start": 16.0,
+      "end": 17.366666666666667,
+      "source": "https://www.inaturalist.org/observations/45279360"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 17.381,
+    "end": 20.613,
+    "narration": "ティッシュがないとはいえ、したでほじるのは清潔感がゼロです。",
+    "subtitle": "ティッシュがないとはいえ、舌でほじるのは清潔感がゼロです。",
+    "kana": "ティ'ッシュガ/ナ'イトワ/イ'エ、_シタ'デ/ホジ'ル/ノワ'/セエケツ'カンガ/ゼ'ロデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "nose"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "uctis",
+      "start": 17.366666666666667,
+      "end": 19.933333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "uc_414",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.48
+      ],
+      "at": 2.54,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "清潔感ゼロ",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.13,
+        "size": 140
+       }
+      ],
+      "start": 19.933333333333334,
+      "end": 20.9,
+      "source": "https://www.inaturalist.org/observations/189464830"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 20.913,
+    "end": 23.985,
+    "narration": "しかもその同じしたで次の草を巻き取り、平気で食べます。",
+    "subtitle": "しかもその同じ舌で次の草を巻き取り、平気で食べます。",
+    "kana": "_シカ'モ/ソノ'/オナジ'/_シタ'デ/ツギ'ノ/_クサ'オ/マキドリ'、ヘエキデ'/タベマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "nose",
+     "hard"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_53079",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.68,
+       0.5
+      ],
+      "start": 20.9,
+      "end": 22.1,
+      "source": "https://pixabay.com/videos/id-53079/"
+     },
+     {
+      "kind": "gfx",
+      "name": "uceat",
+      "at": 1.18,
+      "start": 22.1,
+      "end": 24.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 24.285,
+    "end": 28.488,
+    "narration": "それが、鼻を掃除したしたでそのままめしを食う、お行儀を捨てた巨体、",
+    "subtitle": "それが、鼻を掃除した舌でそのまま飯を食う、お行儀を捨てた巨体、",
+    "kana": "ソレガ'、ハナオ'/ソオジ'/_シタ'/_シタデ'/ソノ'/ママ'メシオ/ク'ウ、オギョ'オギオ/_ステタ'/キョタイ'",
+    "purpose": "締め",
+    "references": [
+     "nose"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_58820",
+      "ss": 1,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.42,
+       0.5
+      ],
+      "start": 24.3,
+      "end": 26.533333333333335,
+      "source": "https://pixabay.com/videos/id-58820/"
+     },
+     {
+      "kind": "photo",
+      "asset": "uc_440",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.54,
+       0.5
+      ],
+      "at": 2.25,
+      "start": 26.533333333333335,
+      "end": 28.8,
+      "source": "https://www.inaturalist.org/observations/153181261"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 28.788,
+    "end": 29.46,
+    "narration": "ウシです。",
+    "subtitle": "ウシです。",
+    "kana": "ウシデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "uc_54",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.48,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウシです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 200
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 28.8,
+      "end": 30.666666666666668,
+      "source": "https://www.inaturalist.org/observations/111531900"
+     }
+    ]
+   }
+  ]
+ }
+}
