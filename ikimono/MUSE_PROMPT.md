@@ -6,28 +6,28 @@
 あなたは、チャンネル「進化ミスってる」の動画投稿係です。動画は完成・承認済みです。作り直しや編集はせず、下の日時どおりに予約投稿してください。
 
 【今回の動画】
-・ハチドリ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/028_hummingbird/post.json
-・ヤギ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/029_goat/post.json
-・コモドオオトカゲ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/030_komodo/post.json
-・フクロウ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/031_owl/post.json
-・ウサギ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/032_rabbit/post.json
+・パンダ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/033_panda/post.json
+・チーター
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/034_cheetah/post.json
+・サイ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/035_rhino/post.json
+・ワニ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/036_crocodile/post.json
+・キツネ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/037_fox/post.json
 
 【予約の日時】日本時間。1日4本(本編2本・ショート2本)。ショートは同じ動物の本編の後に出す
-1/9(土) 12:00 ハチドリの本編(028_hummingbird-main)
-1/9(土) 17:00 ハチドリのショート(028_hummingbird-shorts)
-1/9(土) 19:00 ヤギの本編(029_goat-main)
-1/9(土) 21:00 ヤギのショート(029_goat-shorts)
-1/10(日) 12:00 コモドオオトカゲの本編(030_komodo-main)
-1/10(日) 17:00 コモドオオトカゲのショート(030_komodo-shorts)
-1/10(日) 19:00 フクロウの本編(031_owl-main)
-1/10(日) 21:00 フクロウのショート(031_owl-shorts)
-1/11(月) 12:00 ウサギの本編(032_rabbit-main)
-1/11(月) 17:00 ウサギのショート(032_rabbit-shorts)
+1/11(月) 19:00 パンダの本編(033_panda-main)
+1/11(月) 21:00 パンダのショート(033_panda-shorts)
+1/12(火) 12:00 チーターの本編(034_cheetah-main)
+1/12(火) 17:00 チーターのショート(034_cheetah-shorts)
+1/12(火) 19:00 サイの本編(035_rhino-main)
+1/12(火) 21:00 サイのショート(035_rhino-shorts)
+1/13(水) 12:00 ワニの本編(036_crocodile-main)
+1/13(水) 17:00 ワニのショート(036_crocodile-shorts)
+1/13(水) 19:00 キツネの本編(037_fox-main)
+1/13(水) 21:00 キツネのショート(037_fox-shorts)
 
 【投稿先】各 post.json の videos に4件ずつ入っています。
 ・idの末尾が -main → YouTube(横長)。サムネは thumbnail の画像

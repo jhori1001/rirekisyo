@@ -1,5 +1,5 @@
 {
- "verdict": "人の判断待ち(AI評価64点は基準の90点未満。80点台は改善、79点以下は再制作が目安)",
+ "verdict": "完成(人が承認)",
  "hard_checks_passed": true,
  "ai_self_score": 64,
  "ai_self_score_note": "AIの自己採点。完成の根拠にはしない。最終判断は人の視聴による",
@@ -250,7 +250,7 @@
    "detail": "[]"
   }
  ],
- "human_approval": null,
+ "human_approval": "2026-12-31 09:43",
  "sfx_placeholder": [],
  "pending": []
 }
