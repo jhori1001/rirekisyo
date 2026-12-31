@@ -1,0 +1,100 @@
+{
+ "pid": "038_cat",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "038_cat-main",
+   "type": "regularVideo",
+   "title": "ネコの働く気がなさすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/038_cat/main.mp4",
+    "bytes": 36934897,
+    "sha256": "b11c896e0a3d9db3e51ff0bbde3c380119861b46c7c6222c6da584b2df471fcb"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/038_cat/thumbnail_01.png",
+    "bytes": 1449019,
+    "sha256": "9b2c6d49c34b8f314067118d3b7585d667a030b59b92c37b521f7547fb927395"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/038_cat/description.txt",
+   "description": "体の長さの5〜6倍も跳べて、超音波まで聞こえる高性能なネコ。\nところがニューヨークの施設で野良ネコの群れを79日間撮影すると、仕留めたネズミは2匹だけ。餌の実験でも、手間のいらない皿の方へほとんどのネコが直行しました。\n\n※どれも、その実験や施設での結果です。働き者のネコもいます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ネコ #猫 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ネコ",
+    "猫",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "038_cat-shorts",
+   "type": "short",
+   "title": "ネコの甘え方がずるすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/038_cat/shorts.mp4",
+    "bytes": 10349610,
+    "sha256": "9acad7da5b3ddeb373041b353e32f65579830b36bbb886c708562e74497a0bf2"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/038_cat/description_shorts.txt",
+   "description": "飯が欲しい時のゴロゴロに、赤ちゃんの泣き声に近い高さの声を混ぜるネコがいます。ネコを飼った事がない人まで、急かされていると感じました。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ネコ #猫 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ネコ",
+    "猫",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "038_cat-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/038_cat/shorts.mp4",
+    "bytes": 10349610,
+    "sha256": "9acad7da5b3ddeb373041b353e32f65579830b36bbb886c708562e74497a0bf2"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/038_cat/cover_shorts.png",
+    "bytes": 2968381,
+    "sha256": "85eefe317527dc5c1985c68a46b95c6994a2b58ea7d3323693257e57bffc7e9e"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/038_cat/caption_sns.txt",
+   "caption": "ネコの甘え方がずるすぎる\n\n飯が欲しい時のゴロゴロに、赤ちゃんの泣き声に近い高さの声を混ぜるネコがいます。ネコを飼った事がない人まで、急かされていると感じました。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ネコ #猫 #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "038_cat-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/038_cat/shorts.mp4",
+    "bytes": 10349610,
+    "sha256": "9acad7da5b3ddeb373041b353e32f65579830b36bbb886c708562e74497a0bf2"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/038_cat/cover_shorts.png",
+    "bytes": 2968381,
+    "sha256": "85eefe317527dc5c1985c68a46b95c6994a2b58ea7d3323693257e57bffc7e9e"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/038_cat/caption_sns.txt",
+   "caption": "ネコの甘え方がずるすぎる\n\n飯が欲しい時のゴロゴロに、赤ちゃんの泣き声に近い高さの声を混ぜるネコがいます。ネコを飼った事がない人まで、急かされていると感じました。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ネコ #猫 #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

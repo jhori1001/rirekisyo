@@ -1,0 +1,1694 @@
+{
+ "main": {
+  "duration": 94.95,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.296,
+    "narration": "クラゲの体の作りが、雑すぎる。",
+    "subtitle": "クラゲの体の作りが雑すぎる。",
+    "kana": "クラゲノ'/カラダノ'/_ツクリ'ガ、ザ_ツ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kr_20",
+      "zoom": [
+       1.3,
+       1.38
+      ],
+      "focus": [
+       0.52,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "クラゲの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "体の作りが雑すぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 175,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.2,
+      "source": "https://www.inaturalist.org/observations/251077283"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.196,
+    "end": 7.164,
+    "narration": "このレジ袋みたいな生き物はクラゲと言い、海の中をふわふわ漂っています。",
+    "subtitle": "このレジ袋みたいな生き物はクラゲと言い、海の中をふわふわ漂っています。",
+    "kana": "コノ'/レジブ'クロ/ミ'タイナ/イキ'モノワ/クラゲト'/イイ'、ウ'ミノ/ナ'カオ/フ'ワフワ/タダヨ'ッテ/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "noaa"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_213616",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 3.2,
+      "end": 5.366666666666666,
+      "source": "https://pixabay.com/videos/id-213616/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_134171",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.16,
+      "start": 5.366666666666666,
+      "end": 7.333333333333333,
+      "source": "https://pixabay.com/videos/id-134171/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 7.344,
+    "end": 11.131,
+    "narration": "現れたのは5億年以上前と言われ、恐竜よりはるかに大先輩です。",
+    "subtitle": "現れたのは5億年以上前と言われ、恐竜よりはるかに大先輩です。",
+    "kana": "アラワレ'タ/ノワ'/ゴオク'ネン/イ'ジョオ/マ'エト/イワレ'、キョオリュウヨ'リ/ハ'ルカニ/ダイセ'ンパイデ_ス",
+    "purpose": "長所",
+    "references": [
+     "old"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_137572",
+      "ss": 14,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 7.333333333333333,
+      "end": 8.6,
+      "source": "https://pixabay.com/videos/id-137572/"
+     },
+     {
+      "kind": "gfx",
+      "name": "jldino",
+      "at": 1.27,
+      "start": 8.6,
+      "end": 11.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 11.311,
+    "end": 15.311,
+    "narration": "ミズクラゲは、比べられた泳ぐ動物の中でいちばん省エネな泳ぎ手とされます。",
+    "subtitle": "ミズクラゲは、比べられた泳ぐ動物の中で一番省エネな泳ぎ手とされます。",
+    "kana": "ミズク'ラゲワ、クラベラレタ'/オヨ'グ/ドオブツノ'/ナ'カデ/イチバン'/ショオエネナ'/オヨギ'_シュト/サレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "swim"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_240239",
+      "ss": 4,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ミズクラゲ",
+        "size": 40,
+        "x": 0.125,
+        "y": 0.075
+       }
+      ],
+      "start": 11.3,
+      "end": 12.566666666666666,
+      "source": "https://pixabay.com/videos/id-240239/"
+     },
+     {
+      "kind": "gfx",
+      "name": "jlswim",
+      "at": 1.25,
+      "start": 12.566666666666666,
+      "end": 15.5,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 15.491,
+    "end": 18.605,
+    "narration": "触手には毒の針が並び、触れた相手を容赦なく刺します。",
+    "subtitle": "触手には毒の針が並び、触れた相手を容赦なく刺します。",
+    "kana": "ショ'_クシュニワ/ドク'ノ/ハ'リガ/ナラビ'、フレタ'/アイテ'オ/ヨ'オシャ/ナ_クサシマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "sting"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_264272",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 15.5,
+      "end": 17.133333333333333,
+      "source": "https://pixabay.com/videos/id-264272/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kr_12",
+      "zoom": [
+       1.05,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "at": 1.65,
+      "start": 17.133333333333333,
+      "end": 18.8,
+      "source": "https://www.inaturalist.org/observations/356040248"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 18.785,
+    "end": 21.761,
+    "narration": "そんな大ベテランのクラゲですが、中身がほとんどありません。",
+    "subtitle": "そんな大ベテランのクラゲですが、中身がほとんどありません。",
+    "kana": "ソンナ'/ダイベ'テランノ/クラゲデ'_スガ、ナカ'ミガ/ホト'ンド/アリマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "noaa"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kr_45",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 18.8,
+      "end": 20.466666666666665,
+      "source": "https://www.inaturalist.org/observations/360996949"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_85686",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 1.69,
+      "start": 20.466666666666665,
+      "end": 22.166666666666668,
+      "source": "https://pixabay.com/videos/id-85686/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 22.161,
+    "end": 23.068,
+    "narration": "脳みそがない。",
+    "subtitle": "脳みそがない。",
+    "kana": "ノオミ'ソガ/ナ'イ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "old"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kr_28",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "脳みそがない",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 250
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 22.166666666666668,
+      "end": 23.766666666666666,
+      "source": "https://www.inaturalist.org/observations/170433858"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 23.768,
+    "end": 27.725,
+    "narration": "脳がないうえに心臓もなく、からだの約95パーセントはただの水です。",
+    "subtitle": "脳がないうえに心臓もなく、体の約95%はただの水です。",
+    "kana": "ノ'オガ/ナ'イ/ウエニ'/シンゾオモ'/ナ'ク、カラダノ'/ヤ'_ク/キュ'ウジュウ/ゴパアセ'ントワ/タ'ダノ/ミズデ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "noaa",
+     "heart"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "jlwater",
+      "start": 23.766666666666666,
+      "end": 26.833333333333332,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "kr_13",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.06,
+      "start": 26.833333333333332,
+      "end": 27.9,
+      "source": "https://www.inaturalist.org/observations/356040248"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 27.905,
+    "end": 31.617,
+    "narration": "5億年もあったのに脳を付け忘れたままとは、のんびりにも程があります。",
+    "subtitle": "5億年もあったのに脳を付け忘れたままとは、のんびりにも程があります。",
+    "kana": "ゴオク'ネンモ/ア'ッタノニ/ノ'オオ/_ツケ'ワスレタ/ママ'トワ、ノンビ'リニモ/ホドガ'/アリマ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "old"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_130231",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 27.9,
+      "end": 29.933333333333334,
+      "source": "https://pixabay.com/videos/id-130231/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kr_88",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 2.03,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "付け忘れ",
+        "at": 0.3,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 150
+       }
+      ],
+      "start": 29.933333333333334,
+      "end": 31.966666666666665,
+      "source": "https://www.inaturalist.org/observations/169393391"
+     }
+    ]
+   },
+   {
+    "id": "m09b",
+    "start": 31.967,
+    "end": 35.893,
+    "narration": "考える場所がないので、はんせいもこうかいも、一度もした事がないはずです。",
+    "subtitle": "考える場所がないので、反省も後悔も一度もした事がないはずです。",
+    "kana": "カンガ'エル/バショガ'/ナ'イノデ、ハンセイモ'/コオカイモ'、イチ'ドモ/_シタ'/コト'ガ/ナ'イ/ハズデ'_ス",
+    "purpose": "悪口5",
+    "references": [
+     "old"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_13823",
+      "ss": 1,
+      "zoom": [
+       1.4,
+       1.456
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 31.966666666666665,
+      "end": 34.1,
+      "source": "https://pixabay.com/videos/id-13823/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_15063",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.14,
+      "start": 34.1,
+      "end": 36.233333333333334,
+      "source": "https://pixabay.com/videos/id-15063/"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 36.243,
+    "end": 39.656,
+    "narration": "しかも多くは流れに逆らうのが苦手で、行き先は海まかせです。",
+    "subtitle": "しかも多くは流れに逆らうのが苦手で、行き先は海まかせです。",
+    "kana": "_シカ'モ/オ'オクワ/ナガレ'ニ/サカラ'ウ/ノガ'/ニガテデ'、イ_キサキワ'/ウ'ミ/マカセ'デ_ス",
+    "purpose": "短所2",
+    "references": [
+     "power"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "jlflow",
+      "start": 36.233333333333334,
+      "end": 38.766666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_158",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.52,
+      "start": 38.766666666666666,
+      "end": 39.833333333333336,
+      "source": "https://pixabay.com/videos/id-158/"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 39.836,
+    "end": 43.655,
+    "narration": "ミズクラゲの省エネな泳ぎも、行き先が決まらなければ宝の持ち腐れです。",
+    "subtitle": "ミズクラゲの省エネな泳ぎも、行き先が決まらなければ宝の持ち腐れです。",
+    "kana": "ミズク'ラゲノ/ショオエネナ'/オヨギ'モ、イ_キサキガ'/キマラナケレ'バ/タカラ'ノ/モチグサレデ'_ス",
+    "purpose": "悪口2",
+    "references": [
+     "swim",
+     "power"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_137572",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 39.833333333333336,
+      "end": 41.9,
+      "source": "https://pixabay.com/videos/id-137572/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kr_0",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.08,
+      "start": 41.9,
+      "end": 44.0,
+      "source": "https://www.inaturalist.org/observations/175805603"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 44.005,
+    "end": 49.135,
+    "narration": "流された先が悪いと、群れで発電所の水の取り入れ口に詰まり、原発を止めた事もあります。",
+    "subtitle": "流された先が悪いと、群れで発電所の水の取り入れ口に詰まり、原発を止めた事もあります。",
+    "kana": "ナガ'サレタ/サキガ'/ワル'イト、ムレ'デ/ハツデンショ'ノ/ミズノ'/トリイレ'コオニ/ツマ'リ、ゲンパツオ'/トメタ'/コト'モ/アリマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "power"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_10480",
+      "ss": 20,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 44.0,
+      "end": 45.4,
+      "source": "https://pixabay.com/videos/id-10480/"
+     },
+     {
+      "kind": "gfx",
+      "name": "jlplant",
+      "at": 1.38,
+      "start": 45.4,
+      "end": 49.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 49.315,
+    "end": 52.931,
+    "narration": "脳のない連中が原発を止めるとは、迷惑の規模が大きすぎます。",
+    "subtitle": "脳のない連中が原発を止めるとは、迷惑の規模が大きすぎます。",
+    "kana": "ノ'オノ/ナ'イ/レンチュウガ'/ゲンパツオ'/トメルトワ'、メ'エワクノ/キ'ボガ/オオ_キスギマ'_ス",
+    "purpose": "悪口3",
+    "references": [
+     "power"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_15324",
+      "ss": 4,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 49.3,
+      "end": 51.36666666666667,
+      "source": "https://pixabay.com/videos/id-15324/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_216582",
+      "ss": 0.5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.06,
+      "start": 51.36666666666667,
+      "end": 53.266666666666666,
+      "source": "https://pixabay.com/videos/id-216582/"
+     }
+    ]
+   },
+   {
+    "id": "m13a",
+    "start": 53.281,
+    "end": 56.428,
+    "narration": "それでいてサカサクラゲは、夜は眠りに似た状態になります。",
+    "subtitle": "それでいてサカサクラゲは、夜は眠りに似た状態になります。",
+    "kana": "ソレデイテ'/サカサ'クラゲワ、ヨ'ルワ/ネムリニ'/ニタ'/ジョオタイニ'/ナリマ'_ス",
+    "purpose": "短所5",
+    "references": [
+     "sleep"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_385792",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：サカサクラゲ",
+        "size": 40,
+        "x": 0.135,
+        "y": 0.075
+       }
+      ],
+      "start": 53.266666666666666,
+      "end": 54.46666666666667,
+      "source": "https://pixabay.com/videos/id-385792/"
+     },
+     {
+      "kind": "gfx",
+      "name": "jlsleep",
+      "at": 1.2,
+      "start": 54.46666666666667,
+      "end": 56.6,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13b",
+    "start": 56.608,
+    "end": 61.259,
+    "narration": "水流で一晩起こし続けると次の日は動きが鈍りました。寝不足だけはいちにんまえです。",
+    "subtitle": "水流で一晩起こし続けると次の日は動きが鈍りました。寝不足だけは一人前です。",
+    "kana": "スイリュウデ'/_ヒト'バン/オコ_シツズケ'ルト/ツギ'ノ/ヒワ'/ウゴキ'ガ/ニブリマ'_シタ、ネブソクダケワ'/イチニンマ'エデ_ス",
+    "purpose": "悪口5",
+    "references": [
+     "sleep"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "jlwake",
+      "start": 56.6,
+      "end": 60.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_385792",
+      "ss": 7,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 3.8,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：サカサクラゲ",
+        "size": 40,
+        "x": 0.135,
+        "y": 0.075
+       }
+      ],
+      "start": 60.4,
+      "end": 61.6,
+      "source": "https://pixabay.com/videos/id-385792/"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 61.609,
+    "end": 66.003,
+    "narration": "極めつけは口です。多くのクラゲで、胃につながるあなはたったひとつしかありません。",
+    "subtitle": "極めつけは口です。多くのクラゲで、胃につながる穴はたった一つしかありません。",
+    "kana": "キワメ_ツケワ'/_クチデ'_ス、オ'オクノ/クラゲデ'、イニ'/ツナガル'/ア'ナワ/タッタ'/_ヒト'_ツシカ/アリマセ'ン",
+    "purpose": "短所4",
+    "references": [
+     "mouth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kr_47",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "start": 61.6,
+      "end": 63.266666666666666,
+      "source": "https://www.inaturalist.org/observations/150497012"
+     },
+     {
+      "kind": "gfx",
+      "name": "jlmouth",
+      "at": 1.65,
+      "start": 63.266666666666666,
+      "end": 66.16666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 66.183,
+    "end": 67.229,
+    "narration": "口からウンコする。",
+    "subtitle": "口からウンコする。",
+    "kana": "_クチカラ'/ウ'ンコ/スル'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "mouth"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kr_45",
+      "zoom": [
+       1.2,
+       1.32
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "口からウンコする",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 215
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 66.16666666666667,
+      "end": 67.93333333333334,
+      "source": "https://www.inaturalist.org/observations/360996949"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 67.929,
+    "end": 72.323,
+    "narration": "食べるのも出すのも、同じ穴です。しょくごの口の中は、考えたくもありません。",
+    "subtitle": "食べるのも出すのも同じ穴です。食後の口の中は、考えたくもありません。",
+    "kana": "タベ'ル/ノモ'/ダ'ス/ノモ'、オナジ'/アナ'デ_ス、ショ'クゴノ/_クチノ'/ナ'カワ、カンガエタクモアリマセ'ン",
+    "purpose": "悪口4",
+    "references": [
+     "mouth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_26818",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 67.93333333333334,
+      "end": 70.3,
+      "source": "https://pixabay.com/videos/id-26818/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_85686",
+      "ss": 11,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.37,
+      "start": 70.3,
+      "end": 72.66666666666667,
+      "source": "https://pixabay.com/videos/id-85686/"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 72.673,
+    "end": 75.436,
+    "narration": "5億年の歴史を誇っても、中身はほぼ水です。",
+    "subtitle": "5億年の歴史を誇っても、中身はほぼ水です。",
+    "kana": "ゴオク'ネンノ/レ_キシオ'/ホコ'ッテモ、ナカ'ミワ/ホ'ボ/ミズデ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "old",
+     "noaa"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_347595",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 72.66666666666667,
+      "end": 74.16666666666667,
+      "source": "https://pixabay.com/videos/id-347595/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kr_29",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "at": 1.48,
+      "start": 74.16666666666667,
+      "end": 75.63333333333334,
+      "source": "https://www.inaturalist.org/observations/175805271"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 75.636,
+    "end": 79.092,
+    "narration": "泳ぎがいくら省エネでも、海の流れに負けるクラゲが多いです。",
+    "subtitle": "泳ぎがいくら省エネでも、海の流れに負けるクラゲが多いです。",
+    "kana": "オヨギ'ガ/イ'クラ/ショオエネデモ'、ウ'ミノ/ナガレ'ニ/マケル'/クラゲガ'/オ'オイデ_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "swim",
+     "power"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_240239",
+      "ss": 24,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ミズクラゲ",
+        "size": 40,
+        "x": 0.125,
+        "y": 0.075
+       }
+      ],
+      "start": 75.63333333333334,
+      "end": 77.46666666666667,
+      "source": "https://pixabay.com/videos/id-240239/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_268215",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.83,
+      "start": 77.46666666666667,
+      "end": 79.3,
+      "source": "https://pixabay.com/videos/id-268215/"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 79.292,
+    "end": 82.545,
+    "narration": "毒の針だけは働き者で、しんだあとでも刺す事があります。",
+    "subtitle": "毒の針だけは働き者で、◯んだ後でも刺す事があります。",
+    "kana": "ドク'ノ/ハリダケワ'/ハタラキモノデ'、シンダ'/ア'トデモ/サ'_ス/コト'ガ/アリマ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "dead"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_128421",
+      "ss": 16,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 79.3,
+      "end": 81.03333333333333,
+      "source": "https://pixabay.com/videos/id-128421/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kr_31",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.73,
+      "start": 81.03333333333333,
+      "end": 82.73333333333333,
+      "source": "https://www.inaturalist.org/observations/59142470"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 82.745,
+    "end": 87.503,
+    "narration": "考えない、流されやすい、食べたあなからまた出す。やる事が全部雑です。",
+    "subtitle": "考えない、流されやすい、食べた穴からまた出す。やる事が全部雑です。",
+    "kana": "カンガエ'ナイ、ナガサレヤス'イ、タベ'タ/ア'ナカラ/マタ'/ダ'ス、ヤル'/コト'ガ/ゼ'ンブ/ザツデ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "old",
+     "power",
+     "mouth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_213616",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 82.73333333333333,
+      "end": 85.33333333333333,
+      "source": "https://pixabay.com/videos/id-213616/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_10480",
+      "ss": 60,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.6,
+      "start": 85.33333333333333,
+      "end": 87.96666666666667,
+      "source": "https://pixabay.com/videos/id-10480/"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 87.953,
+    "end": 92.401,
+    "narration": "それが、脳も行き先もなくただ漂い続ける、考える気ゼロの大先輩、",
+    "subtitle": "それが、脳も行き先もなくただ漂い続ける、考える気ゼロの大先輩、",
+    "kana": "ソレガ'、ノ'オモ/イ_キサキモ'/ナ'_ク/タ'ダ/タダヨイツズケ'ル、カンガ'エル/キ'ゼロノ/ダイセ'ンパイ",
+    "purpose": "締め",
+    "references": [
+     "old"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_213617",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 87.96666666666667,
+      "end": 89.6,
+      "source": "https://pixabay.com/videos/id-213617/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_347595",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1.65,
+      "start": 89.6,
+      "end": 91.26666666666667,
+      "source": "https://pixabay.com/videos/id-347595/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kr_13",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.3,
+      "start": 91.26666666666667,
+      "end": 92.8,
+      "source": "https://www.inaturalist.org/observations/356040248"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 92.801,
+    "end": 93.547,
+    "narration": "クラゲです。",
+    "subtitle": "クラゲです。",
+    "kana": "クラゲデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kr_20",
+      "zoom": [
+       1.3,
+       1.4
+      ],
+      "focus": [
+       0.52,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "クラゲです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 240
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 92.8,
+      "end": 94.93333333333334,
+      "source": "https://www.inaturalist.org/observations/251077283"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 31.08,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.029,
+    "narration": "クラゲのしつこさが、ひどすぎる。",
+    "subtitle": "クラゲのしつこさがひどすぎる。",
+    "kana": "クラゲノ'/_シツコ'サガ、ヒドスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kr_20",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "focus": [
+       0.51,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "クラゲのしつこさが",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "ひどすぎる",
+        "x": 0.5,
+        "y": 0.83,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.933333333333333,
+      "source": "https://www.inaturalist.org/observations/251077283"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.929,
+    "end": 6.609,
+    "narration": "このスケスケの生き物はクラゲと言い、海の中をふわふわ漂っています。",
+    "subtitle": "このスケスケの生き物はクラゲと言い、海の中をふわふわ漂っています。",
+    "kana": "コノ'/_スケ_スケノ'/イキ'モノワ/クラゲト'/イイ'、ウ'ミノ/ナ'カオ/フ'ワフワ/タダヨ'ッテ/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "noaa"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_240239",
+      "ss": 20,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ミズクラゲ",
+        "size": 40,
+        "x": 0.229,
+        "y": 0.185
+       }
+      ],
+      "start": 2.933333333333333,
+      "end": 4.866666666666666,
+      "source": "https://pixabay.com/videos/id-240239/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_137572",
+      "ss": 10,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.42,
+       0.5
+      ],
+      "at": 1.93,
+      "start": 4.866666666666666,
+      "end": 6.8,
+      "source": "https://pixabay.com/videos/id-137572/"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 6.789,
+    "end": 10.405,
+    "narration": "見た目は涼しげですが、浜に打ち上がったあとが本当にしつこいです。",
+    "subtitle": "見た目は涼しげですが、浜に打ち上がった後が本当にしつこいです。",
+    "kana": "ミタメワ'/スズシゲデ'_スガ、ハマ'ニ/ウ'チアガッタ/ア'トガ/ホントオニ'/_シツコ'イデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "dead"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_158",
+      "ss": 9,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 6.8,
+      "end": 8.8,
+      "source": "https://pixabay.com/videos/id-158/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kr_73",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.52,
+       0.5
+      ],
+      "at": 2.01,
+      "start": 8.8,
+      "end": 10.8,
+      "source": "https://www.inaturalist.org/observations/221167527"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 10.805,
+    "end": 11.936,
+    "narration": "しんでも刺してくる。",
+    "subtitle": "◯んでも刺してくる。",
+    "kana": "シ'ンデモ/サシ'テ/ク'ル",
+    "purpose": "特大テロップ",
+    "references": [
+     "dead"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kr_31",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.56,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "◯んでも刺してくる",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 120
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 10.8,
+      "end": 12.633333333333333,
+      "source": "https://www.inaturalist.org/observations/59142470"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 12.636,
+    "end": 16.241,
+    "narration": "触手の刺す細胞は、ほんたいが生きていなくても働く事があります。",
+    "subtitle": "触手の刺す細胞は、本体が生きていなくても働く事があります。",
+    "kana": "ショ'_クシュノ/サ'ス/サイボオワ'、ホンタイガ'/イキ'テ/イナ_クテモ'/ハタラ_ク'/コト'ガ/アリマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "dead"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kr_74",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 12.633333333333333,
+      "end": 13.7,
+      "source": "https://www.inaturalist.org/observations/226862319"
+     },
+     {
+      "kind": "gfx",
+      "name": "jldead",
+      "at": 1.06,
+      "start": 13.7,
+      "end": 16.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 16.421,
+    "end": 20.187,
+    "narration": "持ち主がしんだ事などお構いなしで勝手に働く、迷惑な針です。",
+    "subtitle": "持ち主が◯んだ事などお構いなしで勝手に働く、迷惑な針です。",
+    "kana": "モチ'ヌシガ/シ'ンダ/コト'ナド/オカマイ'/ナ'シデ/カッテニ'/ハタラク'、メ'エワクナ/ハ'リデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "dead"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "jlghost",
+      "start": 16.433333333333334,
+      "end": 19.266666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "kr_90",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.85,
+      "start": 19.266666666666666,
+      "end": 20.5,
+      "source": "https://www.inaturalist.org/observations/282699611"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 20.487,
+    "end": 24.017,
+    "narration": "ちぎれた触手だけでも刺す事があるので、絶対に触らないでください。",
+    "subtitle": "ちぎれた触手だけでも刺す事があるので、絶対に触らないでください。",
+    "kana": "チギレ'タ/ショ_クシュダケデモ'/サ'_ス/コト'ガ/ア'ルノデ、ゼッタイニ'/サワラナ'イデ/クダサ'イ",
+    "purpose": "短所2",
+    "references": [
+     "dead"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "jltent",
+      "start": 20.5,
+      "end": 23.166666666666668,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "kr_57",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.68,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "触るな",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.13,
+        "size": 160
+       }
+      ],
+      "start": 23.166666666666668,
+      "end": 24.333333333333332,
+      "source": "https://www.inaturalist.org/observations/375467488"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 24.317,
+    "end": 28.829,
+    "narration": "それが、ほんたいがしんでも嫌がらせだけは続ける、執念深い水のかたまり、",
+    "subtitle": "それが、本体が◯んでも嫌がらせだけは続ける、執念深い水の塊、",
+    "kana": "ソレガ'、ホンタイガ'/シンデモ'/イヤガラセダケワ'/ツズケル'、シュウネンブカ'イ/ミズノ'/カタマリ'",
+    "purpose": "締め",
+    "references": [
+     "dead"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_130231",
+      "ss": 1,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.47,
+       0.5
+      ],
+      "start": 24.333333333333332,
+      "end": 26.733333333333334,
+      "source": "https://pixabay.com/videos/id-130231/"
+     },
+     {
+      "kind": "photo",
+      "asset": "kr_26",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.52
+      ],
+      "at": 2.41,
+      "start": 26.733333333333334,
+      "end": 29.133333333333333,
+      "source": "https://www.inaturalist.org/observations/67196674"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 29.129,
+    "end": 29.876,
+    "narration": "クラゲです。",
+    "subtitle": "クラゲです。",
+    "kana": "クラゲデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "kr_20",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.51,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "クラゲです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 180
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 29.133333333333333,
+      "end": 31.066666666666666,
+      "source": "https://www.inaturalist.org/observations/251077283"
+     }
+    ]
+   }
+  ]
+ }
+}

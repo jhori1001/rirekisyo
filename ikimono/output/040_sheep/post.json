@@ -1,0 +1,100 @@
+{
+ "pid": "040_sheep",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "040_sheep-main",
+   "type": "regularVideo",
+   "title": "ヒツジの起き上がる力がなさすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/040_sheep/main.mp4",
+    "bytes": 49537397,
+    "sha256": "c59fdbd68bc9bc3e92fdafb2479398f0292f6c7dfb4944589a04f35e9120251d"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/040_sheep/thumbnail_01.png",
+    "bytes": 1749558,
+    "sha256": "9f10b34a9b42101f714373ac1ebadce291f9e3781ffc827c6293374f45ab466a"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/040_sheep/description.txt",
+   "description": "仲間50頭の顔を2年以上も覚え、約300度を見渡せるとされるヒツジ。\nところが毛が重くなって仰向けに転ぶと、自力では起き上がれない事があります。2005年のトルコでは、1頭に続いて約1500頭が崖から飛んだと報じられました。\n\n※仰向けのまま動けないヒツジを見かけたら、すぐに農家の人へ知らせてください。放っておくと命に関わります。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ヒツジ #羊 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ヒツジ",
+    "羊",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "040_sheep-shorts",
+   "type": "short",
+   "title": "ヒツジの毛が伸びすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/040_sheep/shorts.mp4",
+    "bytes": 12466318,
+    "sha256": "58cdb4e0d8b85c72df86dac3e4904d023253f77eeca53a252927cd91af7542f5"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/040_sheep/description_shorts.txt",
+   "description": "2015年、オーストラリアで見つかった迷子のヒツジ、クリス。背負っていた毛は41kg、普通の約8頭分でした。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ヒツジ #羊 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ヒツジ",
+    "羊",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "040_sheep-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/040_sheep/shorts.mp4",
+    "bytes": 12466318,
+    "sha256": "58cdb4e0d8b85c72df86dac3e4904d023253f77eeca53a252927cd91af7542f5"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/040_sheep/cover_shorts.png",
+    "bytes": 3462138,
+    "sha256": "94a04f977612b13a5a82347a60fb6a272e1c576f17a17a579490de50b3e006db"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/040_sheep/caption_sns.txt",
+   "caption": "ヒツジの毛が伸びすぎる\n\n2015年、オーストラリアで見つかった迷子のヒツジ、クリス。背負っていた毛は41kg、普通の約8頭分でした。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ヒツジ #羊 #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "040_sheep-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/040_sheep/shorts.mp4",
+    "bytes": 12466318,
+    "sha256": "58cdb4e0d8b85c72df86dac3e4904d023253f77eeca53a252927cd91af7542f5"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/040_sheep/cover_shorts.png",
+    "bytes": 3462138,
+    "sha256": "94a04f977612b13a5a82347a60fb6a272e1c576f17a17a579490de50b3e006db"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/040_sheep/caption_sns.txt",
+   "caption": "ヒツジの毛が伸びすぎる\n\n2015年、オーストラリアで見つかった迷子のヒツジ、クリス。背負っていた毛は41kg、普通の約8頭分でした。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ヒツジ #羊 #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

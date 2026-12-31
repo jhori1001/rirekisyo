@@ -1,0 +1,100 @@
+{
+ "pid": "041_jelly",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "041_jelly-main",
+   "type": "regularVideo",
+   "title": "クラゲの体の作りが雑すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/041_jelly/main.mp4",
+    "bytes": 42347512,
+    "sha256": "f26a0a14b062b5f899517ee6a943d9062905a04c7ae3706fb84077a9824dd8d1"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/041_jelly/thumbnail_01.png",
+    "bytes": 1159993,
+    "sha256": "52ed2a5c4566e4c3d2db02644982aaae0739986d1930cd27957e2e90dbd0eeb3"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/041_jelly/description.txt",
+   "description": "5億年以上前からいるとされる、恐竜より古い大先輩クラゲ。\nところが脳も心臓もなく、体の約95%は水。食べる穴と出す穴まで同じです。海に流されて集まり、発電所を止めた事もあります。\n\n※クラゲは種類が多く、省エネな泳ぎはミズクラゲ、眠りに似た状態はサカサクラゲの研究です。浜に打ち上がったクラゲには触らないでください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#クラゲ #海の生き物 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "クラゲ",
+    "海の生き物",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "041_jelly-shorts",
+   "type": "short",
+   "title": "クラゲのしつこさがひどすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/041_jelly/shorts.mp4",
+    "bytes": 14614413,
+    "sha256": "2104cdcaa5a463810db3778e5d13411e0a9c8ff628763948d8ea966e7393af65"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/041_jelly/description_shorts.txt",
+   "description": "浜に打ち上がったクラゲは、◯んだ後でも刺す事があります。ちぎれた触手だけでも危ないので、絶対に触らないでください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#クラゲ #海の生き物 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "クラゲ",
+    "海の生き物",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "041_jelly-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/041_jelly/shorts.mp4",
+    "bytes": 14614413,
+    "sha256": "2104cdcaa5a463810db3778e5d13411e0a9c8ff628763948d8ea966e7393af65"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/041_jelly/cover_shorts.png",
+    "bytes": 2570216,
+    "sha256": "086abd5d2bda7550de900b4e7654bad4fb6372dbe6ebf3b4ecc28bcc8ebcde62"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/041_jelly/caption_sns.txt",
+   "caption": "クラゲのしつこさがひどすぎる\n\n浜に打ち上がったクラゲは、◯んだ後でも刺す事があります。ちぎれた触手だけでも危ないので、絶対に触らないでください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#クラゲ #海の生き物 #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "041_jelly-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/041_jelly/shorts.mp4",
+    "bytes": 14614413,
+    "sha256": "2104cdcaa5a463810db3778e5d13411e0a9c8ff628763948d8ea966e7393af65"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/041_jelly/cover_shorts.png",
+    "bytes": 2570216,
+    "sha256": "086abd5d2bda7550de900b4e7654bad4fb6372dbe6ebf3b4ecc28bcc8ebcde62"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/041_jelly/caption_sns.txt",
+   "caption": "クラゲのしつこさがひどすぎる\n\n浜に打ち上がったクラゲは、◯んだ後でも刺す事があります。ちぎれた触手だけでも危ないので、絶対に触らないでください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#クラゲ #海の生き物 #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

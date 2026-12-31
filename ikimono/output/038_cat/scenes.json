@@ -1,0 +1,1593 @@
+{
+ "main": {
+  "duration": 94.65,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.072,
+    "narration": "ネコの働く気が、なさすぎる。",
+    "subtitle": "ネコの働く気がなさすぎる。",
+    "kana": "ネ'コノ/ハタラ_ク'/キガ'、ナ'サ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nk_32",
+      "zoom": [
+       1.05,
+       1.11
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ネコの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "働く気がなさすぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 175,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.966666666666667,
+      "source": "https://www.inaturalist.org/observations/234370227"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.972,
+    "end": 7.132,
+    "narration": "この世話だけ焼かせる生き物はネコと言い、人間と一緒に暮らす肉食動物です。",
+    "subtitle": "この世話だけ焼かせる生き物はネコと言い、人間と一緒に暮らす肉食動物です。",
+    "kana": "コノ'/セワダケ'/ヤカセル'/イキ'モノワ/ネ'コト/イイ'、ニンゲント'/イッショニ'/クラス'/ニ_クショクド'オブツデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "cats"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_3092",
+      "ss": 14,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 2.966666666666667,
+      "end": 5.366666666666666,
+      "source": "https://pixabay.com/videos/id-3092/"
+     },
+     {
+      "kind": "photo",
+      "asset": "nk_176",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.39,
+      "start": 5.366666666666666,
+      "end": 7.3,
+      "source": "https://www.inaturalist.org/observations/146419125"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 7.312,
+    "end": 11.056,
+    "narration": "体の長さの、ごろくばいも跳べる、すさまじいジャンプりょくを持っています。",
+    "subtitle": "体の長さの5、6倍も跳べる、すさまじいジャンプ力を持っています。",
+    "kana": "カラダノ'/ナガ'サノ、ゴロク'バイモ/トベル'、スサマジ'イ/ジャ'ンプリョクオ/モ'ッテ/イマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "jump"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_94319",
+      "ss": 38,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 7.3,
+      "end": 8.566666666666666,
+      "source": "https://pixabay.com/videos/id-94319/"
+     },
+     {
+      "kind": "gfx",
+      "name": "nkjump",
+      "at": 1.26,
+      "start": 8.566666666666666,
+      "end": 11.233333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 11.236,
+    "end": 14.991,
+    "narration": "走れば、じそく約よんじゅうはちキロ。街なかの車なみの速さです。",
+    "subtitle": "走れば時速約48km。街なかの車並みの速さです。",
+    "kana": "ハシ'レバ、ジソク'/ヤクヨンジュウ'/ハチ'キロ、マチナカノ'/クルマナミノ'/ハヤ'サデ_ス",
+    "purpose": "長所",
+    "references": [
+     "cats"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_179212",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 11.233333333333333,
+      "end": 13.4,
+      "source": "https://pixabay.com/videos/id-179212/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_179212",
+      "ss": 10,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 2.16,
+      "start": 13.4,
+      "end": 15.166666666666666,
+      "source": "https://pixabay.com/videos/id-179212/"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 15.171,
+    "end": 18.232,
+    "narration": "耳は人間には聞こえない超音波まで拾える高性能です。",
+    "subtitle": "耳は人間には聞こえない超音波まで拾える高性能です。",
+    "kana": "ミミ'ワ/ニンゲンニワ'/_キコエナイ'/チョオオ'ンパマデ/ヒロエル'/コオセ'エノオデ_ス",
+    "purpose": "長所",
+    "references": [
+     "cats"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "nkear",
+      "start": 15.166666666666666,
+      "end": 17.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "nk_75",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.48,
+       0.42
+      ],
+      "at": 2.27,
+      "start": 17.433333333333334,
+      "end": 18.4,
+      "source": "https://www.inaturalist.org/observations/269104291"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 18.412,
+    "end": 21.441,
+    "narration": "そんな高性能なからだのネコですが、ろくに働きません。",
+    "subtitle": "そんな高性能な体のネコですが、ろくに働きません。",
+    "kana": "ソンナ'/コオセ'エノオナ/カラダノ'/ネ'コデ_スガ、ロクニ'/ハタラキマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "rat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nk_3",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "start": 18.4,
+      "end": 20.133333333333333,
+      "source": "https://www.inaturalist.org/observations/9267017"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_95540",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.71,
+      "start": 20.133333333333333,
+      "end": 21.833333333333332,
+      "source": "https://pixabay.com/videos/id-95540/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 21.841,
+    "end": 23.537,
+    "narration": "79日でネズミにひき。",
+    "subtitle": "79日でネズミ2匹。",
+    "kana": "ナ'ナジュウ/ク'ニチデ/ネズミニ'/ヒ'キ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "rat"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nk_2",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "79日でネズミ2匹",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 205
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 21.833333333333332,
+      "end": 24.233333333333334,
+      "source": "https://www.inaturalist.org/observations/9267017"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 24.237,
+    "end": 28.803,
+    "narration": "ニューヨークの施設でのらネコの群れを79日間撮影したところ、仕留めたのはにひきでした。",
+    "subtitle": "ニューヨークの施設で野良ネコの群れを79日間撮影したところ、仕留めたのは2匹でした。",
+    "kana": "ニュウヨ'オクノ/シ'セツデ/ノラ'ネコノ/ムレ'オ/ナ'ナジュウ/クニチ'カン/サツエエ'/_シタ'/トコロ'、_シトメ'タ/ノワニ'/_ヒキ'デ_シタ",
+    "purpose": "短所1",
+    "references": [
+     "rat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_217393",
+      "ss": 12,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 24.233333333333334,
+      "end": 25.466666666666665,
+      "source": "https://pixabay.com/videos/id-217393/"
+     },
+     {
+      "kind": "gfx",
+      "name": "nkrat",
+      "at": 1.23,
+      "start": 25.466666666666665,
+      "end": 28.966666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 28.983,
+    "end": 31.511,
+    "narration": "カメラに映っていたのは、見事なまでのサボりです。",
+    "subtitle": "カメラに映っていたのは、見事なまでのサボりです。",
+    "kana": "カ'メラニ/ウツ'ッテ/イタ'/ノワ'、ミ'ゴトナマデノ/サボ'リデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "rat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_176410",
+      "ss": 3,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 28.966666666666665,
+      "end": 30.466666666666665,
+      "source": "https://pixabay.com/videos/id-176410/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_122175",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1.5,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "サボり",
+        "at": 0.25,
+        "x": 0.75,
+        "y": 0.25,
+        "size": 160
+       }
+      ],
+      "start": 30.466666666666665,
+      "end": 31.866666666666667,
+      "source": "https://pixabay.com/videos/id-122175/"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 31.861,
+    "end": 36.831,
+    "narration": "相手のネズミは平均約340g。ネコはもっと小さくて弱い獲物を好むと言われます。",
+    "subtitle": "相手のネズミは平均約340g。ネコはもっと小さくて弱い獲物を好むと言われます。",
+    "kana": "アイテ'ノ/ネズミワ'/ヘエキン'/ヤ'_ク/サ'ンビャク/ヨ'ンジュウ/ジ'イ、ネ'コワ/モ'ット/チイサ'_クテ/ヨワ'イ/エモノオ'/コノ'ムト/イワレマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "rat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "nkbig",
+      "start": 31.866666666666667,
+      "end": 35.56666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "nk_62",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.71,
+      "start": 35.56666666666667,
+      "end": 37.0,
+      "source": "https://www.inaturalist.org/observations/254417099"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 37.011,
+    "end": 40.062,
+    "narration": "弱そうな相手ばかり選びたがるとは、根性が腐っています。",
+    "subtitle": "弱そうな相手ばかり選びたがるとは、根性が腐っています。",
+    "kana": "ヨワ'ソオナ/アイテ'バカリ/エラビタガ'ルトワ、コ'ンジョオガ/_クサ'ッテ/イマ'_ス",
+    "purpose": "悪口2",
+    "references": [
+     "rat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nk_67",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "start": 37.0,
+      "end": 38.7,
+      "source": "https://www.inaturalist.org/observations/254262906"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_157363",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 1.7,
+      "start": 38.7,
+      "end": 40.4,
+      "source": "https://pixabay.com/videos/id-157363/"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 40.412,
+    "end": 45.212,
+    "narration": "別の実験では、仕掛けから取り出すえさとただ置いてあるえさを、じゅうななひきの前に並べました。",
+    "subtitle": "別の実験では、仕掛けから取り出す餌とただ置いてある餌を、17匹の前に並べました。",
+    "kana": "ベツノ'/ジッケンデワ'、_シカケカラ'/トリダ'ス/エサ'ト/タ'ダ/オイテ'/ア'ル/エサ'オ、ジュ'ウナナ/ヒ'キノ/マ'エニ/ナラベマ'_シタ",
+    "purpose": "短所3",
+    "references": [
+     "free"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "nkplate",
+      "start": 40.4,
+      "end": 44.1,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "nk_143",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 3.69,
+      "start": 44.1,
+      "end": 45.4,
+      "source": "https://www.inaturalist.org/observations/218557988"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 45.392,
+    "end": 48.709,
+    "narration": "ほとんどのネコがただのえさへ直行。筋金入りの怠け者です。",
+    "subtitle": "ほとんどのネコがただの餌へ直行。筋金入りの怠け者です。",
+    "kana": "ホト'ンドノ/ネ'コガ/タ'ダノ/エサ'エ/チョッコオ'、スジガネイリノ'/ナマケモノデ'_ス",
+    "purpose": "悪口3",
+    "references": [
+     "free"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_133587",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "start": 45.4,
+      "end": 47.4,
+      "source": "https://pixabay.com/videos/id-133587/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_95541",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.02,
+      "start": 47.4,
+      "end": 49.06666666666667,
+      "source": "https://pixabay.com/videos/id-95541/"
+     }
+    ]
+   },
+   {
+    "id": "m13a",
+    "start": 49.059,
+    "end": 52.942,
+    "narration": "鳥もオオカミもキリンでさえも、手間をかけて食べる方を好むと言われるのにです。",
+    "subtitle": "鳥もオオカミもキリンでさえも、手間をかけて食べる方を好むと言われるのにです。",
+    "kana": "トリモ'/オ'オカミモ/キリンデサエモ'、テマ'オ/カケ'テ/タベ'ル/ホ'オオ/コノ'ムト/イワレル'/ノニデ_ス'",
+    "purpose": "短所5",
+    "references": [
+     "free"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nk_30",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.52,
+       0.5
+      ],
+      "start": 49.06666666666667,
+      "end": 50.13333333333333,
+      "source": "https://www.inaturalist.org/observations/241432787"
+     },
+     {
+      "kind": "gfx",
+      "name": "nkgir",
+      "at": 1.06,
+      "start": 50.13333333333333,
+      "end": 53.13333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13b",
+    "start": 53.122,
+    "end": 56.151,
+    "narration": "キリンに負けて平気な顔とは、プライドの欠片もないようです。",
+    "subtitle": "キリンに負けて平気な顔とは、プライドの欠片もないようです。",
+    "kana": "キリンニ'/マケテ'/ヘエキナ'/カオトワ'、プライドノ'/カケラモ'/ナ'イ/ヨ'オデ_ス",
+    "purpose": "悪口5",
+    "references": [
+     "free"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_235499",
+      "ss": 17,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 53.13333333333333,
+      "end": 54.96666666666667,
+      "source": "https://pixabay.com/videos/id-235499/"
+     },
+     {
+      "kind": "photo",
+      "asset": "nk_55",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.86,
+      "start": 54.96666666666667,
+      "end": 56.5,
+      "source": "https://www.inaturalist.org/observations/267376403"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 56.501,
+    "end": 61.675,
+    "narration": "しかも寝るのは、いちにち、ジュウニからジュウハチじかん。いちにちの半分以上が、寝顔です。",
+    "subtitle": "しかも寝るのは1日12から18時間。一日の半分以上が寝顔です。",
+    "kana": "_シカ'モ/ネル'/ノワ'、イチ'ニチ、ジュ'ウニカラ/ジュウハチジ'カン、イチ'ニチノ/ハンブ'ン/イ'ジョオガ、ネガオデ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "jump"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "nkclock",
+      "start": 56.5,
+      "end": 60.266666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_129459",
+      "ss": 3,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.75,
+      "start": 60.266666666666666,
+      "end": 61.86666666666667,
+      "source": "https://pixabay.com/videos/id-129459/"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 61.855,
+    "end": 63.316,
+    "narration": "呼んでも返事は少なめ。",
+    "subtitle": "呼んでも返事は少なめ。",
+    "kana": "ヨンデモ'/ヘンジ'ワ/_スクナメ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "voice"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_180693",
+      "ss": 20,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "呼んでも返事は少なめ",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 172
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 61.86666666666667,
+      "end": 64.0,
+      "source": "https://pixabay.com/videos/id-180693/"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 64.016,
+    "end": 70.427,
+    "narration": "実験では、飼い主の声を聞き分けているのに、反応は耳や頭を動かすのが主で、鳴いて返す事は少なめでした。",
+    "subtitle": "実験では、飼い主の声を聞き分けているのに、反応は耳や頭を動かすのが主で、鳴いて返す事は少なめでした。",
+    "kana": "ジッケンデワ'、カ'イヌシノ/コ'エオ/_キキワケ'テ/イル'ノニ、ハンノオワ'/ミミ'ヤ/アタマ'オ/ウゴカ'ス/ノガ'/オ'モデ、ナイテ'/カ'エ_ス/コト'ワ/_スクナメデ_シタ'",
+    "purpose": "悪口4",
+    "references": [
+     "voice"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nk_104",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 64.0,
+      "end": 65.76666666666667,
+      "source": "https://www.inaturalist.org/observations/267517077"
+     },
+     {
+      "kind": "gfx",
+      "name": "nkvoice",
+      "at": 1.76,
+      "start": 65.76666666666667,
+      "end": 70.76666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 70.777,
+    "end": 74.03,
+    "narration": "からだの5倍跳べる足が向かう先は、いつものえさの皿です。",
+    "subtitle": "体の5倍跳べる足が向かう先は、いつもの餌の皿です。",
+    "kana": "カラ'ダ/ノ'/ゴ'バイ/トベル'/アシ'ガ/ムカウ'/サキワ'、イ'ツモノ/エサ'ノ/サラデ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "jump",
+     "free"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_179212",
+      "ss": 6,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 70.76666666666667,
+      "end": 72.5,
+      "source": "https://pixabay.com/videos/id-179212/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_133587",
+      "ss": 7,
+      "zoom": [
+       1.12,
+       1.165
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 1.73,
+      "start": 72.5,
+      "end": 74.23333333333333,
+      "source": "https://pixabay.com/videos/id-133587/"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 74.23,
+    "end": 77.857,
+    "narration": "超音波まで拾う耳も、飼い主の声にはピクッと動く程度です。",
+    "subtitle": "超音波まで拾う耳も、飼い主の声にはピクッと動く程度です。",
+    "kana": "チョオオ'ンパマデ/ヒロウ'/ミミ'モ、カ'イヌシノ/コ'エニワ/_ピク'ット/ウゴ'_ク/テエドデ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "cats",
+     "voice"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_65282",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 74.23333333333333,
+      "end": 76.23333333333333,
+      "source": "https://pixabay.com/videos/id-65282/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_180693",
+      "ss": 14,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.99,
+      "start": 76.23333333333333,
+      "end": 78.06666666666666,
+      "source": "https://pixabay.com/videos/id-180693/"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 78.057,
+    "end": 81.683,
+    "narration": "そのくせはらが減ると、人間を焦らせる声を混ぜて鳴くネコまでいます。",
+    "subtitle": "そのくせ腹が減ると、人間を焦らせる声を混ぜて鳴くネコまでいます。",
+    "kana": "ソノ'/_クセワ'ラガ/ヘルト'、ニンゲンオ'/ジラセ'ル/コ'エオ/マゼ'テ/ナク'/ネ'コマデ/イマ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "purr"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nk_146",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.65,
+       0.5
+      ],
+      "start": 78.06666666666666,
+      "end": 79.96666666666667,
+      "source": "https://www.inaturalist.org/observations/269924400"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_3092",
+      "ss": 18,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.55,
+       0.35
+      ],
+      "at": 1.91,
+      "start": 79.96666666666667,
+      "end": 81.86666666666666,
+      "source": "https://pixabay.com/videos/id-3092/"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 81.883,
+    "end": 86.459,
+    "narration": "跳べる、速い、よく聞こえる。その全部をろくに使わず一日が終わります。",
+    "subtitle": "跳べる、速い、よく聞こえる。その全部をろくに使わず一日が終わります。",
+    "kana": "トベル'、ハヤ'イ、ヨ'_ク/キコエル'、ソノ'/ゼ'ンブオ/ロクニ'/_ツカワ'ズ/イチニチ'ガ/オワリマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "jump",
+     "cats",
+     "free"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "nksofa",
+      "start": 81.86666666666666,
+      "end": 85.5,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_176410",
+      "ss": 12,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.62,
+      "start": 85.5,
+      "end": 86.9,
+      "source": "https://pixabay.com/videos/id-176410/"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 86.909,
+    "end": 92.157,
+    "narration": "それが、働かずに飯を待ち、呼ばれても返事をしぶる、態度だけ一流のいそうろう、",
+    "subtitle": "それが、働かずに飯を待ち、呼ばれても返事を渋る、態度だけ一流の居候、",
+    "kana": "ソレガ'、ハタラカズニ'/メシ'オ/マ'チ、ヨバレテモ'/ヘンジ'オ/シブ'ル、タイドダケ'/イチリュウノ'/イソオロオ'",
+    "purpose": "締め",
+    "references": [
+     "free",
+     "voice"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nk_102",
+      "zoom": [
+       1.05,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.35
+      ],
+      "start": 86.9,
+      "end": 88.93333333333334,
+      "source": "https://www.inaturalist.org/observations/384007578"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_122175",
+      "ss": 10,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.03,
+      "start": 88.93333333333334,
+      "end": 90.86666666666666,
+      "source": "https://pixabay.com/videos/id-122175/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_65282",
+      "ss": 12,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 3.95,
+      "start": 90.86666666666666,
+      "end": 92.56666666666666,
+      "source": "https://pixabay.com/videos/id-65282/"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 92.557,
+    "end": 93.251,
+    "narration": "ネコです。",
+    "subtitle": "ネコです。",
+    "kana": "ネ'コデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nk_32",
+      "zoom": [
+       1.05,
+       1.13
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ネコです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 250
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 92.56666666666666,
+      "end": 94.66666666666667,
+      "source": "https://www.inaturalist.org/observations/234370227"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 30.7,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.083,
+    "narration": "ネコの甘え方が、ずるすぎる。",
+    "subtitle": "ネコの甘え方がずるすぎる。",
+    "kana": "ネ'コノ/アメエ'/ホ'オガ、ズルスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nk_32",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ネコの甘え方が",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "ずるすぎる",
+        "x": 0.5,
+        "y": 0.8099999999999999,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.966666666666667,
+      "source": "https://www.inaturalist.org/observations/234370227"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.983,
+    "end": 7.217,
+    "narration": "このはらぐろい生き物は、ネコと言い、ゴロゴロ鳴いて、人間を癒やしてくれます。",
+    "subtitle": "この腹黒い生き物はネコと言い、ゴロゴロ鳴いて人間を癒やしてくれます。",
+    "kana": "コノ'/ハラグロ'イ/イキ'モノワ、ネ'コト/イイ'、ゴ'ロゴロ/ナイテ'、ニンゲンオ'/イヤ'_シテ/クレマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "purr"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_157363",
+      "ss": 1,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.62,
+       0.5
+      ],
+      "start": 2.966666666666667,
+      "end": 5.2,
+      "source": "https://pixabay.com/videos/id-157363/"
+     },
+     {
+      "kind": "photo",
+      "asset": "nk_176",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.58,
+       0.5
+      ],
+      "at": 2.21,
+      "start": 5.2,
+      "end": 7.4,
+      "source": "https://www.inaturalist.org/observations/146419125"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.397,
+    "end": 11.216,
+    "narration": "癒やしの音に聞こえますが、めしが欲しい時に別の声を混ぜるネコがいます。",
+    "subtitle": "癒やしの音に聞こえますが、飯が欲しい時に別の声を混ぜるネコがいます。",
+    "kana": "イヤ'シノ/オト'ニ/_キコエマ'_スガ、メシ'ガ/ホシ'イ/トキ'ニ/ベツノ'/コ'エオ/マゼ'ル/ネ'コガ/イマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "purr"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_65282",
+      "ss": 2,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 7.4,
+      "end": 9.5,
+      "source": "https://pixabay.com/videos/id-65282/"
+     },
+     {
+      "kind": "photo",
+      "asset": "nk_28",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.11,
+      "start": 9.5,
+      "end": 11.6,
+      "source": "https://www.inaturalist.org/observations/241432787"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 11.616,
+    "end": 12.8,
+    "narration": "泣き声を混ぜてくる。",
+    "subtitle": "泣き声を混ぜてくる。",
+    "kana": "ナキゴ'エオ/マゼ'テ/ク'ル",
+    "purpose": "特大テロップ",
+    "references": [
+     "purr"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nk_146",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.75,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "泣き声を混ぜてくる",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 120
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 11.6,
+      "end": 13.5,
+      "source": "https://www.inaturalist.org/observations/269924400"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 13.5,
+    "end": 17.063,
+    "narration": "混ざっていたのは、人間の赤ちゃんの泣き声に近い高さの声でした。",
+    "subtitle": "混ざっていたのは、人間の赤ちゃんの泣き声に近い高さの声でした。",
+    "kana": "マザ'ッテ/イタ'/ノワ'、ニンゲンノ'/ア'カチャンノ/ナキゴ'エニ/_チカイタカ'サノ/コ'エデ_シタ",
+    "purpose": "短所1",
+    "references": [
+     "purr"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "nkpurr",
+      "start": 13.5,
+      "end": 15.166666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "gfx",
+      "name": "nkbaby",
+      "at": 1.68,
+      "start": 15.166666666666666,
+      "end": 17.233333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 17.243,
+    "end": 20.251,
+    "narration": "ネコを飼った事がない人まで、急かされていると感じました。",
+    "subtitle": "ネコを飼った事がない人まで、急かされていると感じました。",
+    "kana": "ネ'コオ/カ'ッタ/コト'ガ/ナ'イ/_ヒトマ'デ、セカ'サレテ/イルト'/カンジマ'_シタ",
+    "purpose": "悪口1",
+    "references": [
+     "purr"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_3092",
+      "ss": 17,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 17.233333333333334,
+      "end": 18.4,
+      "source": "https://pixabay.com/videos/id-3092/"
+     },
+     {
+      "kind": "gfx",
+      "name": "nkrush",
+      "at": 1.16,
+      "start": 18.4,
+      "end": 20.566666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 20.551,
+    "end": 24.487,
+    "narration": "泣き声だけ消すと、その感じは弱まりました。やり口がきたなすぎます。",
+    "subtitle": "泣き声だけ消すと、その感じは弱まりました。やり口が汚すぎます。",
+    "kana": "ナキゴエダケ'/ケ_スト'、ソノ'/カンジワ'/ヨワマリマ'_シタ、ヤリ_クチガ'/_キタナスギマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "purr"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_217393",
+      "ss": 12,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 20.566666666666666,
+      "end": 22.666666666666668,
+      "source": "https://pixabay.com/videos/id-217393/"
+     },
+     {
+      "kind": "photo",
+      "asset": "nk_75",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.47,
+       0.45
+      ],
+      "at": 2.12,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "やり口",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.13,
+        "size": 150
+       }
+      ],
+      "start": 22.666666666666668,
+      "end": 24.8,
+      "source": "https://www.inaturalist.org/observations/269104291"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 24.787,
+    "end": 28.509,
+    "narration": "それが、泣き声ひとつで人間を焦らせる、毛の生えた詐欺師、",
+    "subtitle": "それが、泣き声一つで人間を焦らせる、毛の生えた詐欺師、",
+    "kana": "ソレガ'、ナキゴエ_ヒト'ツデ/ニンゲンオ'/ジラセ'ル、ケノ'/ハエ'タ/サギ'シ",
+    "purpose": "締め",
+    "references": [
+     "purr"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_46226",
+      "ss": 8,
+      "zoom": [
+       1.0,
+       1.04
+      ],
+      "focus": [
+       0.56,
+       0.5
+      ],
+      "start": 24.8,
+      "end": 26.8,
+      "source": "https://pixabay.com/videos/id-46226/"
+     },
+     {
+      "kind": "photo",
+      "asset": "nk_33",
+      "zoom": [
+       1.0,
+       1.15
+      ],
+      "focus": [
+       0.52,
+       0.5
+      ],
+      "at": 2.01,
+      "start": 26.8,
+      "end": 28.8,
+      "source": "https://www.inaturalist.org/observations/234370227"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 28.809,
+    "end": 29.503,
+    "narration": "ネコです。",
+    "subtitle": "ネコです。",
+    "kana": "ネ'コデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nk_32",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ネコです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 200
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 28.8,
+      "end": 30.7,
+      "source": "https://www.inaturalist.org/observations/234370227"
+     }
+    ]
+   }
+  ]
+ }
+}

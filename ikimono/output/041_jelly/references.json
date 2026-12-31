@@ -1,0 +1,97 @@
+{
+ "noaa": {
+  "title": "What are jellyfish made of?",
+  "url": "https://oceanservice.noaa.gov/facts/jellyfish.html",
+  "publisher": "NOAA(アメリカ海洋大気庁)",
+  "facts": [
+   "クラゲの体の約95%は水",
+   "海の中を漂って暮らす"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "old": {
+  "title": "Ocean jellyfish",
+  "url": "https://www.nationalgeographic.com/environment/oceans/photos/ocean-jellyfish/",
+  "publisher": "National Geographic",
+  "facts": [
+   "クラゲは5億年以上前からいるとされ、恐竜より古い",
+   "クラゲには脳がない"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "heart": {
+  "title": "How do jellyfish function without a heart or brain?",
+  "url": "https://www.scienceabc.com/nature/animals/jellyfish-function-without-heart-brain.html",
+  "publisher": "Science ABC",
+  "facts": [
+   "クラゲには心臓も脳もない"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "swim": {
+  "title": "Jellyfish are the most energy-efficient swimmers",
+  "url": "https://www.nature.com/articles/nature.2013.13895",
+  "publisher": "Nature News (2013)",
+  "facts": [
+   "ミズクラゲは、同じ重さで同じ距離を進むのに使うエネルギーが、比べられた他の泳ぐ動物より少ない"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sting": {
+  "title": "What's behind that jellyfish sting?",
+  "url": "https://www.smithsonianmag.com/legacy_blog/whats-behind-that-jellyfish-sting/",
+  "publisher": "Smithsonian Magazine",
+  "facts": [
+   "クラゲの触手には毒の針を発射する細胞が並び、触れた相手を刺す"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "power": {
+  "title": "Jellyfish invasions force shutdowns at 3 separate nuclear plants",
+  "url": "https://www.livescience.com/14945-jellyfish-invasions-force-shutdowns-3-separate-nuclear-plants.html",
+  "publisher": "Live Science (2011) / The Bulletin",
+  "facts": [
+   "クラゲの多くは流れに逆らって泳ぐのが苦手で、海流で集まる",
+   "大群が発電所の冷却水の取り入れ口に詰まり、原子力発電所が止まった事がある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sleep": {
+  "title": "Even without a brain, jellyfish still need sleep",
+  "url": "https://www.smithsonianmag.com/smart-news/even-without-brain-jellyfish-still-need-sleep-180964988/",
+  "publisher": "Smithsonian Magazine / Current Biology (2017)",
+  "facts": [
+   "サカサクラゲは夜に脈打つ回数が約3割減り、眠りに似た状態になる",
+   "水流で夜の間に起こし続けると、次の日の活動が約17%減った"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mouth": {
+  "title": "How do jellyfish find their food, and how do they poop?",
+  "url": "https://theconversation.edu.au/curious-kids-how-do-jellyfish-find-their-food-and-how-do-they-poop-170661",
+  "publisher": "The Conversation",
+  "facts": [
+   "クラゲの胃につながる穴は一つだけで、食べ物を入れるのもフンを出すのも同じ穴"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "dead": {
+  "title": "Can jellyfish sting even when they're dead?",
+  "url": "https://www.discoverwildlife.com/animal-facts/marine-animals/jellyfish-sting-even-when-theyre-dead",
+  "publisher": "BBC Wildlife Magazine / Mayo Clinic / Cleveland Clinic",
+  "facts": [
+   "浜に打ち上がって死んだクラゲでも、触手の刺す細胞が働いて刺す事がある",
+   "ちぎれた触手だけでも刺す事があるので触らない"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

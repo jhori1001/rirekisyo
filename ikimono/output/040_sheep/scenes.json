@@ -1,0 +1,1608 @@
+{
+ "main": {
+  "duration": 93.03,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.733,
+    "narration": "ヒツジの、起き上がるちからが、なさすぎる。",
+    "subtitle": "ヒツジの起き上がる力がなさすぎる。",
+    "kana": "_ヒツジノ'、オキアガ'ル/チ'カラガ、ナ'サ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hj_421",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ヒツジの",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "起き上がる力がなさすぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 140,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.6333333333333333,
+      "source": "https://www.inaturalist.org/observations/157231822"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.633,
+    "end": 7.516,
+    "narration": "このけだまみたいな生き物はヒツジと言い、モコモコの毛で人間の役に立っています。",
+    "subtitle": "この毛玉みたいな生き物はヒツジと言い、モコモコの毛で人間の役に立っています。",
+    "kana": "コノ'/ケ'ダ/マ'ミタイナ/イキ'モノワ/_ヒツジト'/イイ'、モコモコノ'/ケデ'/ニンゲンノ'/ヤクニタ'ッテ/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "wool"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_82609",
+      "ss": 1,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.42,
+       0.55
+      ],
+      "start": 3.6333333333333333,
+      "end": 5.666666666666667,
+      "source": "https://pixabay.com/videos/id-82609/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_47621",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "at": 2.03,
+      "start": 5.666666666666667,
+      "end": 7.7,
+      "source": "https://pixabay.com/videos/id-47621/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 7.696,
+    "end": 12.123,
+    "narration": "顔を覚えるのが得意で、実験ではなかま50頭の顔を2年以上も覚えていました。",
+    "subtitle": "顔を覚えるのが得意で、実験では仲間50頭の顔を2年以上も覚えていました。",
+    "kana": "カオオ'/オボエ'ル/ノガ'/トク'イデ、ジッケンデワ'/ナカマ'/ゴジュットオ'ノ/カオオ'/ニ'ネン/イ'ジョオモ/オボエ'テ/イマ'_シタ",
+    "purpose": "長所",
+    "references": [
+     "face"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hj_467",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 7.7,
+      "end": 9.0,
+      "source": "https://www.inaturalist.org/observations/181274734"
+     },
+     {
+      "kind": "gfx",
+      "name": "hjface",
+      "at": 1.29,
+      "start": 9.0,
+      "end": 12.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 12.303,
+    "end": 15.833,
+    "narration": "人間の顔も10人分覚えられたと言うから、なかなか賢いです。",
+    "subtitle": "人間の顔も10人分覚えられたと言うから、なかなか賢いです。",
+    "kana": "ニンゲンノ'/カオモ'/ジュウニン'ブン/オボエ'ラレタト/イウ'カラ、ナカナカ'/カ_シコ'イデ_ス",
+    "purpose": "長所",
+    "references": [
+     "face"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_208013",
+      "ss": 0,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 12.3,
+      "end": 14.166666666666666,
+      "source": "https://pixabay.com/videos/id-208013/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hj_492",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 1.86,
+      "start": 14.166666666666666,
+      "end": 16.0,
+      "source": "https://www.inaturalist.org/observations/87406859"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 16.013,
+    "end": 20.205,
+    "narration": "横長の瞳で周りを約300度も見渡せるとされ、敵を見張るのも得意です。",
+    "subtitle": "横長の瞳で周りを約300度も見渡せるとされ、敵を見張るのも得意です。",
+    "kana": "ヨコナガノ'/_ヒトミデ'/マワリオ'/ヤ'_ク/サンビャク'ドモ/ミワタセルト'/サレ'、テキオ'/ミハル'/ノモ'/トク'イデ_ス",
+    "purpose": "長所",
+    "references": [
+     "eye"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hjeye",
+      "start": 16.0,
+      "end": 19.066666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_145900",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 3.06,
+      "start": 19.066666666666666,
+      "end": 20.4,
+      "source": "https://pixabay.com/videos/id-145900/"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 20.385,
+    "end": 24.108,
+    "narration": "そんな警戒心のかたまりのヒツジですが、転ぶととんでもない事になります。",
+    "subtitle": "そんな警戒心の塊のヒツジですが、転ぶととんでもない事になります。",
+    "kana": "ソンナ'/ケエカイシン'ノ/カタマリノ'/_ヒツジデ'_スガ、コロブト'/トンデモナイ'/コト'ニ/ナリマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hj_430",
+      "zoom": [
+       1.05,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.35
+      ],
+      "start": 20.4,
+      "end": 22.433333333333334,
+      "source": "https://www.inaturalist.org/observations/288725444"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_81031",
+      "ss": 3,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "at": 2.06,
+      "start": 22.433333333333334,
+      "end": 24.5,
+      "source": "https://pixabay.com/videos/id-81031/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 24.508,
+    "end": 25.724,
+    "narration": "転ぶと起き上がれない。",
+    "subtitle": "転ぶと起き上がれない。",
+    "kana": "コロブト'/オキアガレ'ナイ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hj_7",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "転ぶと起き上がれない",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 185
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 24.5,
+      "end": 26.433333333333334,
+      "source": "https://www.inaturalist.org/observations/120093484"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 26.424,
+    "end": 30.307,
+    "narration": "毛が伸びたり濡れたりして重くなると、あおむけのまま自力で戻れない事があります。",
+    "subtitle": "毛が伸びたり濡れたりして重くなると、仰向けのまま自力で戻れない事があります。",
+    "kana": "ケガ'/ノビタ'リ/ヌレタ'リ/_シテ'/オモクナルト'、アオムケ'ノ/ママジ'リキデ/モドレ'ナイ/コト'ガ/アリマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hjflip",
+      "start": 26.433333333333334,
+      "end": 29.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "hj_473",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.52,
+       0.5
+      ],
+      "at": 3.01,
+      "start": 29.433333333333334,
+      "end": 30.5,
+      "source": "https://www.inaturalist.org/observations/136268330"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 30.487,
+    "end": 33.463,
+    "narration": "敵を見張る前に、自分の足元を見ろという話です。",
+    "subtitle": "敵を見張る前に、自分の足元を見ろという話です。",
+    "kana": "テキオ'/ミハル'/マ'エニ、ジブンノ'/アシモ'トオ/ミ'ロト/イウ'/ハナシ'デ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_104499",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 30.5,
+      "end": 32.13333333333333,
+      "source": "https://pixabay.com/videos/id-104499/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hj_446",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.66,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "足元を見ろ",
+        "at": 0.3,
+        "x": 0.78,
+        "y": 0.2,
+        "size": 130
+       }
+      ],
+      "start": 32.13333333333333,
+      "end": 33.8,
+      "source": "https://www.inaturalist.org/observations/203265759"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 33.813,
+    "end": 37.738,
+    "narration": "しかもあおむけだとゲップが出せず、はらにガスがたまって命まで危なくなります。",
+    "subtitle": "しかも仰向けだとゲップが出せず、腹にガスがたまって命まで危なくなります。",
+    "kana": "_シカ'モ/アオムケ'ダト/ゲップガ'/ダセ'ズ、ハラニ'/ガ'スガ/タマッテ'/イ'ノチマデ/アブナクナリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_81031",
+      "ss": 14,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.4,
+       0.6
+      ],
+      "start": 33.8,
+      "end": 34.96666666666667,
+      "source": "https://pixabay.com/videos/id-81031/"
+     },
+     {
+      "kind": "gfx",
+      "name": "hjgas",
+      "at": 1.15,
+      "start": 34.96666666666667,
+      "end": 37.93333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 37.918,
+    "end": 41.769,
+    "narration": "寝返りに失敗しただけで命の危機とは、からだの作りが欠陥だらけです。",
+    "subtitle": "寝返りに失敗しただけで命の危機とは、体の作りが欠陥だらけです。",
+    "kana": "ネガエリニ'/シッパイ'/_シタ'ダケデ/イ'ノチノ/キ'_キトワ、カラダノ'/_ツクリ'ガ/ケッカンダ'ラケデ_ス",
+    "purpose": "悪口2",
+    "references": [
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hj_408",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 37.93333333333333,
+      "end": 40.1,
+      "source": "https://www.inaturalist.org/observations/147964652"
+     },
+     {
+      "kind": "photo",
+      "asset": "hj_485",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.6
+      ],
+      "at": 2.18,
+      "start": 40.1,
+      "end": 42.13333333333333,
+      "source": "https://www.inaturalist.org/observations/72470777"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 42.119,
+    "end": 46.588,
+    "narration": "重りになる毛は、多くの種類で一年中伸び続けるので、人間が刈るしかありません。",
+    "subtitle": "重りになる毛は、多くの種類で一年中伸び続けるので、人間が刈るしかありません。",
+    "kana": "オモリニ'/ナ'ル/ケワ'、オ'オクノ/シュ'ルイデ/イチネンジュウ'/ノビツズケ'ルノデ、ニンゲンガ'/カル'_シカ/アリマセ'ン",
+    "purpose": "短所3",
+    "references": [
+     "wool"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_1279",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.65,
+       0.5
+      ],
+      "start": 42.13333333333333,
+      "end": 43.5,
+      "source": "https://pixabay.com/videos/id-1279/"
+     },
+     {
+      "kind": "gfx",
+      "name": "hjwool",
+      "at": 1.39,
+      "start": 43.5,
+      "end": 46.766666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 46.768,
+    "end": 50.363,
+    "narration": "転んだまま動けない時は、見つけた人間に起こしてもらうしかありません。",
+    "subtitle": "転んだまま動けない時は、見つけた人間に起こしてもらうしかありません。",
+    "kana": "コロンダ'/ママ'/ウゴケ'ナイ/トキ'ワ、ミ_ツケタ'/ニンゲンニ'/オコ'_シテ/モラウ'_シカ/アリマセ'ン",
+    "purpose": "悪口3",
+    "references": [
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_110683",
+      "ss": 2,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 46.766666666666666,
+      "end": 48.03333333333333,
+      "source": "https://pixabay.com/videos/id-110683/"
+     },
+     {
+      "kind": "gfx",
+      "name": "hjkid",
+      "at": 1.26,
+      "start": 48.03333333333333,
+      "end": 50.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13a",
+    "start": 50.713,
+    "end": 54.169,
+    "narration": "起きるのも散髪も全部人任せとは、自己管理能力がゼロです。",
+    "subtitle": "起きるのも散髪も全部人任せとは、自己管理能力がゼロです。",
+    "kana": "オキ'ル/ノモ'/サンパツモ'/ゼ'ンブ/_ヒトマ'カセトワ、ジコカンリノ'オリョクガ/ゼ'ロデ_ス",
+    "purpose": "短所5",
+    "references": [
+     "cast",
+     "wool"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hj_448",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "start": 50.7,
+      "end": 52.53333333333333,
+      "source": "https://www.inaturalist.org/observations/288287105"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_1279",
+      "ss": 45,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 1.82,
+      "start": 52.53333333333333,
+      "end": 54.333333333333336,
+      "source": "https://pixabay.com/videos/id-1279/"
+     }
+    ]
+   },
+   {
+    "id": "m13b",
+    "start": 54.349,
+    "end": 57.495,
+    "narration": "自慢の広い視界も、あおむけの間は空を眺めるだけです。",
+    "subtitle": "自慢の広い視界も、仰向けの間は空を眺めるだけです。",
+    "kana": "ジマンノ'/ヒロ'イ/_シカイモ'、アオムケ'ノ/アイダワ'/ソ'ラオ/ナガメ'ルダケデ_ス",
+    "purpose": "悪口5",
+    "references": [
+     "eye",
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_47621",
+      "ss": 12,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 54.333333333333336,
+      "end": 56.1,
+      "source": "https://pixabay.com/videos/id-47621/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_81031",
+      "ss": 8,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "at": 1.75,
+      "start": 56.1,
+      "end": 57.833333333333336,
+      "source": "https://pixabay.com/videos/id-81031/"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 57.845,
+    "end": 61.579,
+    "narration": "おまけに群れの習性が強く、前のヤツが動くととりあえずついて行きます。",
+    "subtitle": "おまけに群れの習性が強く、前のヤツが動くととりあえずついて行きます。",
+    "kana": "オマケニ'/ムレ'ノ/シュウセエガ'/ツヨ'ク、マ'エノ/ヤ'ツガ/ウゴ'_クト/トリア'エズ/ツイテイキマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "cliff"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_79168",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 57.833333333333336,
+      "end": 59.4,
+      "source": "https://pixabay.com/videos/id-79168/"
+     },
+     {
+      "kind": "gfx",
+      "name": "hjline",
+      "at": 1.57,
+      "start": 59.4,
+      "end": 61.766666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 61.759,
+    "end": 63.316,
+    "narration": "前に続いて崖から飛ぶ。",
+    "subtitle": "前に続いて崖から飛ぶ。",
+    "kana": "マ'エニ/ツズイテ'/ガケカラ'/トブ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "cliff"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hj_386",
+      "zoom": [
+       1.05,
+       1.18
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "前に続いて崖から飛ぶ",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 185
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 61.766666666666666,
+      "end": 64.0,
+      "source": "https://www.inaturalist.org/observations/113075684"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 64.016,
+    "end": 69.371,
+    "narration": "にせんごねんのトルコでは、いっとうが崖から飛ぶと、約せんごひゃくとうが次々と続いたと報じられました。",
+    "subtitle": "2005年のトルコでは、1頭が崖から飛ぶと約1500頭が次々と続いたと報じられました。",
+    "kana": "ニ'/セ'ンゴネンノ/ト'ルコデワ、イットオガ'/ガケカラ'/トブト'、ヤ_クセンゴ'ヒャ_ク/ト'ウガ/ツギ'ツギト/ツズイタ'ト/ホオジラレマ'_シタ",
+    "purpose": "悪口4",
+    "references": [
+     "cliff"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_50706",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 64.0,
+      "end": 65.5,
+      "source": "https://pixabay.com/videos/id-50706/"
+     },
+     {
+      "kind": "gfx",
+      "name": "hjcliff",
+      "at": 1.48,
+      "start": 65.5,
+      "end": 69.73333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 69.721,
+    "end": 73.081,
+    "narration": "50頭の顔を覚えても、ついて行くのは前のヤツのしりです。",
+    "subtitle": "50頭の顔を覚えても、ついて行くのは前のヤツの尻です。",
+    "kana": "ゴジュットオ'ノ/カオオ'/オボエ'テモ、ツ'イテイク/ノワ'/マ'エノ/ヤ'ツノ/シリ'デ_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "face",
+     "cliff"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_156957",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 69.73333333333333,
+      "end": 71.5,
+      "source": "https://pixabay.com/videos/id-156957/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_116944",
+      "ss": 16,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 1.78,
+      "start": 71.5,
+      "end": 73.26666666666667,
+      "source": "https://pixabay.com/videos/id-116944/"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 73.281,
+    "end": 76.822,
+    "narration": "約300度見渡せる目も、トルコの崖では役に立ちませんでした。",
+    "subtitle": "約300度見渡せる目も、トルコの崖では役に立ちませんでした。",
+    "kana": "ヤ'_ク/サンビャク'ド/ミワタセル'/メ'モ、ト'ルコノ/ガケデワ'/ヤクニタチマセ'ンデ_シタ",
+    "purpose": "たたみかけ2",
+    "references": [
+     "eye",
+     "cliff"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hj_414",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "start": 73.26666666666667,
+      "end": 75.16666666666667,
+      "source": "https://www.inaturalist.org/observations/113077252"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_228200",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1.87,
+      "start": 75.16666666666667,
+      "end": 77.03333333333333,
+      "source": "https://pixabay.com/videos/id-228200/"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 77.022,
+    "end": 80.425,
+    "narration": "自慢のモコモコは、濡れると起き上がれない重りになる事があります。",
+    "subtitle": "自慢のモコモコは、濡れると起き上がれない重りになる事があります。",
+    "kana": "ジマンノ'/モコモコワ'、ヌレルト'/オキアガレ'ナイ/オモリニ'/ナ'ル/コト'ガ/アリマ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hj_473",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.52,
+       0.45
+      ],
+      "start": 77.03333333333333,
+      "end": 78.83333333333333,
+      "source": "https://www.inaturalist.org/observations/136268330"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_82609",
+      "ss": 6,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "at": 1.8,
+      "start": 78.83333333333333,
+      "end": 80.63333333333334,
+      "source": "https://pixabay.com/videos/id-82609/"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 80.625,
+    "end": 84.838,
+    "narration": "転ぶな、伸ばすな、前のヤツを信じるな。注意事項が多すぎます。",
+    "subtitle": "転ぶな、伸ばすな、前のヤツを信じるな。注意事項が多すぎます。",
+    "kana": "コロブ'ナ、ノバ'スナ、マ'エノ/ヤ'ツオ/シンジ'ルナ、チュウイジ'コオガ/オオスギマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "cast",
+     "wool",
+     "cliff"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_2957",
+      "ss": 3,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 80.63333333333334,
+      "end": 82.16666666666667,
+      "source": "https://pixabay.com/videos/id-2957/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_110683",
+      "ss": 18,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.54,
+      "start": 82.16666666666667,
+      "end": 83.7,
+      "source": "https://pixabay.com/videos/id-110683/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_154677",
+      "ss": 10,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.08,
+      "start": 83.7,
+      "end": 85.3,
+      "source": "https://pixabay.com/videos/id-154677/"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 85.288,
+    "end": 90.493,
+    "narration": "それが、毛の重さで起きられず、前のヤツに流される、自分の意思がない毛のかたまり、",
+    "subtitle": "それが、毛の重さで起きられず、前のヤツに流される、自分の意思がない毛の塊、",
+    "kana": "ソレガ'、ケノ'/オモ'サデ/オキラレ'ズ、マ'エノ/ヤ'ツニ/ナガ'サレル、ジブンノ'/イ'シガ/ナ'イ/ケノ'/カタマリ'",
+    "purpose": "締め",
+    "references": [
+     "cast",
+     "cliff"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hj_432",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.42
+      ],
+      "start": 85.3,
+      "end": 87.13333333333334,
+      "source": "https://www.inaturalist.org/observations/288730740"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_116944",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 1.85,
+      "start": 87.13333333333334,
+      "end": 89.1,
+      "source": "https://pixabay.com/videos/id-116944/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_145900",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 3.81,
+      "start": 89.1,
+      "end": 90.9,
+      "source": "https://pixabay.com/videos/id-145900/"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 90.893,
+    "end": 91.629,
+    "narration": "ヒツジです。",
+    "subtitle": "ヒツジです。",
+    "kana": "_ヒツジデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hj_421",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ヒツジです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 240
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 90.9,
+      "end": 93.03333333333333,
+      "source": "https://www.inaturalist.org/observations/157231822"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 34.27,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 1.784,
+    "narration": "ヒツジの毛が、伸びすぎる。",
+    "subtitle": "ヒツジの毛が伸びすぎる。",
+    "kana": "_ヒツジノ'/ケガ'、ノビスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hj_421",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ヒツジの毛が",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "伸びすぎる",
+        "x": 0.5,
+        "y": 0.83,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.7,
+      "source": "https://www.inaturalist.org/observations/157231822"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.684,
+    "end": 6.311,
+    "narration": "この布団みたいな生き物はヒツジと言い、モコモコの毛でぬくぬく暮らしています。",
+    "subtitle": "この布団みたいな生き物はヒツジと言い、モコモコの毛でぬくぬく暮らしています。",
+    "kana": "コノ'/_フトンミ'タイナ/イキ'モノワ/_ヒツジト'/イイ'、モコモコノ'/ケデ'/ヌ'クヌ_ク/クラ_シテ'/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "wool"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_82609",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.32,
+       0.5
+      ],
+      "start": 2.7,
+      "end": 4.6,
+      "source": "https://pixabay.com/videos/id-82609/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hj_473",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.52,
+       0.5
+      ],
+      "at": 1.9,
+      "start": 4.6,
+      "end": 6.5,
+      "source": "https://www.inaturalist.org/observations/136268330"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 6.491,
+    "end": 10.075,
+    "narration": "うらやましい毛ですが、多くの種類は放っておくと伸びるのが止まりません。",
+    "subtitle": "うらやましい毛ですが、多くの種類は放っておくと伸びるのが止まりません。",
+    "kana": "ウラヤマシ'イ/ケデ'_スガ、オ'オクノ/シュ'ルイワ/ハナ'ッテ/オ_クト'/ノビ'ル/ノガ'/トマリマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "wool"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_47621",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 6.5,
+      "end": 8.466666666666667,
+      "source": "https://pixabay.com/videos/id-47621/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_110683",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1.99,
+      "start": 8.466666666666667,
+      "end": 10.466666666666667,
+      "source": "https://pixabay.com/videos/id-110683/"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 10.475,
+    "end": 12.213,
+    "narration": "41キロの毛を着ていた。",
+    "subtitle": "41キロの毛を着ていた。",
+    "kana": "ヨ'ンジュウ/イチ'キロノ/ケオ'/キ'テ/イタ'",
+    "purpose": "特大テロップ",
+    "references": [
+     "chris"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hj_448",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.78,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "41キロの毛を着ていた",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 112
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 10.466666666666667,
+      "end": 12.9,
+      "source": "https://www.inaturalist.org/observations/288287105"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 12.913,
+    "end": 18.14,
+    "narration": "にせんじゅうごねんに見つかった、迷子のクリスは、普通の約はっとうぶんの毛を、背負っていました。",
+    "subtitle": "2015年に見つかった迷子のクリスは、普通の約8頭分の毛を背負っていました。",
+    "kana": "ニ'/センジュウ'/ゴネンニ'/ミ_ツカッタ'、マ'イゴノ/ク'リスワ、_フツウノ'/ヤク'ハッ/トオブンノ'/ケオ'、セオ'ッテ/イマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "chris"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_1279",
+      "ss": 2,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 12.9,
+      "end": 14.433333333333334,
+      "source": "https://pixabay.com/videos/id-1279/"
+     },
+     {
+      "kind": "gfx",
+      "name": "hjeight",
+      "at": 1.51,
+      "start": 14.433333333333334,
+      "end": 18.333333333333332,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 18.32,
+    "end": 22.651,
+    "narration": "毛の長さは、よんじゅうにセンチ。伸びすぎたせいで、売り物にもなりません。",
+    "subtitle": "毛の長さは42cm。伸びすぎたせいで、売り物にもなりません。",
+    "kana": "ケノ'/ナガ'サワ、ヨンジュウニ'/セ'ンチ、ノビ'スギタ/セ'イデ、ウリモノニモ'/ナリマセ'ン",
+    "purpose": "悪口1",
+    "references": [
+     "chris"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "hjsell",
+      "start": 18.333333333333332,
+      "end": 21.566666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "hj_430",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.76,
+       0.4
+      ],
+      "at": 3.24,
+      "start": 21.566666666666666,
+      "end": 22.966666666666665,
+      "source": "https://www.inaturalist.org/observations/288725444"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 22.951,
+    "end": 27.612,
+    "narration": "別の迷子は、さんじゅうごキロの毛で、前もろくに見えない状態で、保護されました。",
+    "subtitle": "別の迷子は35kgの毛で、前もろくに見えない状態で保護されました。",
+    "kana": "ベツノ'/マ'イゴワ、サ'ンジュウ/ゴ'キロノ/ケデ'、マ'エモ/ロクニ'/ミエ'ナイ/ジョオタイデ'、ホ'ゴ/サレマ'_シタ",
+    "purpose": "短所2",
+    "references": [
+     "baa"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_1279",
+      "ss": 28,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 22.966666666666665,
+      "end": 24.333333333333332,
+      "source": "https://pixabay.com/videos/id-1279/"
+     },
+     {
+      "kind": "gfx",
+      "name": "hjblind",
+      "at": 1.39,
+      "start": 24.333333333333332,
+      "end": 27.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 27.912,
+    "end": 32.029,
+    "narration": "それが、散髪をサボると前も見えなくなる、生活力ゼロの毛布、",
+    "subtitle": "それが、散髪をサボると前も見えなくなる、生活力ゼロの毛布、",
+    "kana": "ソレガ'、サンパツオ'/サボ'ルト/マ'エモ/ミエ'ナク/ナ'ル、セエカツリョ'ク/ゼ'ロノ/モ'オフ",
+    "purpose": "締め",
+    "references": [
+     "baa"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_145900",
+      "ss": 3,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.62,
+       0.5
+      ],
+      "start": 27.9,
+      "end": 30.133333333333333,
+      "source": "https://pixabay.com/videos/id-145900/"
+     },
+     {
+      "kind": "photo",
+      "asset": "hj_408",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.66,
+       0.45
+      ],
+      "at": 2.21,
+      "start": 30.133333333333333,
+      "end": 32.333333333333336,
+      "source": "https://www.inaturalist.org/observations/147964652"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 32.329,
+    "end": 33.065,
+    "narration": "ヒツジです。",
+    "subtitle": "ヒツジです。",
+    "kana": "_ヒツジデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "hj_421",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.48
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ヒツジです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 180
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 32.333333333333336,
+      "end": 34.266666666666666,
+      "source": "https://www.inaturalist.org/observations/157231822"
+     }
+    ]
+   }
+  ]
+ }
+}
