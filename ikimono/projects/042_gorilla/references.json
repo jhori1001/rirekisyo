@@ -1,0 +1,88 @@
+{
+ "size": {
+  "title": "Gorillas",
+  "url": "https://www.nationalgeographic.com/animals/mammals/facts/gorillas",
+  "publisher": "National Geographic / スミソニアン動物園",
+  "facts": [
+   "ゴリラはアフリカの森にすむ最大級の類人猿で、筋肉質",
+   "オスの体重は大きいもので約180kg(400ポンド)"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "chest": {
+  "title": "Gorillas don't bluff when they chest beat",
+  "url": "https://www.mpg.de/16678047/gorillas-don-t-bluff-when-they-chest-beat-honest-signalling-indicates-body-size",
+  "publisher": "マックス・プランク研究所 (2021)",
+  "facts": [
+   "胸を叩く音は1km以上先まで届くとされる",
+   "体の大きいオスほど低い音になり、体の大きさが伝わる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nest": {
+  "title": "How do gorillas sleep?",
+  "url": "https://www.berggorilla.org/en/gorillas/general/everyday-life/how-do-gorillas-sleep/",
+  "publisher": "Berggorilla & Regenwald Direkthilfe",
+  "facts": [
+   "ゴリラは毎晩、枝や草を曲げて自分用の新しい寝床を作る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "dung": {
+  "title": "Dung in gorilla nests (Lukas et al. 2003 / Schaller 1963)",
+  "url": "https://core.ac.uk/download/480648788.pdf",
+  "publisher": "Lukas ほか (2003)",
+  "facts": [
+   "マウンテンゴリラの寝床2451個を調べた研究では99%にフンがあった",
+   "別の研究では、ニシローランドゴリラの寝床410個のうち43%にフンがあった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "eat": {
+  "title": "Gorilla Fact Sheet",
+  "url": "https://www.pbs.org/wnet/nature/blog/gorilla-fact-sheet",
+  "publisher": "PBS Nature",
+  "facts": [
+   "大人のオスは葉や茎などを1日に18kg(40ポンド)以上食べる事がある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "rain": {
+  "title": "Mountain Gorilla",
+  "url": "https://neprimateconservancy.org/?p=10830",
+  "publisher": "New England Primate Conservancy",
+  "facts": [
+   "急な雨に降られると、マウンテンゴリラはやむまで動かずに座って待つ",
+   "水を避け、小川は丸太の上を渡る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "water": {
+  "title": "Are gorillas afraid of water?",
+  "url": "https://www.berggorilla.org/en/gorillas/general/everyday-life/are-gorillas-afraid-of-water/",
+  "publisher": "Berggorilla & Regenwald Direkthilfe",
+  "facts": [
+   "雨の時に葉で体を覆って傘のように使う事はない"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "smell": {
+  "title": "Wild Western Lowland Gorillas Signal Selectively Using Odor",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4090154",
+  "publisher": "PLOS ONE (2014) Klailova & Lee / Science News",
+  "facts": [
+   "野生のニシローランドゴリラのオス1頭を約1年追い、人間の鼻で匂いの強さを段階で採点した",
+   "最高点は周りの匂いを全部かき消すほどの強さ",
+   "怒ったり動揺したりした時に匂いが強かった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

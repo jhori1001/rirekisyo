@@ -1,0 +1,71 @@
+{
+ "cats": {
+  "title": "Cats: Facts about our feline friends",
+  "url": "https://www.livescience.com/facts-about-cats",
+  "publisher": "Live Science",
+  "facts": [
+   "イエネコは肉食動物で、人間と暮らしている",
+   "走る速さは時速約48km",
+   "聞こえる音は55Hz〜78kHzで、人間には聞こえない超音波まで聞こえる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "jump": {
+  "title": "Cat facts",
+  "url": "https://www.countryfile.com/pets/cat-facts",
+  "publisher": "BBC Countryfile Magazine",
+  "facts": [
+   "体の長さの5〜6倍の距離を跳べる",
+   "1日に12〜18時間眠る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "rat": {
+  "title": "Cats Are Poor Rat Predators (Parsons et al. 2018)",
+  "url": "https://www.sciencedaily.com/releases/2018/09/180927083342.htm",
+  "publisher": "ScienceDaily / Frontiers in Ecology and Evolution (2018)",
+  "facts": [
+   "ニューヨーク市ブルックリンの廃棄物リサイクル施設で野良ネコの群れをカメラで79日間記録し、仕留めたのはネズミ2匹だった",
+   "映像の多くでネコはネズミを積極的に追っていなかった",
+   "大人のネズミの体重は平均約340g。ネコは鳥や小さなハツカネズミなど、もっと小さくて無防備な獲物を好む"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "free": {
+  "title": "Cats Prefer to Get Free Meals Rather Than Work for Them",
+  "url": "https://www.ucdavis.edu/news/cats-prefer-get-free-meals-rather-work-them",
+  "publisher": "UC Davis (2021)",
+  "facts": [
+   "17匹の飼いネコに、仕掛けから取り出す餌と皿に置いた餌を同時に出すと、ほとんどのネコがただ置いてある餌を多く食べ、先に選んだ",
+   "鳥、げっ歯類、オオカミ、霊長類、キリンなど多くの動物は手間をかけて食べる方を好むという研究がある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "voice": {
+  "title": "Cats recognize their owner's voice (Saito & Shinozuka 2013)",
+  "url": "https://www.u-tokyo.ac.jp/focus/en/articles/a_00138.html",
+  "publisher": "東京大学 (2013)",
+  "facts": [
+   "20匹の飼いネコは飼い主が呼ぶ声と他人の声を聞き分けた",
+   "反応は耳や頭を動かすのが主で、鳴いたり尾を動かしたりして応える事は少なかった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "purr": {
+  "title": "Cats manipulate their owners with a cry embedded in a purr",
+  "url": "https://www.nationalgeographic.com/science/article/cats-manipulate-their-owners-with-a-cry-embedded-in-a-purr",
+  "publisher": "National Geographic / Current Biology (2009)",
+  "facts": [
+   "餌をねだる時に、ゴロゴロに高い泣き声のような音を混ぜるネコがいる",
+   "混ざった音の高さは約380Hzで、人間の赤ん坊の泣き声に近い",
+   "ネコを飼った事がない人も、餌をねだる時の音をより急を要する不快な音と判定した。泣き声の成分だけを消すと急かされる感じは弱まった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

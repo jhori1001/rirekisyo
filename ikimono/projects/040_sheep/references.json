@@ -1,0 +1,80 @@
+{
+ "wool": {
+  "title": "Facts about sheep",
+  "url": "https://spca.bc.ca/news/facts-about-sheep/",
+  "publisher": "BC SPCA / Hobby Farms",
+  "facts": [
+   "家畜のヒツジの多くの種類は毛が一年中伸び続け、年に1〜2回人間が刈る必要がある",
+   "毛は羊毛として人間に使われる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "face": {
+  "title": "Sheep don't forget a face",
+  "url": "https://www.nature.com/articles/35102669",
+  "publisher": "Nature (2001) / Farmers Weekly",
+  "facts": [
+   "実験ではヒツジが仲間50頭の顔を2年以上覚えていた",
+   "人間の顔も10人分覚えられたと報じられた"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "eye": {
+  "title": "6 facts about sheep you might not know",
+  "url": "https://modernfarmer.com/2017/12/6-facts-sheep-might-not-know/",
+  "publisher": "Modern Farmer",
+  "facts": [
+   "横長の瞳で270〜320度を見渡せる",
+   "敵を早く見つけるのに役立つ"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "cast": {
+  "title": "A sheep lies on its back: it will die",
+  "url": "https://www.countryfile.com/animals/farm-animals/sheep-lies-on-its-back-it-will-die",
+  "publisher": "BBC Countryfile Magazine",
+  "facts": [
+   "毛が伸びたり濡れたりして重くなると、仰向けになったまま自力で戻れなくなる事がある",
+   "仰向けだとゲップが出せず、腹にガスがたまって命に関わる",
+   "見つけたら起こすか農家に知らせる"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "chris": {
+  "title": "World record sheep fleece",
+  "url": "https://www.nma.gov.au/explore/collection/highlights/world-record-sheep-fleece",
+  "publisher": "オーストラリア国立博物館 / SBS",
+  "facts": [
+   "2015年にオーストラリアで見つかった迷子のヒツジ「クリス」から41.1kgの毛が取れた",
+   "毛の長さは42cmで、長すぎて商品価値はなかった",
+   "普通のメリノは1頭約5kg(41.1÷5=約8頭分)"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "baa": {
+  "title": "Baarack the sheep rescued in Australia",
+  "url": "https://www.yahoo.com/news/baarack-sheep-rescued-australia-over-135949204.html",
+  "publisher": "Yahoo News / Euronews (2021)",
+  "facts": [
+   "2021年にオーストラリアで保護されたヒツジ「バーラック」は35.4kgの毛に覆われ、毛のせいでほとんど前が見えなかった"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "cliff": {
+  "title": "450 Turkish Sheep Leap to Their Deaths",
+  "url": "https://www.foxnews.com/story/450-turkish-sheep-leap-to-their-deaths",
+  "publisher": "Fox News / Hurriyet (2005)",
+  "facts": [
+   "2005年、トルコのゲヴァシュで1頭が崖から飛び、約1500頭が次々と続いたと報じられた。約450頭が死亡した",
+   "ヒツジは群れで動き、前の1頭について行く習性が強い"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

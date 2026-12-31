@@ -1,0 +1,98 @@
+{
+ "pid": "042_gorilla",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "042_gorilla-main",
+   "type": "regularVideo",
+   "title": "ゴリラの寝床が汚すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/042_gorilla/main.mp4",
+    "bytes": 45720115,
+    "sha256": "8c8f4cedbb20085c86414ee0dcd3340f5d727b418cd6f12ee561bb13d3a8001f"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/042_gorilla/thumbnail_01.png",
+    "bytes": 1776612,
+    "sha256": "f34bf175b417e4114bd31827c6c78507044bc1a1f5f0650a48bb6ba3a8e211b4"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/042_gorilla/description.txt",
+   "description": "毎晩新しいベッドを作る、森の王者ゴリラ。\nところがマウンテンゴリラの寝床約2450個を調べた研究では、99%にウンコがありました。急な雨に降られると、やむまでじっと座って待ちます。\n\n※寝床の数字は、マウンテンゴリラとニシローランドゴリラの別々の研究です。雨の話はマウンテンゴリラの観察です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ゴリラ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ゴリラ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "042_gorilla-shorts",
+   "type": "short",
+   "title": "ゴリラの匂いがきつすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/042_gorilla/shorts.mp4",
+    "bytes": 17721422,
+    "sha256": "ab6bad942efcd8b576edad8214e0d1b45d027788545207ddc5518adfc9e39eb0"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/042_gorilla/description_shorts.txt",
+   "description": "野生のニシローランドゴリラのオス1頭を約1年追った研究では、怒ったり焦ったりした時に匂いが強まっていました。採点したのは人間の鼻です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ゴリラ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ゴリラ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "042_gorilla-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/042_gorilla/shorts.mp4",
+    "bytes": 17721422,
+    "sha256": "ab6bad942efcd8b576edad8214e0d1b45d027788545207ddc5518adfc9e39eb0"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/042_gorilla/cover_shorts.png",
+    "bytes": 2722935,
+    "sha256": "5b9a3d926e4d6ba85fe62f2eab39e6a5ca5e83e19ab959b086b6b534e580d0b1"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/042_gorilla/caption_sns.txt",
+   "caption": "ゴリラの匂いがきつすぎる\n\n野生のニシローランドゴリラのオス1頭を約1年追った研究では、怒ったり焦ったりした時に匂いが強まっていました。採点したのは人間の鼻です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ゴリラ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "042_gorilla-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/042_gorilla/shorts.mp4",
+    "bytes": 17721422,
+    "sha256": "ab6bad942efcd8b576edad8214e0d1b45d027788545207ddc5518adfc9e39eb0"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/042_gorilla/cover_shorts.png",
+    "bytes": 2722935,
+    "sha256": "5b9a3d926e4d6ba85fe62f2eab39e6a5ca5e83e19ab959b086b6b534e580d0b1"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/042_gorilla/caption_sns.txt",
+   "caption": "ゴリラの匂いがきつすぎる\n\n野生のニシローランドゴリラのオス1頭を約1年追った研究では、怒ったり焦ったりした時に匂いが強まっていました。採点したのは人間の鼻です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ゴリラ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

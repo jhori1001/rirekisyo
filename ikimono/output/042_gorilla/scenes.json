@@ -1,0 +1,1523 @@
+{
+ "main": {
+  "duration": 91.16,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 1.976,
+    "narration": "ゴリラのねどこが、きたなすぎる。",
+    "subtitle": "ゴリラの寝床が汚すぎる。",
+    "kana": "ゴ'リラノ/ネドコガ'、_キタナスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_18",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "focus": [
+       0.5,
+       0.48
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ゴリラの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "寝床が汚すぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 190,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.8666666666666667,
+      "source": "https://www.inaturalist.org/observations/300847263"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.876,
+    "end": 7.26,
+    "narration": "この圧がすごい生き物はゴリラと言い、アフリカの森に暮らす最大級の類人猿です。",
+    "subtitle": "この圧がすごい生き物はゴリラと言い、アフリカの森に暮らす最大級の類人猿です。",
+    "kana": "コノ'/ア'ツガ/スゴ'イ/イキ'モノワ/ゴ'リラト/イイ'、アフリカノ'/モリニ'/クラス'/サイダイ'キュウノ/ルイジ'ンエンデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "size"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_49785",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 2.8666666666666667,
+      "end": 5.166666666666667,
+      "source": "https://pixabay.com/videos/id-49785/"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_53",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 2.28,
+      "start": 5.166666666666667,
+      "end": 7.433333333333334,
+      "source": "https://www.inaturalist.org/observations/246449664"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 7.44,
+    "end": 12.56,
+    "narration": "大きなオスの体重は、約ひゃくはちじゅっキロ。歩いてきたら黙って、道をゆずるしかありません。",
+    "subtitle": "大きなオスの体重は約180kg。歩いてきたら黙って道を譲るしかありません。",
+    "kana": "オ'オキナ/オス'ノ/タイジュウワ'、ヤ_クヒャク'ハチ/ジュッ'キロ、アル'イテ/キ'タラ/ダマ'ッテ、ミチオ'/ユズル'_シカ/アリマセ'ン",
+    "purpose": "長所",
+    "references": [
+     "size"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_94008",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 7.433333333333334,
+      "end": 10.1,
+      "source": "https://pixabay.com/videos/id-94008/"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_76",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "at": 2.65,
+      "start": 10.1,
+      "end": 12.733333333333333,
+      "source": "https://www.inaturalist.org/observations/340886246"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 12.74,
+    "end": 17.156,
+    "narration": "胸を叩く音は、いちキロ以上先まで届くとされ、体の大きさまで伝わります。",
+    "subtitle": "胸を叩く音は1km以上先まで届くとされ、体の大きさまで伝わります。",
+    "kana": "ムネ'オ/タタ'ク/オト'ワ、イチ'キロ/イジョオサキマ'デ/トド'_クト/サレ'、カラダノ'/オオキ'サマデ/_ツタワリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "chest"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "gobeat",
+      "start": 12.733333333333333,
+      "end": 15.966666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_82885",
+      "ss": 4,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.22,
+      "start": 15.966666666666667,
+      "end": 17.333333333333332,
+      "source": "https://pixabay.com/videos/id-82885/"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 17.336,
+    "end": 21.357,
+    "narration": "毎晩、草や枝を曲げて自分用のベッドを作り直す几帳面さもあります。",
+    "subtitle": "毎晩、草や枝を曲げて自分用のベッドを作り直す几帳面さもあります。",
+    "kana": "マ'イバン、_クサ'ヤ/エダオ'/マゲテ'/ジブン'ヨオノ/ベ'ッドオ/_ツクリナオ'_ス/キチョオメン'サモ/アリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "nest"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_118",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 17.333333333333332,
+      "end": 18.6,
+      "source": "https://www.inaturalist.org/observations/331765462"
+     },
+     {
+      "kind": "gfx",
+      "name": "gobed",
+      "at": 1.26,
+      "start": 18.6,
+      "end": 21.533333333333335,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 21.537,
+    "end": 24.812,
+    "narration": "そんな森の王者のゴリラですが、ベッドの使い方がひどいです。",
+    "subtitle": "そんな森の王者のゴリラですが、ベッドの使い方がひどいです。",
+    "kana": "ソンナ'/モリノ'/オ'オジャノ/ゴ'リラデ_スガ、ベ'ッドノ/_ツカイカタガ'/ヒド'イデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_128698",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 21.533333333333335,
+      "end": 23.366666666666667,
+      "source": "https://pixabay.com/videos/id-128698/"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_20",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.52,
+       0.45
+      ],
+      "at": 1.84,
+      "start": 23.366666666666667,
+      "end": 25.2,
+      "source": "https://www.inaturalist.org/observations/396148438"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 25.212,
+    "end": 26.289,
+    "narration": "ねどこでウンコする。",
+    "subtitle": "寝床でウンコする。",
+    "kana": "ネ'/ド'コデ/ウ'ンコ/スル'",
+    "purpose": "特大テロップ1",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_33",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "寝床でウンコする",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 220
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 25.2,
+      "end": 27.0,
+      "source": "http://www.inaturalist.org/observations/4679809"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 26.989,
+    "end": 32.515,
+    "narration": "マウンテンゴリラのねどこ約2450個を調べた研究では、99パーセントにウンコがありました。",
+    "subtitle": "マウンテンゴリラの寝床約2450個を調べた研究では、99%にウンコがありました。",
+    "kana": "マウンテンゴ'リラノ/ネドコ'/ヤ'ク/ニセ'ン/ヨ'ンヒャク/ゴ'ジュッコオ/シラベ'タ/ケンキュウデワ'、キュ'ウジュウ/キュウパアセ'ントニ/ウ'ンコガ/アリマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_139",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 27.0,
+      "end": 28.366666666666667,
+      "source": "https://www.inaturalist.org/observations/381143983"
+     },
+     {
+      "kind": "gfx",
+      "name": "gonest",
+      "at": 1.37,
+      "start": 28.366666666666667,
+      "end": 32.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 32.695,
+    "end": 35.82,
+    "narration": "毎晩ベッドを作るのに、トイレを作る発想はないようです。",
+    "subtitle": "毎晩ベッドを作るのに、トイレを作る発想はないようです。",
+    "kana": "マ'イバン/ベ'ッドオ/_ツク'ルノニ、ト'イレオ/_ツク'ル/ハッソオワナイ'/ヨ'オデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_153",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.42,
+       0.5
+      ],
+      "start": 32.7,
+      "end": 34.43333333333333,
+      "source": "https://www.inaturalist.org/observations/39847951"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_116",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.74,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "トイレなし",
+        "at": 0.3,
+        "x": 0.78,
+        "y": 0.25,
+        "size": 140
+       }
+      ],
+      "start": 34.43333333333333,
+      "end": 36.166666666666664,
+      "source": "https://www.inaturalist.org/observations/247384897"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 36.17,
+    "end": 41.877,
+    "narration": "別の研究のニシローランドゴリラは、ねどこ410個のうち43パーセント。こちらも十分ひどいです。",
+    "subtitle": "別の研究のニシローランドゴリラは、寝床410個のうち43%。こちらも十分ひどいです。",
+    "kana": "ベツノ'/ケンキュウノ'/ニシロオランドゴ'リラワ、ネドコ'/ヨ'ンヒャク/ジュ'ッコノ/ウチ'/ヨ'ンジュウ/サンパアセ'ント、コチラモ'/ジュウブ'ン/ヒド'イデ_ス",
+    "purpose": "短所2",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_87157",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ニシローランドゴリラ",
+        "size": 40,
+        "x": 0.177,
+        "y": 0.075
+       }
+      ],
+      "start": 36.166666666666664,
+      "end": 37.833333333333336,
+      "source": "https://pixabay.com/videos/id-87157/"
+     },
+     {
+      "kind": "gfx",
+      "name": "gocmp",
+      "at": 1.65,
+      "start": 37.833333333333336,
+      "end": 42.06666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 42.057,
+    "end": 46.035,
+    "narration": "とはいえ、ねどこの4割がウンコ付きの時点で、褒める所はありません。",
+    "subtitle": "とはいえ、寝床の4割がウンコ付きの時点で、褒める所はありません。",
+    "kana": "トワ'/イ'エ、ネドコノ'/ヨン'ワリガ/ウンコ_ツキノ'/ジ'テンデ、ホメ'ル/トコロワアリマセ'ン",
+    "purpose": "悪口2",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_109",
+      "zoom": [
+       1.05,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "start": 42.06666666666667,
+      "end": 44.233333333333334,
+      "source": "https://www.inaturalist.org/observations/239584935"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_77",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.48,
+       0.5
+      ],
+      "at": 2.16,
+      "start": 44.233333333333334,
+      "end": 46.4,
+      "source": "https://www.inaturalist.org/observations/149395479"
+     }
+    ]
+   },
+   {
+    "id": "m13a",
+    "start": 46.385,
+    "end": 53.127,
+    "narration": "おまけに、おとなのオスは葉や茎を、いちにちに、じゅうはちキロ以上、食べる事もあります。食い意地まで、王者です。",
+    "subtitle": "おまけに大人のオスは葉や茎を1日18kg以上食べる事もあります。食い意地まで王者です。",
+    "kana": "オマケニ'、オトナノ'/オス'ワ/ハヤ'/_クキ'オ、イチ'ニチニ、ジュ'ウ/ハチ'キロ/イ'ジョオ、タベ'ル/コト'モ/アリマ'_ス、クイイジマ'デ、オ'オジャデ_ス",
+    "purpose": "短所5",
+    "references": [
+     "eat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_164517",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 46.4,
+      "end": 48.2,
+      "source": "https://pixabay.com/videos/id-164517/"
+     },
+     {
+      "kind": "gfx",
+      "name": "goeat",
+      "at": 1.8,
+      "start": 48.2,
+      "end": 53.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13b",
+    "start": 53.307,
+    "end": 57.275,
+    "narration": "食って、寝て、ベッドをよごす。筋肉の、持ちぐされです。",
+    "subtitle": "食って、寝て、ベッドを汚す。筋肉の持ち腐れです。",
+    "kana": "ク'ッテ、ネ'テ、ベ'ッドオ/ヨゴス'、キ'ンニクノ、モチグサレデ'_ス",
+    "purpose": "悪口5",
+    "references": [
+     "eat",
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_65",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.42,
+       0.42
+      ],
+      "start": 53.3,
+      "end": 55.46666666666667,
+      "source": "https://www.inaturalist.org/observations/247385372"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_141",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.16,
+      "start": 55.46666666666667,
+      "end": 57.63333333333333,
+      "source": "https://www.inaturalist.org/observations/381143983"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 57.625,
+    "end": 61.379,
+    "narration": "そして、約ひゃくはちじゅっキロの巨体にも、情けない弱点があります。",
+    "subtitle": "そして約180kgの巨体にも、情けない弱点があります。",
+    "kana": "ソ_シテ'、ヤ_クヒャク'ハチ/ジュッ'キロノ/キョタイニモ'、ナサケナ'イ/ジャ_クテ'ンガ/アリマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "rain"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_14",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.35
+      ],
+      "start": 57.63333333333333,
+      "end": 59.6,
+      "source": "https://www.inaturalist.org/observations/198896357"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_94008",
+      "ss": 10,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.97,
+      "start": 59.6,
+      "end": 61.56666666666667,
+      "source": "https://pixabay.com/videos/id-94008/"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 61.559,
+    "end": 62.722,
+    "narration": "雨が降ると固まる。",
+    "subtitle": "雨が降ると固まる。",
+    "kana": "ア'メガ/フ'ルト/カタマル'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "rain"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_143",
+      "zoom": [
+       1.05,
+       1.18
+      ],
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "雨が降ると固まる",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 215
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 61.56666666666667,
+      "end": 63.43333333333333,
+      "source": "https://www.inaturalist.org/observations/361273223"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 63.422,
+    "end": 68.542,
+    "narration": "急な雨に降られたマウンテンゴリラは、やむまでじっと座って待ち、葉っぱを傘にする事もありません。",
+    "subtitle": "急な雨に降られたマウンテンゴリラは、やむまでじっと座って待ち、葉っぱを傘にする事もありません。",
+    "kana": "キュウナ'/ア'メニ/フ'ラレタ/マウンテンゴ'リラワ、ヤムマ'デ/ジット'/スワッテ'/マ'チ、ハッパオ'/カ'サニ/スル'/コトモアリマセ'ン",
+    "purpose": "悪口4",
+    "references": [
+     "rain",
+     "water"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_116",
+      "zoom": [
+       1.2,
+       1.4
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "start": 63.43333333333333,
+      "end": 64.83333333333333,
+      "source": "https://www.inaturalist.org/observations/247384897"
+     },
+     {
+      "kind": "gfx",
+      "name": "gorain",
+      "at": 1.42,
+      "start": 64.83333333333333,
+      "end": 68.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 68.892,
+    "end": 71.708,
+    "narration": "いちキロ届く胸の音でも、雨雲は追い払えません。",
+    "subtitle": "1km届く胸の音でも、雨雲は追い払えません。",
+    "kana": "イチ'キロ/トド'ク/ムネ'ノ/オト'デモ、アマグモワ'/オイハラエマセ'ン",
+    "purpose": "たたみかけ1",
+    "references": [
+     "chest",
+     "rain"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_76",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.25
+      ],
+      "start": 68.9,
+      "end": 70.4,
+      "source": "https://www.inaturalist.org/observations/340886246"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_66",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.52,
+       0.4
+      ],
+      "at": 1.51,
+      "start": 70.4,
+      "end": 71.9,
+      "source": "https://www.inaturalist.org/observations/247385372"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 71.908,
+    "end": 75.332,
+    "narration": "マウンテンゴリラは小川でも丸太の上を渡り、濡れるのを避けます。",
+    "subtitle": "マウンテンゴリラは小川でも丸太の上を渡り、濡れるのを避けます。",
+    "kana": "マウンテンゴ'リラワ/オガワデモ'/マルタノ'/ウエオ'/ワタリ'、ヌレル'/ノオ'/サケマ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "rain"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "golog",
+      "start": 71.9,
+      "end": 74.43333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_94",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.42,
+       0.45
+      ],
+      "at": 2.54,
+      "start": 74.43333333333334,
+      "end": 75.53333333333333,
+      "source": "https://www.inaturalist.org/observations/300847540"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 75.532,
+    "end": 79.041,
+    "narration": "毎晩作る新品のベッドが、朝にはトイレになる事もあります。",
+    "subtitle": "毎晩作る新品のベッドが、朝にはトイレになる事もあります。",
+    "kana": "マ'イバン/_ツク'ル/シンピンノ'/ベ'ッドガ、ア'サニワ/ト'イレニ/ナ'ル/コト'モ/アリマ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "nest",
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_152",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 75.53333333333333,
+      "end": 77.36666666666666,
+      "source": "https://www.inaturalist.org/observations/39847951"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_1",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 1.85,
+      "start": 77.36666666666666,
+      "end": 79.23333333333333,
+      "source": "https://www.inaturalist.org/observations/31643523"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 79.241,
+    "end": 83.753,
+    "narration": "作って、寝て、出して、夜にはまた新品のベッドが犠牲です。",
+    "subtitle": "作って、寝て、出して、夜にはまた新品のベッドが犠牲です。",
+    "kana": "_ツク'ッテ、ネ'テ、ダ'_シテ、ヨ'ルニワ/マタ'/シンピンノ'/ベ'ッドガ/ギセエデ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "nest",
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_112427",
+      "ss": 18,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "start": 79.23333333333333,
+      "end": 80.86666666666666,
+      "source": "https://pixabay.com/videos/id-112427/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_128698",
+      "ss": 9,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.64,
+      "start": 80.86666666666666,
+      "end": 82.5,
+      "source": "https://pixabay.com/videos/id-128698/"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_122",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.55,
+       0.45
+      ],
+      "at": 3.27,
+      "start": 82.5,
+      "end": 84.2,
+      "source": "https://www.inaturalist.org/observations/166991621"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 84.203,
+    "end": 88.619,
+    "narration": "それが、からだは強いのにベッドをトイレにする、片付けられない筋肉の山、",
+    "subtitle": "それが、体は強いのにベッドをトイレにする、片付けられない筋肉の山、",
+    "kana": "ソレガ'、カラダワ'/ツヨ'イノニ/ベ'ッドオ/ト'イレニ/スル'、カタズケラレ'ナイ/キ'ンニクノ/ヤマ'",
+    "purpose": "締め",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_85379",
+      "ss": 12,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 84.2,
+      "end": 85.83333333333333,
+      "source": "https://pixabay.com/videos/id-85379/"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_104",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.35
+      ],
+      "at": 1.64,
+      "start": 85.83333333333333,
+      "end": 87.46666666666667,
+      "source": "https://www.inaturalist.org/observations/46537900"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_49785",
+      "ss": 12,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.52,
+       0.5
+      ],
+      "at": 3.27,
+      "start": 87.46666666666667,
+      "end": 89.03333333333333,
+      "source": "https://pixabay.com/videos/id-49785/"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 89.019,
+    "end": 89.755,
+    "narration": "ゴリラです。",
+    "subtitle": "ゴリラです。",
+    "kana": "ゴ'リラデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_18",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.5,
+       0.48
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ゴリラです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 240
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 89.03333333333333,
+      "end": 91.16666666666667,
+      "source": "https://www.inaturalist.org/observations/300847263"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 35.71,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 1.923,
+    "narration": "ゴリラの匂いが、きつすぎる。",
+    "subtitle": "ゴリラの匂いがきつすぎる。",
+    "kana": "ゴ'リラノ/ニオ'イガ、_キツスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_20",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "focus": [
+       0.53,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ゴリラの匂いが",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "きつすぎる",
+        "x": 0.5,
+        "y": 0.83,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.8333333333333335,
+      "source": "https://www.inaturalist.org/observations/396148438"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.823,
+    "end": 7.388,
+    "narration": "このおとこくさい生き物は、ゴリラと言い、見るからに強そうな、筋肉のかたまりです。",
+    "subtitle": "この男臭い生き物はゴリラと言い、見るからに強そうな筋肉の塊です。",
+    "kana": "コノ'/オトコ'_クサイ/イキ'モノワ、ゴ'リラト/イイ'、ミ'ルカラニ/ツヨ'ソオナ、キ'ンニクノ/カタマリデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "size"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_49785",
+      "ss": 1,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 2.8333333333333335,
+      "end": 5.2,
+      "source": "https://pixabay.com/videos/id-49785/"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_53",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.44,
+       0.5
+      ],
+      "at": 2.37,
+      "start": 5.2,
+      "end": 7.566666666666666,
+      "source": "https://www.inaturalist.org/observations/246449664"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.568,
+    "end": 11.536,
+    "narration": "腕っぷしだけで十分怖いのに、怒るともうひとつ厄介な物を出すオスがいます。",
+    "subtitle": "腕っぷしだけで十分怖いのに、怒るともう一つ厄介な物を出すオスがいます。",
+    "kana": "ウデッ_プシダケデ'/ジュウブ'ン/コワ'イノニ、オコ'ルト/モ'オ/_ヒト'ツ/ヤ'ッカイナ/モノ'オ/ダ'ス/オス'ガ/イマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "smell"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_94008",
+      "ss": 2,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.42,
+       0.5
+      ],
+      "start": 7.566666666666666,
+      "end": 9.733333333333333,
+      "source": "https://pixabay.com/videos/id-94008/"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_143",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.18,
+      "start": 9.733333333333333,
+      "end": 11.933333333333334,
+      "source": "https://www.inaturalist.org/observations/361273223"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 11.936,
+    "end": 13.312,
+    "narration": "怒るとにおいが強くなる。",
+    "subtitle": "怒ると匂いが強くなる。",
+    "kana": "オコ'ルト/ニオ'イガ/ツヨ'クナル",
+    "purpose": "特大テロップ",
+    "references": [
+     "smell"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_18",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.56,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "怒ると匂いが強くなる",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 112
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 11.933333333333334,
+      "end": 14.0,
+      "source": "https://www.inaturalist.org/observations/300847263"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 14.012,
+    "end": 19.868,
+    "narration": "ニシローランドゴリラのオスいっとうを約1年追った研究では、怒ったり焦ったりした時ににおいが強まっていました。",
+    "subtitle": "ニシローランドゴリラのオス1頭を約1年追った研究では、怒ったり焦ったりした時に匂いが強まっていました。",
+    "kana": "ニシロオランドゴ'リラノ/オスイ'ットオオ/ヤ'ク/イチ'ネン/オッタ'/ケンキュウデワ'、オコッタ'リ/アセッタ'リ/_シタ'/トキ'ニ/ニオ'イガ/ツヨマ'ッテ/イマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "smell"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_128698",
+      "ss": 5,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 14.0,
+      "end": 15.933333333333334,
+      "source": "https://pixabay.com/videos/id-128698/"
+     },
+     {
+      "kind": "gfx",
+      "name": "gomad",
+      "at": 1.93,
+      "start": 15.933333333333334,
+      "end": 20.033333333333335,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 20.048,
+    "end": 23.888,
+    "narration": "においを採点したのは人間の鼻です。研究者の鼻が気の毒です。",
+    "subtitle": "匂いを採点したのは人間の鼻です。研究者の鼻が気の毒です。",
+    "kana": "ニオ'イオ/サイテン'/_シタ'/ノワ'/ニンゲンノ'/ハナデ'_ス、ケンキュウシャノ'/ハナガ'/キノド'クデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "smell"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "gonose",
+      "start": 20.033333333333335,
+      "end": 22.933333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_87157",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.48,
+       0.5
+      ],
+      "at": 2.9,
+      "start": 22.933333333333334,
+      "end": 24.2,
+      "source": "https://pixabay.com/videos/id-87157/"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 24.188,
+    "end": 28.615,
+    "narration": "最高点は、周りのにおいを全部かき消すレベル。森の空気を台無しにします。",
+    "subtitle": "最高点は、周りの匂いを全部かき消すレベル。森の空気を台無しにします。",
+    "kana": "サイコオ'テンワ、マワリノ'/ニオ'イオ/ゼ'ンブ/カ_キケ'ス/レ'ベル、モリノ'/ク'ウキオ/ダイナシニ'/シマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "smell"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "gomax",
+      "start": 24.2,
+      "end": 27.5,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_122",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.58,
+       0.5
+      ],
+      "at": 3.31,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "迷惑",
+        "at": 0.3,
+        "x": 0.5,
+        "y": 0.13,
+        "size": 160
+       }
+      ],
+      "start": 27.5,
+      "end": 28.9,
+      "source": "https://www.inaturalist.org/observations/166991621"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 28.915,
+    "end": 33.469,
+    "narration": "それが、怒ると周りの空気まで悪くするオスもいる、鼻に悪い筋肉自慢、",
+    "subtitle": "それが、怒ると周りの空気まで悪くするオスもいる、鼻に悪い筋肉自慢、",
+    "kana": "ソレガ'、オコ'ルト/マワリノ'/ク'ウキマデ/ワル'_クスル/オス'モ/イル'、ハナニ'/ワル'イ/キンニクジ'マン",
+    "purpose": "締め",
+    "references": [
+     "smell"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_82885",
+      "ss": 4,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 28.9,
+      "end": 31.333333333333332,
+      "source": "https://pixabay.com/videos/id-82885/"
+     },
+     {
+      "kind": "photo",
+      "asset": "go_94",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.43,
+      "start": 31.333333333333332,
+      "end": 33.766666666666666,
+      "source": "https://www.inaturalist.org/observations/300847540"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 33.769,
+    "end": 34.505,
+    "narration": "ゴリラです。",
+    "subtitle": "ゴリラです。",
+    "kana": "ゴ'リラデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "go_20",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.53,
+       0.48
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ゴリラです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 180
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 33.766666666666666,
+      "end": 35.7,
+      "source": "https://www.inaturalist.org/observations/396148438"
+     }
+    ]
+   }
+  ]
+ }
+}

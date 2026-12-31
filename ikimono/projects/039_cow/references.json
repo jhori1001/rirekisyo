@@ -1,0 +1,77 @@
+{
+ "cud": {
+  "title": "Overcrowding may decrease cud chewing",
+  "url": "https://afs.ca.uky.edu/files/overcrowding_may_decrease_cud_chewing.pdf",
+  "publisher": "ケンタッキー大学",
+  "facts": [
+   "ウシは1日ほぼ8時間を、飲んだ草を口に戻して噛み直す反すうに使い、約3万回噛む",
+   "ウシは牛乳をとる乳牛としても飼われる大型の家畜"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "rumen": {
+  "title": "Greener Cows",
+  "url": "https://www.sciencenews.org/wp-content/uploads/2015/09/GreenerCows.pdf",
+  "publisher": "Science News",
+  "facts": [
+   "ウシの胃は4つの部屋に分かれ、一番大きい第一胃には150〜190リットル入る",
+   "第一胃にすむ微生物が、人間には消化できない草の繊維を分解して栄養にする"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "burp": {
+  "title": "Understanding and mitigating methane emissions from cattle",
+  "url": "https://beef.unl.edu/understanding-and-mitigating-methane-emissions-cattle",
+  "publisher": "ネブラスカ大学",
+  "facts": [
+   "ウシは1頭で1日に約150〜600リットルのメタンを出す"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "burp2": {
+  "title": "Tummy Trouble",
+  "url": "https://www.sciencehistory.org/distillations/magazine/tummy-trouble",
+  "publisher": "Science History Institute",
+  "facts": [
+   "ウシの出すメタンの約95%はゲップとして口から出る"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "saliva": {
+  "title": "From Feed to Milk: Understanding Rumen Function",
+  "url": "https://extension.psu.edu/from-feed-to-milk-understanding-rumen-function",
+  "publisher": "ペンシルベニア州立大学",
+  "facts": [
+   "ウシが1日6〜8時間噛むと、約180リットルのよだれが出る事がある"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "hard": {
+  "title": "Hardware Disease of Cattle",
+  "url": "https://extension.missouri.edu/g7700",
+  "publisher": "ミズーリ大学 / カンザス州立大学",
+  "facts": [
+   "ウシは唇で選ばず、舌で草を巻き取ってまとめて口に入れるため、釘や針金などの金属を餌と一緒に飲み込みやすい",
+   "ヒツジやヤギは唇で餌を選ぶため、異物を飲み込みにくい",
+   "予防として胃に磁石を入れ、金属をくっつけておく"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nose": {
+  "title": "What do cows use their tongues for?",
+  "url": "https://swanston.co.uk/faq-items/q-what-do-they-use-their-tongues-for/",
+  "publisher": "Swanston / Rainbow Run Farm",
+  "facts": [
+   "ウシは舌を鼻の穴に入れて掃除する",
+   "舌の長さは約30cmとも言われ、草を巻き取るのにも使う"
+  ],
+  "confidence": "high",
+  "checked": "2026-12-29 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}
