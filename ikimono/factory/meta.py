@@ -2,7 +2,7 @@ from . import library
 from .common import *
 def used(pid):
     s=load(proj(pid)/"shots.json"); a={x["asset"] for k in("main","shorts") for v in s[k].values() for x in v if "asset" in x}
-    return sorted(a|{t["asset"] for t in load(proj(pid)/"meta.json")["thumbnails"]})
+    return sorted(a|{t["asset"] for m in [load(proj(pid)/"meta.json")] for t in m["thumbnails"]+([m["cover"]] if m.get("cover") else [])})
 def run(pid):
     o,m,sc=out(pid),cens(load(proj(pid)/"meta.json")),load(proj(pid)/"script.json"); refs=load(proj(pid)/"references.json"); u=used(pid); A={a:library.get(a) for a in u}
     save(o/"references.json",refs)

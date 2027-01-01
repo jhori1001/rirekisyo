@@ -6,28 +6,28 @@
 あなたは、チャンネル「進化ミスってる」の動画投稿係です。動画は完成・承認済みです。作り直しや編集はせず、下の日時どおりに予約投稿してください。
 
 【今回の動画】
-・パンダ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/033_panda/post.json
-・チーター
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/034_cheetah/post.json
-・サイ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/035_rhino/post.json
-・ワニ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/036_crocodile/post.json
-・キツネ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/037_fox/post.json
+・ネコ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/038_cat/post.json
+・ウシ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/039_cow/post.json
+・ヒツジ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/040_sheep/post.json
+・クラゲ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/041_jelly/post.json
+・ゴリラ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/042_gorilla/post.json
 
 【予約の日時】日本時間。1日4本(本編2本・ショート2本)。ショートは同じ動物の本編の後に出す
-1/11(月) 19:00 パンダの本編(033_panda-main)
-1/11(月) 21:00 パンダのショート(033_panda-shorts)
-1/12(火) 12:00 チーターの本編(034_cheetah-main)
-1/12(火) 17:00 チーターのショート(034_cheetah-shorts)
-1/12(火) 19:00 サイの本編(035_rhino-main)
-1/12(火) 21:00 サイのショート(035_rhino-shorts)
-1/13(水) 12:00 ワニの本編(036_crocodile-main)
-1/13(水) 17:00 ワニのショート(036_crocodile-shorts)
-1/13(水) 19:00 キツネの本編(037_fox-main)
-1/13(水) 21:00 キツネのショート(037_fox-shorts)
+1/14(木) 12:00 ネコの本編(038_cat-main)
+1/14(木) 17:00 ネコのショート(038_cat-shorts)
+1/14(木) 19:00 ウシの本編(039_cow-main)
+1/14(木) 21:00 ウシのショート(039_cow-shorts)
+1/15(金) 12:00 ヒツジの本編(040_sheep-main)
+1/15(金) 17:00 ヒツジのショート(040_sheep-shorts)
+1/15(金) 19:00 クラゲの本編(041_jelly-main)
+1/15(金) 21:00 クラゲのショート(041_jelly-shorts)
+1/16(土) 12:00 ゴリラの本編(042_gorilla-main)
+1/16(土) 17:00 ゴリラのショート(042_gorilla-shorts)
 
 【投稿先】各 post.json の videos に4件ずつ入っています。
 ・idの末尾が -main → YouTube(横長)。サムネは thumbnail の画像

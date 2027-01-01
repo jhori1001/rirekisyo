@@ -1,10 +1,8 @@
 {
  "pid": "042_gorilla",
- "ready": false,
- "blockers": [
-  "チャンネル主の承認がまだ"
- ],
- "approved_at": null,
+ "ready": true,
+ "blockers": [],
+ "approved_at": "2027-01-01 01:48",
  "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
  "videos": [
   {
@@ -18,8 +16,8 @@
    },
    "thumbnail": {
     "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/042_gorilla/thumbnail_01.png",
-    "bytes": 1776612,
-    "sha256": "f34bf175b417e4114bd31827c6c78507044bc1a1f5f0650a48bb6ba3a8e211b4"
+    "bytes": 1232104,
+    "sha256": "cabc485bb96112c4429a3dd7726004a1a33ee3a5181770e0365f43874a4cc215"
    },
    "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/042_gorilla/description.txt",
    "description": "毎晩新しいベッドを作る、森の王者ゴリラ。\nところがマウンテンゴリラの寝床約2450個を調べた研究では、99%にウンコがありました。急な雨に降られると、やむまでじっと座って待ちます。\n\n※寝床の数字は、マウンテンゴリラとニシローランドゴリラの別々の研究です。雨の話はマウンテンゴリラの観察です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ゴリラ #動物 #生き物 #雑学 #進化ミスってる\n",

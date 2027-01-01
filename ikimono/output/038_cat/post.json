@@ -1,10 +1,8 @@
 {
  "pid": "038_cat",
- "ready": false,
- "blockers": [
-  "チャンネル主の承認がまだ"
- ],
- "approved_at": null,
+ "ready": true,
+ "blockers": [],
+ "approved_at": "2027-01-01 01:48",
  "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
  "videos": [
   {
@@ -18,8 +16,8 @@
    },
    "thumbnail": {
     "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/038_cat/thumbnail_01.png",
-    "bytes": 1449019,
-    "sha256": "9b2c6d49c34b8f314067118d3b7585d667a030b59b92c37b521f7547fb927395"
+    "bytes": 1143365,
+    "sha256": "eb24bcb60ec6384e4dba43e2f2371bd147d65a7c810e9e05f4e68dc0718def23"
    },
    "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/038_cat/description.txt",
    "description": "体の長さの5〜6倍も跳べて、超音波まで聞こえる高性能なネコ。\nところがニューヨークの施設で野良ネコの群れを79日間撮影すると、仕留めたネズミは2匹だけ。餌の実験でも、手間のいらない皿の方へほとんどのネコが直行しました。\n\n※どれも、その実験や施設での結果です。働き者のネコもいます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ネコ #猫 #動物 #生き物 #雑学 #進化ミスってる\n",
