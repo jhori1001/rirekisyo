@@ -1,0 +1,87 @@
+{
+ "smell": {
+  "title": "Dogs' Dazzling Sense of Smell",
+  "url": "https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell",
+  "publisher": "NOVA / PBS",
+  "facts": [
+   "イヌの匂いを感じる細胞は犬種により最大3億個ほど、人間は約600万個"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nose": {
+  "title": "Dogs' Dazzling Sense of Smell",
+  "url": "https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell",
+  "publisher": "NOVA / PBS",
+  "facts": [
+   "イヌの匂いを感じる細胞は犬種により最大3億個ほど、人間は約600万個"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "word": {
+  "title": "Fido may know more than you think",
+  "url": "https://www.dal.ca/news/2021/12/17/fido-may-know-more-than-you-think--dalhousie-researchers-discove.html",
+  "publisher": "Dalhousie University (2021)",
+  "facts": [
+   "飼い主165人の申告による調査で、イヌが反応する言葉や言い回しは平均89個",
+   "仕事をするイヌでは約120個"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "guilt": {
+  "title": "Disambiguating the 'guilty look'",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19520245/",
+  "publisher": "Horowitz (2009) Behavioural Processes",
+  "facts": [
+   "14頭の実験で、禁じられたおやつを食べた時と食べていない時で、反省して見える態度に差はなかった",
+   "叱られた時に多く出て、食べていないのに叱られたイヌで特に目立った"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "box": {
+  "title": "When dogs look back: inhibition of independent problem-solving behaviour",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4614426",
+  "publisher": "Udell (2015) Biology Letters",
+  "facts": [
+   "餌の入った箱を開ける課題で、オオカミは約8割、イヌは約5%が成功した",
+   "イヌは人間を見る時間が長かった"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "back": {
+  "title": "When dogs look back: inhibition of independent problem-solving behaviour",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4614426",
+  "publisher": "Udell (2015) Biology Letters",
+  "facts": [
+   "イヌは課題の途中で人間の方を見る事が多かった"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mag": {
+  "title": "Dogs are sensitive to small variations of the Earth's magnetic field",
+  "url": "https://link.springer.com/doi/10.1186/1742-9994-10-80",
+  "publisher": "Hart ほか (2013) Frontiers in Zoology",
+  "facts": [
+   "70頭のイヌを約2年観察し、地球の磁気が安定した時に限り、排便の時の体の向きが南北にそろう傾向があった",
+   "仕組みや理由は分かっていない"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "poop": {
+  "title": "The paradox of canine conspecific coprophagy",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5980124",
+  "publisher": "Hart ほか (2018) Veterinary Medicine and Science",
+  "facts": [
+   "アメリカの飼い主への調査で、約16%のイヌが6回以上フンを食べる所を見られていた",
+   "食べるのは2日以内の新しいフンがほとんど"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

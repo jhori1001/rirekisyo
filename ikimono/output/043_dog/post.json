@@ -1,0 +1,100 @@
+{
+ "pid": "043_dog",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "043_dog-main",
+   "type": "regularVideo",
+   "title": "イヌの反省する気がなさすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/043_dog/main.mp4",
+    "bytes": 47952066,
+    "sha256": "aa5e46f4c8db1abb5a4c694193367d47fd10d9f16d7d29986bc57db682f42f49"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/043_dog/thumbnail_01.png",
+    "bytes": 1271114,
+    "sha256": "a40e47d62ed8a02ab8927e0564d757774cf581a422e0e260ab90910349e34907"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/043_dog/description.txt",
+   "description": "匂いを感じる細胞は多い犬種で約3億個、平均89個の言葉に反応する、人間の一番の相棒イヌ。\nところが反省して見える顔は、無実でも叱られれば出ます。さらにウンコ中の体の向きまで観察され、南北を向く傾向が見つかりました。\n\n※反省顔は14頭の実験、言葉の数は飼い主の申告、ウンコ中の向きは地球の磁気が安定した時に限った傾向です。反省の気持ちがあるかどうかを調べた実験ではありません。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#イヌ #犬 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "イヌ",
+    "犬",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "043_dog-shorts",
+   "type": "short",
+   "title": "イヌのおやつがひどすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/043_dog/shorts.mp4",
+    "bytes": 13550467,
+    "sha256": "7f95b907c9a73a979e28d6bcddebb0879b798a8a1ea632ed4dae491a13000376"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/043_dog/description_shorts.txt",
+   "description": "アメリカの飼い主への調査では、約16%のイヌが何度もウンコを食べる所を見られていました。急に食べ始めた時や体調が気になる時は、動物病院に相談してください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#イヌ #犬 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "イヌ",
+    "犬",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "043_dog-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/043_dog/shorts.mp4",
+    "bytes": 13550467,
+    "sha256": "7f95b907c9a73a979e28d6bcddebb0879b798a8a1ea632ed4dae491a13000376"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/043_dog/cover_shorts.png",
+    "bytes": 2891785,
+    "sha256": "122825de2ef1865247571be4d2c3721dd251fd4d3aafbabd96d920e7bf020f67"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/043_dog/caption_sns.txt",
+   "caption": "イヌのおやつがひどすぎる\n\nアメリカの飼い主への調査では、約16%のイヌが何度もウンコを食べる所を見られていました。急に食べ始めた時や体調が気になる時は、動物病院に相談してください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#イヌ #犬 #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "043_dog-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/043_dog/shorts.mp4",
+    "bytes": 13550467,
+    "sha256": "7f95b907c9a73a979e28d6bcddebb0879b798a8a1ea632ed4dae491a13000376"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/043_dog/cover_shorts.png",
+    "bytes": 2891785,
+    "sha256": "122825de2ef1865247571be4d2c3721dd251fd4d3aafbabd96d920e7bf020f67"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/043_dog/caption_sns.txt",
+   "caption": "イヌのおやつがひどすぎる\n\nアメリカの飼い主への調査では、約16%のイヌが何度もウンコを食べる所を見られていました。急に食べ始めた時や体調が気になる時は、動物病院に相談してください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#イヌ #犬 #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

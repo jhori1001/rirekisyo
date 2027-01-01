@@ -1,0 +1,1623 @@
+{
+ "main": {
+  "duration": 103.78,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.563,
+    "narration": "イヌの、反省する気が、なさすぎる。",
+    "subtitle": "イヌの反省する気がなさすぎる。",
+    "kana": "イヌ'ノ、ハンセエ'/スル'/キガ'、ナ'サ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "dg_27",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "focus": [
+       0.47,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "イヌの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "反省する気がなさすぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 165,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.466666666666667,
+      "source": "https://www.inaturalist.org/observations/382216141"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.463,
+    "end": 8.007,
+    "narration": "このしっぽだけ忙しい生き物はイヌと言い、人間のいちばんの相棒と呼ばれる動物です。",
+    "subtitle": "このしっぽだけ忙しい生き物はイヌと言い、人間の一番の相棒と呼ばれる動物です。",
+    "kana": "コノ'/シッポダケ'/イソガシ'イ/イキ'モノワ/イヌ'ト/イイ'、ニンゲンノ'/イチ'バンノ/アイボオト'/ヨバレル'/ドオブツデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "word"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_132355",
+      "ss": 1,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 3.466666666666667,
+      "end": 5.833333333333333,
+      "source": "https://pixabay.com/videos/id-132355/"
+     },
+     {
+      "kind": "photo",
+      "asset": "dg_28",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "at": 2.36,
+      "start": 5.833333333333333,
+      "end": 8.2,
+      "source": "https://www.inaturalist.org/observations/382216141"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 8.187,
+    "end": 13.125,
+    "narration": "においを感じる細胞は多い犬種で約3億個。約600万個の人間とは大違いです。",
+    "subtitle": "匂いを感じる細胞は多い犬種で約3億個。約600万個の人間とは大違いです。",
+    "kana": "ニオ'イオ/カンジル'/サイボオワ'/オ'オイ/ケンシュデ'/ヤ'_ク/サ'ンオ_クコ、ヤ'ク/ロッピャク'/マ'ンコノ/ニンゲントワ'/ダイチ'ガイデ_ス",
+    "purpose": "長所",
+    "references": [
+     "nose"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dgnose",
+      "start": 8.2,
+      "end": 11.766666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_109612",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 3.58,
+      "start": 11.766666666666667,
+      "end": 13.3,
+      "source": "https://pixabay.com/videos/id-109612/"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 13.305,
+    "end": 17.753,
+    "narration": "飼い主への調査では、反応できる言葉や言い回しは平均89個もありました。",
+    "subtitle": "飼い主への調査では、反応できる言葉や言い回しは平均89個もありました。",
+    "kana": "カ'イヌシエノ/チョ'オサデワ、ハンノオ'/デキ'ル/コトバ'ヤ/イイマワシワ'/ヘエキン'/ハチジュウ'/キュ'ウコモ/アリマ'_シタ",
+    "purpose": "長所",
+    "references": [
+     "word"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dgword",
+      "start": 13.3,
+      "end": 16.533333333333335,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_237988",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 3.24,
+      "start": 16.533333333333335,
+      "end": 17.933333333333334,
+      "source": "https://pixabay.com/videos/id-237988/"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 17.933,
+    "end": 21.731,
+    "narration": "仕事をするイヌでは約120個という結果でした。頼もしい限りです。",
+    "subtitle": "仕事をするイヌでは約120個という結果でした。頼もしい限りです。",
+    "kana": "シゴトオ'/スル'/イヌ'デワ/ヤ'_クヒャク/ニ'ジュッコト/イウ'/ケッカデ_シタ'、タノモシ'イ/カ'ギリデ_ス",
+    "purpose": "長所",
+    "references": [
+     "word"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_45144",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 17.933333333333334,
+      "end": 19.933333333333334,
+      "source": "https://pixabay.com/videos/id-45144/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_111268",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.99,
+      "start": 19.933333333333334,
+      "end": 21.9,
+      "source": "https://pixabay.com/videos/id-111268/"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 21.911,
+    "end": 25.879,
+    "narration": "そんな賢いイヌですが、叱った時に見せるあの反省した顔が大問題です。",
+    "subtitle": "そんな賢いイヌですが、叱った時に見せるあの反省した顔が大問題です。",
+    "kana": "ソンナ'/カ_シコ'イ/イヌ'デ_スガ、_シカッタ'/トキ'ニ/ミセ'ル/アノ'/ハンセエ'/_シタ'/カオガ'/ダイモ'ンダイデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "guilt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_108132",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 21.9,
+      "end": 24.1,
+      "source": "https://pixabay.com/videos/id-108132/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_180682",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.18,
+      "start": 24.1,
+      "end": 26.266666666666666,
+      "source": "https://pixabay.com/videos/id-180682/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 26.279,
+    "end": 27.847,
+    "narration": "反省顔は無実でも出る。",
+    "subtitle": "反省顔は無実でも出る。",
+    "kana": "ハンセエ'ガオワ/ム'ジツデモ/デ'ル",
+    "purpose": "特大テロップ1",
+    "references": [
+     "guilt"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "dg_37",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "反省顔は無実でも出る",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 175
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 26.266666666666666,
+      "end": 28.533333333333335,
+      "source": "https://www.inaturalist.org/observations/213268056"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 28.547,
+    "end": 33.496,
+    "narration": "じゅうよんとうの実験で、おやつをぬすみぐいした時と、していない時の、態度を比べました。",
+    "subtitle": "14頭の実験で、おやつを盗み食いした時としていない時の態度を比べました。",
+    "kana": "ジュ'ウ/ヨン'/ト'オノ/ジッケンデ'、オ'ヤツオ/ヌス'ミ/グイ'/_シタ'/トキ'ト、_シテ'/イナイ'/トキ'ノ、タ'イドオ/クラベマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "guilt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_5631",
+      "ss": 2,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 28.533333333333335,
+      "end": 30.0,
+      "source": "https://pixabay.com/videos/id-5631/"
+     },
+     {
+      "kind": "gfx",
+      "name": "dgguilt",
+      "at": 1.44,
+      "start": 30.0,
+      "end": 33.666666666666664,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 33.676,
+    "end": 37.505,
+    "narration": "結果はどちらも同じ。叱られれば出る顔でした。中身のない謝罪です。",
+    "subtitle": "結果はどちらも同じ。叱られれば出る顔でした。中身のない謝罪です。",
+    "kana": "ケッカワ'/ド'チラモ/オナジ'、_シカラレレ'バ/デ'ル/カオデ_シタ'、ナカ'ミノ/ナ'イ/シャザイデ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "guilt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_233504",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "start": 33.666666666666664,
+      "end": 35.766666666666666,
+      "source": "https://pixabay.com/videos/id-233504/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_15305",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.09,
+      "start": 35.766666666666666,
+      "end": 37.86666666666667,
+      "source": "https://pixabay.com/videos/id-15305/"
+     }
+    ]
+   },
+   {
+    "id": "m09a",
+    "start": 37.855,
+    "end": 41.834,
+    "narration": "しかもいちばんそれらしい顔は、食べていないのに叱られた無実のイヌの方でした。",
+    "subtitle": "しかも一番それらしい顔は、食べていないのに叱られた無実のイヌの方でした。",
+    "kana": "_シカ'モ/イチバン'/ソレラシ'イ/カオワ'、タベ'テ/イナイ'ノニ/_シカラレタ'/ム'ジツノ/イヌ'ノ/ホ'オデ_シタ",
+    "purpose": "短所5",
+    "references": [
+     "guilt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dginno",
+      "start": 37.86666666666667,
+      "end": 40.833333333333336,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "dg_84",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.45,
+       0.3
+      ],
+      "at": 2.99,
+      "start": 40.833333333333336,
+      "end": 42.0,
+      "source": "https://www.inaturalist.org/observations/147438138"
+     }
+    ]
+   },
+   {
+    "id": "m09b",
+    "start": 42.014,
+    "end": 45.182,
+    "narration": "身に覚えがなくてもとりあえずしょげるとは、反省の安売りです。",
+    "subtitle": "身に覚えがなくてもとりあえずしょげるとは、反省の安売りです。",
+    "kana": "ミニ'/オボエ'ガ/ナ'_クテモ/トリア'エズ/ショゲ'ルトワ、ハンセエノ'/ヤスウリデ'_ス",
+    "purpose": "悪口5",
+    "references": [
+     "guilt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_368117",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 42.0,
+      "end": 43.766666666666666,
+      "source": "https://pixabay.com/videos/id-368117/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_109816",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.76,
+      "start": 43.766666666666666,
+      "end": 45.53333333333333,
+      "source": "https://pixabay.com/videos/id-109816/"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 45.532,
+    "end": 51.303,
+    "narration": "自力でやる方も怪しいです。えさの入った箱を開ける実験で、オオカミの成功率は約8割でした。",
+    "subtitle": "自力でやる方も怪しいです。餌の入った箱を開ける実験で、オオカミの成功率は約8割でした。",
+    "kana": "ジリキデ'/ヤル'/ホ'オモ/アヤシイ'デ_ス、エサ'ノ/ハ'イッタ/ハコオ'/アケル'/ジッケンデ'、オ'オカミノ/セエコオ'リツワ/ヤ'_ク/ハチ'ワリデ_シタ",
+    "purpose": "短所2",
+    "references": [
+     "box"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_26168",
+      "ss": 48,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：オオカミ",
+        "size": 40,
+        "x": 0.114,
+        "y": 0.075
+       }
+      ],
+      "start": 45.53333333333333,
+      "end": 47.5,
+      "source": "https://pixabay.com/videos/id-26168/"
+     },
+     {
+      "kind": "gfx",
+      "name": "dgbox",
+      "at": 1.96,
+      "start": 47.5,
+      "end": 51.46666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 51.483,
+    "end": 55.675,
+    "narration": "対するイヌは約5パーセント。オオカミと比べると、情けないにも程があります。",
+    "subtitle": "対するイヌは約5%。オオカミと比べると、情けないにも程があります。",
+    "kana": "タイス'ル/イヌ'ワ/ヤ'ク/ゴパアセ'ント、オ'オカミト/クラベルト'、ナサケナ'イニモ/ホドガ'/アリマ'_ス",
+    "purpose": "悪口2",
+    "references": [
+     "box"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_77624",
+      "ss": 6,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 51.46666666666667,
+      "end": 53.766666666666666,
+      "source": "https://pixabay.com/videos/id-77624/"
+     },
+     {
+      "kind": "photo",
+      "asset": "dg_146",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.27,
+      "start": 53.766666666666666,
+      "end": 56.03333333333333,
+      "source": "https://www.inaturalist.org/observations/396788941"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 56.025,
+    "end": 60.579,
+    "narration": "では開かない時、イヌはどうするかと言うと、人間の方を見ている時間が長いのです。",
+    "subtitle": "では開かない時、イヌはどうするかと言うと、人間の方を見ている時間が長いのです。",
+    "kana": "デ'ワ/ヒラカ'ナイ/トキ'、イヌ'ワ/ド'オ/スル'カト/イウト'、ニンゲンノ'/ホ'オオ/ミ'テ/イル'/ジカンガ'/ナガ'イ/ノデ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "box",
+     "back"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dglook",
+      "start": 56.03333333333333,
+      "end": 59.333333333333336,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_237987",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 3.31,
+      "start": 59.333333333333336,
+      "end": 60.766666666666666,
+      "source": "https://pixabay.com/videos/id-237987/"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 60.759,
+    "end": 65.293,
+    "narration": "自分で頭を使わず、開けてもらう気満々に見えます。たりきほんがんの極みです。",
+    "subtitle": "自分で頭を使わず、開けてもらう気満々に見えます。他力本願の極みです。",
+    "kana": "ジブンデ'/アタマ'オ/_ツカワ'ズ、アケテ'/モラウ'/キ'/マンマンニ'/ミエマ'_ス、タリ_キホンガンノ'/キワミ'デ_ス",
+    "purpose": "悪口3",
+    "references": [
+     "box",
+     "back"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_233673",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 60.766666666666666,
+      "end": 63.2,
+      "source": "https://pixabay.com/videos/id-233673/"
+     },
+     {
+      "kind": "photo",
+      "asset": "dg_148",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 2.44,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "人任せ",
+        "at": 0.3,
+        "x": 0.78,
+        "y": 0.28,
+        "size": 160
+       }
+      ],
+      "start": 63.2,
+      "end": 65.63333333333334,
+      "source": "https://www.inaturalist.org/observations/19545823"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 65.643,
+    "end": 72.075,
+    "narration": "謎なのがトイレです。70頭を約2年観察すると、地球の磁気が安定した時だけ、ある傾向が見つかりました。",
+    "subtitle": "謎なのがトイレです。70頭を約2年観察すると、地球の磁気が安定した時だけ、ある傾向が見つかりました。",
+    "kana": "ナゾナ'/ノガ'/ト'イレデ_ス、ナナジュットオ'オ/ヤ'ク/ニ'ネン/カンサ_ツ'/スルト'、_チキュウノ'/ジ'キガ/アンテエ'/_シタ'/トキダケ'、ア'ル/ケエコオガ'/ミ_ツカリマ'_シタ",
+    "purpose": "短所4",
+    "references": [
+     "mag"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_98821",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 65.63333333333334,
+      "end": 67.63333333333334,
+      "source": "https://pixabay.com/videos/id-98821/"
+     },
+     {
+      "kind": "gfx",
+      "name": "dgtoilet",
+      "at": 1.98,
+      "start": 67.63333333333334,
+      "end": 72.26666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 72.255,
+    "end": 74.015,
+    "narration": "なぜかウンコちゅうわ南北より。",
+    "subtitle": "なぜかウンコ中は南北寄り。",
+    "kana": "ナ'ゼカ/ウ'ン/コチュウワナ'ンボクヨリ",
+    "purpose": "特大テロップ2",
+    "references": [
+     "mag"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "dg_81",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "なぜかウンコ中は南北寄り",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 150
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 72.26666666666667,
+      "end": 74.7,
+      "source": "https://www.inaturalist.org/observations/214648781"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 74.715,
+    "end": 78.736,
+    "narration": "なぜ向きが偏るのか、理由は今も不明という、無駄に壮大なケツです。",
+    "subtitle": "なぜ向きが偏るのか、理由は今も不明という、無駄に壮大なケツです。",
+    "kana": "ナ'ゼ/ム'キガ/カタヨ'ル/ノカ'、リユウワ'/イ'マモ/フメエト'/イウ'、ムダニ'/ソオダイナ'/ケツ'デ_ス",
+    "purpose": "悪口4",
+    "references": [
+     "mag"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dgmag",
+      "start": 74.7,
+      "end": 77.76666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_4029",
+      "ss": 1,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.06,
+      "start": 77.76666666666667,
+      "end": 79.1,
+      "source": "https://pixabay.com/videos/id-4029/"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 79.086,
+    "end": 83.001,
+    "narration": "89個の言葉に反応しても、反省の二文字は入っていないようです。",
+    "subtitle": "89個の言葉に反応しても、反省の二文字は入っていないようです。",
+    "kana": "ハチジュウ'/キュ'ウコノ/コトバ'ニ/ハンノオ'/_シテモ'、ハンセエノ'/ニ'モジワ/ハ'イッテ/イナイ'/ヨ'オデ_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "word",
+     "guilt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_180682",
+      "ss": 25,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 79.1,
+      "end": 81.13333333333334,
+      "source": "https://pixabay.com/videos/id-180682/"
+     },
+     {
+      "kind": "photo",
+      "asset": "dg_19",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "at": 2.06,
+      "start": 81.13333333333334,
+      "end": 83.2,
+      "source": "https://www.inaturalist.org/observations/265626476"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 83.201,
+    "end": 87.062,
+    "narration": "約3億個のにおいの細胞も、開かない箱の前ではただの飾りです。",
+    "subtitle": "約3億個の匂いの細胞も、開かない箱の前ではただの飾りです。",
+    "kana": "ヤ'_ク/サ'ンオ_クコノ/ニオ'イノ/サイボオモ'、ヒラカ'ナイ/ハコノ'/マ'エデワ/タ'ダノ/カザリデ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "nose",
+     "box"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_98822",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 83.2,
+      "end": 85.23333333333333,
+      "source": "https://pixabay.com/videos/id-98822/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_109612",
+      "ss": 2,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.03,
+      "start": 85.23333333333333,
+      "end": 87.26666666666667,
+      "source": "https://pixabay.com/videos/id-109612/"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 87.262,
+    "end": 91.017,
+    "narration": "向きにこだわる日があっても、トイレのあと片付けは全部人間任せです。",
+    "subtitle": "向きにこだわる日があっても、トイレの後片付けは全部人間任せです。",
+    "kana": "ム'キニ/コダワ'ル/ヒガ'/ア'ッテモ、ト'イレノ/アトカタズ'ケワ/ゼ'ンブ/ニンゲン'/マカセ'デ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "mag"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "dg_109",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 87.26666666666667,
+      "end": 89.23333333333333,
+      "source": "https://www.inaturalist.org/observations/147390555"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_45144",
+      "ss": 11,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.98,
+      "start": 89.23333333333333,
+      "end": 91.23333333333333,
+      "source": "https://pixabay.com/videos/id-45144/"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 91.217,
+    "end": 95.217,
+    "narration": "叱られたらしょげて、困ったら人間を見る。世渡りだけで生きています。",
+    "subtitle": "叱られたらしょげて、困ったら人間を見る。世渡りだけで生きています。",
+    "kana": "_シカラレタ'ラ/ショゲ'テ、コマ'ッタラ/ニンゲンオ'/ミ'ル、ヨワタリダケデ'/イキ'テ/イマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "guilt",
+     "box"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_237988",
+      "ss": 10,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 91.23333333333333,
+      "end": 92.7,
+      "source": "https://pixabay.com/videos/id-237988/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_108132",
+      "ss": 24,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.47,
+      "start": 92.7,
+      "end": 94.16666666666667,
+      "source": "https://pixabay.com/videos/id-108132/"
+     },
+     {
+      "kind": "photo",
+      "asset": "dg_51",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.94,
+      "start": 94.16666666666667,
+      "end": 95.66666666666667,
+      "source": "https://www.inaturalist.org/observations/155062662"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 95.667,
+    "end": 101.352,
+    "narration": "それが、叱られたら顔だけ作り、面倒な事は人間に任せる、顔芸だけで生きるいそうろう、",
+    "subtitle": "それが、叱られたら顔だけ作り、面倒な事は人間に任せる、顔芸だけで生きる居候、",
+    "kana": "ソレガ'、_シカラレタ'ラ/カオダケ'/_ツクリ'、メンド'オナ/コト'ワ/ニンゲンニ'/マカセ'ル、カオゲエダケデ'/イキ'ル/イソオロオ'",
+    "purpose": "締め",
+    "references": [
+     "guilt",
+     "box"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_368117",
+      "ss": 5,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 95.66666666666667,
+      "end": 97.73333333333333,
+      "source": "https://pixabay.com/videos/id-368117/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_111250",
+      "ss": 18,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 2.07,
+      "start": 97.73333333333333,
+      "end": 99.8,
+      "source": "https://pixabay.com/videos/id-111250/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_302971",
+      "ss": 3,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.14,
+      "start": 99.8,
+      "end": 101.76666666666667,
+      "source": "https://pixabay.com/videos/id-302971/"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 101.752,
+    "end": 102.381,
+    "narration": "イヌです。",
+    "subtitle": "イヌです。",
+    "kana": "イヌ'デ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "dg_27",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.47,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "イヌです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 260
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 101.76666666666667,
+      "end": 103.76666666666667,
+      "source": "https://www.inaturalist.org/observations/382216141"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 32.6,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 1.805,
+    "narration": "イヌのおやつが、ひどすぎる。",
+    "subtitle": "イヌのおやつがひどすぎる。",
+    "kana": "イヌ'ノ/オ'ヤツガ、ヒドスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "dg_20",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "focus": [
+       0.42,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "イヌのおやつが",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "ひどすぎる",
+        "x": 0.5,
+        "y": 0.83,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.7,
+      "source": "https://www.inaturalist.org/observations/265626476"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.705,
+    "end": 6.492,
+    "narration": "この落ち着きのない生き物はイヌと言い、毎日人間と仲良く暮らしています。",
+    "subtitle": "この落ち着きのない生き物はイヌと言い、毎日人間と仲良く暮らしています。",
+    "kana": "コノ'/オ_チツキノ'/ナ'イ/イキ'モノワ/イヌ'ト/イイ'、マイニチニ'ンゲント/ナ'カヨ_ク/クラ_シテ'/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "word"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_213195",
+      "ss": 2,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 2.7,
+      "end": 4.7,
+      "source": "https://pixabay.com/videos/id-213195/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_132355",
+      "ss": 3,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.98,
+      "start": 4.7,
+      "end": 6.666666666666667,
+      "source": "https://pixabay.com/videos/id-132355/"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 6.672,
+    "end": 10.533,
+    "narration": "飼い主の顔もなめてくれますが、その口でとんでもない物を食べるヤツがいます。",
+    "subtitle": "飼い主の顔もなめてくれますが、その口でとんでもない物を食べるヤツがいます。",
+    "kana": "カ'イヌシノ/カオモ'/ナ'メテ/クレマ'_スガ、ソノ'/_クチデ'/トンデモナイ'/モノ'オ/タベ'ル/ヤ'ツガ/イマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "poop"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_111250",
+      "ss": 18,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 6.666666666666667,
+      "end": 8.8,
+      "source": "https://pixabay.com/videos/id-111250/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_371856",
+      "ss": 10,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.13,
+      "start": 8.8,
+      "end": 10.933333333333334,
+      "source": "https://pixabay.com/videos/id-371856/"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 10.933,
+    "end": 11.776,
+    "narration": "ウンコを食べる。",
+    "subtitle": "ウンコを食べる。",
+    "kana": "ウ'ンコオ/タベ'ル",
+    "purpose": "特大テロップ",
+    "references": [
+     "poop"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "dg_19",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウンコを食べる",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 150
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 10.933333333333334,
+      "end": 12.466666666666667,
+      "source": "https://www.inaturalist.org/observations/265626476"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 12.476,
+    "end": 17.095,
+    "narration": "アメリカの調査では、何度もウンコを食べる所を見られたイヌが約16パーセントいました。",
+    "subtitle": "アメリカの調査では、何度もウンコを食べる所を見られたイヌが約16%いました。",
+    "kana": "アメリカノ'/チョ'オサデワ、ナン'ドモ/ウ'ンコオ/タベ'ル/トコロオ'/ミ'ラレタ/イヌ'ガ/ヤ'クジュウ/ロ_クパアセ'ント/イマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "poop"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_110225",
+      "ss": 1,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 12.466666666666667,
+      "end": 13.8,
+      "source": "https://pixabay.com/videos/id-110225/"
+     },
+     {
+      "kind": "gfx",
+      "name": "dgsix",
+      "at": 1.34,
+      "start": 13.8,
+      "end": 17.266666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 17.275,
+    "end": 20.293,
+    "narration": "約ろくとうにいっとうが常連とは、味覚が終わっています。",
+    "subtitle": "約6頭に1頭が常連とは、味覚が終わっています。",
+    "kana": "ツズマ'ロ/_クトオニ'/イットオガ'/ジョオレントワ'、ミカクガ'/オワッテ'/イマ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "poop"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dgpoop",
+      "start": 17.266666666666666,
+      "end": 19.466666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_302971",
+      "ss": 5,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.19,
+      "start": 19.466666666666665,
+      "end": 20.6,
+      "source": "https://pixabay.com/videos/id-302971/"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 20.593,
+    "end": 24.956,
+    "narration": "しかも狙うのは、ほとんどが2日以内の新しい物。せんどにだけはうるさいです。",
+    "subtitle": "しかも狙うのは、ほとんどが2日以内の新しい物。鮮度にだけはうるさいです。",
+    "kana": "_シカ'モ/ネラウ'/ノワ'、ホト'ンドガ/_フツカ'/イ'ナイノ/アタラシ'イ/モノ'、セ'ンドニダケワ/ウルサ'イデ_ス",
+    "purpose": "短所2",
+    "references": [
+     "poop"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "dgfresh",
+      "start": 20.6,
+      "end": 23.866666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_98822",
+      "ss": 0,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 3.26,
+      "start": 23.866666666666667,
+      "end": 25.266666666666666,
+      "source": "https://pixabay.com/videos/id-98822/"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 25.256,
+    "end": 30.472,
+    "narration": "それが、中にはウンコを食べて平気な顔をしているヤツまでいる、かわいい顔のふけつのかたまり、",
+    "subtitle": "それが、中にはウンコを食べて平気な顔をしているヤツまでいる、かわいい顔の不潔の塊、",
+    "kana": "ソレガ'、ナ'カニワ/ウ'ンコオ/タベ'テ/ヘエキナ'/カオオ'/_シテ'/イル'/ヤ'ツマデ/イル'、カワイ'イ/カオノ'/_フケツノ'/カタマリ'",
+    "purpose": "締め",
+    "references": [
+     "poop"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_110225",
+      "ss": 16,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 25.266666666666666,
+      "end": 28.0,
+      "source": "https://pixabay.com/videos/id-110225/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_371856",
+      "ss": 30,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.76,
+      "start": 28.0,
+      "end": 30.766666666666666,
+      "source": "https://pixabay.com/videos/id-371856/"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 30.772,
+    "end": 31.401,
+    "narration": "イヌです。",
+    "subtitle": "イヌです。",
+    "kana": "イヌ'デ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "dg_20",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.42,
+       0.48
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "イヌです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 210
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 30.766666666666666,
+      "end": 32.6,
+      "source": "https://www.inaturalist.org/observations/265626476"
+     }
+    ]
+   }
+  ]
+ }
+}
