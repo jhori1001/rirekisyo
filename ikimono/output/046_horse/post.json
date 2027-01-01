@@ -1,0 +1,100 @@
+{
+ "pid": "046_horse",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "046_horse-main",
+   "type": "regularVideo",
+   "title": "ウマのビビり方が激しすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/046_horse/main.mp4",
+    "bytes": 52128349,
+    "sha256": "a1e1476a81169cd6851f5b9f6f3a09989561abf84eb2744a0b13cfd67dcee1fe"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/046_horse/thumbnail_01.png",
+    "bytes": 1009927,
+    "sha256": "4febef0e72b5e529db3b495db1765527efe6b0f8db69ec4d1cdbf61220c866b7"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/046_horse/description.txt",
+   "description": "競走馬の最高記録は時速約70km、周りを約350度も見渡せる、走りのエリートのウマ。\nところが風に舞うビニール袋にも驚き、向きを変えた遊具にも初対面のように驚きます。安心できないと横になって眠れません。\n\n※怖がり方には個体差があります。遊具の話は若いウマ、怒った顔の写真の話は28頭の実験です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0・PIXABAY CONTENT LICENSE、加工あり。作者名は画面右上に表示)\n\n#ウマ #馬 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ウマ",
+    "馬",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "046_horse-shorts",
+   "type": "short",
+   "title": "ウマの顔がふざけすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/046_horse/shorts.mp4",
+    "bytes": 11051601,
+    "sha256": "2ad82b3f941c4e2c6f984f1768d602ea2325b256d7f50720854854bbf9ed3c27"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/046_horse/description_shorts.txt",
+   "description": "歯ぐきを見せて固まる顔は「フレーメン反応」。匂いを鼻の奥の器官へ送っています。笑っているわけではありません。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0・PIXABAY CONTENT LICENSE、加工あり。作者名は画面右上に表示)\n\n#ウマ #馬 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ウマ",
+    "馬",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "046_horse-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/046_horse/shorts.mp4",
+    "bytes": 11051601,
+    "sha256": "2ad82b3f941c4e2c6f984f1768d602ea2325b256d7f50720854854bbf9ed3c27"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/046_horse/cover_shorts.png",
+    "bytes": 3062274,
+    "sha256": "5f4732d399a2488ec4b8db48d24c042c83c158cb82a1170c604c8258ca12b28d"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/046_horse/caption_sns.txt",
+   "caption": "ウマの顔がふざけすぎる\n\n歯ぐきを見せて固まる顔は「フレーメン反応」。匂いを鼻の奥の器官へ送っています。笑っているわけではありません。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0・PIXABAY CONTENT LICENSE、加工あり。作者名は画面右上に表示)\n\n#ウマ #馬 #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "046_horse-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/046_horse/shorts.mp4",
+    "bytes": 11051601,
+    "sha256": "2ad82b3f941c4e2c6f984f1768d602ea2325b256d7f50720854854bbf9ed3c27"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/046_horse/cover_shorts.png",
+    "bytes": 3062274,
+    "sha256": "5f4732d399a2488ec4b8db48d24c042c83c158cb82a1170c604c8258ca12b28d"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/046_horse/caption_sns.txt",
+   "caption": "ウマの顔がふざけすぎる\n\n歯ぐきを見せて固まる顔は「フレーメン反応」。匂いを鼻の奥の器官へ送っています。笑っているわけではありません。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0・PIXABAY CONTENT LICENSE、加工あり。作者名は画面右上に表示)\n\n#ウマ #馬 #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}
