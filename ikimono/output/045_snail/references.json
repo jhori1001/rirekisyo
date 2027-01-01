@@ -1,0 +1,93 @@
+{
+ "body": {
+  "title": "カタツムリ | ナゾロジー図鑑",
+  "url": "https://nazology.kusuguru.co.jp/zukan/ikimono/katatsumuri",
+  "publisher": "ナゾロジー",
+  "facts": [
+   "カタツムリは陸で暮らす巻き貝の仲間"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "teeth": {
+  "title": "Do snails have teeth?",
+  "url": "https://www.sciencefocus.com/nature/do-snails-have-teeth",
+  "publisher": "BBC Science Focus",
+  "facts": [
+   "カタツムリの口には1万本以上とも言われる小さな歯が並び、餌を削り取る"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "razor": {
+  "title": "Snail on a razor blade",
+  "url": "https://www.britishwildlife.com/?p=8970",
+  "publisher": "British Wildlife",
+  "facts": [
+   "カタツムリは粘液のおかげで、カミソリの刃の上でも切れずに渡れるとされる"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "nap": {
+  "title": "The three-year nap: estivating snails",
+  "url": "https://a-z-animals.com/articles/the-three-year-nap-the-survival-secrets-of-estivating-snails/",
+  "publisher": "A-Z Animals / ナゾロジー図鑑",
+  "facts": [
+   "乾燥すると殻に引っ込み、膜で入り口をふさいで何か月も耐える"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "dart": {
+  "title": "Individuals stabbed with a love dart decrease lifetime fecundity",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25761713/",
+  "publisher": "Kimura & Chiba (2015) Proc. R. Soc. B",
+  "facts": [
+   "カタツムリの一部は交尾の時に恋矢と呼ばれる硬い槍で相手を刺す。1匹がオスとメスの両方を兼ねる",
+   "日本にすむ種類の実験で、恋矢の粘液を受けた側は一生に産む卵が減り、寿命も縮んだ"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "chase": {
+  "title": "The snail's love-dart delivers mucus to increase paternity",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1560308",
+  "publisher": "Chase & Blanchard (2006) Proc. R. Soc. B",
+  "facts": [
+   "恋矢に付いた粘液は、刺した側が父親になる割合を増やす"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mutual": {
+  "title": "Being stabbed with a mucus dagger",
+  "url": "https://www.discovermagazine.com/planet-earth/being-stabbed-with-a-mucus-dagger-is-not-even-the-worst-part-of-snail-sex",
+  "publisher": "Discover Magazine / IFLScience",
+  "facts": [
+   "恋矢を持つ種類には、交尾で互いに刺し合うものや、同じ恋矢を何度も使うものがいる"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "butt": {
+  "title": "Land snails and slugs",
+  "url": "https://mdc.mo.gov/discover-nature/field-guide/land-snails-and-slugs",
+  "publisher": "Missouri Department of Conservation",
+  "facts": [
+   "陸の貝の多くは、息をする穴のすぐ後ろに肛門がある"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "butt2": {
+  "title": "Torsion / Gastropoda",
+  "url": "https://ucmp.berkeley.edu/mollusca/mollusca/gastropoda/torsion.html",
+  "publisher": "UC Berkeley 古生物学博物館 / Encyclopedia.com",
+  "facts": [
+   "巻き貝の仲間は体の中身がねじれていて、消化管がU字に曲がり、肛門が体の前の方に来る"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

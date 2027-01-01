@@ -1,0 +1,1664 @@
+{
+ "main": {
+  "duration": 99.23,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.328,
+    "narration": "カタツムリの恋愛が、物騒すぎる。",
+    "subtitle": "カタツムリの恋愛が物騒すぎる。",
+    "kana": "カタツ'ムリノ/レンアイガ'、ブッソ'オ/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sn_4",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "focus": [
+       0.53,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カタツムリの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "恋愛が物騒すぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 195,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.2333333333333334,
+      "source": "https://www.inaturalist.org/observations/363138870"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.228,
+    "end": 6.609,
+    "narration": "このヌルヌルした生き物はカタツムリと言い、陸で暮らす貝のなかまです。",
+    "subtitle": "このヌルヌルした生き物はカタツムリと言い、陸で暮らす貝の仲間です。",
+    "kana": "コノ'/ヌ'ルヌル/_シタ'/イキ'モノワ/カタツ'ムリト/イイ'、リクデ'/クラ_ス'/カ'イノ/ナカマデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "body"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_279905",
+      "ss": 15,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 3.2333333333333334,
+      "end": 5.0,
+      "source": "https://pixabay.com/videos/id-279905/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_39219",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.78,
+      "start": 5.0,
+      "end": 6.8,
+      "source": "https://pixabay.com/videos/id-39219/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 6.789,
+    "end": 10.992,
+    "narration": "口の中には1万本以上とも言われる小さな歯が並び、葉っぱを削って食べます。",
+    "subtitle": "口の中には1万本以上とも言われる小さな歯が並び、葉っぱを削って食べます。",
+    "kana": "_クチノ'/ナ'カニワ/イチマン'ボン/イ'ジョオトモ/イワレル'/チ'イサナ/ハ'ガ/ナラビ'、ハッパオ'/ケズッテ'/タベマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "teeth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_43681",
+      "ss": 8,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "start": 6.8,
+      "end": 8.1,
+      "source": "https://pixabay.com/videos/id-43681/"
+     },
+     {
+      "kind": "gfx",
+      "name": "snteeth",
+      "at": 1.31,
+      "start": 8.1,
+      "end": 11.166666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 11.172,
+    "end": 14.937,
+    "narration": "足の使い方も見事で、カミソリの歯のうえでも切れずに渡れると言われます。",
+    "subtitle": "足の使い方も見事で、カミソリの刃の上でも切れずに渡れると言われます。",
+    "kana": "アシ'ノ/_ツカイカタモ'/ミ'ゴトデ、カミソ'リノ/ハ'ノ/ウエデ'モ/キレズニ'/ワタレルト'/イワレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "razor"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "snrazor",
+      "start": 11.166666666666666,
+      "end": 13.866666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_2799",
+      "ss": 5,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.68,
+      "start": 13.866666666666667,
+      "end": 15.133333333333333,
+      "source": "https://pixabay.com/videos/id-2799/"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 15.117,
+    "end": 18.392,
+    "narration": "乾いた日は殻にこもり、膜でフタをしてなんかげつも耐えられます。",
+    "subtitle": "乾いた日は殻にこもり、膜でフタをして何か月も耐えられます。",
+    "kana": "カワ'イタ/ヒワ'/カラ'ニ/コモ'リ、マク'デ/_フタオ'/_シテ'/ナンカ'ゲツモ/タエラレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "nap"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_46918",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "start": 15.133333333333333,
+      "end": 16.1,
+      "source": "https://pixabay.com/videos/id-46918/"
+     },
+     {
+      "kind": "gfx",
+      "name": "snnap",
+      "at": 0.97,
+      "start": 16.1,
+      "end": 18.566666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m05b",
+    "start": 18.572,
+    "end": 22.753,
+    "narration": "しかも多くの種類は1匹のからだで、オスとメスの両方を兼ねる便利な作りです。",
+    "subtitle": "しかも多くの種類は1匹の体で、オスとメスの両方を兼ねる便利な作りです。",
+    "kana": "_シカ'モ/オ'オクノ/シュ'ルイワ/イッ'_ピキノ/カラダデ'、オス'ト/メ'スノ/リョオホ'オオ/カネ'ル/ベ'ンリナ/_ツクリ'デ_ス",
+    "purpose": "長所",
+    "references": [
+     "dart"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sn_44",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 18.566666666666666,
+      "end": 20.766666666666666,
+      "source": "http://www.inaturalist.org/observations/783431"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_124841",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.18,
+      "start": 20.766666666666666,
+      "end": 22.933333333333334,
+      "source": "https://pixabay.com/videos/id-124841/"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 22.933,
+    "end": 26.432,
+    "narration": "そんな平和そうなカタツムリですが、愛の伝え方が物騒すぎます。",
+    "subtitle": "そんな平和そうなカタツムリですが、愛の伝え方が物騒すぎます。",
+    "kana": "ソンナ'/ヘエワ'ソオナ/カタツ'ムリデ_スガ、ア'イノ/_ツタエ'カタガ/ブッソ'オ/スギマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "dart"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_279940",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 22.933333333333334,
+      "end": 24.866666666666667,
+      "source": "https://pixabay.com/videos/id-279940/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_145879",
+      "ss": 20,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.95,
+      "start": 24.866666666666667,
+      "end": 26.833333333333332,
+      "source": "https://pixabay.com/videos/id-145879/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 26.832,
+    "end": 28.219,
+    "narration": "恋人をやりで突き刺す。",
+    "subtitle": "恋人を槍で突き刺す。",
+    "kana": "コイビトオ'/ヤリデ'/_ツキサ'ス",
+    "purpose": "特大テロップ1",
+    "references": [
+     "dart"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sn_66",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "恋人を槍で突き刺す",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 200
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 26.833333333333332,
+      "end": 28.933333333333334,
+      "source": "http://www.inaturalist.org/observations/2775383"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 28.919,
+    "end": 33.591,
+    "narration": "種類によっては交尾の時、れんしと呼ばれる硬いやりをからだから出して、相手に突き刺します。",
+    "subtitle": "種類によっては交尾の時、恋矢と呼ばれる硬い槍を体から出して、相手に突き刺します。",
+    "kana": "シュ'ルイニ/ヨッテワ'/コ'オビノ/トキ'、レ'ン_シト/ヨバレル'/カタイ'/ヤリオカラダ'カラ/ダ'_シテ、アイテ'ニ/_ツキサシマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "dart",
+     "chase"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_71488",
+      "ss": 10,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 28.933333333333334,
+      "end": 30.166666666666668,
+      "source": "https://pixabay.com/videos/id-71488/"
+     },
+     {
+      "kind": "gfx",
+      "name": "snstab",
+      "at": 1.26,
+      "start": 30.166666666666668,
+      "end": 33.766666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 33.771,
+    "end": 36.416,
+    "narration": "贈り物の代わりにやりとは、口説き方が野蛮です。",
+    "subtitle": "贈り物の代わりに槍とは、口説き方が野蛮です。",
+    "kana": "オクリモノノ'/カワリニ'/ヤリトワ'、クドキ'カタガ/ヤバンデ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "dart"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_180670",
+      "ss": 20,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 33.766666666666666,
+      "end": 35.266666666666666,
+      "source": "https://pixabay.com/videos/id-180670/"
+     },
+     {
+      "kind": "photo",
+      "asset": "sn_39",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.5,
+      "start": 35.266666666666666,
+      "end": 36.766666666666666,
+      "source": "https://www.inaturalist.org/observations/159081407"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 36.766,
+    "end": 41.609,
+    "narration": "狙いはやりに付いた粘液です。相手のからだに入れると、自分が父親になりやすくなります。",
+    "subtitle": "狙いは槍に付いた粘液です。相手の体に入れると、自分が父親になりやすくなります。",
+    "kana": "ネライハヤリ'ニ/ツ'イタ/ネ'ンエキデ_ス、アイテ'ノ/カラダニ'/イレルト'、ジブンガ'/_チチオヤニ'/ナリヤ_スクナリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "chase"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "snslime",
+      "start": 36.766666666666666,
+      "end": 40.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_71487",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.52,
+      "start": 40.3,
+      "end": 41.8,
+      "source": "https://pixabay.com/videos/id-71487/"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 41.789,
+    "end": 45.565,
+    "narration": "痛い思いをさせた理由が全部自分の都合とは、自分勝手の極みです。",
+    "subtitle": "痛い思いをさせた理由が全部自分の都合とは、自分勝手の極みです。",
+    "kana": "イタ'イ/オモ'イオ/サセタ'/リユウガ'/ゼ'ンブ/ジブンノ'/ツゴオトワ'、ジブンカ'ッテノ/キワミ'デ_ス",
+    "purpose": "悪口2",
+    "references": [
+     "chase"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_9195",
+      "ss": 6,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 41.8,
+      "end": 43.833333333333336,
+      "source": "https://pixabay.com/videos/id-9195/"
+     },
+     {
+      "kind": "photo",
+      "asset": "sn_49",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.06,
+      "start": 43.833333333333336,
+      "end": 45.9,
+      "source": "https://www.inaturalist.org/observations/109362408"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 45.915,
+    "end": 50.725,
+    "narration": "にほんにすむ種類の実験では、刺された側は産む卵の数が減り、寿命まで縮みました。",
+    "subtitle": "日本にすむ種類の実験では、刺された側は産む卵の数が減り、寿命まで縮みました。",
+    "kana": "ニホ'ンニ/ス'ム/シュ'ルイノ/ジッケンデワ'、サ'サレタ/ガワワ'/ウム'/タマ'ゴノ/カ'ズガ/ヘリ'、ジュミョオマ'デ/チジミマ'_シタ",
+    "purpose": "短所3",
+    "references": [
+     "dart"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_27481",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 45.9,
+      "end": 47.3,
+      "source": "https://pixabay.com/videos/id-27481/"
+     },
+     {
+      "kind": "gfx",
+      "name": "snlife",
+      "at": 1.4,
+      "start": 47.3,
+      "end": 50.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 50.905,
+    "end": 54.095,
+    "narration": "結婚相手の寿命を削るとは、史上最悪の恋人です。",
+    "subtitle": "結婚相手の寿命を削るとは、史上最悪の恋人です。",
+    "kana": "ケッコンア'イテノ/ジュミョオオ'/ケズルトワ'、シジョオサ'イアクノ/コイビトデ'_ス",
+    "purpose": "悪口3",
+    "references": [
+     "dart"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sn_21",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 50.9,
+      "end": 52.666666666666664,
+      "source": "https://www.inaturalist.org/observations/149530046"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_78806",
+      "ss": 25,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.77,
+      "start": 52.666666666666664,
+      "end": 54.43333333333333,
+      "source": "https://pixabay.com/videos/id-78806/"
+     }
+    ]
+   },
+   {
+    "id": "m13a",
+    "start": 54.445,
+    "end": 58.487,
+    "narration": "しかも種類によっては、やりは使い捨てではなく、同じやりで何度も刺します。",
+    "subtitle": "しかも種類によっては、槍は使い捨てではなく、同じ槍で何度も刺します。",
+    "kana": "_シカ'モ/シュ'ルイニ/ヨッテワ'、ヤリ'ワ/_ツカイ_ステデワナク'、オナジ'/ヤリデ'/ナン'ドモ/サシマ'_ス",
+    "purpose": "短所5",
+    "references": [
+     "mutual"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "snagain",
+      "start": 54.43333333333333,
+      "end": 57.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_163303",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.87,
+      "start": 57.3,
+      "end": 58.666666666666664,
+      "source": "https://pixabay.com/videos/id-163303/"
+     }
+    ]
+   },
+   {
+    "id": "m13b",
+    "start": 58.667,
+    "end": 61.249,
+    "narration": "一度で気が済まないとは、しつこさまでヌルヌルです。",
+    "subtitle": "一度で気が済まないとは、しつこさまでヌルヌルです。",
+    "kana": "イチ'ドデ/キガ'/スマナイ'トワ、_シツコ'サマデ/ヌ'ルヌルデ_ス",
+    "purpose": "悪口5",
+    "references": [
+     "mutual"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_169471",
+      "ss": 12,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 58.666666666666664,
+      "end": 60.13333333333333,
+      "source": "https://pixabay.com/videos/id-169471/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_137199",
+      "ss": 10,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.47,
+      "start": 60.13333333333333,
+      "end": 61.6,
+      "source": "https://pixabay.com/videos/id-137199/"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 61.599,
+    "end": 66.665,
+    "narration": "ただし、やられた側も黙ってはいません。種類によっては、相手も自分のやりを出してきます。",
+    "subtitle": "ただし、やられた側も黙ってはいません。種類によっては、相手も自分の槍を出してきます。",
+    "kana": "タ'ダシ、ヤラレタ'/ガワモ'/ダマ'ッテワ/イマセ'ン、シュ'ルイニ/ヨッテワ'、アイテ'モ/ジブンノ'/ヤリオ'/ダ'_シテ/キマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "mutual"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_145879",
+      "ss": 40,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 61.6,
+      "end": 64.23333333333333,
+      "source": "https://pixabay.com/videos/id-145879/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_71488",
+      "ss": 40,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.62,
+      "start": 64.23333333333333,
+      "end": 66.83333333333333,
+      "source": "https://pixabay.com/videos/id-71488/"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 66.845,
+    "end": 68.275,
+    "narration": "恋人同士で刺し合う。",
+    "subtitle": "恋人同士で刺し合う。",
+    "kana": "コイビトド'オシデ/サシア'ウ",
+    "purpose": "特大テロップ2",
+    "references": [
+     "mutual"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sn_39",
+      "zoom": [
+       1.05,
+       1.18
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "恋人同士で刺し合う",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 200
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 66.83333333333333,
+      "end": 68.96666666666667,
+      "source": "https://www.inaturalist.org/observations/159081407"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 68.975,
+    "end": 72.857,
+    "narration": "愛し合っているはずが、二匹そろって刺し、二匹そろって痛い目にあいます。",
+    "subtitle": "愛し合っているはずが、二匹そろって刺し、二匹そろって痛い目にあいます。",
+    "kana": "アイシア'ッテ/イル'/ハズガ'、ニ'_ヒキ/ソロ'ッテ/サシ'、ニ'_ヒキ/ソロ'ッテ/イタ'イ/メ'ニ/アイマ'_ス",
+    "purpose": "悪口4",
+    "references": [
+     "mutual",
+     "dart"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "snduel",
+      "start": 68.96666666666667,
+      "end": 71.93333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_27481",
+      "ss": 25,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.96,
+      "start": 71.93333333333334,
+      "end": 73.2,
+      "source": "https://pixabay.com/videos/id-27481/"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 73.207,
+    "end": 77.474,
+    "narration": "1万本以上とも言われる歯を持ちながら、種類によっては恋の道具がやりです。",
+    "subtitle": "1万本以上とも言われる歯を持ちながら、種類によっては恋の道具が槍です。",
+    "kana": "イチマン'ボン/イ'ジョオトモ/イワレル'/ハ'オ/モチナ'ガラ、シュ'ルイニ/ヨッテワ'/コ'イノ/ドオグ'ガ/ヤリデ_ス'",
+    "purpose": "たたみかけ1",
+    "references": [
+     "teeth",
+     "dart"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_43681",
+      "ss": 30,
+      "zoom": [
+       1.2,
+       1.248
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "start": 73.2,
+      "end": 75.43333333333334,
+      "source": "https://pixabay.com/videos/id-43681/"
+     },
+     {
+      "kind": "photo",
+      "asset": "sn_45",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.23,
+      "start": 75.43333333333334,
+      "end": 77.66666666666667,
+      "source": "https://www.inaturalist.org/observations/13671876"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 77.674,
+    "end": 82.047,
+    "narration": "オスとメスの両方を兼ねる便利なからだなのに、中にはお互いに刺し合う種類がいます。",
+    "subtitle": "オスとメスの両方を兼ねる便利な体なのに、中にはお互いに刺し合う種類がいます。",
+    "kana": "オス'ト/メ'スノ/リョオホ'オオ/カネ'ル/ベ'ンリナ/カラダナ'ノニ、ナ'カニワ/オタガイニ'/サシア'ウ/シュ'ルイガ/イマ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "dart",
+     "mutual"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_84039",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 77.66666666666667,
+      "end": 79.96666666666667,
+      "source": "https://pixabay.com/videos/id-84039/"
+     },
+     {
+      "kind": "photo",
+      "asset": "sn_18",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.29,
+      "start": 79.96666666666667,
+      "end": 82.23333333333333,
+      "source": "https://www.inaturalist.org/observations/151183460"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 82.247,
+    "end": 86.418,
+    "narration": "なんかげつもこもれる殻があるのに、わざわざ出てきて、刺しに来る種類がいます。",
+    "subtitle": "何か月もこもれる殻があるのに、わざわざ出てきて、刺しに来る種類がいます。",
+    "kana": "ナンカ'ゲツモ/コモレ'ル/カラ'ガ/ア'ルノニ、ワ'ザワザ/デテ'/キ'テ、サシ'ニ/ク'ル/シュ'ルイガ/イマ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "nap",
+     "mutual"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sn_33",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.6
+      ],
+      "start": 82.23333333333333,
+      "end": 84.43333333333334,
+      "source": "https://www.inaturalist.org/observations/69308136"
+     },
+     {
+      "kind": "photo",
+      "asset": "sn_63",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.19,
+      "start": 84.43333333333334,
+      "end": 86.63333333333334,
+      "source": "https://www.inaturalist.org/observations/246631931"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 86.618,
+    "end": 90.223,
+    "narration": "のろい、ぬめる、刺してくる。付き合う理由が見当たりません。",
+    "subtitle": "のろい、ぬめる、刺してくる。付き合う理由が見当たりません。",
+    "kana": "ノロ'イ、ヌメル'、サシ'テ/ク'ル、_ツキア'ウ/リユウガ'/ミアタリマセ'ン",
+    "purpose": "たたみかけ4",
+    "references": [
+     "dart"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_116266",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 86.63333333333334,
+      "end": 87.96666666666667,
+      "source": "https://pixabay.com/videos/id-116266/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_3014",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.34,
+      "start": 87.96666666666667,
+      "end": 89.3,
+      "source": "https://pixabay.com/videos/id-3014/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_123794",
+      "ss": 25,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.68,
+      "start": 89.3,
+      "end": 90.66666666666667,
+      "source": "https://pixabay.com/videos/id-123794/"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 90.673,
+    "end": 96.487,
+    "narration": "それが、無害そうな顔で近づき、種類によっては寿命まで縮める、殻をかぶった危険人物、",
+    "subtitle": "それが、無害そうな顔で近づき、種類によっては寿命まで縮める、殻をかぶった危険人物、",
+    "kana": "ソレガ'、ムガイ'ソオナ/カオデ'/_チカズ'キ、シュ'ルイニ/ヨッテワ'/ジュミョオマ'デ/チジメル'、カラ'オ/カブ'ッタ/_キケン'/ジ'ンブツ",
+    "purpose": "締め",
+    "references": [
+     "dart"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_279940",
+      "ss": 45,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 90.66666666666667,
+      "end": 92.76666666666667,
+      "source": "https://pixabay.com/videos/id-279940/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_639",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.11,
+      "start": 92.76666666666667,
+      "end": 94.9,
+      "source": "https://pixabay.com/videos/id-639/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_180670",
+      "ss": 40,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 4.23,
+      "start": 94.9,
+      "end": 96.9,
+      "source": "https://pixabay.com/videos/id-180670/"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 96.887,
+    "end": 97.825,
+    "narration": "カタツムリです。",
+    "subtitle": "カタツムリです。",
+    "kana": "カタツ'ムリデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sn_4",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.53,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カタツムリです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 210
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 96.9,
+      "end": 99.23333333333333,
+      "source": "https://www.inaturalist.org/observations/363138870"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 35.12,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.648,
+    "narration": "カタツムリの、ケツの場所が、おかしすぎる。",
+    "subtitle": "カタツムリのケツの場所がおかしすぎる。",
+    "kana": "カタツ'ムリノ、ケツ'ノ/バショガ'、オカ_シスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sn_39",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カタツムリの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 140,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "ケツの場所が",
+        "x": 0.5,
+        "y": 0.79,
+        "size": 140,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "おかしすぎる",
+        "x": 0.5,
+        "y": 0.86,
+        "size": 140,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.533333333333333,
+      "source": "https://www.inaturalist.org/observations/159081407"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.548,
+    "end": 7.569,
+    "narration": "こののんびりした生き物はカタツムリと言い、背中に家代わりの殻を背負っています。",
+    "subtitle": "こののんびりした生き物はカタツムリと言い、背中に家代わりの殻を背負っています。",
+    "kana": "コノ'/ノンビ'リ/_シタ'/イキ'モノワ/カタツ'ムリト/イイ'、セナカニ'/イエカ'ワリノ/カラ'オ/セオ'ッテ/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "body"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_279905",
+      "ss": 15,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 3.533333333333333,
+      "end": 5.633333333333334,
+      "source": "https://pixabay.com/videos/id-279905/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_84039",
+      "ss": 3,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.1,
+      "start": 5.633333333333334,
+      "end": 7.733333333333333,
+      "source": "https://pixabay.com/videos/id-84039/"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.749,
+    "end": 12.069,
+    "narration": "ところが殻の中で内臓がねじれていて、出口の場所がとんでもない事になっています。",
+    "subtitle": "ところが殻の中で内臓がねじれていて、出口の場所がとんでもない事になっています。",
+    "kana": "トコロ'ガ/カラ'ノ/ナ'カデ/ナイゾオガ'/ネジレ'テ/イテ'、デ'グチノ/バショガ'/トンデモナイ'/コト'ニ/ナ'ッテ/イマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "butt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sn_66",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 7.733333333333333,
+      "end": 10.1,
+      "source": "http://www.inaturalist.org/observations/2775383"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_116266",
+      "ss": 3,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.36,
+      "start": 10.1,
+      "end": 12.466666666666667,
+      "source": "https://pixabay.com/videos/id-116266/"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 12.469,
+    "end": 13.739,
+    "narration": "首の近くからウンコ。",
+    "subtitle": "首の近くからウンコ。",
+    "kana": "クビノ'/チ'カ_クカラ/ウ'ンコ",
+    "purpose": "特大テロップ",
+    "references": [
+     "butt"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sn_4",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.52,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "首の近くからウンコ",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 122
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 12.466666666666667,
+      "end": 14.433333333333334,
+      "source": "https://www.inaturalist.org/observations/363138870"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 14.439,
+    "end": 19.132,
+    "narration": "多くの種類では、殻の入り口に息をするあなが開き、すぐ後ろがおしりのあなです。",
+    "subtitle": "多くの種類では、殻の入り口に息をする穴が開き、すぐ後ろがお尻の穴です。",
+    "kana": "オ'オクノ/シュ'ルイデワ、カラ'ノ/イリグチニ'/イ'キオ/スル'/ア'ナガ/ヒラキ'、ス'グ/ウシロガ'/オシリノ'/ア'ナデ_ス",
+    "purpose": "短所1",
+    "references": [
+     "butt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_39219",
+      "ss": 8,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "start": 14.433333333333334,
+      "end": 15.8,
+      "source": "https://pixabay.com/videos/id-39219/"
+     },
+     {
+      "kind": "gfx",
+      "name": "snhole",
+      "at": 1.36,
+      "start": 15.8,
+      "end": 19.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 19.312,
+    "end": 22.299,
+    "narration": "深呼吸の隣で用を足すとは、まどりが最悪です。",
+    "subtitle": "深呼吸の隣で用を足すとは、間取りが最悪です。",
+    "kana": "シンコ'キュウノ/トナリデ'/ヨ'オオ/タ_ストワ'、マドリガ'/サイアクデ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "butt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "snroom",
+      "start": 19.3,
+      "end": 21.6,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_9195",
+      "ss": 6,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.3,
+      "start": 21.6,
+      "end": 22.6,
+      "source": "https://pixabay.com/videos/id-9195/"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 22.599,
+    "end": 27.356,
+    "narration": "内臓がねじれているせいで、腸が途中で折り返し、からだの前の方へ戻ってきます。",
+    "subtitle": "内臓がねじれているせいで、腸が途中で折り返し、体の前の方へ戻ってきます。",
+    "kana": "ナイゾオガ'/ネジレ'テ/イル'/セ'イデ、チョ'オガ/トチュウデ'/オリカエシ'、カラダノ'/マ'エノ/ホ'オエ/モド'ッテ/キマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "butt2"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "snmap",
+      "start": 22.6,
+      "end": 26.233333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_137199",
+      "ss": 12,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.38,
+       0.5
+      ],
+      "at": 3.64,
+      "start": 26.233333333333334,
+      "end": 27.666666666666668,
+      "source": "https://pixabay.com/videos/id-137199/"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 27.656,
+    "end": 32.68,
+    "narration": "それが、ケツを首元に付けて、なにくわぬ顔で葉っぱを食う、設計ミスのかたまり、",
+    "subtitle": "それが、ケツを首元に付けて、何食わぬ顔で葉っぱを食う、設計ミスの塊、",
+    "kana": "ソレガ'、ケツ'オ/クビモトニ'/_ツケ'テ、ナ'ニ/クワヌ'/カオデ'/ハッパオ'/ク'ウ、セッケエ'ミスノ/カタマリ'",
+    "purpose": "締め",
+    "references": [
+     "butt",
+     "butt2"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_279940",
+      "ss": 10,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 27.666666666666668,
+      "end": 30.3,
+      "source": "https://pixabay.com/videos/id-279940/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_43681",
+      "ss": 20,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.48,
+       0.5
+      ],
+      "at": 2.66,
+      "start": 30.3,
+      "end": 32.96666666666667,
+      "source": "https://pixabay.com/videos/id-43681/"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 32.98,
+    "end": 33.919,
+    "narration": "カタツムリです。",
+    "subtitle": "カタツムリです。",
+    "kana": "カタツ'ムリデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "sn_39",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カタツムリです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 155
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 32.96666666666667,
+      "end": 35.13333333333333,
+      "source": "https://www.inaturalist.org/observations/159081407"
+     }
+    ]
+   }
+  ]
+ }
+}

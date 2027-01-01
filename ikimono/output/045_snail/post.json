@@ -1,0 +1,98 @@
+{
+ "pid": "045_snail",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "045_snail-main",
+   "type": "regularVideo",
+   "title": "カタツムリの恋愛が物騒すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/045_snail/main.mp4",
+    "bytes": 35461787,
+    "sha256": "49ffb7f359b20056cb1ea028d6c77c4ba95137cbd50f69d1cfe2f2ce67092e50"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/045_snail/thumbnail_01.png",
+    "bytes": 1084802,
+    "sha256": "d3748417eefc285969ff811d0fae5afe07a2319b35031baaab056122335bc868"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/045_snail/description.txt",
+   "description": "1万本以上とも言われる歯と、乾燥に何か月も耐える殻を持つカタツムリ。\nところが交尾の時、恋矢という硬い槍で相手を突き刺す種類がいます。日本にすむ種類の実験では、刺された側の寿命まで縮みました。\n\n※恋矢を持つのは一部の種類です。映像と写真には、恋矢を持たない種類も含まれます。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カタツムリ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "カタツムリ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "045_snail-shorts",
+   "type": "short",
+   "title": "カタツムリのケツの場所がおかしすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/045_snail/shorts.mp4",
+    "bytes": 10558044,
+    "sha256": "198e0de3e00777d31cf153d0f36e677db45732c23907ddc424b5658a6abe0beb"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/045_snail/description_shorts.txt",
+   "description": "多くのカタツムリは、お尻の穴が殻の入り口のあたり、息をする穴のすぐ後ろにあります。触った後は手を洗ってください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カタツムリ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "カタツムリ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "045_snail-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/045_snail/shorts.mp4",
+    "bytes": 10558044,
+    "sha256": "198e0de3e00777d31cf153d0f36e677db45732c23907ddc424b5658a6abe0beb"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/045_snail/cover_shorts.png",
+    "bytes": 2589590,
+    "sha256": "ac80a774fd8b2ef0ccc7a80aefbca65b1708d4addd045c5eb69480adbbdece2e"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/045_snail/caption_sns.txt",
+   "caption": "カタツムリのケツの場所がおかしすぎる\n\n多くのカタツムリは、お尻の穴が殻の入り口のあたり、息をする穴のすぐ後ろにあります。触った後は手を洗ってください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カタツムリ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "045_snail-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/045_snail/shorts.mp4",
+    "bytes": 10558044,
+    "sha256": "198e0de3e00777d31cf153d0f36e677db45732c23907ddc424b5658a6abe0beb"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/045_snail/cover_shorts.png",
+    "bytes": 2589590,
+    "sha256": "ac80a774fd8b2ef0ccc7a80aefbca65b1708d4addd045c5eb69480adbbdece2e"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/045_snail/caption_sns.txt",
+   "caption": "カタツムリのケツの場所がおかしすぎる\n\n多くのカタツムリは、お尻の穴が殻の入り口のあたり、息をする穴のすぐ後ろにあります。触った後は手を洗ってください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カタツムリ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}
