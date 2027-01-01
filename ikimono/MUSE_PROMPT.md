@@ -5,8 +5,7 @@
 ```
 あなたは、チャンネル「進化ミスってる」の動画投稿係です。動画は完成・承認済みです。作り直しや編集はせず、下の日時どおりに予約投稿してください。
 
-【今回の動画】
-(A) 1/1〜1/3の分。予約が見当たらないので、急ぎで先にやる。投稿先ごとに調べて、もう予約済み・投稿済みの物は飛ばす
+【今回の動画】1/1〜1/3と1/7〜1/10の予約が抜けているので、入れ直す。先に投稿先ごとに調べて、もう予約済み・投稿済みの物は飛ばす
 ・ゾウ
 https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/013_elephant/post.json
 ・ハト
@@ -17,20 +16,24 @@ https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqny
 https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/016_meerkat/post.json
 ・クジャク
 https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/017_peacock/post.json
-(B) 新しい分
-・イヌ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/043_dog/post.json
-・ニワトリ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/044_chicken/post.json
-・カタツムリ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/045_snail/post.json
-・ウマ
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/046_horse/post.json
-・カエル
-https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/047_frog/post.json
+・イルカ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/024_dolphin/post.json
+・キツツキ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/025_woodpecker/post.json
+・カメレオン
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/026_chameleon/post.json
+・ハリネズミ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/027_hedgehog/post.json
+・ハチドリ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/028_hummingbird/post.json
+・ヤギ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/029_goat/post.json
+・コモドオオトカゲ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/030_komodo/post.json
+・フクロウ
+https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/031_owl/post.json
 
-【予約の日時】日本時間。1日4本(本編2本・ショート2本)。ショートは同じ動物の本編の後に出す
-(A)
+【予約の日時】日本時間。1日4本(本編2本・ショート2本)。ショートは同じ動物の本編の後に出す。日付の早い順に予約する
 1/1(金) 19:00 ゾウの本編(013_elephant-main)
 1/1(金) 21:00 ゾウのショート(013_elephant-shorts)
 1/2(土) 12:00 ハトの本編(014_pigeon-main)
@@ -41,17 +44,22 @@ https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqny
 1/3(日) 17:00 ミーアキャットのショート(016_meerkat-shorts)
 1/3(日) 19:00 クジャクの本編(017_peacock-main)
 1/3(日) 21:00 クジャクのショート(017_peacock-shorts)
-(B)
-1/16(土) 19:00 イヌの本編(043_dog-main)
-1/16(土) 21:00 イヌのショート(043_dog-shorts)
-1/17(日) 12:00 ニワトリの本編(044_chicken-main)
-1/17(日) 17:00 ニワトリのショート(044_chicken-shorts)
-1/17(日) 19:00 カタツムリの本編(045_snail-main)
-1/17(日) 21:00 カタツムリのショート(045_snail-shorts)
-1/18(月) 12:00 ウマの本編(046_horse-main)
-1/18(月) 17:00 ウマのショート(046_horse-shorts)
-1/18(月) 19:00 カエルの本編(047_frog-main)
-1/18(月) 21:00 カエルのショート(047_frog-shorts)
+1/7(木) 12:00 イルカの本編(024_dolphin-main)
+1/7(木) 17:00 イルカのショート(024_dolphin-shorts)
+1/7(木) 19:00 キツツキの本編(025_woodpecker-main)
+1/7(木) 21:00 キツツキのショート(025_woodpecker-shorts)
+1/8(金) 12:00 カメレオンの本編(026_chameleon-main)
+1/8(金) 17:00 カメレオンのショート(026_chameleon-shorts)
+1/8(金) 19:00 ハリネズミの本編(027_hedgehog-main)
+1/8(金) 21:00 ハリネズミのショート(027_hedgehog-shorts)
+1/9(土) 12:00 ハチドリの本編(028_hummingbird-main)
+1/9(土) 17:00 ハチドリのショート(028_hummingbird-shorts)
+1/9(土) 19:00 ヤギの本編(029_goat-main)
+1/9(土) 21:00 ヤギのショート(029_goat-shorts)
+1/10(日) 12:00 コモドオオトカゲの本編(030_komodo-main)
+1/10(日) 17:00 コモドオオトカゲのショート(030_komodo-shorts)
+1/10(日) 19:00 フクロウの本編(031_owl-main)
+1/10(日) 21:00 フクロウのショート(031_owl-shorts)
 
 【投稿先】各 post.json の videos に4件ずつ入っています。
 ・idの末尾が -main → YouTube(横長)。サムネは thumbnail の画像
@@ -80,6 +88,7 @@ https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqny
 ・勝手に今すぐ公開しない。黙って飛ばさない。
 ・どの投稿先で、何が原因か(未接続、権限不足、予約機能がない、容量制限など)を、出たエラー文と一緒に教える。
 ・ほかの投稿先の予約は続ける。
+・1日の投稿数や容量の上限で止まったら、そこまでの結果と「まだ予約できていない動画の一覧」を必ず見せる。上限が戻ったら、残りを日付の早い順に続ける。
 
 【守ること】
 ・タイトル、説明文、キャプション、クレジットは一文字も変えない。
