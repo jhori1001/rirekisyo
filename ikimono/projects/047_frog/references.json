@@ -1,0 +1,93 @@
+{
+ "tongue": {
+  "title": "Eating in the blink of an eye",
+  "url": "https://news.gatech.edu/archive/features/eating-blink-eye.shtml",
+  "publisher": "Georgia Tech (2017)",
+  "facts": [
+   "カエルの舌は0.07秒以下で虫を捕らえ、人間のまばたきの約5倍の速さ"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "stick": {
+  "title": "Adhesive performance of frog tongues",
+  "url": "https://dx.doi.org/10.1038/srep05225",
+  "publisher": "Kleinteich & Gorb (2014) Scientific Reports",
+  "facts": [
+   "ツノガエルの実験で、舌のくっつく力は平均で体重の約1.4倍"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "skin": {
+  "title": "Thin skin",
+  "url": "https://amnh.org/exhibitions/frogs-a-chorus-of-colors/a-frog-s-life/thin-skin",
+  "publisher": "アメリカ自然史博物館",
+  "facts": [
+   "カエルは水を口から飲まず、主にお腹側の皮から吸う"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "eject": {
+  "title": "Gastric groomers",
+  "url": "https://discovermagazine.com/planet-earth/gastric-groomers",
+  "publisher": "Discover Magazine",
+  "facts": [
+   "カエルの仲間は悪い物を飲むと胃を裏返して口の外へ出し、前足で拭いてから飲み込み直す"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "right": {
+  "title": "The frog is right",
+  "url": "https://improbable.com/news/2000/june2000/frog-is-right-2000-06.html",
+  "publisher": "Naitoh & Wassersug の研究の紹介",
+  "facts": [
+   "拭く時に使うのは右の前足で、出した胃が右側に垂れるため"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "eyes": {
+  "title": "Frogs use their eyes to push food down while swallowing",
+  "url": "https://www.discovermagazine.com/frogs-use-their-eyes-to-push-food-down-while-swallowing-1818",
+  "publisher": "Discover Magazine / Levine ほか (2004) J. Exp. Biol.",
+  "facts": [
+   "ヒョウガエルは飲み込む時に目を引っ込めて食べ物を押し込む",
+   "目を引っ込められなくすると、飲み込む回数が約1.7倍(74%増)に増えた"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "bull": {
+  "title": "American bullfrog diet",
+  "url": "https://www.eurekalert.org/news-releases/607578",
+  "publisher": "EurekAlert! ほか",
+  "facts": [
+   "ウシガエルは口に入る大きさなら、ネズミ・鳥・ヘビなど何でも食べ、他のカエルも食べる"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "hug": {
+  "title": "Lots of frogs and toads mate with things they shouldn't",
+  "url": "https://www.iflscience.com/plants-and-animals/lots-of-frogs-and-toads-mate-with-things-they-shouldnt-from-boots-to-corpses/",
+  "publisher": "IFLScience / Discover Magazine",
+  "facts": [
+   "世界の記録を集めた研究で、オスが亀や魚、果物、牛のフンなどに抱きついた例が見つかった"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "shed": {
+  "title": "The amazing adaptable frog",
+  "url": "https://annex.exploratorium.edu/frogs/mainstory/frogstory2.html",
+  "publisher": "Exploratorium",
+  "facts": [
+   "カエルは種類により毎日から週1回ほど脱皮し、体をねじって皮を服のように脱ぎ、多くはそのまま食べる"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

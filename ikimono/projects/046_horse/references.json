@@ -1,0 +1,94 @@
+{
+ "speed": {
+  "title": "Fastest speed for a race horse",
+  "url": "https://www.guinnessworldrecords.com/world-records/fastest-speed-for-a-race-horse",
+  "publisher": "Guinness World Records",
+  "facts": [
+   "競走馬の最高速度の記録は時速約70km"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "eye": {
+  "title": "Horse vision",
+  "url": "https://cehhorsereport.vetmed.ucdavis.edu/node/1391",
+  "publisher": "UC Davis / Extension Horses",
+  "facts": [
+   "ウマの目は陸の哺乳類で最大級で、視界は約350度"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "toe": {
+  "title": "On your toes",
+  "url": "https://amnh.org/exhibitions/horse/the-evolution-of-horses/on-your-toes",
+  "publisher": "アメリカ自然史博物館",
+  "facts": [
+   "ウマは足1本につき1本の指(中指)で立ち、その先がひづめになっている"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "spook": {
+  "title": "Horse spooking genetics",
+  "url": "https://news.ufl.edu/2023/05/horse-spooking-genetics/",
+  "publisher": "University of Florida (2023)",
+  "facts": [
+   "ウマは驚くと逃げる習性があり、ビニール袋のような物にも驚く事がある"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "spook2": {
+  "title": "Everyday items horses are unnecessarily terrified of",
+  "url": "https://www.horseandhound.co.uk/features/9-everyday-items-horses-unnecessarily-terrified-682063",
+  "publisher": "Horse & Hound",
+  "facts": [
+   "風に舞うビニール袋などに驚くウマがいる"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "toy": {
+  "title": "Can horses recognize a rotated object?",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8152253",
+  "publisher": "Corgan ほか (2021) Animals",
+  "facts": [
+   "若いウマを子供用の遊具に慣れさせた後、向きを90度変えて見せると、初めて見た時と似た反応をするウマが多かった"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "face": {
+  "title": "Horses can read human emotions",
+  "url": "https://www.sussex.ac.uk/broadcast/read/34195",
+  "publisher": "University of Sussex (2016)",
+  "facts": [
+   "怒った人間の顔写真を見せると、ウマの心拍が速くなった(28頭)",
+   "怒った顔は左目で見る事が多かった。嫌な刺激や警戒と結び付けられている見方"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sleep": {
+  "title": "Why do horses sleep standing up?",
+  "url": "https://www.livescience.com/animals/land-mammals/why-do-horses-sleep-standing-up",
+  "publisher": "Live Science / Scientific American",
+  "facts": [
+   "立ったまま休めるが、深い眠りには横になる必要がある",
+   "安心できないと横にならず、寝不足が続くと立ったまま崩れ落ちる事がある"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "fleh": {
+  "title": "Flehmen response in horses",
+  "url": "https://thehorse.com/150430/flehmen-response-in-horses/",
+  "publisher": "The Horse",
+  "facts": [
+   "上唇をめくって匂いを鼻の奥の器官へ送る反応。オスがメスの尿を嗅いだ時によく見られる"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}
