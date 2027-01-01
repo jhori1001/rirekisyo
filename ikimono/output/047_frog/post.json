@@ -1,0 +1,98 @@
+{
+ "pid": "047_frog",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "047_frog-main",
+   "type": "regularVideo",
+   "title": "カエルの吐き方が豪快すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/047_frog/main.mp4",
+    "bytes": 43626743,
+    "sha256": "0773bddc03b01591eaa0f707b29cfc6ceb64961bb63f0c418e1d7bfa904ceabd"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/047_frog/thumbnail_01.png",
+    "bytes": 1101372,
+    "sha256": "1e7f305cdf3ac0585f18abe77d5cb77dae622d3a87434ce44ab69a63a697d497"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/047_frog/description.txt",
+   "description": "まばたきの約5倍の速さで舌を伸ばし、お腹の皮で水を飲むカエル。\nところが悪い物を食べると、胃袋ごと口から出して右手で拭きます。恋の時期には亀や牛のフンにまで抱きつきます。\n\n※カエルは種類が多く、舌の力はツノガエル、目玉で飲み込む話はヒョウガエル、何でも食べる話はウシガエルの研究です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カエル #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "カエル",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "047_frog-shorts",
+   "type": "short",
+   "title": "カエルの着替えがキモすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/047_frog/shorts.mp4",
+    "bytes": 12174233,
+    "sha256": "2ecb10ab2c84407eb45b02eefdd9d6a02ca2ca19952f29b72111911d4e0ba830"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/047_frog/description_shorts.txt",
+   "description": "カエルは古くなった皮を服のように脱いで、多くはそのまま食べてしまいます。回数は種類によって違い、毎日から週に1回ほどです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カエル #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "カエル",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "047_frog-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/047_frog/shorts.mp4",
+    "bytes": 12174233,
+    "sha256": "2ecb10ab2c84407eb45b02eefdd9d6a02ca2ca19952f29b72111911d4e0ba830"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/047_frog/cover_shorts.png",
+    "bytes": 2585365,
+    "sha256": "59a0f74f5b29810d14e2caaaf1c7e47b2fde34984b888d05682db2753e3e0909"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/047_frog/caption_sns.txt",
+   "caption": "カエルの着替えがキモすぎる\n\nカエルは古くなった皮を服のように脱いで、多くはそのまま食べてしまいます。回数は種類によって違い、毎日から週に1回ほどです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カエル #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "047_frog-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/047_frog/shorts.mp4",
+    "bytes": 12174233,
+    "sha256": "2ecb10ab2c84407eb45b02eefdd9d6a02ca2ca19952f29b72111911d4e0ba830"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/047_frog/cover_shorts.png",
+    "bytes": 2585365,
+    "sha256": "59a0f74f5b29810d14e2caaaf1c7e47b2fde34984b888d05682db2753e3e0909"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/047_frog/caption_sns.txt",
+   "caption": "カエルの着替えがキモすぎる\n\nカエルは古くなった皮を服のように脱いで、多くはそのまま食べてしまいます。回数は種類によって違い、毎日から週に1回ほどです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カエル #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

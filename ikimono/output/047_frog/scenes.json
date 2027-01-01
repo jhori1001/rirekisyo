@@ -1,0 +1,1614 @@
+{
+ "main": {
+  "duration": 96.39,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.221,
+    "narration": "カエルの吐き方が、豪快すぎる。",
+    "subtitle": "カエルの吐き方が豪快すぎる。",
+    "kana": "カエルノ'/ハキ'カタガ、ゴオカイ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fg_51",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カエルの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "吐き方が豪快すぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 190,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.1333333333333333,
+      "source": "https://www.inaturalist.org/observations/374622487"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.121,
+    "end": 6.791,
+    "narration": "この目が飛び出た生き物はカエルと言い、水辺でよく見かける両生類です。",
+    "subtitle": "この目が飛び出た生き物はカエルと言い、水辺でよく見かける両生類です。",
+    "kana": "コノ'/メ'ガ/トビデ'タ/イキ'モノワ/カエルト'/イイ'、ミズベデ'/ヨ'クミカケル/リョオセ'エルイデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "skin"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_81254",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 3.1333333333333333,
+      "end": 5.066666666666666,
+      "source": "https://pixabay.com/videos/id-81254/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_106568",
+      "ss": 9,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.93,
+      "start": 5.066666666666666,
+      "end": 6.966666666666667,
+      "source": "https://pixabay.com/videos/id-106568/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 6.971,
+    "end": 11.355,
+    "narration": "したは0.07秒以下で虫を捕らえ、人間のまばたきの約5倍の速さです。",
+    "subtitle": "舌は0.07秒以下で虫を捕らえ、人間のまばたきの約5倍の速さです。",
+    "kana": "_シタ'ワ/レ'エテン/ゼロ'/ナナ'ビョオ/イ'カデ/ムシオ'/トラエ'、ニンゲンノ'/マバタキノ'/ヤ'ク/ゴ'バイノ/ハヤ'サデ_ス",
+    "purpose": "長所",
+    "references": [
+     "tongue"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fg_118",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.4
+      ],
+      "start": 6.966666666666667,
+      "end": 8.266666666666667,
+      "source": "https://www.inaturalist.org/observations/156896744"
+     },
+     {
+      "kind": "gfx",
+      "name": "fgtong",
+      "at": 1.28,
+      "start": 8.266666666666667,
+      "end": 11.533333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 11.535,
+    "end": 16.175,
+    "narration": "ツノガエルの実験では、したのくっつく力が平均で体重の約1.4倍もありました。",
+    "subtitle": "ツノガエルの実験では、舌のくっつく力が平均で体重の約1.4倍もありました。",
+    "kana": "ツノガエ'ルノ/ジッケンデワ'、_シタ'/ノ'/クッツ'_ク/チカラ'ガ/ヘエキンデ'/タイジュウノ'/ヤ'ク/イ'ッテン/ヨン'バイモ/アリマ'_シタ",
+    "purpose": "長所",
+    "references": [
+     "stick"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "fgstick",
+      "start": 11.533333333333333,
+      "end": 14.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_28247",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 3.37,
+      "start": 14.9,
+      "end": 16.366666666666667,
+      "source": "https://pixabay.com/videos/id-28247/"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 16.355,
+    "end": 19.661,
+    "narration": "水は口から飲まなくても、おなかの皮から吸える便利なからだです。",
+    "subtitle": "水は口から飲まなくても、お腹の皮から吸える便利な体です。",
+    "kana": "ミズワ'/_クチカラ'/ノマ'ナ_クテモ、オナカノ'/カワ'カラ/スエル'/ベ'ンリナカラダデ_ス",
+    "purpose": "長所",
+    "references": [
+     "skin"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "fgdrink",
+      "start": 16.366666666666667,
+      "end": 18.8,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_85649",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.44,
+      "start": 18.8,
+      "end": 19.833333333333332,
+      "source": "https://pixabay.com/videos/id-85649/"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 19.841,
+    "end": 22.956,
+    "narration": "そんな高性能なカエルですが、食べたあとがとんでもないです。",
+    "subtitle": "そんな高性能なカエルですが、食べた後がとんでもないです。",
+    "kana": "ソンナ'/コオセ'エノオナ/カエルデ'_スガ、タベ'タ/ア'トガ/トンデモナイデ_ス'",
+    "purpose": "長所から短所へ",
+    "references": [
+     "eject"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_294348",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 19.833333333333332,
+      "end": 21.6,
+      "source": "https://pixabay.com/videos/id-294348/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fg_49",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.76,
+      "start": 21.6,
+      "end": 23.366666666666667,
+      "source": "https://www.inaturalist.org/observations/17248782"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 23.356,
+    "end": 24.487,
+    "narration": "胃袋ごと吐き出す。",
+    "subtitle": "胃袋ごと吐き出す。",
+    "kana": "イブクロゴト'/ハキダ'ス",
+    "purpose": "特大テロップ1",
+    "references": [
+     "eject"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fg_24",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "胃袋ごと吐き出す",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 215
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 23.366666666666667,
+      "end": 25.2,
+      "source": "https://www.inaturalist.org/observations/149453852"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 25.187,
+    "end": 29.368,
+    "narration": "悪い物を飲み込むと、中身だけではなく胃そのものを裏返して口から外に出します。",
+    "subtitle": "悪い物を飲み込むと、中身だけではなく胃そのものを裏返して口から外に出します。",
+    "kana": "ワル'イ/モノ'オ/ノミコ'ムト、ナカミダケデ'ワナク/イソ'ノモノオ/ウラガ'エ_シテ/_クチカラ'/ソ'トニ/ダシマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "eject"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_2827",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 25.2,
+      "end": 26.333333333333332,
+      "source": "https://pixabay.com/videos/id-2827/"
+     },
+     {
+      "kind": "gfx",
+      "name": "fgeject",
+      "at": 1.13,
+      "start": 26.333333333333332,
+      "end": 29.533333333333335,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 29.548,
+    "end": 33.953,
+    "narration": "戻したいのはめしだけなのに、内臓まで出してしまいます。加減という物を知りません。",
+    "subtitle": "戻したいのは飯だけなのに、内臓まで出してしまいます。加減という物を知りません。",
+    "kana": "モド_シタ'イ/ノワ'/メシダケナ'ノニ、ナイゾオマ'デ/ダ'_シテ/シマイマ'_ス、カゲント'/イウ'/モノ'オ/シリマセ'ン",
+    "purpose": "悪口1",
+    "references": [
+     "eject"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_186644",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 29.533333333333335,
+      "end": 31.933333333333334,
+      "source": "https://pixabay.com/videos/id-186644/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fg_15",
+      "zoom": [
+       1.0,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.38,
+      "start": 31.933333333333334,
+      "end": 34.3,
+      "source": "https://www.inaturalist.org/observations/20824205"
+     }
+    ]
+   },
+   {
+    "id": "m09a",
+    "start": 34.303,
+    "end": 37.354,
+    "narration": "しかも出した胃は、手でゴシゴシ拭いてから飲み込み直します。",
+    "subtitle": "しかも出した胃は、手でゴシゴシ拭いてから飲み込み直します。",
+    "kana": "_シカ'モ/ダ'_シタ/イワ'、テ'デ/ゴ'シゴ_シ/フイテカラ'/ノミコミナオシマ'_ス",
+    "purpose": "短所5",
+    "references": [
+     "eject",
+     "right"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "fgwash",
+      "start": 34.3,
+      "end": 36.56666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_107079",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.26,
+      "start": 36.56666666666667,
+      "end": 37.53333333333333,
+      "source": "https://pixabay.com/videos/id-107079/"
+     }
+    ]
+   },
+   {
+    "id": "m09b",
+    "start": 37.534,
+    "end": 41.641,
+    "narration": "使うのは右手。胃が右側に垂れるからで、妙な所だけ几帳面です。",
+    "subtitle": "使うのは右手。胃が右側に垂れるからで、妙な所だけ几帳面です。",
+    "kana": "_ツカウ'/ノワ'/ミギテ'、イガ'/ミギガワニ'/シダレ'ルカラデ、ミョ'オナ/トコロダケ'/_キチョオメ'ンデ_ス",
+    "purpose": "悪口5",
+    "references": [
+     "right"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_81252",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 37.53333333333333,
+      "end": 39.766666666666666,
+      "source": "https://pixabay.com/videos/id-81252/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fg_117",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.23,
+      "start": 39.766666666666666,
+      "end": 42.0,
+      "source": "https://www.inaturalist.org/observations/136513478"
+     }
+    ]
+   },
+   {
+    "id": "m10",
+    "start": 41.991,
+    "end": 46.14,
+    "narration": "ヒョウガエルの実験では、目玉を引っ込めて、虫を喉の奥へ押し込んでいました。",
+    "subtitle": "ヒョウガエルの実験では、目玉を引っ込めて、虫を喉の奥へ押し込んでいました。",
+    "kana": "ヒョオガエ'ルノ/ジッケンデワ'、メダマ'オ/ヒッコメ'テ、ムシオ'/ノ'ドノ/オ'クエ/オ_シコ'ンデ/イマ'_シタ",
+    "purpose": "短所2",
+    "references": [
+     "eyes"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_39985",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 42.0,
+      "end": 43.2,
+      "source": "https://pixabay.com/videos/id-39985/"
+     },
+     {
+      "kind": "gfx",
+      "name": "fgeyes",
+      "at": 1.21,
+      "start": 43.2,
+      "end": 46.333333333333336,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m11",
+    "start": 46.32,
+    "end": 51.301,
+    "narration": "目玉を引っ込められなくすると、飲み込む回数は約1.7倍。目の使い道が迷子です。",
+    "subtitle": "目玉を引っ込められなくすると、飲み込む回数は約1.7倍。目の使い道が迷子です。",
+    "kana": "メダマ'オ/ヒッコメラレ'ナ_ク/スルト'、ノミコ'ム/カイス'ウワ/ヤ'ク/イ'ッテン/ナナ'バイ、メ'ノ/_ツカイミチガ'/マ'イゴデ_ス",
+    "purpose": "悪口2",
+    "references": [
+     "eyes"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "fgtwice",
+      "start": 46.333333333333336,
+      "end": 50.166666666666664,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_397",
+      "ss": 1,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.84,
+      "start": 50.166666666666664,
+      "end": 51.666666666666664,
+      "source": "https://pixabay.com/videos/id-397/"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 51.651,
+    "end": 55.683,
+    "narration": "ウシガエルという種類は、ネズミや鳥、ヘビまで口に入ればなんでも食べます。",
+    "subtitle": "ウシガエルという種類は、ネズミや鳥、ヘビまで口に入れば何でも食べます。",
+    "kana": "ウシガ'エルト/イウ'/シュ'ルイワ、ネズミヤ'/トリ'、ヘ'ビマデ/_クチニ'/ハ'イレバ/ナ'ンデモ/タベマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "bull"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_272034",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ウシガエル",
+        "size": 40,
+        "x": 0.125,
+        "y": 0.075
+       }
+      ],
+      "start": 51.666666666666664,
+      "end": 52.9,
+      "source": "https://pixabay.com/videos/id-272034/"
+     },
+     {
+      "kind": "gfx",
+      "name": "fgmenu",
+      "at": 1.26,
+      "start": 52.9,
+      "end": 55.86666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 55.863,
+    "end": 59.373,
+    "narration": "しかもなかまのカエルまで食べていました。食い意地が友情に圧勝です。",
+    "subtitle": "しかも仲間のカエルまで食べていました。食い意地が友情に圧勝です。",
+    "kana": "_シカ'モ/ナカマノ'/カエルマ'デ/タベ'テ/イマ'_シタ、クイイジガ'/ユウジョオニ'/アッショオデ'_ス",
+    "purpose": "悪口3",
+    "references": [
+     "bull"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fg_123",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "写真：ウシガエル",
+        "size": 40,
+        "x": 0.125,
+        "y": 0.075
+       }
+      ],
+      "start": 55.86666666666667,
+      "end": 57.8,
+      "source": "http://www.inaturalist.org/observations/2412367"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_186644",
+      "ss": 8,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.93,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ウシガエル",
+        "size": 40,
+        "x": 0.125,
+        "y": 0.075
+       }
+      ],
+      "start": 57.8,
+      "end": 59.733333333333334,
+      "source": "https://pixabay.com/videos/id-186644/"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 59.723,
+    "end": 63.595,
+    "narration": "恋の相手選びも雑です。繁殖の時期のオスは、とりあえず抱きつきます。",
+    "subtitle": "恋の相手選びも雑です。繁殖の時期のオスは、とりあえず抱きつきます。",
+    "kana": "コ'イノ/アイテエ'ラビモ/ザツデ'_ス、ハンショクノ'/ジ'キノ/オス'ワ、トリア'エズ/ダ_キツキマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "hug"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_357993",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 59.733333333333334,
+      "end": 61.766666666666666,
+      "source": "https://pixabay.com/videos/id-357993/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fg_0",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.03,
+      "start": 61.766666666666666,
+      "end": 63.766666666666666,
+      "source": "https://www.inaturalist.org/observations/97376714"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 63.775,
+    "end": 65.289,
+    "narration": "亀にも魚にも抱きつく。",
+    "subtitle": "亀にも魚にも抱きつく。",
+    "kana": "カ'メニモ/サカナニモ'/ダ_キツ'ク",
+    "purpose": "特大テロップ2",
+    "references": [
+     "hug"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fg_57",
+      "zoom": [
+       1.05,
+       1.18
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "亀にも魚にも抱きつく",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 175
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 63.766666666666666,
+      "end": 66.0,
+      "source": "https://www.inaturalist.org/observations/385034110"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 65.989,
+    "end": 70.981,
+    "narration": "世界の記録を集めた研究では果物や牛のフンにまで抱きついていました。見る目が壊滅的です。",
+    "subtitle": "世界の記録を集めた研究では果物や牛のフンにまで抱きついていました。見る目が壊滅的です。",
+    "kana": "セ'カイノ/キロクオ'/アツメ'タ/ケンキュウデワ'/クダ'モノヤ/ウシノ'/フ'ンニマデ/ダ_キツ'イテ/イマ'_シタ、ミ'ル/メ'ガ/カイメツ'テキデ_ス",
+    "purpose": "悪口4",
+    "references": [
+     "hug"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "fghug",
+      "start": 66.0,
+      "end": 68.23333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "gfx",
+      "name": "fgcow",
+      "at": 2.24,
+      "start": 68.23333333333333,
+      "end": 71.33333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 71.331,
+    "end": 75.577,
+    "narration": "まばたきの5倍速いしたで、悪い物まで素早く食べて胃袋ごと返品します。",
+    "subtitle": "まばたきの5倍速い舌で、悪い物まで素早く食べて胃袋ごと返品します。",
+    "kana": "マバタキノ'/ゴ'バイ/ハヤ'イ/_シタデ'、ワル'イ/モノ'マデ/スバヤ'_クタベテ/イブクロゴト'/ヘンピン'/シマ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "tongue",
+     "eject"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_108098",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 71.33333333333333,
+      "end": 73.56666666666666,
+      "source": "https://pixabay.com/videos/id-108098/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fg_54",
+      "zoom": [
+       1.1,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.22,
+      "start": 73.56666666666666,
+      "end": 75.76666666666667,
+      "source": "https://www.inaturalist.org/observations/131189184"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 75.777,
+    "end": 79.563,
+    "narration": "ヒョウガエルの立派な目玉は、見るだけでなくめしの押し込みまでやらされています。",
+    "subtitle": "ヒョウガエルの立派な目玉は、見るだけでなく飯の押し込みまでやらされています。",
+    "kana": "ヒョオガエ'ルノ/リッパナ'/メダマ'ワ、ミルダケデ'ナク/メシ'ノ/オ_シコミマ'デ/ヤラサレテ'/イマ'_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "eyes"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_81254",
+      "ss": 12,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 75.76666666666667,
+      "end": 77.76666666666667,
+      "source": "https://pixabay.com/videos/id-81254/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fg_60",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.99,
+      "start": 77.76666666666667,
+      "end": 79.76666666666667,
+      "source": "https://www.inaturalist.org/observations/61844127"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 79.763,
+    "end": 83.315,
+    "narration": "おなかで水を飲む器用さがあっても、好きになる相手は適当すぎます。",
+    "subtitle": "お腹で水を飲む器用さがあっても、好きになる相手は適当すぎます。",
+    "kana": "オナカデ'/ミズオ'/ノ'ム/キヨオ'サガ/ア'ッテモ、_スキ'ニ/ナ'ル/アイテ'ワ/テ_キトオ'/スギマ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "skin",
+     "hug"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_355017",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 79.76666666666667,
+      "end": 81.63333333333334,
+      "source": "https://pixabay.com/videos/id-355017/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fg_3",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.88,
+      "start": 81.63333333333334,
+      "end": 83.5,
+      "source": "http://www.inaturalist.org/observations/2596978"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 83.515,
+    "end": 88.07,
+    "narration": "吐く、拭く、飲む、抱きつく。全部の動きが間違っています。",
+    "subtitle": "吐く、拭く、飲む、抱きつく。全部の動きが間違っています。",
+    "kana": "ハ'ク、_フク'、ノ'ム、ダ_キツ'ク、ゼ'ンブノ/ウゴキ'ガ/マチガ'ッテ/イマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "eject",
+     "eyes",
+     "hug"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_357992",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 83.5,
+      "end": 85.16666666666667,
+      "source": "https://pixabay.com/videos/id-357992/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_294350",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.65,
+      "start": 85.16666666666667,
+      "end": 86.8,
+      "source": "https://pixabay.com/videos/id-294350/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fg_58",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 3.3,
+      "start": 86.8,
+      "end": 88.53333333333333,
+      "source": "https://www.inaturalist.org/observations/218792495"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 88.52,
+    "end": 93.864,
+    "narration": "それが、内臓を出して手で拭き、牛のフンに恋をする、食欲と勢いだけの生き物、",
+    "subtitle": "それが、内臓を出して手で拭き、牛のフンに恋をする、食欲と勢いだけの生き物、",
+    "kana": "ソレガ'、ナイゾオオ'/ダ'_シテ/テ'デ/_フキ'、ウシノ'/フ'ンニ/コ'イオ/スル'、ショクヨ_クト'/イキオイダケノ'/イキ'モノ",
+    "purpose": "締め",
+    "references": [
+     "eject",
+     "hug"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_85651",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 88.53333333333333,
+      "end": 90.46666666666667,
+      "source": "https://pixabay.com/videos/id-85651/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_81156",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.95,
+      "start": 90.46666666666667,
+      "end": 92.43333333333334,
+      "source": "https://pixabay.com/videos/id-81156/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_28247",
+      "ss": 15,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 3.91,
+      "start": 92.43333333333334,
+      "end": 94.26666666666667,
+      "source": "https://pixabay.com/videos/id-28247/"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 94.264,
+    "end": 94.989,
+    "narration": "カエルです。",
+    "subtitle": "カエルです。",
+    "kana": "カエルデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fg_51",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カエルです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 245
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 94.26666666666667,
+      "end": 96.4,
+      "source": "https://www.inaturalist.org/observations/374622487"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 31.9,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 1.944,
+    "narration": "カエルの着替えが、キモすぎる。",
+    "subtitle": "カエルの着替えがキモすぎる。",
+    "kana": "カエルノ'/キガエガ'、キモスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fg_108",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "focus": [
+       0.47,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カエルの着替えが",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "キモすぎる",
+        "x": 0.5,
+        "y": 0.83,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.8333333333333335,
+      "source": "https://www.inaturalist.org/observations/352861064"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 2.844,
+    "end": 6.609,
+    "narration": "このしっとりした生き物はカエルと言い、水辺でツヤツヤの肌を見せています。",
+    "subtitle": "このしっとりした生き物はカエルと言い、水辺でツヤツヤの肌を見せています。",
+    "kana": "コノ'/シット'リ/_シタ'/イキ'モノワ/カエルト'/イイ'、ミズベデ'/ツヤ'ツヤノ/ハ'ダオ/ミセ'テ/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "skin"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_108098",
+      "ss": 1,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 2.8333333333333335,
+      "end": 4.8,
+      "source": "https://pixabay.com/videos/id-108098/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_106568",
+      "ss": 9,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.97,
+      "start": 4.8,
+      "end": 6.8,
+      "source": "https://pixabay.com/videos/id-106568/"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 6.789,
+    "end": 10.512,
+    "narration": "古くなった皮は定期的に脱ぎ捨てるのですが、脱いだあとがとんでもないです。",
+    "subtitle": "古くなった皮は定期的に脱ぎ捨てるのですが、脱いだ後がとんでもないです。",
+    "kana": "フ'ルク/ナ'ッタ/カワ'ワ/テエキ'テキニ/ヌギ_ステ'ル/ノデ'_スガ、ヌ'イダ/ア'トガ/トンデモナイデ_ス'",
+    "purpose": "長所から短所へ",
+    "references": [
+     "shed"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_212909",
+      "ss": 1,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 6.8,
+      "end": 8.833333333333334,
+      "source": "https://pixabay.com/videos/id-212909/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fg_62",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.06,
+      "start": 8.833333333333334,
+      "end": 10.9,
+      "source": "https://www.inaturalist.org/observations/61844127"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 10.912,
+    "end": 12.117,
+    "narration": "自分の皮を食べる。",
+    "subtitle": "自分の皮を食べる。",
+    "kana": "ジブンノ'/カワ'オ/タベ'ル",
+    "purpose": "特大テロップ",
+    "references": [
+     "shed"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fg_24",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "自分の皮を食べる",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 135
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 10.9,
+      "end": 12.833333333333334,
+      "source": "https://www.inaturalist.org/observations/149453852"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 12.817,
+    "end": 17.223,
+    "narration": "からだをねじったり伸ばしたりして、服のように皮を脱ぎ、そのまま口へ運びます。",
+    "subtitle": "体をねじったり伸ばしたりして、服のように皮を脱ぎ、そのまま口へ運びます。",
+    "kana": "カラダオ'/ネジッタ'リ/ノバ_シタ'リ/_シテ'、_フク'ノ/ヨ'オニ/カワ'オ/ヌ'ギ、ソノ'/ママ'_クチエ/ハコビマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "shed"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "fgshed",
+      "start": 12.833333333333334,
+      "end": 16.033333333333335,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_81156",
+      "ss": 1,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 3.21,
+      "start": 16.033333333333335,
+      "end": 17.4,
+      "source": "https://pixabay.com/videos/id-81156/"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 17.403,
+    "end": 20.155,
+    "narration": "脱いだ服がおやつとは、行動が気色悪すぎます。",
+    "subtitle": "脱いだ服がおやつとは、行動が気色悪すぎます。",
+    "kana": "ヌ'イダ/_フク'ガ/オ'ヤ_ツトワ、コオドオガ'/_キショクワルスギマ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "shed"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "fgsnack",
+      "start": 17.4,
+      "end": 19.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_107079",
+      "ss": 2,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.01,
+      "start": 19.4,
+      "end": 20.466666666666665,
+      "source": "https://pixabay.com/videos/id-107079/"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 20.455,
+    "end": 25.393,
+    "narration": "しかも種類によっては週に1回、早いと毎日。着替えのたびに食べる事が多いのです。",
+    "subtitle": "しかも種類によっては週に1回、早いと毎日。着替えのたびに食べる事が多いのです。",
+    "kana": "_シカ'モ/シュ'ルイニ/ヨッテワ'/シュ'ウニ/イッ'カイ、ハヤ'イト/マ'イニチ、キガエノ'/タビ'ニ/タベ'ル/コト'ガ/オ'オイ/ノデ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "shed"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "fgweek",
+      "start": 20.466666666666665,
+      "end": 24.233333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_294346",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.77,
+      "start": 24.233333333333334,
+      "end": 25.7,
+      "source": "https://pixabay.com/videos/id-294346/"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 25.693,
+    "end": 29.672,
+    "narration": "それが、脱いだ皮を洗いもせずに口へ詰め込む、食い意地のかたまり、",
+    "subtitle": "それが、脱いだ皮を洗いもせずに口へ詰め込む、食い意地の塊、",
+    "kana": "ソレガ'、ヌ'イダ/カワ'オ/アライモ'/セズニ'/_クチエ'/ツメコム'、クイイジノ'/カタマリ'",
+    "purpose": "締め",
+    "references": [
+     "shed"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_357991",
+      "ss": 2,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 25.7,
+      "end": 27.833333333333332,
+      "source": "https://pixabay.com/videos/id-357991/"
+     },
+     {
+      "kind": "photo",
+      "asset": "fg_60",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.14,
+      "start": 27.833333333333332,
+      "end": 29.966666666666665,
+      "source": "https://www.inaturalist.org/observations/61844127"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 29.972,
+    "end": 30.697,
+    "narration": "カエルです。",
+    "subtitle": "カエルです。",
+    "kana": "カエルデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "fg_108",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.47,
+       0.38
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カエルです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 190
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 29.966666666666665,
+      "end": 31.9,
+      "source": "https://www.inaturalist.org/observations/352861064"
+     }
+    ]
+   }
+  ]
+ }
+}
