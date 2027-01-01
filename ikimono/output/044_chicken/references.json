@@ -1,0 +1,77 @@
+{
+ "egg": {
+  "title": "ニワトリ | ナゾロジー図鑑",
+  "url": "https://nazology.kusuguru.co.jp/zukan/ikimono/niwatori",
+  "publisher": "ナゾロジー",
+  "facts": [
+   "卵用の品種には1年に300個以上の卵を産むものがいる"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "voice": {
+  "title": "Thinking chickens",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5306232",
+  "publisher": "Marino (2017) Animal Cognition",
+  "facts": [
+   "ニワトリの鳴き声は少なくとも24種類ある"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "clock": {
+  "title": "How a rooster knows to crow at dawn",
+  "url": "https://www.nationalgeographic.com/animals/article/130318-rooster-crow-circadian-clock-science",
+  "publisher": "National Geographic (2013)",
+  "facts": [
+   "オスが夜明け前に鳴くのは体内時計の働きによる"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ear": {
+  "title": "A rooster's crow is as loud as a jet",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29373167/",
+  "publisher": "Claes ほか (2018) Zoology",
+  "facts": [
+   "鳴いた本人の耳元で測ると最大で140デシベルを超えた",
+   "くちばしを大きく開くと耳の穴がふさがり、自分の声から耳が守られる"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "order": {
+  "title": "The highest-ranking rooster has priority to announce the break of dawn",
+  "url": "https://www.nature.com/articles/srep11683",
+  "publisher": "名古屋大学 Shimmura ほか (2015) Scientific Reports",
+  "facts": [
+   "数羽の群れでは、一番順位の高いオスがほぼ毎朝最初に鳴き、残りも順位の順に続いた",
+   "一番のオスを外すと、2番目のオスが最初に鳴いた",
+   "順位の低いオスは体内時計で朝が分かっていても待つ"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "fly": {
+  "title": "Can chickens fly?",
+  "url": "https://www.discoverwildlife.com/animal-facts/birds/can-chickens-fly/",
+  "publisher": "BBC Wildlife / A-Z Animals",
+  "facts": [
+   "ニワトリは短い距離なら羽ばたいて飛べるが、長くは飛べない"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "hyp": {
+  "title": "Can you hypnotize a chicken?",
+  "url": "https://www.smithsonianmag.com/smart-news/can-you-hypnotize-chicken-180949940/",
+  "publisher": "Smithsonian Magazine",
+  "facts": [
+   "頭を地面に押さえて線を引くと固まり、長いと30分ほど動かない",
+   "1646年にキルヒャーが書き残した",
+   "襲われた時に固まる反応で、線は必ずしも必要ない"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-01 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

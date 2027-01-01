@@ -1,0 +1,1604 @@
+{
+ "main": {
+  "duration": 99.39,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.605,
+    "narration": "ニワトリの上下関係が、厳しすぎる。",
+    "subtitle": "ニワトリの上下関係が厳しすぎる。",
+    "kana": "ニワトリノ'/ジョオゲカ'ンケエガ、キビ_シスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nw_16",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ニワトリの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "上下関係が厳しすぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 180,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.5,
+      "source": "https://www.inaturalist.org/observations/201736649"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.505,
+    "end": 8.231,
+    "narration": "この首が落ち着かない生き物はニワトリと言い、卵と肉で人間の食卓を支える鳥です。",
+    "subtitle": "この首が落ち着かない生き物はニワトリと言い、卵と肉で人間の食卓を支える鳥です。",
+    "kana": "コノ'/クビガ'/オ_チツカナイ'/イキ'モノワ/ニワトリト'/イイ'、タマ'ゴト/ニク'デ/ニンゲンノ'/ショ_クタクオ'/ササエル'/トリデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "egg"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_66635",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 3.5,
+      "end": 5.966666666666667,
+      "source": "https://pixabay.com/videos/id-66635/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_71703",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.45,
+      "start": 5.966666666666667,
+      "end": 8.4,
+      "source": "https://pixabay.com/videos/id-71703/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 8.411,
+    "end": 12.155,
+    "narration": "卵用の種類には、1年に300個以上も産む働き者がいます。",
+    "subtitle": "卵用の種類には、1年に300個以上も産む働き者がいます。",
+    "kana": "タマゴ'ヨオノ/シュ'ルイニワ、イチ'ネンニ/サ'ンビャッコ/イ'ジョオモ/ウム'/ハタラキモノガ'/イマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "egg"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_29874",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 8.4,
+      "end": 9.5,
+      "source": "https://pixabay.com/videos/id-29874/"
+     },
+     {
+      "kind": "gfx",
+      "name": "nwegg",
+      "at": 1.1,
+      "start": 9.5,
+      "end": 12.333333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 12.335,
+    "end": 16.804,
+    "narration": "鳴き声は少なくとも24種類。ただ騒いでいるようで、ちゃんと使い分けています。",
+    "subtitle": "鳴き声は少なくとも24種類。ただ騒いでいるようで、ちゃんと使い分けています。",
+    "kana": "ナキゴ'エワ/_スクナ'_クトモ/ニ'ジュウ/ヨン'シュルイ、タ'ダ/サワ'イデ/イル'/ヨ'オデ、チャント'/_ツカイワケテ'/イマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "voice"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_144679",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 12.333333333333334,
+      "end": 14.666666666666666,
+      "source": "https://pixabay.com/videos/id-144679/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_157263",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 2.32,
+      "start": 14.666666666666666,
+      "end": 17.0,
+      "source": "https://pixabay.com/videos/id-157263/"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 16.984,
+    "end": 20.984,
+    "narration": "オスのたいない時計は正確で、夜明け前になると自分で気付いて鳴き始めます。",
+    "subtitle": "オスの体内時計は正確で、夜明け前になると自分で気付いて鳴き始めます。",
+    "kana": "オス'ノ/タイナイト'ケエワ/セエカクデ'、ヨアケ'/マ'エニ/ナ'ルト/ジブンデ'/キズ'イテ/ナ_キハジメマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "clock"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_154675",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 17.0,
+      "end": 19.3,
+      "source": "https://pixabay.com/videos/id-154675/"
+     },
+     {
+      "kind": "photo",
+      "asset": "nw_34",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "at": 2.3,
+      "start": 19.3,
+      "end": 21.166666666666668,
+      "source": "https://www.inaturalist.org/observations/198106994"
+     }
+    ]
+   },
+   {
+    "id": "m05b",
+    "start": 21.164,
+    "end": 25.441,
+    "narration": "しかも鳴く時は耳のあながふさがり、自分の大声から耳を守る仕組みまであります。",
+    "subtitle": "しかも鳴く時は耳の穴がふさがり、自分の大声から耳を守る仕組みまであります。",
+    "kana": "_シカ'モ/ナ_ク'/トキ'ワ/ミミ'ノ/ア'ナガ/_フサガリ'、ジブンノ'/オオゴ'エカラ/ミミ'オ/マモ'ル/_シクミマ'デ/アリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ear"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "nwear",
+      "start": 21.166666666666668,
+      "end": 24.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_53020",
+      "ss": 2,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 3.12,
+      "start": 24.3,
+      "end": 25.633333333333333,
+      "source": "https://pixabay.com/videos/id-53020/"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 25.621,
+    "end": 29.536,
+    "narration": "そんな時間に正確なニワトリですが、鳴く順番がとんでもなく面倒です。",
+    "subtitle": "そんな時間に正確なニワトリですが、鳴く順番がとんでもなく面倒です。",
+    "kana": "ソンナ'/ジカンニ'/セエカクナ'/ニワトリデ'_スガ、ナク'/ジュンバンガ'/トンデモナク'/メンド'オデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "order"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_150505",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 25.633333333333333,
+      "end": 27.766666666666666,
+      "source": "https://pixabay.com/videos/id-150505/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_88028",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.16,
+      "start": 27.766666666666666,
+      "end": 29.933333333333334,
+      "source": "https://pixabay.com/videos/id-88028/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 29.936,
+    "end": 31.355,
+    "narration": "したっぱは先に鳴けない。",
+    "subtitle": "下っ端は先に鳴けない。",
+    "kana": "_シタッパワ'/サキニ'/ナケナイ'",
+    "purpose": "特大テロップ1",
+    "references": [
+     "order"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nw_14",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "下っ端は先に鳴けない",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 175
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 29.933333333333334,
+      "end": 32.06666666666667,
+      "source": "https://www.inaturalist.org/observations/183288995"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 32.055,
+    "end": 36.588,
+    "narration": "名古屋大学の実験では、すうわの群れでいちばんえらいオスがほぼ毎朝さいしょに鳴きました。",
+    "subtitle": "名古屋大学の実験では、数羽の群れで一番偉いオスがほぼ毎朝最初に鳴きました。",
+    "kana": "ナゴヤダ'イガクノ/ジッケンデワ'、スウ'ワノ/ムレ'デ/イチ'バン/エラ'イ/オス'ガ/ホ'ボ/マ'イアサ/サイショニ'/ナキマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "order"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_150505",
+      "ss": 6,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 32.06666666666667,
+      "end": 33.3,
+      "source": "https://pixabay.com/videos/id-150505/"
+     },
+     {
+      "kind": "gfx",
+      "name": "nworder",
+      "at": 1.23,
+      "start": 33.3,
+      "end": 36.766666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 36.768,
+    "end": 41.963,
+    "narration": "残りも偉い順に続きます。朝の挨拶にまで順番待ちとは、上下関係がめんどくさすぎます。",
+    "subtitle": "残りも偉い順に続きます。朝の挨拶にまで順番待ちとは、上下関係がめんどくさすぎます。",
+    "kana": "ノコリ'モ/エラ'イ/ジュンニ'/ツズキマ'_ス、ア'サノ/ア'イサツニマデ/ジュンバンマ_チトワ'、ジョオゲカ'ンケエガ/メンド_クサスギマ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "order"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_93505",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 36.766666666666666,
+      "end": 39.53333333333333,
+      "source": "https://pixabay.com/videos/id-93505/"
+     },
+     {
+      "kind": "photo",
+      "asset": "nw_104",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "at": 2.77,
+      "start": 39.53333333333333,
+      "end": 42.3,
+      "source": "https://www.inaturalist.org/observations/418872488"
+     }
+    ]
+   },
+   {
+    "id": "m09a",
+    "start": 42.313,
+    "end": 46.249,
+    "narration": "下のオスもたいない時計で朝には気付いているのに、おやぶんが鳴くまで待つのです。",
+    "subtitle": "下のオスも体内時計で朝には気付いているのに、親分が鳴くまで待つのです。",
+    "kana": "_シタノ'/オス'モ/タイナイト'ケエデ/ア'サニワ/キズ'イテ/イル'ノニ、オヤブンガ'/ナクマ'デ/マ'ツ/ノデ'_ス",
+    "purpose": "短所5",
+    "references": [
+     "order"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "nwwait",
+      "start": 42.3,
+      "end": 45.2,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_239623",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.88,
+      "start": 45.2,
+      "end": 46.43333333333333,
+      "source": "https://pixabay.com/videos/id-239623/"
+     }
+    ]
+   },
+   {
+    "id": "m09b",
+    "start": 46.429,
+    "end": 49.778,
+    "narration": "夜明けより上司を優先とは、骨のずいまで、腰抜けです。",
+    "subtitle": "夜明けより上司を優先とは、骨の髄まで腰抜けです。",
+    "kana": "ヨアケ'ヨリ/ジョ'オシオ/ユウセントワ'、ホネ'ノ/ズ'イマデ、コシヌケデ'_ス",
+    "purpose": "悪口5",
+    "references": [
+     "order"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_71704",
+      "ss": 4,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 46.43333333333333,
+      "end": 48.266666666666666,
+      "source": "https://pixabay.com/videos/id-71704/"
+     },
+     {
+      "kind": "photo",
+      "asset": "nw_3",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.85,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "腰抜け",
+        "at": 0.3,
+        "x": 0.25,
+        "y": 0.25,
+        "size": 160
+       }
+      ],
+      "start": 48.266666666666666,
+      "end": 50.13333333333333,
+      "source": "https://www.inaturalist.org/observations/57984002"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 50.128,
+    "end": 54.469,
+    "narration": "しかもその声は、自分の耳の所で測ると最大で140デシベル超えでした。",
+    "subtitle": "しかもその声は、自分の耳の所で測ると最大で140デシベル超えでした。",
+    "kana": "_シカ'モ/ソノ'/コ'エワ、ジブンノ'/ミミ'ノ/トコロデ'/ハカ'ルト/サイダイデ'/ヒャク'/ヨンジュウデ'シベル/コエ'デ_シタ",
+    "purpose": "短所3",
+    "references": [
+     "ear"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_190144",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 50.13333333333333,
+      "end": 51.4,
+      "source": "https://pixabay.com/videos/id-190144/"
+     },
+     {
+      "kind": "gfx",
+      "name": "nwloud",
+      "at": 1.27,
+      "start": 51.4,
+      "end": 54.63333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 54.649,
+    "end": 58.009,
+    "narration": "順番は守れるのに音量は守れない。歩く近所迷惑です。",
+    "subtitle": "順番は守れるのに音量は守れない。歩く近所迷惑です。",
+    "kana": "ジュンバンワ'/マモレ'ルノニ/オンリョオワ'/マモレ'ナイ、アル'_ク/キ'ンジョ/メ'エワクデ_ス",
+    "purpose": "悪口3",
+    "references": [
+     "ear",
+     "order"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_45789",
+      "ss": 0,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 54.63333333333333,
+      "end": 56.5,
+      "source": "https://pixabay.com/videos/id-45789/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_81323",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.86,
+      "start": 56.5,
+      "end": 58.36666666666667,
+      "source": "https://pixabay.com/videos/id-81323/"
+     }
+    ]
+   },
+   {
+    "id": "m13a",
+    "start": 58.359,
+    "end": 62.455,
+    "narration": "しかも鳴いた本人の耳には守られる仕組みが付いています。自分に甘すぎます。",
+    "subtitle": "しかも鳴いた本人の耳には守られる仕組みが付いています。自分に甘すぎます。",
+    "kana": "_シカ'モ/ナイタ'/ホ'ンニンノ/ミミ'ニワ/マモ'ラレル/_シクミガ'/ツ'イテ/イマ'_ス、ジブンニ'/アマスギマ'_ス",
+    "purpose": "短所5",
+    "references": [
+     "ear"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_52771",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 58.36666666666667,
+      "end": 60.5,
+      "source": "https://pixabay.com/videos/id-52771/"
+     },
+     {
+      "kind": "photo",
+      "asset": "nw_76",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 2.14,
+      "start": 60.5,
+      "end": 62.63333333333333,
+      "source": "https://www.inaturalist.org/observations/296080640"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 62.635,
+    "end": 66.347,
+    "narration": "では偉いおやぶんがいなくなるとどうなるのか。実験で群れから外してみました。",
+    "subtitle": "では偉い親分がいなくなるとどうなるのか。実験で群れから外してみました。",
+    "kana": "デ'ワ/エラ'イ/オヤブンガ'/イナク'/ナ'ルト/ド'オ/ナ'ル/ノカ'、ジッケンデ'/ムレ'カラ/ハズ_シテ'/ミマ'_シタ",
+    "purpose": "短所4",
+    "references": [
+     "order"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_88028",
+      "ss": 12,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 62.63333333333333,
+      "end": 64.6,
+      "source": "https://pixabay.com/videos/id-88028/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_32471",
+      "ss": 12,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.95,
+      "start": 64.6,
+      "end": 66.53333333333333,
+      "source": "https://pixabay.com/videos/id-32471/"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 66.527,
+    "end": 67.818,
+    "narration": "にばんてがいちばんのり。",
+    "subtitle": "2番手が一番乗り。",
+    "kana": "ニ'/バンテガ'/イチバンノリ'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "order"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nw_142",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "2番手が一番乗り",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 215
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 66.53333333333333,
+      "end": 68.53333333333333,
+      "source": "https://www.inaturalist.org/observations/71327172"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 68.518,
+    "end": 73.99,
+    "narration": "ずっと待つ側だったのに、おやぶんが消えた途端、さいしょに鳴き始めました。忠誠心のかけらもないです。",
+    "subtitle": "ずっと待つ側だったのに、親分が消えた途端、最初に鳴き始めました。忠誠心のかけらもないです。",
+    "kana": "ズット'/マ'ツ/ガワダッタ'ノニ、オヤブンガ'/キエタ'/トタン'、サイショニ'/ナ_キハジメマ'_シタ、チュウセエシン'ノ/カケラモ'/ナ'イデ_ス",
+    "purpose": "悪口4",
+    "references": [
+     "order"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "nwheir",
+      "start": 68.53333333333333,
+      "end": 72.46666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_189279",
+      "ss": 27,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.96,
+      "start": 72.46666666666667,
+      "end": 74.33333333333333,
+      "source": "https://pixabay.com/videos/id-189279/"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 74.34,
+    "end": 78.233,
+    "narration": "1年300個も産む種類がいるのに、空を飛ぶ方は長続きしません。",
+    "subtitle": "1年300個も産む種類がいるのに、空を飛ぶ方は長続きしません。",
+    "kana": "イチ'ネン/サ'ンビャッコモ/ウム'/シュ'ルイガ/イル'ノニ、ソ'ラオ/トブ'/ホ'オワ/ナガツ'ズ_キ/シマセ'ン",
+    "purpose": "たたみかけ1",
+    "references": [
+     "egg",
+     "fly"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_118648",
+      "ss": 20,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 74.33333333333333,
+      "end": 75.76666666666667,
+      "source": "https://pixabay.com/videos/id-118648/"
+     },
+     {
+      "kind": "gfx",
+      "name": "nwjet",
+      "at": 1.43,
+      "start": 75.76666666666667,
+      "end": 78.43333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 78.433,
+    "end": 81.537,
+    "narration": "正確なたいない時計も、おやぶんの顔色には勝てません。",
+    "subtitle": "正確な体内時計も、親分の顔色には勝てません。",
+    "kana": "セエカクナ'/タイナイト'ケエモ、オヤブンノ'/カオイロニワ'/カテマセ'ン",
+    "purpose": "たたみかけ2",
+    "references": [
+     "clock",
+     "order"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_88448",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 78.43333333333334,
+      "end": 80.06666666666666,
+      "source": "https://pixabay.com/videos/id-88448/"
+     },
+     {
+      "kind": "photo",
+      "asset": "nw_87",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.65,
+      "start": 80.06666666666666,
+      "end": 81.73333333333333,
+      "source": "https://www.inaturalist.org/observations/42490355"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 81.737,
+    "end": 85.375,
+    "narration": "耳の安全装置が付いていても、近所の耳までは守ってくれません。",
+    "subtitle": "耳の安全装置が付いていても、近所の耳までは守ってくれません。",
+    "kana": "ミミ'ノ/アンゼン'/ソ'オチガ/ツ'イテ/イテモ'、キ'ンジョノ/ミミ'マデワ/マモ'ッテ/クレマセ'ン",
+    "purpose": "たたみかけ3",
+    "references": [
+     "ear"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_137606",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 81.73333333333333,
+      "end": 83.66666666666667,
+      "source": "https://pixabay.com/videos/id-137606/"
+     },
+     {
+      "kind": "photo",
+      "asset": "nw_49",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 1.92,
+      "start": 83.66666666666667,
+      "end": 85.56666666666666,
+      "source": "https://www.inaturalist.org/observations/352470930"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 85.575,
+    "end": 90.279,
+    "narration": "時間が分かっても先に鳴けず、羽があっても遠くへ飛べず。見かけ倒しのからだです。",
+    "subtitle": "時間が分かっても先に鳴けず、羽があっても遠くへ飛べず。見かけ倒しの体です。",
+    "kana": "ジカンガ'/ワカ'ッテモ/サキニ'/ナケ'ズ、ハネガ'/ア'ッテモ/トオクエ'/トベ'ズ、ミカケダオ'シノ/カラダデ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "order",
+     "fly"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_53019",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 85.56666666666666,
+      "end": 88.16666666666667,
+      "source": "https://pixabay.com/videos/id-53019/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_53072",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 2.58,
+      "start": 88.16666666666667,
+      "end": 90.73333333333333,
+      "source": "https://pixabay.com/videos/id-53072/"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 90.729,
+    "end": 96.723,
+    "narration": "それが、親分が鳴くまで黙り、消えれば2番手が真っ先に鳴く、トサカだけ立派な、腰ぎんちゃく、",
+    "subtitle": "それが、親分が鳴くまで黙り、消えれば2番手が真っ先に鳴く、トサカだけ立派な腰巾着、",
+    "kana": "ソレガ'、オ'ヤブンガ/ナクマ'デ/ダマ'リ、キエレ'バ/ニ'バンテガ/マッサ'キニ/ナク'、トサカダケ'/リッパナ'、コシギ'ンチャク",
+    "purpose": "締め",
+    "references": [
+     "order"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_113561",
+      "ss": 1,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 90.73333333333333,
+      "end": 92.9,
+      "source": "https://pixabay.com/videos/id-113561/"
+     },
+     {
+      "kind": "photo",
+      "asset": "nw_86",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.55,
+       0.4
+      ],
+      "at": 2.17,
+      "start": 92.9,
+      "end": 95.06666666666666,
+      "source": "https://www.inaturalist.org/observations/42490355"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_81323",
+      "ss": 12,
+      "zoom": [
+       1.08,
+       1.123
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 4.35,
+      "start": 95.06666666666666,
+      "end": 97.13333333333334,
+      "source": "https://pixabay.com/videos/id-81323/"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 97.123,
+    "end": 97.987,
+    "narration": "ニワトリです。",
+    "subtitle": "ニワトリです。",
+    "kana": "ニワトリデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nw_16",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ニワトリです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 230
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 97.13333333333334,
+      "end": 99.4,
+      "source": "https://www.inaturalist.org/observations/201736649"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 36.07,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.317,
+    "narration": "ニワトリが簡単に、固まりすぎる。",
+    "subtitle": "ニワトリが簡単に固まりすぎる。",
+    "kana": "ニワトリガ'/カンタンニ'、カタマリスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nw_14",
+      "zoom": [
+       1.25,
+       1.33
+      ],
+      "focus": [
+       0.57,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ニワトリが簡単に",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "固まりすぎる",
+        "x": 0.5,
+        "y": 0.83,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.2333333333333334,
+      "source": "https://www.inaturalist.org/observations/183288995"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.217,
+    "end": 6.833,
+    "narration": "このせわしない生き物はニワトリと言い、いつも首を振って歩き回ります。",
+    "subtitle": "このせわしない生き物はニワトリと言い、いつも首を振って歩き回ります。",
+    "kana": "コノ'/セワ'/シナイ'/イキ'モノワ/ニワトリト'/イイ'、イ'ツモ/クビオ'/フッテ'/アルキマワリマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "hyp"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_66635",
+      "ss": 2,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 3.2333333333333334,
+      "end": 5.133333333333334,
+      "source": "https://pixabay.com/videos/id-66635/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_88028",
+      "ss": 5,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 1.9,
+      "start": 5.133333333333334,
+      "end": 7.0,
+      "source": "https://pixabay.com/videos/id-88028/"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.013,
+    "end": 11.109,
+    "narration": "ところが、頭を地面に押さえて線をいっぽん引くと、とんでもない事になります。",
+    "subtitle": "ところが、頭を地面に押さえて線を1本引くと、とんでもない事になります。",
+    "kana": "トコロ'ガ、アタマ'オ/ジ'メンニ/オサ'エテ/セ'ンオ/イッ'/ポ'ン/_ヒクト'、トンデモナイ'/コト'ニ/ナリマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "hyp"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_205365",
+      "ss": 0,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 7.0,
+      "end": 8.566666666666666,
+      "source": "https://pixabay.com/videos/id-205365/"
+     },
+     {
+      "kind": "gfx",
+      "name": "nwline",
+      "at": 1.57,
+      "start": 8.566666666666666,
+      "end": 11.5,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 11.509,
+    "end": 13.088,
+    "narration": "線いっぽんで動かなくなる。",
+    "subtitle": "線1本で動かなくなる。",
+    "kana": "センイ'ッポンデ/ウゴカ'ナク/ナ'ル",
+    "purpose": "特大テロップ",
+    "references": [
+     "hyp"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nw_144",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "線1本で動かなくなる",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 112
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 11.5,
+      "end": 13.8,
+      "source": "https://www.inaturalist.org/observations/145398182"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 13.788,
+    "end": 18.204,
+    "narration": "くちばしの先からまっすぐ線を引くと、長いと30分ほども固まったままになります。",
+    "subtitle": "くちばしの先からまっすぐ線を引くと、長いと30分ほども固まったままになります。",
+    "kana": "_クチバシノ'/サ_キカラ'/マッス'グ/セ'ンオ/_ヒクト'、ナガ'イト/サンジュップンホドモ'/カタマッタ'/ママ'ニ/ナリマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "hyp"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "nwclock",
+      "start": 13.8,
+      "end": 17.1,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_71703",
+      "ss": 3,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 3.31,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "注意：まねしないでください",
+        "size": 40,
+        "x": 0.34,
+        "y": 0.185
+       }
+      ],
+      "start": 17.1,
+      "end": 18.4,
+      "source": "https://pixabay.com/videos/id-71703/"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 18.384,
+    "end": 23.493,
+    "narration": "1646年の本にも載っていて、よんひゃくねん近くも同じ技で止められ続けています。",
+    "subtitle": "1646年の本にも載っていて、400年近くも同じ技で止められ続けています。",
+    "kana": "セ'ン/ロッピャク'/ヨ'ンジュウ/ロク'ネンノ/ホ'ンニモ/ノッテ'/イテ'、ヨ'ン/ヒャク'ネン/チ'カクモ/オナジ'/ワザ'デ/トメラレツズケテ'/イマ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "hyp"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_71704",
+      "ss": 5,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 18.4,
+      "end": 19.733333333333334,
+      "source": "https://pixabay.com/videos/id-71704/"
+     },
+     {
+      "kind": "gfx",
+      "name": "nwbook",
+      "at": 1.35,
+      "start": 19.733333333333334,
+      "end": 23.8,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 23.793,
+    "end": 28.593,
+    "narration": "実は恐怖で固まる反応とされ、線を引かなくても、押さえただけで固まる事があります。",
+    "subtitle": "実は恐怖で固まる反応とされ、線を引かなくても、押さえただけで固まる事があります。",
+    "kana": "ジツ'ワ/キョ'オフデ/カタマル'/ハンノオト'/サレ'、セ'ンオ/_ヒカナ_クテモ'、オサ'エタダケデ/カタマル'/コト'ガ/アリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "hyp"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "nwhold",
+      "start": 23.8,
+      "end": 27.366666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_239623",
+      "ss": 20,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.57,
+      "start": 27.366666666666667,
+      "end": 28.9,
+      "source": "https://pixabay.com/videos/id-239623/"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 28.893,
+    "end": 33.704,
+    "narration": "それが、あれだけ動き回るのに、押さえられたら急に止まる、電池切れの置物、",
+    "subtitle": "それが、あれだけ動き回るのに、押さえられたら急に止まる、電池切れの置物、",
+    "kana": "ソレガ'、アレダケ'/ウゴキマワ'ルノニ、オサ'エラレタラ/キュウニ'/トマル'、デンチ'キレノ/オキモノ'",
+    "purpose": "締め",
+    "references": [
+     "hyp"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_113561",
+      "ss": 2,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 28.9,
+      "end": 31.466666666666665,
+      "source": "https://pixabay.com/videos/id-113561/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_157263",
+      "ss": 3,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.56,
+      "start": 31.466666666666665,
+      "end": 34.0,
+      "source": "https://pixabay.com/videos/id-157263/"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 34.004,
+    "end": 34.868,
+    "narration": "ニワトリです。",
+    "subtitle": "ニワトリです。",
+    "kana": "ニワトリデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "nw_14",
+      "zoom": [
+       1.28,
+       1.38
+      ],
+      "focus": [
+       0.57,
+       0.35
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ニワトリです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 180
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 34.0,
+      "end": 36.06666666666667,
+      "source": "https://www.inaturalist.org/observations/183288995"
+     }
+    ]
+   }
+  ]
+ }
+}

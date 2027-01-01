@@ -1,0 +1,100 @@
+{
+ "pid": "044_chicken",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "044_chicken-main",
+   "type": "regularVideo",
+   "title": "ニワトリの上下関係が厳しすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/044_chicken/main.mp4",
+    "bytes": 42523538,
+    "sha256": "997b4bf2a42068dd13567fcc7e046d6de3a3bb9ece6a59c1b2f9318cd2659c0b"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/044_chicken/thumbnail_01.png",
+    "bytes": 1020795,
+    "sha256": "4cf0385b8d096c22832a6a8f95cebe47747b8dafb63e4b850a7302e802161253"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/044_chicken/description.txt",
+   "description": "正確な体内時計と、自分の声から耳を守る仕組みまで持つニワトリ。\nところが朝に鳴く順番は偉い順で、下っ端は先に鳴けません。親分を群れから外すと、今度は2番手が最初に鳴きました。\n\n※鳴く順番は名古屋大学の、数羽の群れでの実験です。音の大きさは、鳴いた本人の耳元で測った最大の値です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ニワトリ #鳥 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ニワトリ",
+    "鳥",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "044_chicken-shorts",
+   "type": "short",
+   "title": "ニワトリが簡単に固まりすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/044_chicken/shorts.mp4",
+    "bytes": 13061998,
+    "sha256": "5d78a28b5329967eefc5a25705ca3a286c13eed7e39d883e5ca109c120c7c011"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/044_chicken/description_shorts.txt",
+   "description": "頭を地面に押さえて線を引くと固まる、1646年の本にも載った有名な現象です。正体は恐怖で固まる反応なので、ニワトリのために試さないでください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ニワトリ #鳥 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ニワトリ",
+    "鳥",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "044_chicken-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/044_chicken/shorts.mp4",
+    "bytes": 13061998,
+    "sha256": "5d78a28b5329967eefc5a25705ca3a286c13eed7e39d883e5ca109c120c7c011"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/044_chicken/cover_shorts.png",
+    "bytes": 3007146,
+    "sha256": "a594a62aa478d75801ff144a169af0a89b57b4d2d4f7b39702ed293de70ce29c"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/044_chicken/caption_sns.txt",
+   "caption": "ニワトリが簡単に固まりすぎる\n\n頭を地面に押さえて線を引くと固まる、1646年の本にも載った有名な現象です。正体は恐怖で固まる反応なので、ニワトリのために試さないでください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ニワトリ #鳥 #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "044_chicken-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/044_chicken/shorts.mp4",
+    "bytes": 13061998,
+    "sha256": "5d78a28b5329967eefc5a25705ca3a286c13eed7e39d883e5ca109c120c7c011"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/044_chicken/cover_shorts.png",
+    "bytes": 3007146,
+    "sha256": "a594a62aa478d75801ff144a169af0a89b57b4d2d4f7b39702ed293de70ce29c"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/044_chicken/caption_sns.txt",
+   "caption": "ニワトリが簡単に固まりすぎる\n\n頭を地面に押さえて線を引くと固まる、1646年の本にも載った有名な現象です。正体は恐怖で固まる反応なので、ニワトリのために試さないでください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ニワトリ #鳥 #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}
