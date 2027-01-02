@@ -1,5 +1,5 @@
 """ショット単位でレンダリング(キャッシュ・再開可)→連結→字幕焼き込み→音声合成"""
-import json, inspect, hashlib, subprocess, shutil, os
+import json, inspect, hashlib, subprocess, shutil, os, sys
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -112,8 +112,9 @@ def render(pid,kind):
     hd=load(proj(pid)/"meta.json").get("gfx_head")  # 図解の見出し
     for s in S:
         for c in [x for x in s.get("overlay",[]) if x["type"]=="card"]:  # 誘導カードは本編のサムネと同じ絵
-            from . import thumbs
-            f=wk/"card.png"; thumbs.cover(cens(load(proj(pid)/"meta.json"))["cover"],f) if not c.get("src") else None; c.update(src=str(f),sha=hashlib.sha1(f.read_bytes()).hexdigest()[:10])
+            f=wk/"card.png"  # 別プロセスで作る(ここで cv2 を使うと、後の並列書き出しが固まる)
+            if not c.get("src"): sh(sys.executable,"-c","import sys;from factory import thumbs;from factory.common import *;thumbs.cover(cens(load(proj(sys.argv[1])/'meta.json'))['cover'],sys.argv[2])",pid,f)
+            c.update(src=str(f),sha=hashlib.sha1(f.read_bytes()).hexdigest()[:10])
         spec={k:v for k,v in s.items() if k not in("f0","start","end","t0","line","at")}; cred=None
         if s["kind"]=="gfx":
             if hd: s["opt"]={**(s.get("opt") or {}),"head":hd}
@@ -130,7 +131,7 @@ def render(pid,kind):
     sh("ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",lst,"-i",mixp,"-vf",f"ass={assp}:fontsdir={FONTS}","-c:v","libx264","-preset","medium","-crf","22","-maxrate","8M","-bufsize","16M","-pix_fmt","yuv420p","-r",FPS,"-c:a","aac","-b:a","192k","-t",f"{total:.3f}","-movflags","+faststart",wk/f"{name}.part.mp4")
     os.replace(wk/f"{name}.part.mp4",o/f"{name}.mp4")
     if kind=="shorts" and L[-1]["purpose"]=="誘導":  # Instagram・TikTok用は、YouTubeへの誘導の前で終える
-        e=L[-1]["start"]-.06; sh("ffmpeg","-y","-loglevel","error","-i",o/"shorts.mp4","-t",f"{e:.3f}","-af",f"afade=t=out:st={e-.3:.3f}:d=.3","-c:v","libx264","-preset","medium","-crf","20","-maxrate","8M","-bufsize","16M","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-movflags","+faststart",o/"shorts_sns.mp4")
+        e=L[-1]["start"]-.06; sh("ffmpeg","-y","-loglevel","error","-i",o/"shorts.mp4","-t",f"{e:.3f}","-af",f"afade=t=out:st={e-.3:.3f}:d=0.3","-c:v","libx264","-preset","medium","-crf","20","-maxrate","8M","-bufsize","16M","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-movflags","+faststart",o/"shorts_sns.mp4")
     scenes=[]
     for l in L:
         ss=[s for s in S if s["line"]==l["id"]]
