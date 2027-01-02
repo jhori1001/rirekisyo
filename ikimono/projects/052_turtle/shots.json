@@ -1,0 +1,953 @@
+{
+ "main": {
+  "m01": [
+   {
+    "kind": "photo",
+    "asset": "km_1032",
+    "zoom": [
+     1.05,
+     1.12
+    ],
+    "focus": [
+     0.4,
+     0.42
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "カメの",
+      "x": 0.5,
+      "y": 0.72,
+      "size": 150,
+      "grad": [
+       "#FF3A2E",
+       "#B00010",
+       "#3A0004"
+      ],
+      "glow": "#000000"
+     },
+     {
+      "type": "impact",
+      "text": "口とケツが逆すぎる",
+      "x": 0.5,
+      "y": 0.89,
+      "size": 185,
+      "grad": [
+       "#FF3A2E",
+       "#B00010",
+       "#3A0004"
+      ],
+      "glow": "#000000"
+     }
+    ]
+   }
+  ],
+  "m02": [
+   {
+    "kind": "video",
+    "asset": "gv_359041",
+    "ss": 28,
+    "zoom": [
+     1.03,
+     1.071
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "km_1024",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 2.31
+   }
+  ],
+  "m03": [
+   {
+    "kind": "gfx",
+    "name": "tuxray"
+   },
+   {
+    "kind": "video",
+    "asset": "gv_165177",
+    "ss": 6,
+    "zoom": [
+     1.05,
+     1.092
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "at": 2.79
+   }
+  ],
+  "m04": [
+   {
+    "kind": "photo",
+    "asset": "km_1028",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     0.6,
+     0.45
+    ],
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "写真：別のゾウガメ",
+      "x": 0.14,
+      "y": 0.075
+     }
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "tuold",
+    "at": 1.55
+   }
+  ],
+  "m05": [
+   {
+    "kind": "video",
+    "asset": "gv_120388",
+    "ss": 1,
+    "zoom": [
+     1.03,
+     1.071
+    ],
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "tuice",
+    "at": 1.53
+   }
+  ],
+  "m06": [
+   {
+    "kind": "video",
+    "asset": "gv_134454",
+    "ss": 2,
+    "zoom": [
+     1.03,
+     1.071
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   {
+    "kind": "video",
+    "asset": "gv_296065",
+    "ss": 3,
+    "zoom": [
+     1.05,
+     1.092
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "at": 2.22
+   }
+  ],
+  "m07": [
+   {
+    "kind": "gfx",
+    "name": "tuass",
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "ケツで呼吸する",
+      "x": 0.5,
+      "y": 0.78,
+      "size": 220
+     }
+    ]
+   }
+  ],
+  "m08": [
+   {
+    "kind": "gfx",
+    "name": "tubutt"
+   }
+  ],
+  "m09": [
+   {
+    "kind": "gfx",
+    "name": "tuseven"
+   },
+   {
+    "kind": "gfx",
+    "name": "tunose",
+    "at": 4.01
+   }
+  ],
+  "m09a": [
+   {
+    "kind": "video",
+    "asset": "gv_9220",
+    "ss": 10,
+    "zoom": [
+     1.05,
+     1.092
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "映像：別の種類のカメ",
+      "size": 40,
+      "x": 0.146,
+      "y": 0.075
+     }
+    ]
+   },
+   {
+    "kind": "video",
+    "asset": "gv_372983",
+    "ss": 1,
+    "zoom": [
+     1.05,
+     1.092
+    ],
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "at": 1.76,
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "映像：別の種類のカメ",
+      "size": 40,
+      "x": 0.146,
+      "y": 0.075
+     }
+    ]
+   }
+  ],
+  "m09b": [
+   {
+    "kind": "gfx",
+    "name": "tuexit"
+   },
+   {
+    "kind": "photo",
+    "asset": "km_725",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "at": 3.58,
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "写真：別の種類のカメ",
+      "size": 40,
+      "x": 0.146,
+      "y": 0.075
+     }
+    ]
+   }
+  ],
+  "m14": [
+   {
+    "kind": "photo",
+    "asset": "km_529",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.35,
+     0.4
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "km_477",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.6,
+     0.45
+    ],
+    "at": 2.38
+   }
+  ],
+  "m15": [
+   {
+    "kind": "photo",
+    "asset": "km_447",
+    "zoom": [
+     1.05,
+     1.15
+    ],
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "オシッコの成分が口から出る",
+      "x": 0.5,
+      "y": 0.78,
+      "size": 135
+     }
+    ],
+    "vignette": 1.4,
+    "shake": 1
+   }
+  ],
+  "m15b": [
+   {
+    "kind": "photo",
+    "asset": "km_497",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.6,
+     0.45
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "tukidney",
+    "at": 1.77
+   },
+   {
+    "kind": "photo",
+    "asset": "km_500",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 4.94
+   }
+  ],
+  "m12": [
+   {
+    "kind": "gfx",
+    "name": "turinse"
+   },
+   {
+    "kind": "photo",
+    "asset": "km_525",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "at": 3.63
+   }
+  ],
+  "m13": [
+   {
+    "kind": "gfx",
+    "name": "tupuddle"
+   },
+   {
+    "kind": "photo",
+    "asset": "km_512",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 2.92
+   }
+  ],
+  "m16": [
+   {
+    "kind": "video",
+    "asset": "gv_263108",
+    "ss": 5,
+    "zoom": [
+     1.05,
+     1.092
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "映像：別の種類のカメ",
+      "size": 40,
+      "x": 0.146,
+      "y": 0.075
+     }
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "km_689",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 2.36,
+    "overlay": [
+     {
+      "type": "tag",
+      "text": "写真：別の種類のカメ",
+      "size": 40,
+      "x": 0.146,
+      "y": 0.075
+     }
+    ]
+   }
+  ],
+  "m17": [
+   {
+    "kind": "video",
+    "asset": "gv_120388",
+    "ss": 5,
+    "zoom": [
+     1.03,
+     1.071
+    ],
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "tulock",
+    "at": 2.39
+   }
+  ],
+  "m18": [
+   {
+    "kind": "photo",
+    "asset": "km_1048",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "km_708",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "at": 2.49
+   }
+  ],
+  "m19": [
+   {
+    "kind": "gfx",
+    "name": "tuflip"
+   },
+   {
+    "kind": "photo",
+    "asset": "km_1027",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.6,
+     0.45
+    ],
+    "at": 4.28
+   }
+  ],
+  "m20": [
+   {
+    "kind": "gfx",
+    "name": "tuduo"
+   },
+   {
+    "kind": "photo",
+    "asset": "km_529",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.3,
+     0.35
+    ],
+    "at": 3.51
+   },
+   {
+    "kind": "photo",
+    "asset": "km_1078",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "at": 5.34
+   }
+  ],
+  "m21": [
+   {
+    "kind": "photo",
+    "asset": "km_1032",
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "focus": [
+     0.4,
+     0.42
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "カメです",
+      "x": 0.5,
+      "y": 0.78,
+      "size": 260
+     }
+    ],
+    "vignette": 1.4,
+    "shake": 1
+   }
+  ]
+ },
+ "shorts": {
+  "s01": [
+   {
+    "kind": "photo",
+    "asset": "km_5",
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "focus": [
+     0.7,
+     0.45
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "ウミガメの",
+      "x": 0.5,
+      "y": 0.63,
+      "size": 150,
+      "grad": [
+       "#FF3A2E",
+       "#B00010",
+       "#3A0004"
+      ],
+      "glow": "#000000"
+     },
+     {
+      "type": "impact",
+      "text": "性別の決まり方が",
+      "x": 0.5,
+      "y": 0.72,
+      "size": 106,
+      "grad": [
+       "#FF3A2E",
+       "#B00010",
+       "#3A0004"
+      ],
+      "glow": "#000000"
+     },
+     {
+      "type": "impact",
+      "text": "雑すぎる",
+      "x": 0.5,
+      "y": 0.82,
+      "size": 190,
+      "grad": [
+       "#FF3A2E",
+       "#B00010",
+       "#3A0004"
+      ],
+      "glow": "#000000"
+     }
+    ]
+   }
+  ],
+  "s02": [
+   {
+    "kind": "photo",
+    "asset": "km_48",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.6,
+     0.5
+    ]
+   },
+   {
+    "kind": "video",
+    "asset": "gv_273304",
+    "ss": 3,
+    "zoom": [
+     1.02,
+     1.061
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 2.12
+   }
+  ],
+  "s03": [
+   {
+    "kind": "gfx",
+    "name": "tubury"
+   },
+   {
+    "kind": "photo",
+    "asset": "km_56",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 2.76
+   }
+  ],
+  "s04": [
+   {
+    "kind": "photo",
+    "asset": "km_48",
+    "zoom": [
+     1.1,
+     1.18
+    ],
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "砂の温度で性別が決まる",
+      "x": 0.5,
+      "y": 0.76,
+      "size": 94
+     }
+    ],
+    "vignette": 1.2,
+    "shake": 1
+   }
+  ],
+  "s05": [
+   {
+    "kind": "gfx",
+    "name": "tutemp"
+   },
+   {
+    "kind": "photo",
+    "asset": "km_28",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 3.23
+   }
+  ],
+  "s06": [
+   {
+    "kind": "video",
+    "asset": "gv_243732",
+    "ss": 2,
+    "zoom": [
+     1.05,
+     1.092
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "kind": "video",
+    "asset": "gv_131645",
+    "ss": 4,
+    "zoom": [
+     1.02,
+     1.061
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 2.06
+   }
+  ],
+  "s07": [
+   {
+    "kind": "video",
+    "asset": "gv_244754",
+    "ss": 8,
+    "zoom": [
+     1.15,
+     1.196
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "tunine",
+    "at": 2.0
+   },
+   {
+    "kind": "photo",
+    "asset": "km_56",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 5.28
+   }
+  ],
+  "s08": [
+   {
+    "kind": "photo",
+    "asset": "km_56",
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "kind": "video",
+    "asset": "gv_244755",
+    "ss": 8,
+    "zoom": [
+     1.1,
+     1.144
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 1.61
+   },
+   {
+    "kind": "photo",
+    "asset": "km_45",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "at": 3.18
+   }
+  ],
+  "s09": [
+   {
+    "kind": "photo",
+    "asset": "km_5",
+    "zoom": [
+     1.05,
+     1.15
+    ],
+    "focus": [
+     0.7,
+     0.45
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "ウミガメです",
+      "x": 0.5,
+      "y": 0.76,
+      "size": 170
+     }
+    ],
+    "vignette": 1.2,
+    "shake": 1
+   }
+  ],
+  "s10": [
+   {
+    "kind": "photo",
+    "asset": "km_1032",
+    "zoom": [
+     1.15,
+     1.25
+    ],
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "dark": 0.45,
+    "overlay": [
+     {
+      "type": "card",
+      "w": 800,
+      "y": 0.37,
+      "at": 0
+     },
+     {
+      "type": "impact",
+      "text": "もっと知りたい方は",
+      "x": 0.5,
+      "y": 0.165,
+      "size": 150,
+      "at": 0.1
+     },
+     {
+      "type": "impact",
+      "text": "こちら",
+      "x": 0.5,
+      "y": 0.59,
+      "size": 170,
+      "at": 0.4
+     },
+     {
+      "type": "impact",
+      "text": "▼",
+      "x": 0.3,
+      "y": 0.785,
+      "size": 130,
+      "color": "#FFD91A",
+      "at": 0.5,
+      "until": 0.84
+     },
+     {
+      "type": "impact",
+      "text": "▼",
+      "x": 0.3,
+      "y": 0.785,
+      "size": 130,
+      "color": "#FFD91A",
+      "at": 1.0,
+      "until": 1.34
+     },
+     {
+      "type": "impact",
+      "text": "▼",
+      "x": 0.3,
+      "y": 0.785,
+      "size": 130,
+      "color": "#FFD91A",
+      "at": 1.5,
+      "until": 1.84
+     },
+     {
+      "type": "impact",
+      "text": "▼",
+      "x": 0.3,
+      "y": 0.785,
+      "size": 130,
+      "color": "#FFD91A",
+      "at": 2.0,
+      "until": 2.34
+     },
+     {
+      "type": "impact",
+      "text": "▼",
+      "x": 0.3,
+      "y": 0.785,
+      "size": 130,
+      "color": "#FFD91A",
+      "at": 2.5,
+      "until": 2.84
+     },
+     {
+      "type": "impact",
+      "text": "▼",
+      "x": 0.3,
+      "y": 0.785,
+      "size": 130,
+      "color": "#FFD91A",
+      "at": 3.0,
+      "until": 3.34
+     },
+     {
+      "type": "impact",
+      "text": "▼",
+      "x": 0.3,
+      "y": 0.785,
+      "size": 130,
+      "color": "#FFD91A",
+      "at": 3.5,
+      "until": 3.84
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "teeth": {
+  "title": "8 Facts to Celebrate International Beaver Day",
+  "url": "https://nationalzoo.si.edu/animals/news/8-facts-celebrate-international-beaver-day",
+  "publisher": "Smithsonian's National Zoo",
+  "facts": [
+   "ビーバーの歯は鉄分を含みオレンジ色で、一生伸び続ける",
+   "北米最大のネズミの仲間"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "zoo": {
+  "title": "8 Facts to Celebrate International Beaver Day",
+  "url": "https://nationalzoo.si.edu/animals/news/8-facts-celebrate-international-beaver-day",
+  "publisher": "Smithsonian's National Zoo",
+  "facts": [
+   "透明なまぶたで水中でも見える",
+   "6〜8分ほど潜っていられる"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "dam": {
+  "title": "World's largest beaver dam",
+  "url": "https://parks.canada.ca/pn-np/nt/woodbuffalo/nature/beaver_gallery",
+  "publisher": "Parks Canada",
+  "facts": [
+   "カナダのウッドバッファロー国立公園に世界最大とされるビーバーのダムがある",
+   "長さは公園の資料で約800m、ギネス世界記録では850m"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sound": {
+  "title": "The Sound of Running Water Puts Beavers in the Mood to Build",
+  "url": "https://www.mentalfloss.com/animals/sound-running-water-puts-beavers-mood-build",
+  "publisher": "Mental Floss / Wilsson",
+  "facts": [
+   "スウェーデンの研究者ウィルソンの実験で、流れる水の音を流すスピーカーを枝や泥で覆った",
+   "静かに水が漏れる管より、音のするスピーカーの方を選んだ"
+  ],
+  "confidence": "medium",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "net": {
+  "title": "Beavers shut down internet in Tumbler Ridge, British Columbia",
+  "url": "https://cbsnews.com/news/beavers-shut-down-internet-tumbler-ridge-british-columbia-canada-chewing-stealing-cables-dam",
+  "publisher": "CBS News (2021)",
+  "facts": [
+   "2021年4月、ビーバーが通信ケーブルをかじり約900件のネットが止まった",
+   "作業用の目印テープがダムから見つかった"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "trap": {
+  "title": "Beaver trapped by felled tree",
+  "url": "https://openarchive.usn.no/usn-xmlui/handle/11250/2438071",
+  "publisher": "University of South-Eastern Norway / NWF",
+  "facts": [
+   "ノルウェーで、自分で倒した木に尾を挟まれたビーバーの例が報告された",
+   "倒した木による事故はまれ"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "cast": {
+  "title": "Beaver Butts Emit Goo Used for Vanilla Flavoring",
+  "url": "https://www.nationalgeographic.com/animals/article/beavers-vanilla-food-castoreum",
+  "publisher": "National Geographic",
+  "facts": [
+   "尾の付け根近くの袋から出るカストリウムはバニラのような匂いがし、尿と混ぜて縄張りの印に使う",
+   "過去に食品の香り付けに使われたが、今はほとんど使われない"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

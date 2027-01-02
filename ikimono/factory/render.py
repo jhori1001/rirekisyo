@@ -36,7 +36,9 @@ def shots(pid,kind,L,total):
 SAFE=(108,972)  # 縦動画で文字を置く範囲。縦長のスマホのTikTokは左右を約9%ずつ切って表示する
 def ov_img(o,W,H):
     """overlay: stamp(査定印) / tag(札) / big(大文字ツッコミ)"""
-    k=o["type"]; tx=o["text"]
+    k=o["type"]; tx=o.get("text","")
+    if k=="card":  # 本編のサムネを貼る(ショート最後の誘導)
+        im=Image.open(o["src"]).convert("RGB"); w=o["w"]; im=im.resize((w,round(w*im.height/im.width)),Image.LANCZOS); c=Image.new("RGBA",(im.width+24,im.height+24),"white"); c.paste(im,(12,12)); return np.array(c).astype(np.float32)
     if H>W and k!="tag":  # 安全範囲に入る大きさまで縮める
         z=o.get("size",{"stamp":150}.get(k,190)); F=D if k!="impact" else G; lim=SAFE[1]-SAFE[0]-z*(1.1 if k=="stamp" else .25)
         w=ImageFont.truetype(F,z).getlength(tx); o={**o,"size":int(z*min(1,lim/w))}
@@ -109,6 +111,9 @@ def render(pid,kind):
     gsrc=hashlib.sha1((ROOT/"factory/graphics.html").read_bytes()+(ROOT/"factory/scenes.js").read_bytes()).hexdigest()
     hd=load(proj(pid)/"meta.json").get("gfx_head")  # 図解の見出し
     for s in S:
+        for c in [x for x in s.get("overlay",[]) if x["type"]=="card"]:  # 誘導カードは本編のサムネと同じ絵
+            from . import thumbs
+            f=wk/"card.png"; thumbs.cover(cens(load(proj(pid)/"meta.json"))["cover"],f) if not c.get("src") else None; c.update(src=str(f),sha=hashlib.sha1(f.read_bytes()).hexdigest()[:10])
         spec={k:v for k,v in s.items() if k not in("f0","start","end","t0","line","at")}; cred=None
         if s["kind"]=="gfx":
             if hd: s["opt"]={**(s.get("opt") or {}),"head":hd}
@@ -124,6 +129,8 @@ def render(pid,kind):
     lst=wk/f"{name}.txt"; lst.write_text("".join(f"file '{p}'\n" for p in paths))
     sh("ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",lst,"-i",mixp,"-vf",f"ass={assp}:fontsdir={FONTS}","-c:v","libx264","-preset","medium","-crf","22","-maxrate","8M","-bufsize","16M","-pix_fmt","yuv420p","-r",FPS,"-c:a","aac","-b:a","192k","-t",f"{total:.3f}","-movflags","+faststart",wk/f"{name}.part.mp4")
     os.replace(wk/f"{name}.part.mp4",o/f"{name}.mp4")
+    if kind=="shorts" and L[-1]["purpose"]=="誘導":  # Instagram・TikTok用は、YouTubeへの誘導の前で終える
+        e=L[-1]["start"]-.06; sh("ffmpeg","-y","-loglevel","error","-i",o/"shorts.mp4","-t",f"{e:.3f}","-af",f"afade=t=out:st={e-.3:.3f}:d=.3","-c:v","libx264","-preset","medium","-crf","20","-maxrate","8M","-bufsize","16M","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-movflags","+faststart",o/"shorts_sns.mp4")
     scenes=[]
     for l in L:
         ss=[s for s in S if s["line"]==l["id"]]

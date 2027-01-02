@@ -1,0 +1,97 @@
+{
+ "law": {
+  "title": "アライグマ防除の手引き",
+  "url": "https://www.env.go.jp/nature/intro/3control/files/araiguma_tebiki_kansei.pdf",
+  "publisher": "環境省",
+  "facts": [
+   "北米原産で、日本では特定外来生物に指定されている",
+   "前足が器用で木登りもうまい"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "attic": {
+  "title": "アライグマ防除の手引き",
+  "url": "https://www.env.go.jp/nature/intro/3control/files/araiguma_tebiki_kansei.pdf",
+  "publisher": "環境省",
+  "facts": [
+   "家屋の屋根裏に侵入する事がある",
+   "東京都などの資料では、屋根裏や壁の隙間で子育てをする事もある"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "paw": {
+  "title": "Somatic sensory representation in the cerebral cortex of the racoon",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/13649944/",
+  "publisher": "Welker & Seidenstein (1959) J. Comp. Neurol.",
+  "facts": [
+   "体の感覚を受け持つ脳の領域のうち、半分以上が前足に使われている"
+  ],
+  "confidence": "medium",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "box": {
+  "title": "Raccoons solve puzzles for the fun of it, new study finds",
+  "url": "https://news.ubc.ca/2026/03/raccoons-solve-puzzles-for-the-fun-of-it-new-study-finds/",
+  "publisher": "University of British Columbia (2026)",
+  "facts": [
+   "飼育下のアライグマが、鍵やつまみが付いた9つの入口のある箱で、マシュマロを食べた後も別の入口を開け続けた"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "wash": {
+  "title": "Why do raccoons wash their food?",
+  "url": "https://animals.howstuffworks.com/mammals/raccoons-wash-food.htm",
+  "publisher": "HowStuffWorks",
+  "facts": [
+   "食べ物を洗って見える行動は汚れ落としではなく、前足を濡らして感覚を高め、物を確かめるためとされる"
+  ],
+  "confidence": "medium",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "melon": {
+  "title": "野生動物の痕跡 スイカ",
+  "url": "https://www.naro.go.jp/org/nilgs/choju/sign/pdf/watermelon.pdf",
+  "publisher": "農研機構",
+  "facts": [
+   "アライグマはスイカに直径5〜6cmほどの穴を開け、中身をくり抜いて食べる"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "loss": {
+  "title": "全国の野生鳥獣による農作物被害状況(令和4年度)",
+  "url": "https://www.maff.go.jp/j/seisan/tyozyu/higai/hogai_zyoukyou/h_zyokyo2/r4_higai.html",
+  "publisher": "農林水産省",
+  "facts": [
+   "令和4年度のアライグマによる農作物被害額は約5億円"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "booze": {
+  "title": "Drunken raccoon found passed out on liquor store bathroom floor",
+  "url": "https://www.cbsnews.com/news/drunken-raccoon-virginia-liquor-store-bathroom-floor",
+  "publisher": "CBS News (2025)",
+  "facts": [
+   "2025年11月末、米バージニア州アシュランドの休業中の酒屋にアライグマが天井から侵入し、酒の瓶を割って飲み、トイレの床で寝ていた",
+   "担当職員がAP通信に、天井板の一枚から落ちてきたと説明",
+   "けがはなく、酔いがさめた後に野に返された"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "toilet": {
+  "title": "Raccoon roundworm: causes and how it spreads",
+  "url": "https://www.cdc.gov/baylisascaris/causes/",
+  "publisher": "CDC(米国疾病対策センター)",
+  "facts": [
+   "アライグマは共同のため糞場を作り、木の根元や岩の上、屋根裏やデッキなどを使う",
+   "フンに回虫の卵が混ざる事があり、人に感染すると危険"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

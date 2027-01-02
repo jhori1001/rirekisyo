@@ -23,6 +23,9 @@ def run(pid):
         cnt=Counter(x["asset"] for v in spec[k].values() for x in v if "asset" in x); ck(f"{k}: 同じ素材は3回まで",not cnt or max(cnt.values())<=3,cnt.most_common(3))
     if pid[:3]>="013":  # 文字だけの図解は禁止(2026-12-30 チャンネル主の指定)。それより前の作品は対象外
         cd=[x["name"] for k in spec for v in spec[k].values() for x in v if x.get("kind")=="gfx" and x.get("name") in("num","flow","pie","hbar","vs")]; ck("文字だけの図解なし(動物が動く専用アニメ)",not cd,cd)
+    if pid[:3]>="048":  # ショートの最後は本編への誘導(2027-01-02 チャンネル主の指定)
+        e=sc["shorts"][-1]; cu=scenes["shorts"]["scenes"][-1]["start"]; ck("ショートの最後に本編への誘導",e["purpose"]=="誘導" and "こちら" in e["text"] and any(x["type"]=="card" for s in spec["shorts"][e["id"]] for x in s.get("overlay",[])),e["text"])
+        q=probe(o/"shorts_sns.mp4"); ck("Instagram・TikTok用は誘導の前で終わる",cu-.3<=q["dur"]<=cu+.05 and abs(q["vd"]-q["ad"])<.1,(cu,q["dur"]))
     tx=json.dumps([sc,spec,mt],ensure_ascii=False); ng=[w for w in CFG.get("ng_words",[]) if w in tx]; ck("使わない言葉が入っていない",not ng,ng)
     if mt.get("strict_words",True):
         for k in("main","shorts"):

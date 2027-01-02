@@ -12,8 +12,8 @@
 |---|---|---|---|
 |-main|YouTube(横長)|main.mp4|title / description|
 |-shorts|YouTubeショート(縦長)|shorts.mp4|title / description|
-|-instagram|Instagramリール(縦長)|shorts.mp4|caption|
-|-tiktok|TikTok(縦長)|shorts.mp4|caption|
+|-instagram|Instagramリール(縦長)|video.url の動画(048からは shorts_sns.mp4)|caption|
+|-tiktok|TikTok(縦長)|video.url の動画(048からは shorts_sns.mp4)|caption|
 
 ## 手順
 1. 投稿の直前に post.json を読み直す。**`ready` が `true` でなければ投稿しない。** `blockers` の内容をチャンネル主に伝えて終了する。
@@ -24,7 +24,7 @@
 6. YouTubeは `private` にして公開日時(publishAt)を設定する。`thumbnail` があれば設定する。子ども向けではない、を選ぶ。すでに上がっている動画は上げ直さず、日時だけ設定する。
 7. InstagramとTikTokも予約する。`cover` があれば表紙に設定する。予約できない投稿先は、今すぐ公開せず、原因とエラー文を伝える。
 8. 予約できたかを確かめ、動画・投稿先・日時の表で伝える。
-9. YouTubeショートの「関連動画」に同じ動物の本編を設定する(YouTube Studioの詳細画面。APIではできない)。操作できなければ、ショートのStudio URLと本編のタイトルの一覧を渡す。
+9. YouTubeショートの「関連動画」に同じ動物の本編(post.json の `related_video_id`)を必ず設定する。048からはショートの最後に「こちら」と下のリンクを指す場面があるので、設定しないと行き先がなくなる。本編が公開された後に設定し、ショートを開いてリンクが出るか確かめる(YouTube Studioの詳細画面。APIではできない)。操作できなければ、ショートのStudio URLと本編のタイトルの一覧を渡す。
 
 ## してはいけないこと
 - タイトル、説明文、キャプション(クレジットを含む)、動画を書き換える、省略する

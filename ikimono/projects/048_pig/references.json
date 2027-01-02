@@ -1,0 +1,86 @@
+{
+ "boar": {
+  "title": "Domestic pig",
+  "url": "https://en.wikipedia.org/wiki/Domestic_pig",
+  "publisher": "Wikipedia",
+  "facts": [
+   "ブタはイノシシを家畜化した動物"
+  ],
+  "confidence": "medium",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "smell": {
+  "title": "Analyses of pig genomes provide insight: the porcine olfactory receptor repertoire",
+  "url": "https://www.biomedcentral.com/1471-2164/13/584",
+  "publisher": "Nguyen ほか (2012) BMC Genomics",
+  "facts": [
+   "ブタの匂いの受容体遺伝子は1,301個、うち働くものは1,113個"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "game": {
+  "title": "Acquisition of a Joystick-Operated Video Task by Pigs",
+  "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.631755",
+  "publisher": "Croney & Boysen (2021) Frontiers in Psychology",
+  "facts": [
+   "米パデュー大学の研究者らが発表",
+   "4頭が鼻でジョイスティックを動かし、画面の的にカーソルを当てる課題を行った",
+   "壁が1枚の的では4頭とも偶然より高い成績だった"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "follow": {
+  "title": "Social tactics of pigs in a competitive foraging task: the 'informed forager' paradigm",
+  "url": "https://research-portal.st-andrews.ac.uk/en/publications/social-tactics-of-pigs-in-a-competitive-foraging-task-the-informe/",
+  "publisher": "Held ほか (2000) Animal Behaviour",
+  "facts": [
+   "8個のバケツの実験で、餌の場所を知らない重い方のブタが、知っている軽い方の後をついて行き餌を奪った"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "speed": {
+  "title": "Domestic pigs adjust their foraging behaviour to whom they are foraging with",
+  "url": "https://research-portal.st-andrews.ac.uk/en/publications/domestic-pigs-sus-scrofa-adjust-their-foraging-behaviour-to-whom-/",
+  "publisher": "Held ほか (2010) Animal Behaviour",
+  "facts": [
+   "横取りする相手がいる時、餌の場所を知るブタは餌へ向かう足を速めた"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "truffle": {
+  "title": "Truffle hog",
+  "url": "https://en.wikipedia.org/wiki/Truffle_hog",
+  "publisher": "Wikipedia",
+  "facts": [
+   "ブタは優れた嗅覚でトリュフ探しに使われてきたが、見つけたトリュフを食べてしまう",
+   "掘る時に土を荒らすため、イタリアでは1985年からトリュフ探しにブタを使う事が禁止された"
+  ],
+  "confidence": "medium",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mud": {
+  "title": "Pigs Evolved to Love Mud Wallowing",
+  "url": "https://www.livescience.com/13953-pigs-evolved-mud-wallowing.html",
+  "publisher": "Live Science / Bracke (2011)",
+  "facts": [
+   "ブタは汗で体を十分に冷やせない",
+   "泥浴びで体温が約2度下がったという報告がある"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "dung": {
+  "title": "Why is wallowing important for pig welfare?",
+  "url": "https://kb.rspca.org.au/knowledge-base/why-is-wallowing-important-for-pig-welfare",
+  "publisher": "RSPCA Australia",
+  "facts": [
+   "暑い時に泥や水の場所がないと、ブタは自分のフンや尿の上に寝転んで体を冷やそうとする"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

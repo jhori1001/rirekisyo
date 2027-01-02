@@ -1,0 +1,77 @@
+{
+ "shell": {
+  "title": "First turtle shells are 40 million years older than previously realized",
+  "url": "https://insider.si.edu/2013/05/first-turtle-shells-are-40-million-years-older-than-previously-realized",
+  "publisher": "Smithsonian Insider (2013)",
+  "facts": [
+   "カメの甲羅は背骨やあばら骨など約50個の骨が一体になってできている"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "old": {
+  "title": "Oldest living land animal",
+  "url": "https://www.guinnessworldrecords.com/world-records/511806-oldest-living-land-animal",
+  "publisher": "Guinness World Records",
+  "facts": [
+   "セントヘレナ島のゾウガメ、ジョナサンは1832年ごろの生まれと推定され、190歳を超える"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "ice": {
+  "title": "Hibernating without oxygen: physiological adaptations of the painted turtle",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2290531",
+  "publisher": "Jackson (2002) J. Physiol.",
+  "facts": [
+   "ニシキガメは3℃の酸素のない水で3か月以上生きられる"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "butt": {
+  "title": "Fitzroy River turtle",
+  "url": "https://en.wikipedia.org/wiki/Fitzroy_River_turtle",
+  "publisher": "Wikipedia / Gordos & Franklin",
+  "facts": [
+   "オーストラリアのフィッツロイ川にすむカメは、総排出腔から水を出し入れして酸素を取り込む",
+   "必要な酸素の最大約7割を水中から得る",
+   "泳ぐ間も総排出腔を開けている",
+   "総排出腔はフンや尿、卵も通る一つの穴"
+  ],
+  "confidence": "medium",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "mouth": {
+  "title": "Chinese soft-shelled turtles excrete urea through the mouth",
+  "url": "https://www.sciencedaily.com/releases/2012/10/121011090643.htm",
+  "publisher": "Ip ほか (2012) Journal of Experimental Biology / ScienceDaily",
+  "facts": [
+   "スッポンの仲間は尿素の多くを口から出し、腎臓から出るのは約6%だった",
+   "陸に上げると水たまりに頭を入れて口をゆすぎ、尿素を出した"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "sex": {
+  "title": "What causes a sea turtle to be born male or female?",
+  "url": "https://oceanservice.noaa.gov/facts/temperature-dependent.html",
+  "publisher": "NOAA National Ocean Service",
+  "facts": [
+   "ウミガメの性別は卵が埋まった砂の温度で決まり、暖かいとメス、涼しいとオスが多くなる",
+   "境目はおよそ28〜30℃の間"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "f99": {
+  "title": "Rising temperatures turning major sea turtle population female",
+  "url": "https://www.fisheries.noaa.gov/news/rising-temperatures-turning-major-sea-turtle-population-female",
+  "publisher": "NOAA Fisheries (2018)",
+  "facts": [
+   "グレートバリアリーフ北部で生まれた若いアオウミガメの約99%がメスだった"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

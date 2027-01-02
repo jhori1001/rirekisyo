@@ -1,0 +1,949 @@
+{
+ "main": {
+  "m01": [
+   {
+    "kind": "photo",
+    "asset": "aw_154",
+    "zoom": [
+     1.1,
+     1.16
+    ],
+    "focus": [
+     0.45,
+     0.45
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "アライグマの",
+      "x": 0.5,
+      "y": 0.72,
+      "size": 150,
+      "grad": [
+       "#FF3A2E",
+       "#B00010",
+       "#3A0004"
+      ],
+      "glow": "#000000"
+     },
+     {
+      "type": "impact",
+      "text": "手癖が悪すぎる",
+      "x": 0.5,
+      "y": 0.89,
+      "size": 210,
+      "grad": [
+       "#FF3A2E",
+       "#B00010",
+       "#3A0004"
+      ],
+      "glow": "#000000"
+     }
+    ]
+   }
+  ],
+  "m02": [
+   {
+    "kind": "photo",
+    "asset": "aw_41",
+    "zoom": [
+     1.05,
+     1.18
+    ],
+    "focus": [
+     0.6,
+     0.45
+    ]
+   },
+   {
+    "kind": "video",
+    "asset": "gv_81448",
+    "ss": 4,
+    "zoom": [
+     1.03,
+     1.071
+    ],
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "at": 2.21
+   }
+  ],
+  "m03": [
+   {
+    "kind": "gfx",
+    "name": "rcbrain"
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_50",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 2.94
+   }
+  ],
+  "m04": [
+   {
+    "kind": "gfx",
+    "name": "rcbox"
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_100",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 3.53
+   }
+  ],
+  "m05": [
+   {
+    "kind": "photo",
+    "asset": "aw_42",
+    "zoom": [
+     1.3,
+     1.5
+    ],
+    "focus": [
+     0.6,
+     0.55
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "rcwash",
+    "at": 1.71
+   }
+  ],
+  "m06": [
+   {
+    "kind": "video",
+    "asset": "gv_81448",
+    "ss": 0,
+    "zoom": [
+     1.03,
+     1.071
+    ],
+    "focus": [
+     0.6,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_92",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "at": 2.54
+   }
+  ],
+  "m07": [
+   {
+    "kind": "photo",
+    "asset": "aw_52",
+    "zoom": [
+     1.05,
+     1.15
+    ],
+    "focus": [
+     0.45,
+     0.45
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "スイカの中身だけ盗む",
+      "x": 0.5,
+      "y": 0.78,
+      "size": 170
+     }
+    ],
+    "vignette": 1.4,
+    "shake": 1
+   }
+  ],
+  "m08": [
+   {
+    "kind": "gfx",
+    "name": "rcmelon"
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_153",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "at": 3.49
+   }
+  ],
+  "m09": [
+   {
+    "kind": "gfx",
+    "name": "rcempty"
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_118",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "at": 2.99
+   }
+  ],
+  "m09a": [
+   {
+    "kind": "video",
+    "asset": "gv_123289",
+    "ss": 2,
+    "zoom": [
+     1.03,
+     1.071
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "rcloss",
+    "at": 1.52
+   }
+  ],
+  "m09b": [
+   {
+    "kind": "video",
+    "asset": "gv_132321",
+    "ss": 10,
+    "zoom": [
+     1.03,
+     1.071
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_13",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "at": 1.68
+   }
+  ],
+  "m12": [
+   {
+    "kind": "video",
+    "asset": "gv_285663",
+    "ss": 2,
+    "zoom": [
+     1.03,
+     1.071
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "rcattic",
+    "at": 1.63
+   }
+  ],
+  "m13": [
+   {
+    "kind": "photo",
+    "asset": "aw_93",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.6,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_144",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "at": 2.46,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "無断入居",
+      "at": 0.3,
+      "x": 0.78,
+      "y": 0.26,
+      "size": 130
+     }
+    ]
+   }
+  ],
+  "m14": [
+   {
+    "kind": "video",
+    "asset": "gv_56076",
+    "ss": 2,
+    "zoom": [
+     1.03,
+     1.071
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "rcfall",
+    "at": 1.84
+   }
+  ],
+  "m15": [
+   {
+    "kind": "photo",
+    "asset": "aw_72",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "酒を飲んでトイレで寝る",
+      "x": 0.5,
+      "y": 0.78,
+      "size": 150
+     }
+    ],
+    "vignette": 1.4,
+    "shake": 1
+   }
+  ],
+  "m15b": [
+   {
+    "kind": "video",
+    "asset": "gv_82598",
+    "ss": 4,
+    "zoom": [
+     1.03,
+     1.071
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "kind": "gfx",
+    "name": "rcdrunk",
+    "at": 1.86
+   }
+  ],
+  "m16": [
+   {
+    "kind": "photo",
+    "asset": "aw_50",
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_87",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "at": 2.43
+   }
+  ],
+  "m17": [
+   {
+    "kind": "gfx",
+    "name": "rckey"
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_144",
+    "zoom": [
+     1.25,
+     1.4
+    ],
+    "focus": [
+     0.4,
+     0.4
+    ],
+    "at": 3.15
+   }
+  ],
+  "m18": [
+   {
+    "kind": "photo",
+    "asset": "aw_42",
+    "zoom": [
+     1.5,
+     1.7
+    ],
+    "focus": [
+     0.65,
+     0.55
+    ]
+   },
+   {
+    "kind": "video",
+    "asset": "gv_3634",
+    "ss": 2,
+    "zoom": [
+     1.03,
+     1.071
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 2.14
+   }
+  ],
+  "m19": [
+   {
+    "kind": "photo",
+    "asset": "aw_159",
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_74",
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "at": 1.78
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_118",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "at": 3.56
+   }
+  ],
+  "m20": [
+   {
+    "kind": "photo",
+    "asset": "aw_92",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     0.3,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_101",
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 1.91
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_72",
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "at": 3.76
+   }
+  ],
+  "m21": [
+   {
+    "kind": "photo",
+    "asset": "aw_154",
+    "zoom": [
+     1.15,
+     1.25
+    ],
+    "focus": [
+     0.45,
+     0.45
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "アライグマです",
+      "x": 0.5,
+      "y": 0.78,
+      "size": 210
+     }
+    ],
+    "vignette": 1.4,
+    "shake": 1
+   }
+  ]
+ },
+ "shorts": {
+  "s01": [
+   {
+    "kind": "photo",
+    "asset": "aw_123",
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "アライグマの",
+      "x": 0.5,
+      "y": 0.63,
+      "size": 140,
+      "grad": [
+       "#FF3A2E",
+       "#B00010",
+       "#3A0004"
+      ],
+      "glow": "#000000"
+     },
+     {
+      "type": "impact",
+      "text": "トイレが",
+      "x": 0.5,
+      "y": 0.72,
+      "size": 150,
+      "grad": [
+       "#FF3A2E",
+       "#B00010",
+       "#3A0004"
+      ],
+      "glow": "#000000"
+     },
+     {
+      "type": "impact",
+      "text": "迷惑すぎる",
+      "x": 0.5,
+      "y": 0.82,
+      "size": 160,
+      "grad": [
+       "#FF3A2E",
+       "#B00010",
+       "#3A0004"
+      ],
+      "glow": "#000000"
+     }
+    ]
+   }
+  ],
+  "s02": [
+   {
+    "kind": "photo",
+    "asset": "aw_100",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_138",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "at": 1.94
+   }
+  ],
+  "s03": [
+   {
+    "kind": "gfx",
+    "name": "rcchoose"
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_31",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 3.18
+   }
+  ],
+  "s04": [
+   {
+    "kind": "photo",
+    "asset": "aw_144",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "人の家をトイレにする",
+      "x": 0.5,
+      "y": 0.76,
+      "size": 122
+     }
+    ],
+    "vignette": 1.2,
+    "shake": 1
+   }
+  ],
+  "s05": [
+   {
+    "kind": "gfx",
+    "name": "rcroof"
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_143",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 3.57
+   }
+  ],
+  "s06": [
+   {
+    "kind": "video",
+    "asset": "gv_81448",
+    "ss": 5,
+    "zoom": [
+     1.02,
+     1.061
+    ],
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_156",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "at": 2.4,
+    "overlay": [
+     {
+      "type": "stamp",
+      "text": "迷惑",
+      "at": 0.4,
+      "x": 0.5,
+      "y": 0.3,
+      "size": 170
+     }
+    ]
+   }
+  ],
+  "s07": [
+   {
+    "kind": "gfx",
+    "name": "rcegg"
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_74",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "at": 4.06
+   }
+  ],
+  "s08": [
+   {
+    "kind": "photo",
+    "asset": "aw_101",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_93",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.65,
+     0.5
+    ],
+    "at": 1.63
+   },
+   {
+    "kind": "photo",
+    "asset": "aw_118",
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "at": 3.21
+   }
+  ],
+  "s09": [
+   {
+    "kind": "photo",
+    "asset": "aw_123",
+    "zoom": [
+     1.05,
+     1.15
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "overlay": [
+     {
+      "type": "impact",
+      "text": "アライグマです",
+      "x": 0.5,
+      "y": 0.76,
+      "size": 145
+     }
+    ],
+    "vignette": 1.2,
+    "shake": 1
+   }
+  ],
+  "s10": [
+   {
+    "kind": "photo",
+    "asset": "aw_154",
+    "zoom": [
+     1.15,
+     1.25
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "dark": 0.45,
+    "overlay": [
+     {
+      "type": "card",
+      "w": 800,
+      "y": 0.37,
+      "at": 0
+     },
+     {
+      "type": "impact",
+      "text": "もっと知りたい方は",
+      "x": 0.5,
+      "y": 0.165,
+      "size": 150,
+      "at": 0.1
+     },
+     {
+      "type": "impact",
+      "text": "こちら",
+      "x": 0.5,
+      "y": 0.59,
+      "size": 170,
+      "at": 0.4
+     },
+     {
+      "type": "impact",
+      "text": "▼",
+      "x": 0.3,
+      "y": 0.785,
+      "size": 130,
+      "color": "#FFD91A",
+      "at": 0.5,
+      "until": 0.84
+     },
+     {
+      "type": "impact",
+      "text": "▼",
+      "x": 0.3,
+      "y": 0.785,
+      "size": 130,
+      "color": "#FFD91A",
+      "at": 1.0,
+      "until": 1.34
+     },
+     {
+      "type": "impact",
+      "text": "▼",
+      "x": 0.3,
+      "y": 0.785,
+      "size": 130,
+      "color": "#FFD91A",
+      "at": 1.5,
+      "until": 1.84
+     },
+     {
+      "type": "impact",
+      "text": "▼",
+      "x": 0.3,
+      "y": 0.785,
+      "size": 130,
+      "color": "#FFD91A",
+      "at": 2.0,
+      "until": 2.34
+     },
+     {
+      "type": "impact",
+      "text": "▼",
+      "x": 0.3,
+      "y": 0.785,
+      "size": 130,
+      "color": "#FFD91A",
+      "at": 2.5,
+      "until": 2.84
+     },
+     {
+      "type": "impact",
+      "text": "▼",
+      "x": 0.3,
+      "y": 0.785,
+      "size": 130,
+      "color": "#FFD91A",
+      "at": 3.0,
+      "until": 3.34
+     },
+     {
+      "type": "impact",
+      "text": "▼",
+      "x": 0.3,
+      "y": 0.785,
+      "size": 130,
+      "color": "#FFD91A",
+      "at": 3.5,
+      "until": 3.84
+     }
+    ]
+   }
+  ]
+ }
+}
