@@ -1,4 +1,15 @@
 {
+ "run": {
+  "title": "Independent evolution of running in vampire bats",
+  "url": "https://www.nature.com/doifinder/10.1038/434292a",
+  "publisher": "Riskin & Hermanson (2005) Nature",
+  "facts": [
+   "チスイコウモリは走る機械の上で最大秒速1.14mで走った",
+   "後ろ足ではなく、翼の付いた前足の力で走る"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
  "fly": {
   "title": "Bat Facts",
   "url": "https://www.si.edu/spotlight/bats/batfacts",

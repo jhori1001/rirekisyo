@@ -1,4 +1,16 @@
 {
+ "sky": {
+  "title": "Beavers Once Parachuted into Idaho's Backcountry",
+  "url": "https://www.smithsonianmag.com/smart-news/time-beavers-parachuted-idahos-backcountry-180953918/",
+  "publisher": "Smithsonian / Heter (1950) J. Wildlife Management",
+  "facts": [
+   "1948年、米アイダホ州は人里で問題になったビーバー76匹を、木箱に入れてパラシュートで山奥へ落とした",
+   "1匹は途中で箱から出て落ち、助からなかった。ほかは新しい土地に定着し、数か月でダムを作った",
+   "事前の試験で何度も落とされたジェロニモは、しまいには人が近付くと自分から箱へ戻った"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
  "teeth": {
   "title": "8 Facts to Celebrate International Beaver Day",
   "url": "https://nationalzoo.si.edu/animals/news/8-facts-celebrate-international-beaver-day",

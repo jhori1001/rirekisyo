@@ -1,4 +1,15 @@
 {
+ "moon": {
+  "title": "First earthlings around the Moon were two Soviet tortoises",
+  "url": "https://www.astronomy.com/space-exploration/first-earthlings-around-the-moon-were-two-soviet-tortoises/",
+  "publisher": "Astronomy / NASA",
+  "facts": [
+   "1968年9月、ソ連のゾンド5号に乗ったリクガメ2匹が、人間より先に月の周りを回って地球に帰った",
+   "体重は約10%減っていた(主な原因は食べていなかった事とされる)"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
  "shell": {
   "title": "First turtle shells are 40 million years older than previously realized",
   "url": "https://insider.si.edu/2013/05/first-turtle-shells-are-40-million-years-older-than-previously-realized",

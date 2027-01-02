@@ -1,4 +1,26 @@
 {
+ "face": {
+  "title": "Procyon lotor",
+  "url": "https://animaldiversity.org/accounts/Procyon_lotor/",
+  "publisher": "Animal Diversity Web",
+  "facts": [
+   "目の周りに黒い覆面のような模様がある"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "rebecca": {
+  "title": "The Thanksgiving Raccoon That Became a Presidential Pet",
+  "url": "https://www.history.com/articles/the-thanksgiving-raccoon-that-became-a-presidential-pet",
+  "publisher": "History / White House Historical Association",
+  "facts": [
+   "1926年11月、クーリッジ大統領に感謝祭の食事用として生きたアライグマが届いた",
+   "大統領一家は食べずにレベッカと名付けて飼い、刺しゅう入りの首輪を贈った",
+   "レベッカはホワイトハウスの中を自由に歩き回り、夜は大統領の膝の上で丸くなった"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
  "law": {
   "title": "アライグマ防除の手引き",
   "url": "https://www.env.go.jp/nature/intro/3control/files/araiguma_tebiki_kansei.pdf",

@@ -1,4 +1,25 @@
 {
+ "mirror": {
+  "title": "Pigs learn what a mirror image represents and use it to obtain information",
+  "url": "https://www.sciencenews.org/article/pigs-use-mirrors",
+  "publisher": "Broom ほか (2009) Animal Behaviour / Science News",
+  "facts": [
+   "鏡に慣れたブタ8頭のうち7頭が、鏡に映った餌の器を見て、壁の裏の本物へ平均約23秒でたどり着いた"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "beer": {
+  "title": "Feral pig gets drunk, picks fight with cow and passes out under tree",
+  "url": "https://theworld.org/stories/2016/07/30/feral-pig-gets-drunk-picks-fight-cow-and-passes-out-under-tree",
+  "publisher": "The World / ABC (2013)",
+  "facts": [
+   "2013年9月、オーストラリア北西部の休憩所で野生のブタがキャンプ客のビールを盗み、最大18缶を飲んだとみられる",
+   "キャンプ客は、ブタがウシに追い回されるのを見たと話した。その後、木の下で寝ている所を見られた"
+  ],
+  "confidence": "medium",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
  "boar": {
   "title": "Domestic pig",
   "url": "https://en.wikipedia.org/wiki/Domestic_pig",
