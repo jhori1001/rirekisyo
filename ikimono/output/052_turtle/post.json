@@ -1,0 +1,101 @@
+{
+ "pid": "052_turtle",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "052_turtle-main",
+   "type": "regularVideo",
+   "title": "カメの口とケツが逆すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/052_turtle/main.mp4",
+    "bytes": 31545597,
+    "sha256": "7a85de310e41782967e0cc74b2066241e3299ad1ef15660ca60be317df0ab8f4"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/052_turtle/thumbnail_01.png",
+    "bytes": 1113686,
+    "sha256": "1034ec4c2ffd262bee487b3fd0dc9d601fd9eb84089550799e3e3136ffed087a"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/052_turtle/description.txt",
+   "description": "背骨とあばら骨が一体になった甲羅を背負い、推定190歳以上のゾウガメもいるカメ。\nところがオーストラリアのフィッツロイ川のカメは、ケツの穴から水を出し入れして酸素を取り込みます。スッポンの仲間は、オシッコの成分「尿素」の多くを口から出していました。\n\n※ケツの呼吸と口から尿素を出す話は、それぞれ別の種類のカメです。全部のカメがするわけではありません。ケツの呼吸をする種類の映像がないため、別の種類の映像には札を付けています。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カメ #ウミガメ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "カメ",
+    "ウミガメ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "052_turtle-shorts",
+   "type": "short",
+   "title": "ウミガメの性別の決まり方が雑すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/052_turtle/shorts.mp4",
+    "bytes": 18320332,
+    "sha256": "59dd65c6dfbdd6c88e6a582c239f3ea0dcd7e48da1eb8d603ac3eecf062b8457"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/052_turtle/description_shorts.txt",
+   "description": "ウミガメの性別は、卵が埋まった砂の温度で決まります。約29度を境に、暖かいとメス、涼しいとオスが多くなります。99%がメスだったのは、オーストラリアのグレートバリアリーフ北部で生まれた若いアオウミガメです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カメ #ウミガメ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "related_video_id": "052_turtle-main",
+   "platform": "youtube",
+   "tags": [
+    "カメ",
+    "ウミガメ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "052_turtle-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/052_turtle/shorts_sns.mp4",
+    "bytes": 18839299,
+    "sha256": "c402cf67fb19478822794c3fa52bd046afe76f9d3c9a0f81f0ebc9a5cca23916"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/052_turtle/cover_shorts.png",
+    "bytes": 3550387,
+    "sha256": "30ae491cf9e3cf278ecdd953e31c670ec3c18808744da96a4c181b5298f7a6de"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/052_turtle/caption_sns.txt",
+   "caption": "ウミガメの性別の決まり方が雑すぎる\n\nウミガメの性別は、卵が埋まった砂の温度で決まります。約29度を境に、暖かいとメス、涼しいとオスが多くなります。99%がメスだったのは、オーストラリアのグレートバリアリーフ北部で生まれた若いアオウミガメです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カメ #ウミガメ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "052_turtle-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/052_turtle/shorts_sns.mp4",
+    "bytes": 18839299,
+    "sha256": "c402cf67fb19478822794c3fa52bd046afe76f9d3c9a0f81f0ebc9a5cca23916"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/052_turtle/cover_shorts.png",
+    "bytes": 3550387,
+    "sha256": "30ae491cf9e3cf278ecdd953e31c670ec3c18808744da96a4c181b5298f7a6de"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/052_turtle/caption_sns.txt",
+   "caption": "ウミガメの性別の決まり方が雑すぎる\n\nウミガメの性別は、卵が埋まった砂の温度で決まります。約29度を境に、暖かいとメス、涼しいとオスが多くなります。99%がメスだったのは、オーストラリアのグレートバリアリーフ北部で生まれた若いアオウミガメです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#カメ #ウミガメ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

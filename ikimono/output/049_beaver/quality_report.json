@@ -223,6 +223,11 @@
    "detail": "27点"
   },
   {
+   "check": "作者名が文字化けしない",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
    "check": "概要欄に音声・BGM・写真のクレジット",
    "ok": true,
    "detail": ""

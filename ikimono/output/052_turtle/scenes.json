@@ -1,0 +1,1611 @@
+{
+ "main": {
+  "duration": 91.32,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.115,
+    "narration": "カメの口とケツが、逆すぎる。",
+    "subtitle": "カメの口とケツが逆すぎる。",
+    "kana": "カ'メノ/_クチト'/ケツ'ガ、ギャ_ク'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "km_1032",
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "focus": [
+       0.4,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カメの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "口とケツが逆すぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 185,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.0,
+      "source": "https://www.inaturalist.org/observations/98737792"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.015,
+    "end": 6.599,
+    "narration": "この首が出たり入ったりする生き物はカメと言い、だいたい眠そうです。",
+    "subtitle": "この首が出たり入ったりする生き物はカメと言い、だいたい眠そうです。",
+    "kana": "コノ'/クビガ'/デタ'リ/ハイッタ'リ/スル'/イキ'モノワ/カ'メト/イイ'、ダイタイ'/ネム'ソオデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "shell"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_359041",
+      "ss": 28,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 3.0,
+      "end": 4.9,
+      "source": "https://pixabay.com/videos/id-359041/"
+     },
+     {
+      "kind": "photo",
+      "asset": "km_1024",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.88,
+      "start": 4.9,
+      "end": 6.766666666666667,
+      "source": "https://www.inaturalist.org/observations/253069292"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 6.779,
+    "end": 10.48,
+    "narration": "こうらは服ではなく、せぼねやあばらぼねがひとつにくっついてできた物です。",
+    "subtitle": "甲羅は服ではなく、背骨やあばら骨が一つにくっついてできた物です。",
+    "kana": "コ'オラワ/_フク'デワナク、セボネヤ'/アバラ'ボネガ/_ヒト'ツニ/クッツ'イテ/デキ'タ/モノ'デ_ス",
+    "purpose": "長所",
+    "references": [
+     "shell"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "tuxray",
+      "start": 6.766666666666667,
+      "end": 9.566666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_165177",
+      "ss": 6,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.79,
+      "start": 9.566666666666666,
+      "end": 10.666666666666666,
+      "source": "https://pixabay.com/videos/id-165177/"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 10.66,
+    "end": 14.799,
+    "narration": "長生きでも有名で、ジョナサンというゾウガメは推定ひゃくきゅうじゅっさい以上です。",
+    "subtitle": "長生きでも有名で、ジョナサンというゾウガメは推定190歳以上です。",
+    "kana": "ナガイ'キデモ/ユウメエデ'、ジョ'ナサント/イウ'/ゾオガメワ'/スイテエヒャ_クキュウジュッサイイ'ジョオデ_ス",
+    "purpose": "長所",
+    "references": [
+     "old"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "km_1028",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "写真：別のゾウガメ",
+        "x": 0.14,
+        "y": 0.075
+       }
+      ],
+      "start": 10.666666666666666,
+      "end": 12.2,
+      "source": "https://www.inaturalist.org/observations/141668813"
+     },
+     {
+      "kind": "gfx",
+      "name": "tuold",
+      "at": 1.55,
+      "start": 12.2,
+      "end": 14.966666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 14.979,
+    "end": 19.288,
+    "narration": "ニシキガメという種類は、冷たい水の底で酸素がなくても3か月以上耐えられます。",
+    "subtitle": "ニシキガメという種類は、冷たい水の底で酸素がなくても3か月以上耐えられます。",
+    "kana": "ニ'_シキ/ガメ'ト/イウ'/シュ'ルイワ、ツメタイ'/ミズノ'/ソコデ'/サ'ンソガ/ナ'_クテモ/サンカ'ゲツ/イ'ジョオ/タエラレマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "ice"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_120388",
+      "ss": 1,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 14.966666666666667,
+      "end": 16.5,
+      "source": "https://pixabay.com/videos/id-120388/"
+     },
+     {
+      "kind": "gfx",
+      "name": "tuice",
+      "at": 1.53,
+      "start": 16.5,
+      "end": 19.466666666666665,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 19.468,
+    "end": 23.5,
+    "narration": "そんな頑丈なカメですが、種類によってはからだのあなの使い方がめちゃくちゃです。",
+    "subtitle": "そんな頑丈なカメですが、種類によっては体の穴の使い方がめちゃくちゃです。",
+    "kana": "ソンナ'/ガンジョオナ'/カ'メデ_スガ、シュ'ルイニ/ヨッテワ'/カラダノ'/ア'ナノ/_ツカイカタガ'/メチャ_クチャデ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "butt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_134454",
+      "ss": 2,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 19.466666666666665,
+      "end": 21.7,
+      "source": "https://pixabay.com/videos/id-134454/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_296065",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.22,
+      "start": 21.7,
+      "end": 23.9,
+      "source": "https://pixabay.com/videos/id-296065/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 23.9,
+    "end": 24.924,
+    "narration": "ケツで呼吸する。",
+    "subtitle": "ケツで呼吸する。",
+    "kana": "ケツ'デ/コキュウ'/スル'",
+    "purpose": "特大テロップ1",
+    "references": [
+     "butt"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "tuass",
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ケツで呼吸する",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 220
+       }
+      ],
+      "start": 23.9,
+      "end": 25.633333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 25.624,
+    "end": 29.379,
+    "narration": "オーストラリアのフィッツロイ川にすむカメは、ケツのあなから水を吸い込みます。",
+    "subtitle": "オーストラリアのフィッツロイ川にすむカメは、ケツの穴から水を吸い込みます。",
+    "kana": "オオ_ストラ'リアノ/フィッツロイ'ガワニ/ス'ム/カ'メワ、ケツ'ノ/ア'ナカラ/ミズオ'/スイコミマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "butt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "tubutt",
+      "start": 25.633333333333333,
+      "end": 29.566666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 29.559,
+    "end": 35.617,
+    "narration": "その水から酸素を取り込み、多い時は必要な分の約7割を水中でまかないます。鼻は何をしているんですか。",
+    "subtitle": "その水から酸素を取り込み、多い時は必要な分の約7割を水中でまかないます。鼻は何をしているんですか。",
+    "kana": "ソノ'/ミズカラ'/サ'ンソオ/トリコミ'、オ'オイ/トキ'ワ/_ヒツヨオナ'/ブ'ンノ/ヤ'ク/ナナ'ワリオ/スイチュウデ'/マカナイマ'_ス、ハナワ'/ナ'ニオ/_シテ'/イル'/ン'デ_スカ",
+    "purpose": "悪口1",
+    "references": [
+     "butt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "tuseven",
+      "start": 29.566666666666666,
+      "end": 33.53333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "gfx",
+      "name": "tunose",
+      "at": 3.97,
+      "start": 33.53333333333333,
+      "end": 35.96666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09a",
+    "start": 35.967,
+    "end": 40.234,
+    "narration": "水を出し入れするため、泳ぐ間もケツのあなは開けっぱなしです。閉めてください。",
+    "subtitle": "水を出し入れするため、泳ぐ間もケツの穴は開けっぱなしです。閉めてください。",
+    "kana": "ミズオ'/ダシ'イレ/スル'/タメ'、オヨ'グ/アイダモ'/ケツ'ノ/ア'ナワ/アケッパナシデ'_ス、シメ'テ/クダサ'イ",
+    "purpose": "短所5",
+    "references": [
+     "butt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "tulock",
+      "start": 35.96666666666667,
+      "end": 38.733333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_9220",
+      "ss": 10,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.76,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別の種類のカメ",
+        "size": 40,
+        "x": 0.146,
+        "y": 0.075
+       }
+      ],
+      "start": 38.733333333333334,
+      "end": 40.4,
+      "source": "https://pixabay.com/videos/id-9220/"
+     }
+    ]
+   },
+   {
+    "id": "m09b",
+    "start": 40.414,
+    "end": 44.979,
+    "narration": "ウンコも卵も呼吸も同じあな。ケツを働かせすぎなのは、以前のウォンバットいらいです。",
+    "subtitle": "ウンコも卵も呼吸も同じ穴。ケツを働かせすぎなのは、以前のウォンバット以来です。",
+    "kana": "ウ'ンコモ/タマ'ゴモ/コキュウモ'/オナジ'/ア'ナ、ケツ'オ/ハタラカセスギナ'/ノワ'、イ'ゼンノ/ウォンバ'ット/イ'ライデ_ス",
+    "purpose": "悪口5",
+    "references": [
+     "butt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "tuexit",
+      "start": 40.4,
+      "end": 42.86666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "wombat_mum_butt",
+      "zoom": [
+       1.3,
+       1.45
+      ],
+      "focus": [
+       0.57,
+       0.55
+      ],
+      "at": 2.46,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "写真：ウォンバット",
+        "size": 40,
+        "x": 0.135,
+        "y": 0.075
+       }
+      ],
+      "start": 42.86666666666667,
+      "end": 45.333333333333336,
+      "source": "https://www.inaturalist.org/observations/240041116"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 45.329,
+    "end": 50.108,
+    "narration": "では口の方は何をしているのかと言うと、同じカメのなかまのスッポンがもっとひどい事をしていました。",
+    "subtitle": "では口の方は何をしているのかと言うと、同じカメの仲間のスッポンがもっとひどい事をしていました。",
+    "kana": "デ'ワ/_クチノ'/ホ'オワ/ナ'ニオ/_シテ'/イル'/ノカト'/イウト'、オナジ'/カ'メノ/ナカマノ'/スッポンガ'/モ'ット/ヒド'イ/コト'オ/_シテ'/イマ'_シタ",
+    "purpose": "短所4",
+    "references": [
+     "mouth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "km_529",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "start": 45.333333333333336,
+      "end": 47.8,
+      "source": "https://www.inaturalist.org/observations/134531410"
+     },
+     {
+      "kind": "photo",
+      "asset": "km_477",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 2.48,
+      "start": 47.8,
+      "end": 50.3,
+      "source": "https://www.inaturalist.org/observations/206200840"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 50.288,
+    "end": 52.112,
+    "narration": "オシッコの成分が口から出る。",
+    "subtitle": "オシッコの成分が口から出る。",
+    "kana": "オシ'ッコノ/セ'エブンガ/_クチカラ'/デ'ル",
+    "purpose": "特大テロップ2",
+    "references": [
+     "mouth"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "km_447",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "オシッコの成分が口から出る",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 135
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 50.3,
+      "end": 52.8,
+      "source": "https://www.inaturalist.org/observations/221822834"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 52.812,
+    "end": 58.796,
+    "narration": "尿素という成分のうち、腎臓から出るのは約6パーセントだけ。多くは口から出ていました。顔がトイレです。",
+    "subtitle": "尿素という成分のうち、腎臓から出るのは約6%だけ。多くは口から出ていました。顔がトイレです。",
+    "kana": "ニョ'オソト/イウ'/セ'エブンノ/ウチ'、ジンゾオカラ'/デ'ル/ノワ'/ヤ'ク/ロ_クパアセントダケ'、オ'オクワ/_クチカラ'/デテ'/イマ'_シタ、カオガ'/ト'イレデ_ス",
+    "purpose": "悪口4",
+    "references": [
+     "mouth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "km_497",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "start": 52.8,
+      "end": 54.56666666666667,
+      "source": "https://www.inaturalist.org/observations/70737338"
+     },
+     {
+      "kind": "gfx",
+      "name": "tukidney",
+      "at": 1.77,
+      "start": 54.56666666666667,
+      "end": 57.766666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "km_500",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.94,
+      "start": 57.766666666666666,
+      "end": 59.13333333333333,
+      "source": "https://www.inaturalist.org/observations/189962788"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 59.146,
+    "end": 64.01,
+    "narration": "しかも実験で陸に上げると、水たまりに顔を突っ込んで口をゆすぎ、成分を流しました。",
+    "subtitle": "しかも実験で陸に上げると、水たまりに顔を突っ込んで口をゆすぎ、成分を流しました。",
+    "kana": "_シカ'モ/ジッケンデ'/リクニ'/アゲルト'、ミズタマリニ'/カオオ'/ツッコ'ンデ/_クチオ'/ユスギ'、セ'エブンオ/ナガシマ'_シタ",
+    "purpose": "短所3",
+    "references": [
+     "mouth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "turinse",
+      "start": 59.13333333333333,
+      "end": 62.766666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "km_525",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "at": 3.63,
+      "start": 62.766666666666666,
+      "end": 64.2,
+      "source": "https://www.inaturalist.org/observations/143998130"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 64.19,
+    "end": 66.942,
+    "narration": "本人はうがいのつもりでも、こっちは全部見ています。",
+    "subtitle": "本人はうがいのつもりでも、こっちは全部見ています。",
+    "kana": "ホ'ンニンワ/ウガイノ'/ツモリデ'モ、コッチ'ワ/ゼ'ンブ/ミ'テ/イマ'_ス",
+    "purpose": "悪口3",
+    "references": [
+     "mouth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "tupuddle",
+      "start": 64.2,
+      "end": 66.43333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "km_512",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.23,
+      "start": 66.43333333333334,
+      "end": 67.3,
+      "source": "https://www.inaturalist.org/observations/303324632"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 67.292,
+    "end": 73.308,
+    "narration": "ところが同じカメでもリクガメは、1968年に、人間より先につきのまわりを回って帰ってきました。",
+    "subtitle": "ところが同じカメでもリクガメは、1968年に、人間より先に月の周りを回って帰ってきました。",
+    "kana": "トコロ'ガ/オナジ'/カ'メデモ/リクガメワ'、セ'ン/キュ'ウヒャク/ロクジュウ'/ハチ'ネンニ、ニンゲンヨ'リ/サキニ'/ツ'キノ/マワリオ'/マワッテ'/カ'エッテ/キマ'_シタ",
+    "purpose": "たたみかけ1",
+    "references": [
+     "moon"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "km_1048",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "写真：別のリクガメ",
+        "size": 40,
+        "x": 0.135,
+        "y": 0.075
+       }
+      ],
+      "start": 67.3,
+      "end": 69.4,
+      "source": "https://www.inaturalist.org/observations/49373661"
+     },
+     {
+      "kind": "gfx",
+      "name": "tumoon",
+      "at": 2.11,
+      "start": 69.4,
+      "end": 73.5,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 73.508,
+    "end": 77.753,
+    "narration": "帰ってきたら、体重が約いちわり減っていました。つきまで行ってダイエットです。",
+    "subtitle": "帰ってきたら、体重が約1割減っていました。月まで行ってダイエットです。",
+    "kana": "カ'エッテ/キ'タラ、タイジュウガ'/ヤクイチ'ワリ/ヘッテ'/イマ'_シタ、ツ'キマデ/イッテ'/ダ'イエットデ_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "moon"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "tudiet",
+      "start": 73.5,
+      "end": 76.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "km_1048",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.2,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "写真：別のリクガメ",
+        "size": 40,
+        "x": 0.135,
+        "y": 0.075
+       }
+      ],
+      "start": 76.7,
+      "end": 77.96666666666667,
+      "source": "https://www.inaturalist.org/observations/49373661"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 77.953,
+    "end": 81.932,
+    "narration": "ただし残念ながら、ケツで呼吸するほうではありません。惜しかったです。",
+    "subtitle": "ただし残念ながら、ケツで呼吸する方ではありません。惜しかったです。",
+    "kana": "タ'ダシ/ザンネンナ'ガラ、ケツ'デ/コキュウ'/スル'/ホオデワアリマセ'ン、オシ'カッタデ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "moon",
+     "butt"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "km_1048",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "写真：別のリクガメ",
+        "size": 40,
+        "x": 0.135,
+        "y": 0.075
+       }
+      ],
+      "start": 77.96666666666667,
+      "end": 79.7,
+      "source": "https://www.inaturalist.org/observations/49373661"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_372983",
+      "ss": 3,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 1.76,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：別の種類のカメ",
+        "size": 40,
+        "x": 0.146,
+        "y": 0.075
+       }
+      ],
+      "start": 79.7,
+      "end": 82.13333333333334,
+      "source": "https://pixabay.com/videos/id-372983/"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 82.132,
+    "end": 88.852,
+    "narration": "それが、ケツで息をして、口からオシッコの成分を出し、ついでにつきまで行く、何から何まで逆の一族、",
+    "subtitle": "それが、ケツで息をして、口からオシッコの成分を出し、ついでに月まで行く、何から何まで逆の一族、",
+    "kana": "ソレガ'、ケツ'デ/イ'キオ/_シテ'、_クチカラ'/オシ'ッコノ/セ'エブンオ/ダ'シ、ツイデニ'/ツ'キマデ/イク'、ナ'ニカラ/ナ'ニマデ/ギャクノ'/イチ'ゾク",
+    "purpose": "締め",
+    "references": [
+     "butt",
+     "mouth",
+     "moon"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "tuflip",
+      "start": 82.13333333333334,
+      "end": 85.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "gfx",
+      "name": "tumoon",
+      "at": 3.56,
+      "start": 85.7,
+      "end": 87.66666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "km_1027",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 5.55,
+      "start": 87.66666666666667,
+      "end": 89.26666666666667,
+      "source": "https://www.inaturalist.org/observations/386663489"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 89.252,
+    "end": 89.924,
+    "narration": "カメです。",
+    "subtitle": "カメです。",
+    "kana": "カ'メデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "km_1032",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "カメです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 260
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 89.26666666666667,
+      "end": 91.33333333333333,
+      "source": "https://www.inaturalist.org/observations/98737792"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.65,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.712,
+    "narration": "ウミガメの性別の決まり方が、雑すぎる。",
+    "subtitle": "ウミガメの性別の決まり方が雑すぎる。",
+    "kana": "ウミガメノ'/セエベツノ'/キマリ'カタガ、ザ_ツ'/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "km_5",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "focus": [
+       0.7,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウミガメの",
+        "x": 0.5,
+        "y": 0.63,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "性別の決まり方が",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 106,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "雑すぎる",
+        "x": 0.5,
+        "y": 0.82,
+        "size": 190,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.6,
+      "source": "https://www.inaturalist.org/observations/37190986"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.612,
+    "end": 7.676,
+    "narration": "このうみっぱなしの生き物はウミガメと言い、砂浜に卵を埋めて海へ帰ります。",
+    "subtitle": "この産みっぱなしの生き物はウミガメと言い、砂浜に卵を埋めて海へ帰ります。",
+    "kana": "コノ'/ウミッパ'ナシノ/イキ'モノワ/ウミガメト'/イイ'、スナハマニ'/タマ'ゴオ/ウメテ'/ウ'ミエ/カエリマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "sex"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "km_48",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 3.6,
+      "end": 5.733333333333333,
+      "source": "https://www.inaturalist.org/observations/151797312"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_273304",
+      "ss": 3,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.12,
+      "start": 5.733333333333333,
+      "end": 7.866666666666666,
+      "source": "https://pixabay.com/videos/id-273304/"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.856,
+    "end": 11.291,
+    "narration": "ところが埋めた時点では、卵の中の子はオスかメスか決まっていません。",
+    "subtitle": "ところが埋めた時点では、卵の中の子はオスかメスか決まっていません。",
+    "kana": "トコロ'ガ/ウメタ'/ジ'テンデワ、タマ'ゴノ/ナ'カノ/コワ'/オス'カ/メ'_スカ/キマッテ'/イマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "sex"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "tubury",
+      "start": 7.866666666666666,
+      "end": 10.6,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "km_56",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.76,
+      "start": 10.6,
+      "end": 11.7,
+      "source": "https://www.inaturalist.org/observations/38116218"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 11.691,
+    "end": 13.408,
+    "narration": "砂の温度で性別が決まる。",
+    "subtitle": "砂の温度で性別が決まる。",
+    "kana": "スナノ'/オ'ンドデ/セエベツガ'/キマル'",
+    "purpose": "特大テロップ",
+    "references": [
+     "sex"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "km_48",
+      "zoom": [
+       1.1,
+       1.18
+      ],
+      "focus": [
+       0.75,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "砂の温度で性別が決まる",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 94
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 11.7,
+      "end": 14.1,
+      "source": "https://www.inaturalist.org/observations/151797312"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 14.108,
+    "end": 18.289,
+    "narration": "約にじゅうくどを境に、砂が熱いとメス、涼しいとオスが多くなります。",
+    "subtitle": "約29度を境に、砂が熱いとメス、涼しいとオスが多くなります。",
+    "kana": "ヤクニジュウ'クドオ/サカ'イニ、スナガ'/アツ'イト/メ'ス、スズシ'イト/オス'ガ/オオクナリマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "sex"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "tutemp",
+      "start": 14.1,
+      "end": 17.333333333333332,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "km_28",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.23,
+      "start": 17.333333333333332,
+      "end": 18.466666666666665,
+      "source": "https://www.inaturalist.org/observations/38116199"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 18.469,
+    "end": 22.459,
+    "narration": "子供の大事な事を砂の温度任せにします。おや、仕事してください。",
+    "subtitle": "子供の大事な事を砂の温度任せにします。親、仕事してください。",
+    "kana": "コドモノ'/ダイジナ'/コト'オ/スナノ'/オ'ンド/マカセニ'/シマ'_ス、オ'ヤ、シゴト'/_シテ'/クダサ'イ",
+    "purpose": "悪口1",
+    "references": [
+     "sex"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_243732",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 18.466666666666665,
+      "end": 20.6,
+      "source": "https://pixabay.com/videos/id-243732/"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_131645",
+      "ss": 4,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.14,
+      "start": 20.6,
+      "end": 22.766666666666666,
+      "source": "https://pixabay.com/videos/id-131645/"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 22.759,
+    "end": 29.596,
+    "narration": "オーストラリアのグレートバリアリーフ北部で生まれた若いアオウミガメは、約99パーセントがメスでした。バランスが終わっています。",
+    "subtitle": "オーストラリアのグレートバリアリーフ北部で生まれた若いアオウミガメは、約99%がメスでした。バランスが終わっています。",
+    "kana": "オオ_ストラ'リアノ/グレエトバリアリイフホ'クブデ/ウマレタ'/ワカ'イ/アオウ'ミガメワ、ヤ'_ク/キュ'ウジュウ/キュウパアセ'ントガ/メ'スデ_シタ、バランスガ'/オワッテ'/イマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "f99"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_244754",
+      "ss": 8,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 22.766666666666666,
+      "end": 24.766666666666666,
+      "source": "https://pixabay.com/videos/id-244754/"
+     },
+     {
+      "kind": "gfx",
+      "name": "tunine",
+      "at": 2.0,
+      "start": 24.766666666666666,
+      "end": 28.033333333333335,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "km_56",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 5.28,
+      "start": 28.033333333333335,
+      "end": 29.9,
+      "source": "https://www.inaturalist.org/observations/38116218"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 29.896,
+    "end": 34.344,
+    "narration": "それが、埋めたら帰って、あとは砂に任せる、究極のほうにんしゅぎ、",
+    "subtitle": "それが、埋めたら帰って、あとは砂に任せる、究極の放任主義、",
+    "kana": "ソレガ'、ウメタ'ラ/カ'エッテ、ア'トワ/スナニ'/マカセ'ル、キュウキョクノ'/ホ'オニン/シュ'ギ",
+    "purpose": "締め",
+    "references": [
+     "sex"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "km_28",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 29.9,
+      "end": 31.5,
+      "source": "https://www.inaturalist.org/observations/38116199"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_244755",
+      "ss": 8,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.61,
+      "start": 31.5,
+      "end": 33.06666666666667,
+      "source": "https://pixabay.com/videos/id-244755/"
+     },
+     {
+      "kind": "photo",
+      "asset": "km_45",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 3.18,
+      "start": 33.06666666666667,
+      "end": 34.63333333333333,
+      "source": "https://www.inaturalist.org/observations/145198160"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 34.644,
+    "end": 35.487,
+    "narration": "ウミガメです。",
+    "subtitle": "ウミガメです。",
+    "kana": "ウミガメデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "km_5",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.7,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウミガメです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 170
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 34.63333333333333,
+      "end": 36.1,
+      "source": "https://www.inaturalist.org/observations/37190986"
+     }
+    ]
+   },
+   {
+    "id": "s10",
+    "start": 36.087,
+    "end": 38.849,
+    "narration": "カメのケツの秘密をもっとしりたいかたは、こちら。",
+    "subtitle": "カメのケツの秘密をもっと知りたい方は、こちら。",
+    "kana": "カ'メノ/ケツ'ノ/ヒミツオ'/モ'ット/シリタ'イ/カタ'ワ、コチラ'",
+    "purpose": "誘導",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "km_1032",
+      "zoom": [
+       1.15,
+       1.25
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "dark": 0.45,
+      "overlay": [
+       {
+        "type": "card",
+        "w": 800,
+        "y": 0.37,
+        "at": 0,
+        "src": "/home/user/rirekisyo/ikimono/output/052_turtle/work/card.png",
+        "sha": "fe3c826d04"
+       },
+       {
+        "type": "impact",
+        "text": "もっと知りたい方は",
+        "x": 0.5,
+        "y": 0.165,
+        "size": 150,
+        "at": 0.1
+       },
+       {
+        "type": "impact",
+        "text": "こちら",
+        "x": 0.5,
+        "y": 0.59,
+        "size": 170,
+        "at": 0.4
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 0.5,
+        "until": 0.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 1.0,
+        "until": 1.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 1.5,
+        "until": 1.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 2.0,
+        "until": 2.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 2.5,
+        "until": 2.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 3.0,
+        "until": 3.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 3.5,
+        "until": 3.84
+       }
+      ],
+      "start": 36.1,
+      "end": 39.63333333333333,
+      "source": "https://www.inaturalist.org/observations/98737792"
+     }
+    ]
+   }
+  ]
+ }
+}
