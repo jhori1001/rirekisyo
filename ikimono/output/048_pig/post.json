@@ -1,0 +1,101 @@
+{
+ "pid": "048_pig",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "048_pig-main",
+   "type": "regularVideo",
+   "title": "ブタの食い意地が汚すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/048_pig/main.mp4",
+    "bytes": 52876663,
+    "sha256": "7a67357e97282ae8a8abac09258559956d1ae0d86f4cd734856185952fe17b91"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/048_pig/thumbnail_01.png",
+    "bytes": 1542320,
+    "sha256": "b7e881f569fd284f78e3d3fae68b559fa4033e13aa9797efc72da5193db982d2"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/048_pig/description.txt",
+   "description": "匂いの遺伝子は働く物だけで約1100個、鼻でレバーを動かしてゲームまで遊んだブタ。\nところが実験では、餌の場所を知らない重い方が、知っている仲間の後をつけて横取りしました。トリュフ探しの仕事では、見つけた商品を食べて土も荒らし、イタリアでは1985年から使う事が禁止されています。\n\n2013年には、オーストラリアで野生のブタがキャンプ客のビールを盗んだと報じられました。\n\n※尾行や横取りは、2頭1組で餌を探させた実験での行動です。「イノシシ」と書いた映像は、ブタの祖先にあたるイノシシです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ブタ #豚 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ブタ",
+    "豚",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "048_pig-shorts",
+   "type": "short",
+   "title": "ブタの涼み方が汚すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/048_pig/shorts.mp4",
+    "bytes": 19017453,
+    "sha256": "4899dbeae80e0d9906ea816b76d12a2bdbc49b3c1abe6ea8356455b50bf04ad7"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/048_pig/description_shorts.txt",
+   "description": "ブタは汗で体を冷やせないため、泥や水で濡れて涼みます。濡れる場所がない暑い環境では、自分のフンや尿の上に寝転ぶ事があります。本来は泥浴びが好きな動物です。※一部の映像はイノシシです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ブタ #豚 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "related_video_id": "048_pig-main",
+   "platform": "youtube",
+   "tags": [
+    "ブタ",
+    "豚",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "048_pig-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/048_pig/shorts_sns.mp4",
+    "bytes": 18278482,
+    "sha256": "f146031b7ab51377e0736c039c7ef3fbb6f1d884001e9b58bc47f8f30ab1175d"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/048_pig/cover_shorts.png",
+    "bytes": 4544762,
+    "sha256": "ee53986c307bd878bd71e1092a30be0ff734d188a8ec187f77b341d3fa8c748b"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/048_pig/caption_sns.txt",
+   "caption": "ブタの涼み方が汚すぎる\n\nブタは汗で体を冷やせないため、泥や水で濡れて涼みます。濡れる場所がない暑い環境では、自分のフンや尿の上に寝転ぶ事があります。本来は泥浴びが好きな動物です。※一部の映像はイノシシです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ブタ #豚 #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "048_pig-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/048_pig/shorts_sns.mp4",
+    "bytes": 18278482,
+    "sha256": "f146031b7ab51377e0736c039c7ef3fbb6f1d884001e9b58bc47f8f30ab1175d"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/048_pig/cover_shorts.png",
+    "bytes": 4544762,
+    "sha256": "ee53986c307bd878bd71e1092a30be0ff734d188a8ec187f77b341d3fa8c748b"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/048_pig/caption_sns.txt",
+   "caption": "ブタの涼み方が汚すぎる\n\nブタは汗で体を冷やせないため、泥や水で濡れて涼みます。濡れる場所がない暑い環境では、自分のフンや尿の上に寝転ぶ事があります。本来は泥浴びが好きな動物です。※一部の映像はイノシシです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ブタ #豚 #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

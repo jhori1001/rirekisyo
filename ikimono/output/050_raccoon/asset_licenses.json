@@ -1,0 +1,350 @@
+{
+ "footage": {
+  "aw_100": {
+   "file": "aw_100.jpg",
+   "kind": "photo",
+   "author": "Annika Lindqvist",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "http://www.inaturalist.org/observations/2760350",
+   "title": "Procyon lotor obs 2760350",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3123398/original.JPG",
+   "sha1": "cbc71aa0d58086c90020540c1719fe5b921eebec"
+  },
+  "aw_101": {
+   "file": "aw_101.jpg",
+   "kind": "photo",
+   "author": "Justin Flint",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/91364665",
+   "title": "Procyon lotor obs 91364665",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151111351/original.jpg",
+   "sha1": "73bea0136e2f7b88540cd992766f8afea13b04ac"
+  },
+  "aw_118": {
+   "file": "aw_118.jpg",
+   "kind": "photo",
+   "author": "Annika Lindqvist",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "http://www.inaturalist.org/observations/1745431",
+   "title": "Procyon lotor obs 1745431",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2117081/original.JPG",
+   "sha1": "89ee16bdfd3106d89aa100fa45c54e76e165a097"
+  },
+  "aw_123": {
+   "file": "aw_123.jpeg",
+   "kind": "photo",
+   "author": "Cricket Raspet",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/246873670",
+   "title": "Procyon lotor obs 246873670",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440810773/original.jpeg",
+   "sha1": "3b7c28ee61230632014371a9f9975632d8e56cbb"
+  },
+  "aw_13": {
+   "file": "aw_13.jpg",
+   "kind": "photo",
+   "author": "Brady Reed",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/14764500",
+   "title": "Procyon lotor obs 14764500",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22029254/original.jpg",
+   "sha1": "e6f8ede31dc6cf74e0967944502fe47e3a953360"
+  },
+  "aw_138": {
+   "file": "aw_138.jpg",
+   "kind": "photo",
+   "author": "Anna Molnár",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/295367990",
+   "title": "Procyon lotor obs 295367990",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/531728644/original.jpg",
+   "sha1": "29ff743b8be70416b7897aeb964740a8dffa2550"
+  },
+  "aw_143": {
+   "file": "aw_143.jpg",
+   "kind": "photo",
+   "author": "Dalton Watt",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/219019707",
+   "title": "Procyon lotor obs 219019707",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387624395/original.jpg",
+   "sha1": "4700e181896707b8ce8b35e33a3b134bd6c5d135"
+  },
+  "aw_144": {
+   "file": "aw_144.jpeg",
+   "kind": "photo",
+   "author": "Annika Lindqvist",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/69186395",
+   "title": "Procyon lotor obs 69186395",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112210128/original.jpeg",
+   "sha1": "8c11dc498dd20c2412c2eafbc7d90db5ad8fcb49"
+  },
+  "aw_153": {
+   "file": "aw_153.jpg",
+   "kind": "photo",
+   "author": "Justin Flint",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/92187738",
+   "title": "Procyon lotor obs 92187738",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152599960/original.jpg",
+   "sha1": "9100daa119deb6b19aeed49d32b615529a62c32f"
+  },
+  "aw_154": {
+   "file": "aw_154.jpeg",
+   "kind": "photo",
+   "author": "Cody Stricker",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/110094589",
+   "title": "Procyon lotor obs 110094589",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185665751/original.jpeg",
+   "sha1": "0240e233ffde2d5832c5ce68c896f15b013ff452"
+  },
+  "aw_156": {
+   "file": "aw_156.jpg",
+   "kind": "photo",
+   "author": "Anne Parker",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/348405662",
+   "title": "Procyon lotor obs 348405662",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635407784/original.jpg",
+   "sha1": "aec49d7c30945a58f2e61be99dd94d0901d52ea1"
+  },
+  "aw_159": {
+   "file": "aw_159.jpg",
+   "kind": "photo",
+   "author": "Sunny Zhang 张迎新",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/53321247",
+   "title": "Procyon lotor obs 53321247",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/84799167/original.jpg",
+   "sha1": "b3317a8d3b4a61cac21a6442facd6e03e317b8c8"
+  },
+  "aw_31": {
+   "file": "aw_31.jpeg",
+   "kind": "photo",
+   "author": "Francisco Farriols Sarabia",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/8924322",
+   "title": "Procyon lotor obs 8924322",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12018396/original.jpeg",
+   "sha1": "6098a2709b07433b011b895bc813e51623f2fd10"
+  },
+  "aw_41": {
+   "file": "aw_41.png",
+   "kind": "photo",
+   "author": "Andrew Lai",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/255221351",
+   "title": "Procyon lotor obs 255221351",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457175168/original.png",
+   "sha1": "00d4b50437b0bbf6dbb14b4143624035b9bfc7c3"
+  },
+  "aw_42": {
+   "file": "aw_42.png",
+   "kind": "photo",
+   "author": "Andrew Lai",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/255221351",
+   "title": "Procyon lotor obs 255221351",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457175229/original.png",
+   "sha1": "c182881921b9a9806658f753e9a2846e53a4217e"
+  },
+  "aw_50": {
+   "file": "aw_50.jpeg",
+   "kind": "photo",
+   "author": "John Krampl",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/119898535",
+   "title": "Procyon lotor obs 119898535",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202730552/original.jpeg",
+   "sha1": "da6aee97305f3de10363e11f093eb931b0c65f66"
+  },
+  "aw_52": {
+   "file": "aw_52.jpeg",
+   "kind": "photo",
+   "author": "John Krampl",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/119898535",
+   "title": "Procyon lotor obs 119898535",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202730900/original.jpeg",
+   "sha1": "f54d7fa6f69412cd71761f2f5b06a8707e7dc417"
+  },
+  "aw_72": {
+   "file": "aw_72.jpg",
+   "kind": "photo",
+   "author": "Brady Reed",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/119810642",
+   "title": "Procyon lotor obs 119810642",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202576725/original.jpg",
+   "sha1": "66ee941f62208467368fac3e21825fd9d8d2502a"
+  },
+  "aw_74": {
+   "file": "aw_74.jpg",
+   "kind": "photo",
+   "author": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/337618023",
+   "title": "Procyon lotor obs 337618023",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613790952/original.jpg",
+   "sha1": "a7e1ca1f2da013ad1e5739e085a88a0429e540a0"
+  },
+  "aw_92": {
+   "file": "aw_92.jpeg",
+   "kind": "photo",
+   "author": "Annika Lindqvist",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "http://www.inaturalist.org/observations/4551810",
+   "title": "Procyon lotor obs 4551810",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5505943/original.jpeg",
+   "sha1": "1b27ca8e98b0e59f1db310013c6b879e86cbb9f6"
+  },
+  "aw_93": {
+   "file": "aw_93.jpg",
+   "kind": "photo",
+   "author": "Dan Martin",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/368807918",
+   "title": "Procyon lotor obs 368807918",
+   "species": "Procyon lotor",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673640451/original.jpg",
+   "sha1": "73475b9df708c06f6b14e69d7cdfa2f9accb2aa4"
+  },
+  "gv_123289": {
+   "file": "gv_123289.mp4",
+   "kind": "video",
+   "author": "NickyPe",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-123289/",
+   "title": "corn, cornfield, leaf",
+   "species": "Procyon lotor",
+   "download_url": "https://cdn.pixabay.com/video/2022/07/06/123289-727457018_medium.mp4",
+   "sha1": "2e035f412ed239cd529d04a3949d5646a331f909"
+  },
+  "gv_132321": {
+   "file": "gv_132321.mp4",
+   "kind": "video",
+   "author": "Matthias_Groeneveld",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-132321/",
+   "title": "corn, cornfield, field",
+   "species": "Procyon lotor",
+   "download_url": "https://cdn.pixabay.com/video/2022/09/23/132321-753435412_medium.mp4",
+   "sha1": "f125fdcb22fc65789e161d4e5ab3c311ca2ed850"
+  },
+  "gv_285663": {
+   "file": "gv_285663.mp4",
+   "kind": "video",
+   "author": "Kanenori",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-285663/",
+   "title": "starry, night, sky",
+   "species": "Procyon lotor",
+   "download_url": "https://cdn.pixabay.com/video/2025/06/13/285663_medium.mp4",
+   "sha1": "fca08e788386f0c8e0886b7733c56f4bcd977605"
+  },
+  "gv_56076": {
+   "file": "gv_56076.mp4",
+   "kind": "video",
+   "author": "JancickaL",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-56076/",
+   "title": "city, Prague, night",
+   "species": "Procyon lotor",
+   "download_url": "https://cdn.pixabay.com/video/2020/11/10/56076-478688149_medium.mp4",
+   "sha1": "5dd2de36b35d339564c00e91db54ef1d18d7709c"
+  },
+  "gv_81448": {
+   "file": "gv_81448.mp4",
+   "kind": "video",
+   "author": "md579",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-81448/",
+   "title": "raccoon, mammal, wildlife",
+   "species": "Procyon lotor",
+   "download_url": "https://cdn.pixabay.com/video/2021/07/14/81448-575185235_medium.mp4",
+   "sha1": "853adea7da5a2f0003b04b0a42553abbe957f58a"
+  }
+ },
+ "audio": {
+  "narration": {
+   "credit": "VOICEVOX:青山龍星",
+   "terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+   "note": "個人利用はクレジット表記で商用可。企業が関わる場合は「ななはぴ」への事前確認が必要"
+  },
+  "bgm": {
+   "file": "Shake.mp3",
+   "title": "Shake",
+   "author": "Anno Domini Beats",
+   "start": 18.93,
+   "source_url": "https://www.youtube.com/watch?v=y-kREhscl-I",
+   "terms_url": "https://studio.youtube.com/",
+   "license": "YouTube オーディオ ライブラリのライセンス(帰属表示不要・収益化動画を含むあらゆる動画で使用可。曲ファイル単体の配布は禁止)",
+   "checked": "ライセンス画面のスクリーンショットをユーザーが確認"
+  },
+  "sfx": {
+   "synth": "factory/audio.py による自作合成音",
+   "provided": {
+    "impact": {
+     "file": "impact.mp3",
+     "gain": 2.2,
+     "title": "衝撃音",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)"
+    }
+   }
+  }
+ },
+ "graphics": "factory/graphics.html による自作図解。国境線は Natural Earth(パブリックドメイン)",
+ "fonts": "Noto Sans JP / Dela Gothic One (SIL OFL 1.1)"
+}

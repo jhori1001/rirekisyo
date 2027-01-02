@@ -1,0 +1,101 @@
+{
+ "pid": "051_bat",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "051_bat-main",
+   "type": "regularVideo",
+   "title": "コウモリの友情が生臭すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/051_bat/main.mp4",
+    "bytes": 29753292,
+    "sha256": "907dbc8eb13f9bbb16d87f8ea62c131f418429fe774b3c41df74cb57b6875cf0"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/051_bat/thumbnail_01.png",
+    "bytes": 1219762,
+    "sha256": "32a59418b84234425a2fff1f6776baf1417c063df653ade95ac8d55a9ca6136f"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/051_bat/description.txt",
+   "description": "自分の翼で羽ばたける唯一の哺乳類コウモリ。中でもチスイコウモリは、鼻で熱を感じ、カミソリのような前歯を持つ夜の狩人です。\nところが仲間との付き合いは、飲んだ血を吐いて口移し。食事中は飲み始めて2分もしないうちにオシッコを始めます。\n\n※血を分け合うのは中南米などにすむチスイコウモリの話で、日本のコウモリは血を吸いません。多くもらえる傾向は、メスを中心に調べた実験の結果です。「オオコウモリ」と書いた映像は別の種類です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#コウモリ #チスイコウモリ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "コウモリ",
+    "チスイコウモリ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "051_bat-shorts",
+   "type": "short",
+   "title": "コウモリの口ゲンカが多すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/051_bat/shorts.mp4",
+    "bytes": 13325846,
+    "sha256": "de28d4039b1094416c2fdae6e74d01188c73d5e963b3d84e7144120d18f7d68e"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/051_bat/description_shorts.txt",
+   "description": "果物を食べるエジプトルーセットオオコウモリの鳴き声約1万5千回を調べた研究です。餌、寝る場所、望まない求愛、近すぎる相手への文句の4つを、機械が約6割の正しさで見分けました。「オオコウモリ」と書いた映像は近い仲間の別の種類です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#コウモリ #チスイコウモリ #動物 #生き物 #雑学 #進化ミスってる\n",
+   "related_video_id": "051_bat-main",
+   "platform": "youtube",
+   "tags": [
+    "コウモリ",
+    "チスイコウモリ",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "051_bat-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/051_bat/shorts_sns.mp4",
+    "bytes": 13366778,
+    "sha256": "cc910a030f33f6d7d95597fe908a657b59c1428a1b0f572880cb63e4d009d91c"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/051_bat/cover_shorts.png",
+    "bytes": 4285754,
+    "sha256": "d36fdde7feecc593b20422dabe5a88693b8d1ad79b888dce6a166fe3c8c6a462"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/051_bat/caption_sns.txt",
+   "caption": "コウモリの口ゲンカが多すぎる\n\n果物を食べるエジプトルーセットオオコウモリの鳴き声約1万5千回を調べた研究です。餌、寝る場所、望まない求愛、近すぎる相手への文句の4つを、機械が約6割の正しさで見分けました。「オオコウモリ」と書いた映像は近い仲間の別の種類です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#コウモリ #チスイコウモリ #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "051_bat-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/051_bat/shorts_sns.mp4",
+    "bytes": 13366778,
+    "sha256": "cc910a030f33f6d7d95597fe908a657b59c1428a1b0f572880cb63e4d009d91c"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/051_bat/cover_shorts.png",
+    "bytes": 4285754,
+    "sha256": "d36fdde7feecc593b20422dabe5a88693b8d1ad79b888dce6a166fe3c8c6a462"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/051_bat/caption_sns.txt",
+   "caption": "コウモリの口ゲンカが多すぎる\n\n果物を食べるエジプトルーセットオオコウモリの鳴き声約1万5千回を調べた研究です。餌、寝る場所、望まない求愛、近すぎる相手への文句の4つを、機械が約6割の正しさで見分けました。「オオコウモリ」と書いた映像は近い仲間の別の種類です。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#コウモリ #チスイコウモリ #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

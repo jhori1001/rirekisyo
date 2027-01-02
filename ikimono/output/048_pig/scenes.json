@@ -1,0 +1,1584 @@
+{
+ "main": {
+  "duration": 91.21,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.019,
+    "narration": "ブタの食い意地が、きたなすぎる。",
+    "subtitle": "ブタの食い意地が汚すぎる。",
+    "kana": "ブタノ'/クイイジガ'、_キタナスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bu_94",
+      "zoom": [
+       1.15,
+       1.22
+      ],
+      "focus": [
+       0.47,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ブタの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "食い意地が汚すぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 185,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.933333333333333,
+      "source": "https://www.inaturalist.org/observations/345188274"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 2.919,
+    "end": 6.855,
+    "narration": "この鼻だけやたら立派な生き物はブタと言い、顔の真ん中がほぼコンセントです。",
+    "subtitle": "この鼻だけやたら立派な生き物はブタと言い、顔の真ん中がほぼコンセントです。",
+    "kana": "コノ'/ハナダケ'/ヤタラ'/リッパナ'/イキ'モノワ/ブタト'/イイ'、カオノ'/マンナカガ'/ホ'ボ/コ'ンセントデ_ス",
+    "purpose": "特徴",
+    "references": [],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_72323",
+      "ss": 1,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 2.933333333333333,
+      "end": 4.966666666666667,
+      "source": "https://pixabay.com/videos/id-72323/"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_169",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.06,
+      "start": 4.966666666666667,
+      "end": 7.033333333333333,
+      "source": "https://www.inaturalist.org/observations/201751281"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 7.035,
+    "end": 11.995,
+    "narration": "においを嗅ぎ分ける遺伝子は、働いている物だけでやくせんひゃっこ。つちのなかのにおいまで分かります。",
+    "subtitle": "匂いを嗅ぎ分ける遺伝子は、働いている物だけで約1100個。土の中の匂いまで分かります。",
+    "kana": "ニオ'イオ/カギワケ'ル/イデ'ンシワ、ハタライテ'/イル'/モノダケデ'/ヤ_クセ'ン/ヒャッ'コ、_ツチ'ノ/ナ'カノ/ニオ'イマデ/ワカリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "smell",
+     "truffle"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pgnose",
+      "start": 7.033333333333333,
+      "end": 10.533333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_209",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.4
+      ],
+      "at": 3.5,
+      "start": 10.533333333333333,
+      "end": 12.166666666666666,
+      "source": "https://www.inaturalist.org/observations/191325410"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 12.175,
+    "end": 16.367,
+    "narration": "頭も良く、アメリカの研究では鼻でレバーを動かしてゲームを遊んだブタがいます。",
+    "subtitle": "頭も良く、アメリカの研究では鼻でレバーを動かしてゲームを遊んだブタがいます。",
+    "kana": "アタマ'モ/ヨ'ク、アメリカノ'/ケンキュウデワ'/ハナデ'/レ'バアオ/ウゴカ'_シテ/ゲ'エムオ/アソンダ'/ブタガ'/イマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "game"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pggame",
+      "start": 12.166666666666666,
+      "end": 15.466666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_91",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "at": 3.28,
+      "start": 15.466666666666667,
+      "end": 16.533333333333335,
+      "source": "https://www.inaturalist.org/observations/185213650"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 16.547,
+    "end": 21.635,
+    "narration": "画面の的に当てるゲームで、かべがいちまいの的では4頭とも、まぐれとは言えない成績でした。",
+    "subtitle": "画面の的に当てるゲームで、壁が1枚の的では4頭とも、まぐれとは言えない成績でした。",
+    "kana": "ガメンノ'テキニ/アテル'/ゲ'エムデ、カベガ'/イチマイ'/ノ'テキデワ/ヨントオ'トモ、マ'グレトワ/イエナイ'/セエセキデ_シタ'",
+    "purpose": "長所",
+    "references": [
+     "game"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pgfour",
+      "start": 16.533333333333335,
+      "end": 20.233333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_195",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 3.69,
+      "start": 20.233333333333334,
+      "end": 21.8,
+      "source": "https://www.inaturalist.org/observations/213617354"
+     }
+    ]
+   },
+   {
+    "id": "m05b",
+    "start": 21.815,
+    "end": 26.817,
+    "narration": "さらに鏡に映ったえさを見て、ほんものの場所まで平均約にじゅうさんびょうでたどり着いたブタもいます。",
+    "subtitle": "さらに鏡に映った餌を見て、本物の場所まで平均約23秒でたどり着いたブタもいます。",
+    "kana": "サ'ラニ/カガミ'ニ/ウツ'ッタ/エサ'オ/ミ'テ、ホンモノノ'/バショマ'デ/ヘエキン'/ヤクニ'ジュウサン/ビョ'オデ/タドリツ'イタ/ブタモ'/イマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "mirror"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pgmirror",
+      "start": 21.8,
+      "end": 25.633333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_207",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 3.83,
+      "start": 25.633333333333333,
+      "end": 27.0,
+      "source": "https://www.inaturalist.org/observations/294889265"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 26.997,
+    "end": 31.072,
+    "narration": "ここまで聞くと天才ですが、めしを目の前にした時だけ急にただのブタに戻ります。",
+    "subtitle": "ここまで聞くと天才ですが、飯を目の前にした時だけ急にただのブタに戻ります。",
+    "kana": "ココマ'デ/_キクト'/テンサイデ'_スガ、メシ'オ/メノマ'エニ/_シタ'/トキダケ'/キュウニ'/タ'ダノ/ブタニ'/モドリマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "follow"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bu_161",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 27.0,
+      "end": 29.233333333333334,
+      "source": "https://www.inaturalist.org/observations/366125126"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_72323",
+      "ss": 6,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.24,
+      "start": 29.233333333333334,
+      "end": 31.466666666666665,
+      "source": "https://pixabay.com/videos/id-72323/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 31.472,
+    "end": 33.232,
+    "narration": "なかまを尾行してめしを奪う。",
+    "subtitle": "仲間を尾行して飯を奪う。",
+    "kana": "ナカマオ'/ビコオ'/_シテ'/メシ'オ/ウバ'ウ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "follow"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bu_194",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "仲間を尾行して飯を奪う",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 150
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 31.466666666666665,
+      "end": 33.93333333333333,
+      "source": "https://www.inaturalist.org/observations/213617354"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 33.932,
+    "end": 38.86,
+    "narration": "実験では、軽い方のブタだけにえさの隠し場所を教えて、おもいほうと一緒に探させました。",
+    "subtitle": "実験では、軽い方のブタだけに餌の隠し場所を教えて、重い方と一緒に探させました。",
+    "kana": "ジッケンデワ'、カルイ'/ホ'オノ/ブタダケニ'/エサ'ノ/カ_クシバショオ'/オシエテ'、オモイ'/ホ'オト/イッショニ'/サガサセマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "follow"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pghide",
+      "start": 33.93333333333333,
+      "end": 37.6,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_276546",
+      "ss": 2,
+      "zoom": [
+       1.25,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "at": 3.68,
+      "start": 37.6,
+      "end": 39.03333333333333,
+      "source": "https://pixabay.com/videos/id-276546/"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 39.04,
+    "end": 42.997,
+    "narration": "すると何も知らないおもいほうが後ろをついて回ります。顔がもう犯人です。",
+    "subtitle": "すると何も知らない重い方が後ろをついて回ります。顔がもう犯人です。",
+    "kana": "スルト'/ナ'ニモ/シラナイ'/オモイ'/ホ'オガ/ウシロオ'/ツ'イテ/マワリマ'_ス、カオガ'/モ'オ/ハ'ンニンデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "follow"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pgtail",
+      "start": 39.03333333333333,
+      "end": 42.13333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_200",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 3.1,
+      "start": 42.13333333333333,
+      "end": 43.333333333333336,
+      "source": "https://www.inaturalist.org/observations/180134349"
+     }
+    ]
+   },
+   {
+    "id": "m09a",
+    "start": 43.347,
+    "end": 47.934,
+    "narration": "別の実験では、横取り役がいると、教わった側は足を速めてえさへ向かいました。",
+    "subtitle": "別の実験では、横取り役がいると、教わった側は足を速めて餌へ向かいました。",
+    "kana": "ベツノ'/ジッケンデワ'、ヨコドリ'ヤクガ/イルト'、オソワッタ'/ガワワ'/アシ'オ/ハヤメ'テ/エサ'エ/ムカイマ'_シタ",
+    "purpose": "短所5",
+    "references": [
+     "speed"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_203473",
+      "ss": 0,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "start": 43.333333333333336,
+      "end": 45.166666666666664,
+      "source": "https://pixabay.com/videos/id-203473/"
+     },
+     {
+      "kind": "gfx",
+      "name": "pgrush",
+      "at": 1.81,
+      "start": 45.166666666666664,
+      "end": 48.1,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09b",
+    "start": 48.114,
+    "end": 51.901,
+    "narration": "犯人には、鏡を見て反省してほしいです。使えるんですから。",
+    "subtitle": "犯人には、鏡を見て反省してほしいです。使えるんですから。",
+    "kana": "ハ'ンニンニワ、カガミ'オ/ミ'テ/ハンセエ'/_シテホシイ'デ_ス、_ツカエ'ル/ン'デ_スカラ",
+    "purpose": "悪口5",
+    "references": [
+     "follow",
+     "mirror"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pgreflect",
+      "start": 48.1,
+      "end": 52.266666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 52.251,
+    "end": 56.539,
+    "narration": "つちのなかまで分かる鼻を買われて、高級キノコのトリュフを探す仕事も任されました。",
+    "subtitle": "土の中まで分かる鼻を買われて、高級キノコのトリュフを探す仕事も任されました。",
+    "kana": "_ツチ'ノ/ナ'カマデ/ワカ'ル/ハナオ'/カワレテ'、コオキュウ'/キ'ノコノ/ト'リュフオ/サガス'/シゴトモ'/マカサレマ'_シタ",
+    "purpose": "短所4",
+    "references": [
+     "truffle"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_104679",
+      "ss": 20,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 52.266666666666666,
+      "end": 53.766666666666666,
+      "source": "https://pixabay.com/videos/id-104679/"
+     },
+     {
+      "kind": "gfx",
+      "name": "pgtruf",
+      "at": 1.52,
+      "start": 53.766666666666666,
+      "end": 55.733333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_96",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.3,
+       0.5
+      ],
+      "at": 3.49,
+      "start": 55.733333333333334,
+      "end": 56.733333333333334,
+      "source": "https://www.inaturalist.org/observations/345188274"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 56.719,
+    "end": 58.073,
+    "narration": "見つけたしょうひんを食べる。",
+    "subtitle": "見つけた商品を食べる。",
+    "kana": "ミ_ツケタ'/ショオヒンオ'/タベ'ル",
+    "purpose": "特大テロップ2",
+    "references": [
+     "truffle"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bu_43",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "見つけた商品を食べる",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 165
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 56.733333333333334,
+      "end": 58.766666666666666,
+      "source": "https://www.inaturalist.org/observations/20364869"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 58.773,
+    "end": 64.853,
+    "narration": "しかも地面まで荒らすので、イタリアでは1985年にブタで探す事が禁止されました。国から出禁です。",
+    "subtitle": "しかも地面まで荒らすので、イタリアでは1985年にブタで探す事が禁止されました。国から出禁です。",
+    "kana": "_シカ'モ/ジ'メンマデ/アラス'ノデ、イタリアデワ'/セ'ン/キュ'ウヒャ_ク/ハチジュウ'/ゴ'ネンニ/ブタデ'/サガ_ス'/コト'ガ/キン_シ'/サレマ'_シタ、クニカラ'/デキンデ'_ス",
+    "purpose": "悪口4",
+    "references": [
+     "truffle"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_170233",
+      "ss": 18,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：イノシシ",
+        "size": 40,
+        "x": 0.114,
+        "y": 0.075
+       }
+      ],
+      "start": 58.766666666666666,
+      "end": 60.56666666666667,
+      "source": "https://pixabay.com/videos/id-170233/"
+     },
+     {
+      "kind": "gfx",
+      "name": "pgban",
+      "at": 1.8,
+      "start": 60.56666666666667,
+      "end": 63.666666666666664,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_236",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 4.89,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "出禁",
+        "at": 0.2,
+        "x": 0.27,
+        "y": 0.3,
+        "size": 190
+       }
+      ],
+      "start": 63.666666666666664,
+      "end": 65.2,
+      "source": "https://www.inaturalist.org/observations/11423645"
+     }
+    ]
+   },
+   {
+    "id": "m13a",
+    "start": 65.203,
+    "end": 70.003,
+    "narration": "2013年、オーストラリアでは野生のブタがきゅうけいじょでキャンプ客の缶ビールを盗みました。",
+    "subtitle": "2013年、オーストラリアでは野生のブタが休憩所でキャンプ客の缶ビールを盗みました。",
+    "kana": "ニセ'ンジュウ/サン'ネン、オオ_ストラ'リアデワ/ヤセエノ'/ブタガ'/キュウケイジョデ'/キャンプ'キャクノ/カンビ'イルオ/ヌスミマ'_シタ",
+    "purpose": "短所5",
+    "references": [
+     "beer"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_124396",
+      "ss": 1,
+      "zoom": [
+       1.25,
+       1.3
+      ],
+      "focus": [
+       0.55,
+       0.6
+      ],
+      "start": 65.2,
+      "end": 67.2,
+      "source": "https://pixabay.com/videos/id-124396/"
+     },
+     {
+      "kind": "gfx",
+      "name": "pgbeer",
+      "at": 1.99,
+      "start": 67.2,
+      "end": 70.16666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13b",
+    "start": 70.183,
+    "end": 73.959,
+    "narration": "飲んだ量は、多くてじゅうはっぽんと言われます。もう誰か止めてください。",
+    "subtitle": "飲んだ量は、多くて18本と言われます。もう誰か止めてください。",
+    "kana": "ノ'ンダ/リョ'オワ、オ'オ_クテ/ジュウ'/ハ'ッ/ポ'ント/イワレマ'_ス、モ'オ/ダ'レカ/トメテ'/クダサ'イ",
+    "purpose": "悪口5",
+    "references": [
+     "beer"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bu_123",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 70.16666666666667,
+      "end": 72.23333333333333,
+      "source": "https://www.inaturalist.org/observations/57958994"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_45",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.06,
+      "start": 72.23333333333333,
+      "end": 74.3,
+      "source": "https://www.inaturalist.org/observations/136574110"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 74.309,
+    "end": 78.757,
+    "narration": "そのあとはウシに追い回され、木の下で寝ていたそうです。何がしたかったんですか。",
+    "subtitle": "その後はウシに追い回され、木の下で寝ていたそうです。何がしたかったんですか。",
+    "kana": "ソノ'/ア'トワ/ウシニ'/オイマワ'サレ、キ'ノ/_シタデ'/ネ'テ/イタ'/ソオデ'_ス、ナ'ニガ/_シタ'カッタ/ン'デ_スカ",
+    "purpose": "たたみかけ1",
+    "references": [
+     "beer"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pgcow",
+      "start": 74.3,
+      "end": 77.36666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_92",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.3,
+       0.55
+      ],
+      "at": 3.07,
+      "start": 77.36666666666666,
+      "end": 78.96666666666667,
+      "source": "https://www.inaturalist.org/observations/185213650"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 78.957,
+    "end": 82.157,
+    "narration": "実験室でもきゅうけいじょでも、他人のめししか見ていません。",
+    "subtitle": "実験室でも休憩所でも、他人の飯しか見ていません。",
+    "kana": "ジッケン'_シツデモ/キュウケイジョ'/デ'モ、タニンノ'/メシ'_シカ/ミ'テ/イマセ'ン",
+    "purpose": "たたみかけ2",
+    "references": [
+     "follow",
+     "beer"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_276546",
+      "ss": 6,
+      "zoom": [
+       1.15,
+       1.196
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "start": 78.96666666666667,
+      "end": 80.66666666666667,
+      "source": "https://pixabay.com/videos/id-276546/"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_169",
+      "zoom": [
+       1.25,
+       1.4
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.7,
+      "start": 80.66666666666667,
+      "end": 82.36666666666666,
+      "source": "https://www.inaturalist.org/observations/201751281"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 82.357,
+    "end": 88.736,
+    "narration": "それが、なかまのめしを奪い、仕事のしょうひんを食べ、人のビールまで盗んで寝る、鼻のでかい食い逃げ犯、",
+    "subtitle": "それが、仲間の飯を奪い、仕事の商品を食べ、人のビールまで盗んで寝る、鼻のでかい食い逃げ犯、",
+    "kana": "ソレガ'、ナカマノ'/メシ'オ/ウバ'イ、シゴトノ'/ショオヒンオ'/タベ'、_ヒトノ'/ビ'イルマデ/ヌス'ンデ/ネル'、ハナノ'/デカ'イ/クイニゲ'ハン",
+    "purpose": "締め",
+    "references": [
+     "follow",
+     "truffle",
+     "beer"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bu_194",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.6
+      ],
+      "start": 82.36666666666666,
+      "end": 84.6,
+      "source": "https://www.inaturalist.org/observations/213617354"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_43",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.24,
+      "start": 84.6,
+      "end": 86.96666666666667,
+      "source": "https://www.inaturalist.org/observations/20364869"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_96",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.3,
+       0.5
+      ],
+      "at": 4.61,
+      "start": 86.96666666666667,
+      "end": 89.13333333333334,
+      "source": "https://www.inaturalist.org/observations/345188274"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 89.136,
+    "end": 89.808,
+    "narration": "ブタです。",
+    "subtitle": "ブタです。",
+    "kana": "ブタデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bu_94",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.47,
+       0.42
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ブタです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 260
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 89.13333333333334,
+      "end": 91.2,
+      "source": "https://www.inaturalist.org/observations/345188274"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 34.87,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.157,
+    "narration": "ブタの涼み方が、きたなすぎる。",
+    "subtitle": "ブタの涼み方が汚すぎる。",
+    "kana": "ブタノ'/スズミ'カタガ、_キタナスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bu_91",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ブタの涼み方が",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "汚すぎる",
+        "x": 0.5,
+        "y": 0.83,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.066666666666667,
+      "source": "https://www.inaturalist.org/observations/185213650"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.057,
+    "end": 6.46,
+    "narration": "この丸々とした生き物はブタと言い、実は暑さがとても苦手です。",
+    "subtitle": "この丸々とした生き物はブタと言い、実は暑さがとても苦手です。",
+    "kana": "コノ'/マルマルト'/_シタ'/イキ'モノワ/ブタト'/イイ'、ジツ'ワ/アツ'サガ/トテモ'/ニガテデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "mud"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bu_94",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.47,
+       0.5
+      ],
+      "start": 3.066666666666667,
+      "end": 4.833333333333333,
+      "source": "https://www.inaturalist.org/observations/345188274"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_169",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.52,
+       0.5
+      ],
+      "at": 1.79,
+      "start": 4.833333333333333,
+      "end": 6.633333333333334,
+      "source": "https://www.inaturalist.org/observations/201751281"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 6.64,
+    "end": 10.181,
+    "narration": "人間のように汗でからだを冷やせないので、とんでもない物に頼ります。",
+    "subtitle": "人間のように汗で体を冷やせないので、とんでもない物に頼ります。",
+    "kana": "ニンゲンノ'/ヨ'オニ/ア'セデ/カラダオ'/ヒヤセ'ナイノデ、トンデモナイ'/モノ'ニ/タヨリマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "mud"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pgsweat",
+      "start": 6.633333333333334,
+      "end": 9.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_161",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.76,
+      "start": 9.4,
+      "end": 10.566666666666666,
+      "source": "https://www.inaturalist.org/observations/366125126"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 10.581,
+    "end": 11.755,
+    "narration": "ウンコの上で涼む。",
+    "subtitle": "ウンコの上で涼む。",
+    "kana": "ウ'ンコノ/ウエデ'/スズ'ム",
+    "purpose": "特大テロップ",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bu_236",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.62,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ウンコの上で涼む",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 125
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 10.566666666666666,
+      "end": 12.466666666666667,
+      "source": "https://www.inaturalist.org/observations/11423645"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 12.455,
+    "end": 16.508,
+    "narration": "水や泥で濡れる場所がないと、自分のウンコやオシッコに寝転ぼうとするのです。",
+    "subtitle": "水や泥で濡れる場所がないと、自分のウンコやオシッコに寝転ぼうとするのです。",
+    "kana": "ミズヤ'/ドロ'デ/ヌレル'/バショガ'/ナ'イト、ジブンノ'/ウ'ンコヤ/オシ'ッコニ/ネコロ'ボオト/スル'/ノデ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "pgdung",
+      "start": 12.466666666666667,
+      "end": 15.5,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_209",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.3,
+       0.4
+      ],
+      "at": 3.05,
+      "start": 15.5,
+      "end": 16.7,
+      "source": "https://www.inaturalist.org/observations/191325410"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 16.688,
+    "end": 20.379,
+    "narration": "濡れていれば何でもいい。良くないです。せめて場所を選んでください。",
+    "subtitle": "濡れていれば何でもいい。良くないです。せめて場所を選んでください。",
+    "kana": "ヌレテ'/イレ'バ/ナ'ニデモ/イ'イ、ヨ'クナイデ_ス、セ'メテ/バショオ'/エラ'ンデ/クダサ'イ",
+    "purpose": "悪口1",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_172614",
+      "ss": 2,
+      "zoom": [
+       1.1,
+       1.144
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 16.7,
+      "end": 18.7,
+      "source": "https://pixabay.com/videos/id-172614/"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_92",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.3,
+       0.55
+      ],
+      "at": 2.0,
+      "start": 18.7,
+      "end": 20.666666666666668,
+      "source": "https://www.inaturalist.org/observations/185213650"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 20.679,
+    "end": 24.732,
+    "narration": "本当に好きなのは泥浴びで、たいおんが約2度下がったという報告もあります。",
+    "subtitle": "本当に好きなのは泥浴びで、体温が約2度下がったという報告もあります。",
+    "kana": "ホントオニ'/_スキ'ナ/ノワ'/ドロアビデ'、タイオンガ'/ヤ'ク/ニ'ド/サガ'ッタト/イウ'/ホオコクモ'/アリマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "mud"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_360310",
+      "ss": 3,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：イノシシ",
+        "size": 40,
+        "x": 0.21,
+        "y": 0.185
+       }
+      ],
+      "start": 20.666666666666668,
+      "end": 22.166666666666668,
+      "source": "https://pixabay.com/videos/id-360310/"
+     },
+     {
+      "kind": "gfx",
+      "name": "pgmud",
+      "at": 1.48,
+      "start": 22.166666666666668,
+      "end": 25.033333333333335,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 25.032,
+    "end": 29.48,
+    "narration": "それが、泥がなければ自分のウンコに身を投げる、涼めれば何でもいい暑がり、",
+    "subtitle": "それが、泥がなければ自分のウンコに身を投げる、涼めれば何でもいい暑がり、",
+    "kana": "ソレガ'、ドロ'ガ/ナ'ケレバ/ジブンノ'/ウ'ンコニ/ミオ'/ナゲ'ル、スズメ'レバ/ナ'ニデモ/イ'イ/アツガ'リ",
+    "purpose": "締め",
+    "references": [
+     "dung"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bu_207",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.3,
+       0.45
+      ],
+      "start": 25.033333333333335,
+      "end": 26.6,
+      "source": "https://www.inaturalist.org/observations/294889265"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_161",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 1.57,
+      "start": 26.6,
+      "end": 28.2,
+      "source": "https://www.inaturalist.org/observations/366125126"
+     },
+     {
+      "kind": "photo",
+      "asset": "bu_43",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.18,
+      "start": 28.2,
+      "end": 29.766666666666666,
+      "source": "https://www.inaturalist.org/observations/20364869"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 29.78,
+    "end": 30.452,
+    "narration": "ブタです。",
+    "subtitle": "ブタです。",
+    "kana": "ブタデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bu_91",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ブタです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 210
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 29.766666666666666,
+      "end": 31.066666666666666,
+      "source": "https://www.inaturalist.org/observations/185213650"
+     }
+    ]
+   },
+   {
+    "id": "s10",
+    "start": 31.052,
+    "end": 34.071,
+    "narration": "こいつの食い逃げのてぐちをもっとしりたいかたは、こちら。",
+    "subtitle": "こいつの食い逃げの手口をもっと知りたい方は、こちら。",
+    "kana": "コイツノ'/クイニゲノ'/テ'グチオ/モ'ット/シリタ'イ/カタ'ワ、コチラ'",
+    "purpose": "誘導",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bu_94",
+      "zoom": [
+       1.15,
+       1.25
+      ],
+      "focus": [
+       0.47,
+       0.45
+      ],
+      "dark": 0.45,
+      "overlay": [
+       {
+        "type": "card",
+        "w": 800,
+        "y": 0.37,
+        "at": 0,
+        "src": "/home/user/rirekisyo/ikimono/output/048_pig/work/card.png",
+        "sha": "e5486df7b1"
+       },
+       {
+        "type": "impact",
+        "text": "もっと知りたい方は",
+        "x": 0.5,
+        "y": 0.165,
+        "size": 150,
+        "at": 0.1
+       },
+       {
+        "type": "impact",
+        "text": "こちら",
+        "x": 0.5,
+        "y": 0.59,
+        "size": 170,
+        "at": 0.4
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 0.5,
+        "until": 0.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 1.0,
+        "until": 1.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 1.5,
+        "until": 1.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 2.0,
+        "until": 2.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 2.5,
+        "until": 2.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 3.0,
+        "until": 3.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 3.5,
+        "until": 3.84
+       }
+      ],
+      "start": 31.066666666666666,
+      "end": 34.86666666666667,
+      "source": "https://www.inaturalist.org/observations/345188274"
+     }
+    ]
+   }
+  ]
+ }
+}

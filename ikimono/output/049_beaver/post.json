@@ -1,0 +1,101 @@
+{
+ "pid": "049_beaver",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "049_beaver-main",
+   "type": "regularVideo",
+   "title": "ビーバーの工事グセがひどすぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/049_beaver/main.mp4",
+    "bytes": 50665586,
+    "sha256": "24b86b7feae91713e98e67dccad9fcab426f8f25b63840566caacfa2bcf12c6e"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/049_beaver/thumbnail_01.png",
+    "bytes": 1279772,
+    "sha256": "8f207015fe97db8984f8ffb3310f8981427a79aa56335f0be9771a961d3c4a43"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/049_beaver/description.txt",
+   "description": "鉄分入りのオレンジ色の歯と透明なまぶたを持ち、長さ約850mの巨大ダムまである天才建築家ビーバー。\nところが実験では、流れる水の音を鳴らすスピーカーを枝と泥で埋めました。2021年にはカナダの町で通信ケーブルをかじり、約900件のネットを止めています。\n\n1948年には、町で問題になったビーバー76匹がパラシュートで山奥へ移されました。1匹は途中で箱から出て助からず、残りは移った先で定着しています。\n\n※水の音の話は、スウェーデンでの実験の結果です。木に挟まれる事故はまれです。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ビーバー #ダム #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "ビーバー",
+    "ダム",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "049_beaver-shorts",
+   "type": "short",
+   "title": "ビーバーのケツがいい匂いすぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/049_beaver/shorts.mp4",
+    "bytes": 15042205,
+    "sha256": "333f6e5e008703465f57a155c56803f041b4ee31df8e8232c1a614b3f7e5e952"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/049_beaver/description_shorts.txt",
+   "description": "ビーバーの尾の付け根近くの袋から出る液体は、バニラのような匂いがすると言われます。本人は尿と混ぜて縄張りの印に使います。今のバニラ味にはほとんど使われていません。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ビーバー #ダム #動物 #生き物 #雑学 #進化ミスってる\n",
+   "related_video_id": "049_beaver-main",
+   "platform": "youtube",
+   "tags": [
+    "ビーバー",
+    "ダム",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "049_beaver-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/049_beaver/shorts_sns.mp4",
+    "bytes": 14950912,
+    "sha256": "dcc0251643963dfd0688c205082236907971fc33852a86285522ec3e2752fcb9"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/049_beaver/cover_shorts.png",
+    "bytes": 2926565,
+    "sha256": "3ea7c7c1c7fcc0836a047fadd16e5e64f7bbc700fd8f3cdee9570c0c615725b2"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/049_beaver/caption_sns.txt",
+   "caption": "ビーバーのケツがいい匂いすぎる\n\nビーバーの尾の付け根近くの袋から出る液体は、バニラのような匂いがすると言われます。本人は尿と混ぜて縄張りの印に使います。今のバニラ味にはほとんど使われていません。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ビーバー #ダム #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "049_beaver-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/049_beaver/shorts_sns.mp4",
+    "bytes": 14950912,
+    "sha256": "dcc0251643963dfd0688c205082236907971fc33852a86285522ec3e2752fcb9"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/049_beaver/cover_shorts.png",
+    "bytes": 2926565,
+    "sha256": "3ea7c7c1c7fcc0836a047fadd16e5e64f7bbc700fd8f3cdee9570c0c615725b2"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/049_beaver/caption_sns.txt",
+   "caption": "ビーバーのケツがいい匂いすぎる\n\nビーバーの尾の付け根近くの袋から出る液体は、バニラのような匂いがすると言われます。本人は尿と混ぜて縄張りの印に使います。今のバニラ味にはほとんど使われていません。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#ビーバー #ダム #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

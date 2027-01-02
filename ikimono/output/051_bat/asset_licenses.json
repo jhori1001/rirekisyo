@@ -1,0 +1,350 @@
+{
+ "footage": {
+  "bo_104": {
+   "file": "bo_104.jpeg",
+   "kind": "photo",
+   "author": "Sebastián de Jesús Herrera Buenfil",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/128169764",
+   "title": "Desmodus rotundus obs 128169764",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217681533/original.jpeg",
+   "sha1": "44d0be464aa513fbc04321ff3d6b5056c5e40b94"
+  },
+  "bo_117": {
+   "file": "bo_117.jpg",
+   "kind": "photo",
+   "author": "Juan Cruzado Cortés",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/324888448",
+   "title": "Desmodus rotundus obs 324888448",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588133490/original.jpg",
+   "sha1": "065926704649ff622ab22233b8845c3d24899062"
+  },
+  "bo_121": {
+   "file": "bo_121.jpeg",
+   "kind": "photo",
+   "author": "Juan Cruzado Cortés",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/273627828",
+   "title": "Desmodus rotundus murinus obs 273627828",
+   "species": "Desmodus rotundus murinus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/492095492/original.jpeg",
+   "sha1": "392304a942105a27b54122ca82329058c84410f1"
+  },
+  "bo_125": {
+   "file": "bo_125.jpeg",
+   "kind": "photo",
+   "author": "Juan Cruzado Cortés",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/278513204",
+   "title": "Desmodus rotundus obs 278513204",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500072889/original.jpeg",
+   "sha1": "d4493185740a6159db74f47587a5b5ccb45db96c"
+  },
+  "bo_13": {
+   "file": "bo_13.jpeg",
+   "kind": "photo",
+   "author": "Juan Cruzado Cortés",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/278432573",
+   "title": "Desmodus rotundus obs 278432573",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/499939615/original.jpeg",
+   "sha1": "caabd5f3896b6d53350e1d58bb5a95df1c38df04"
+  },
+  "bo_15": {
+   "file": "bo_15.jpeg",
+   "kind": "photo",
+   "author": "Juan Cruzado Cortés",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/278432573",
+   "title": "Desmodus rotundus obs 278432573",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/499939511/original.jpeg",
+   "sha1": "5e20bc810ee8b6aaa5cc8a27f0171c88eefaffac"
+  },
+  "bo_19": {
+   "file": "bo_19.jpg",
+   "kind": "photo",
+   "author": "Orlando Fuenzalida",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/347715180",
+   "title": "Desmodus rotundus obs 347715180",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634038450/original.jpg",
+   "sha1": "f3171c68901682044223a39be49c44c4c05722c9"
+  },
+  "bo_20": {
+   "file": "bo_20.jpeg",
+   "kind": "photo",
+   "author": "Antonio Nonato",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/276463547",
+   "title": "Desmodus rotundus obs 276463547",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496474998/original.jpeg",
+   "sha1": "1a1fa67f5ba8f7f488a93c61c854b7f7e221b166"
+  },
+  "bo_30": {
+   "file": "bo_30.jpg",
+   "kind": "photo",
+   "author": "Arthur Bruck",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/416201707",
+   "title": "Desmodus rotundus obs 416201707",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766461538/original.jpg",
+   "sha1": "0f853549464765a5df6910104037554956fd5c1e"
+  },
+  "bo_39": {
+   "file": "bo_39.jpg",
+   "kind": "photo",
+   "author": "Justin Philbois",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/320783448",
+   "title": "Desmodus rotundus obs 320783448",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579603148/original.jpg",
+   "sha1": "d991cf6bb2dd5f05943e717f14fdf42df9144019"
+  },
+  "bo_59": {
+   "file": "bo_59.jpeg",
+   "kind": "photo",
+   "author": "Peter L Achuff",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/72906803",
+   "title": "Desmodus rotundus obs 72906803",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118953174/original.jpeg",
+   "sha1": "54c00ed7d15fd0ccc1df9b56b483093374d907a9"
+  },
+  "bo_61": {
+   "file": "bo_61.jpeg",
+   "kind": "photo",
+   "author": "Carlos Henrique Russi",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/105714322",
+   "title": "Desmodus rotundus obs 105714322",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177434517/original.jpeg",
+   "sha1": "12da1d8a5f7589cf9bbd2d20f0c5cfa53bdbf54f"
+  },
+  "bo_71": {
+   "file": "bo_71.jpeg",
+   "kind": "photo",
+   "author": "Luis G Restrepo",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/23985108",
+   "title": "Desmodus rotundus obs 23985108",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37293668/original.jpeg",
+   "sha1": "616dde49c3f9311c0f865ab826b9fd4bd65d95b8"
+  },
+  "bo_726": {
+   "file": "bo_726.jpg",
+   "kind": "photo",
+   "author": "Шальнов Кирилл",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/138552630",
+   "title": "Rousettus aegyptiacus obs 138552630",
+   "species": "Rousettus aegyptiacus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236836658/original.jpg",
+   "sha1": "20b269ec0e8eb7175d5d63f8ec5c7d5945d8ff3f"
+  },
+  "bo_73": {
+   "file": "bo_73.jpg",
+   "kind": "photo",
+   "author": "Juan Cruzado Cortés",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/323588787",
+   "title": "Desmodus rotundus obs 323588787",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585534776/original.jpg",
+   "sha1": "6259afa3a0bc6433f2c88420211a1ff0014182a7"
+  },
+  "bo_730": {
+   "file": "bo_730.jpg",
+   "kind": "photo",
+   "author": "Vsevolod Rudyi",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/111067312",
+   "title": "Rousettus aegyptiacus obs 111067312",
+   "species": "Rousettus aegyptiacus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187450372/original.jpg",
+   "sha1": "a816ecab22c21c911fcfe333345845160d1adf7a"
+  },
+  "bo_733": {
+   "file": "bo_733.jpg",
+   "kind": "photo",
+   "author": "Mahomed Desai",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/332574413",
+   "title": "Rousettus aegyptiacus obs 332574413",
+   "species": "Rousettus aegyptiacus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603593253/original.jpg",
+   "sha1": "0641f56ed70fed4e37331b75021bd3849983f180"
+  },
+  "bo_737": {
+   "file": "bo_737.jpg",
+   "kind": "photo",
+   "author": "Natasha Haggard",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/35333748",
+   "title": "Rousettus aegyptiacus obs 35333748",
+   "species": "Rousettus aegyptiacus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55707920/original.jpg",
+   "sha1": "8f9ee8505ca9fd194f190c0629601c93bd0b77a3"
+  },
+  "bo_738": {
+   "file": "bo_738.jpg",
+   "kind": "photo",
+   "author": "Natasha Haggard",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/35333748",
+   "title": "Rousettus aegyptiacus obs 35333748",
+   "species": "Rousettus aegyptiacus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55707974/original.jpg",
+   "sha1": "cb5d13d1d53ca3617f470928d630959cda16e170"
+  },
+  "bo_74": {
+   "file": "bo_74.jpg",
+   "kind": "photo",
+   "author": "Juan Cruzado Cortés",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/323588787",
+   "title": "Desmodus rotundus obs 323588787",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585534353/original.jpg",
+   "sha1": "b55c8af084382602a3f19dfa6df197057549b558"
+  },
+  "bo_811": {
+   "file": "bo_811.jpeg",
+   "kind": "photo",
+   "author": "Tom Heijnen",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/37040502",
+   "title": "Rousettus aegyptiacus obs 37040502",
+   "species": "Rousettus aegyptiacus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58653607/original.jpeg",
+   "sha1": "256ebe95742571236723fe4c72a29297ab38c9d6"
+  },
+  "bo_9": {
+   "file": "bo_9.jpg",
+   "kind": "photo",
+   "author": "Ezequiel Racker",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/143303735",
+   "title": "Desmodus rotundus obs 143303735",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245746350/original.jpg",
+   "sha1": "c5b8e88a5d4fd66be4781c23f571c3aded701bfc"
+  },
+  "bo_94": {
+   "file": "bo_94.jpg",
+   "kind": "photo",
+   "author": "Juan Cruzado Cortés",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/328242427",
+   "title": "Desmodus rotundus obs 328242427",
+   "species": "Desmodus rotundus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594754739/original.jpg",
+   "sha1": "f73cc3db8f487fa477a9ae226e618e924126756d"
+  },
+  "gv_1308": {
+   "file": "gv_1308.mp4",
+   "kind": "video",
+   "author": "Vimeo-Free-Videos",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-1308/",
+   "title": "bat, fruit bat, flying fox",
+   "species": "Pteropus",
+   "download_url": "https://cdn.pixabay.com/video/2015/11/10/1308-145340160_medium.mp4",
+   "sha1": "b9dbf8692e14904bc63c8a3487e5d93d315d9956"
+  },
+  "gv_49297": {
+   "file": "gv_49297.mp4",
+   "kind": "video",
+   "author": "joergip31",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-49297/",
+   "title": "cow, pasture, farm",
+   "species": "Bos taurus",
+   "download_url": "https://cdn.pixabay.com/video/2020/09/07/49297-459186574_medium.mp4",
+   "sha1": "95d929322bb721ae80ba4309b21a351383f3ca38"
+  },
+  "gv_90301": {
+   "file": "gv_90301.mp4",
+   "kind": "video",
+   "author": "NickyPe",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-90301/",
+   "title": "cow, cattle, bovine",
+   "species": "Bos taurus",
+   "download_url": "https://cdn.pixabay.com/video/2021/09/30/90301-619556514_medium.mp4",
+   "sha1": "be8946d283130de211690ab38830c146c87c9c3c"
+  }
+ },
+ "audio": {
+  "narration": {
+   "credit": "VOICEVOX:青山龍星",
+   "terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+   "note": "個人利用はクレジット表記で商用可。企業が関わる場合は「ななはぴ」への事前確認が必要"
+  },
+  "bgm": {
+   "file": "Shake.mp3",
+   "title": "Shake",
+   "author": "Anno Domini Beats",
+   "start": 18.93,
+   "source_url": "https://www.youtube.com/watch?v=y-kREhscl-I",
+   "terms_url": "https://studio.youtube.com/",
+   "license": "YouTube オーディオ ライブラリのライセンス(帰属表示不要・収益化動画を含むあらゆる動画で使用可。曲ファイル単体の配布は禁止)",
+   "checked": "ライセンス画面のスクリーンショットをユーザーが確認"
+  },
+  "sfx": {
+   "synth": "factory/audio.py による自作合成音",
+   "provided": {
+    "impact": {
+     "file": "impact.mp3",
+     "gain": 2.2,
+     "title": "衝撃音",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)"
+    }
+   }
+  }
+ },
+ "graphics": "factory/graphics.html による自作図解。国境線は Natural Earth(パブリックドメイン)",
+ "fonts": "Noto Sans JP / Dela Gothic One (SIL OFL 1.1)"
+}

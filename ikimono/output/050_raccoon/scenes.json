@@ -1,0 +1,1564 @@
+{
+ "main": {
+  "duration": 93.51,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.104,
+    "narration": "アライグマの手ぐせが、悪すぎる。",
+    "subtitle": "アライグマの手癖が悪すぎる。",
+    "kana": "アライグマノ'/テグセガ'、ワルスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_154",
+      "zoom": [
+       1.1,
+       1.16
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "アライグマの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "手癖が悪すぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 210,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.0,
+      "source": "https://www.inaturalist.org/observations/110094589"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.004,
+    "end": 7.505,
+    "narration": "この見るからに怪しい顔の生き物はアライグマと言い、目の周りが覆面みたいな模様です。",
+    "subtitle": "この見るからに怪しい顔の生き物はアライグマと言い、目の周りが覆面みたいな模様です。",
+    "kana": "コノ'/ミ'ルカラニ/アヤシイ'/カオノ'/イキ'モノワ/アライグマト'/イイ'、メ'ノ/マワリガ'/_フクメンミ'タイナ/モヨオデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "face"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_41",
+      "zoom": [
+       1.05,
+       1.18
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "start": 3.0,
+      "end": 5.333333333333333,
+      "source": "https://www.inaturalist.org/observations/255221351"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_81448",
+      "ss": 4,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 2.34,
+      "start": 5.333333333333333,
+      "end": 7.7,
+      "source": "https://pixabay.com/videos/id-81448/"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 7.685,
+    "end": 11.824,
+    "narration": "手触りなどを感じ取る脳の場所は、半分以上が前足のために使われています。",
+    "subtitle": "手触りなどを感じ取る脳の場所は、半分以上が前足のために使われています。",
+    "kana": "テザ'ワリナドオ/カンジト'ル/ノ'オノ/バショワ'、ハンブ'ン/イ'ジョオガ/マエアシノ'/タメ'ニ/_ツカワレテ'/イマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "paw"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rcbrain",
+      "start": 7.7,
+      "end": 10.633333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_50",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.94,
+      "start": 10.633333333333333,
+      "end": 12.0,
+      "source": "https://www.inaturalist.org/observations/119898535"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 12.004,
+    "end": 16.537,
+    "narration": "実験では鍵やつまみを開け、中のおやつを食べたあとも次の鍵に挑戦し続けました。",
+    "subtitle": "実験では鍵やつまみを開け、中のおやつを食べた後も次の鍵に挑戦し続けました。",
+    "kana": "ジッケンデワ'/カギ'ヤ/ツ'マミオ/アケ'、ナ'カノ/オ'ヤツオ/タベ'タ/ア'トモ/ツギ'ノ/カギ'ニ/チョオセン'/_シツズケマ'_シタ",
+    "purpose": "長所",
+    "references": [
+     "box"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rcbox",
+      "start": 12.0,
+      "end": 15.533333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_100",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.53,
+      "start": 15.533333333333333,
+      "end": 16.733333333333334,
+      "source": "http://www.inaturalist.org/observations/2760350"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 16.717,
+    "end": 21.123,
+    "narration": "有名な洗う動きも、濡らして手で確かめるためとされます。きれい好きではありません。",
+    "subtitle": "有名な洗う動きも、濡らして手で確かめるためとされます。きれい好きではありません。",
+    "kana": "ユウメエナ'/アラウ'/ウゴキ'モ、ヌラ_シテ'/テ'デ/タ_シカメ'ル/タメ'ト/サレマ'_ス、キレイ_スキデワアリマセ'ン",
+    "purpose": "長所",
+    "references": [
+     "wash"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_42",
+      "zoom": [
+       1.3,
+       1.5
+      ],
+      "focus": [
+       0.6,
+       0.55
+      ],
+      "start": 16.733333333333334,
+      "end": 18.466666666666665,
+      "source": "https://www.inaturalist.org/observations/255221351"
+     },
+     {
+      "kind": "gfx",
+      "name": "rcwash",
+      "at": 1.74,
+      "start": 18.466666666666665,
+      "end": 21.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 21.303,
+    "end": 24.812,
+    "narration": "そんな器用な手を神様が渡した相手が、よりによって泥棒でした。",
+    "subtitle": "そんな器用な手を神様が渡した相手が、よりによって泥棒でした。",
+    "kana": "ソンナ'/キ'ヨオナ/テ'オ/カ'ミサマガ/ワタ_シタ'/アイテ'ガ、ヨリ'ニヨッテ/ドロボオデ_シタ'",
+    "purpose": "長所から短所へ",
+    "references": [
+     "melon"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_81448",
+      "ss": 0,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 21.3,
+      "end": 23.466666666666665,
+      "source": "https://pixabay.com/videos/id-81448/"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_92",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "at": 2.15,
+      "start": 23.466666666666665,
+      "end": 25.2,
+      "source": "http://www.inaturalist.org/observations/4551810"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 25.212,
+    "end": 26.673,
+    "narration": "スイカの中身だけ盗む。",
+    "subtitle": "スイカの中身だけ盗む。",
+    "kana": "スイカノ'/ナカミダケ'/ヌス'ム",
+    "purpose": "特大テロップ1",
+    "references": [
+     "melon"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_52",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "スイカの中身だけ盗む",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 170
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 25.2,
+      "end": 27.366666666666667,
+      "source": "https://www.inaturalist.org/observations/119898535"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 27.373,
+    "end": 31.843,
+    "narration": "畑のスイカに、直径5センチから6センチのあなを開け、手で中身をくり抜きます。",
+    "subtitle": "畑のスイカに、直径5センチから6センチの穴を開け、手で中身をくり抜きます。",
+    "kana": "ハタケノ'/スイカニ'、チョッケエ'/ゴセ'ン_チカラ/ロ_クセ'ンチノ/ア'ナオ/アケ'、テ'デ/ナカ'ミオ/クリヌキマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "melon"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rcmelon",
+      "start": 27.366666666666667,
+      "end": 30.866666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_153",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 3.49,
+      "start": 30.866666666666667,
+      "end": 32.03333333333333,
+      "source": "https://www.inaturalist.org/observations/92187738"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 32.023,
+    "end": 36.3,
+    "narration": "見た目はほぼスイカのまま、中身だけ空っぽです。農家の前でせいざしてください。",
+    "subtitle": "見た目はほぼスイカのまま、中身だけ空っぽです。農家の前で正座してください。",
+    "kana": "ミタメワ'/ホ'ボ/スイカノ'/ママ'、ナカミダケ'/カラッポデ'_ス、ノ'オカノ/マ'エデ/セイザ'/_シテ'/クダサ'イ",
+    "purpose": "悪口1",
+    "references": [
+     "melon"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rcempty",
+      "start": 32.03333333333333,
+      "end": 35.36666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_118",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.33,
+      "start": 35.36666666666667,
+      "end": 36.666666666666664,
+      "source": "http://www.inaturalist.org/observations/1745431"
+     }
+    ]
+   },
+   {
+    "id": "m09a",
+    "start": 36.65,
+    "end": 41.941,
+    "narration": "アライグマによる農作物の被害は、日本で令和4年度に約5億円。顔の通りの生き物です。",
+    "subtitle": "アライグマによる農作物の被害は、日本で令和4年度に約5億円。顔の通りの生き物です。",
+    "kana": "アライグマニ'/ヨル'/ノオサク'モツノ/ヒ'ガイワ、ニッポ'ンデ/レエ'ワ/ヨネ'ンドニ/ヤ'ク/ゴオク'エン、カオノ'/トオリ'ノ/イキ'モノデ_ス",
+    "purpose": "短所5",
+    "references": [
+     "loss"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_123289",
+      "ss": 2,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 36.666666666666664,
+      "end": 38.5,
+      "source": "https://pixabay.com/videos/id-123289/"
+     },
+     {
+      "kind": "gfx",
+      "name": "rcloss",
+      "at": 1.86,
+      "start": 38.5,
+      "end": 42.13333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 42.121,
+    "end": 46.462,
+    "narration": "畑だけでは済まず、家の屋根裏に入り込み、子育てまで始める事があります。",
+    "subtitle": "畑だけでは済まず、家の屋根裏に入り込み、子育てまで始める事があります。",
+    "kana": "ハタケダケデ'ワ/スマ'ズ、イエ'ノ/ヤネウラニ'/ハイリコ'ミ、コソ'ダテマデ/ハジメル'/コト'ガ/アリマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "attic"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_285663",
+      "ss": 2,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 42.13333333333333,
+      "end": 43.766666666666666,
+      "source": "https://pixabay.com/videos/id-285663/"
+     },
+     {
+      "kind": "gfx",
+      "name": "rcattic",
+      "at": 1.63,
+      "start": 43.766666666666666,
+      "end": 46.63333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 46.642,
+    "end": 50.738,
+    "narration": "勝手に上がり込んで、家賃も払わず家族まで増やします。ひとのいえです。",
+    "subtitle": "勝手に上がり込んで、家賃も払わず家族まで増やします。人の家です。",
+    "kana": "カッテニ'/アガリコ'ンデ、ヤ'チンモ/ハラワ'ズ/カ'ゾクマデ/フヤシマ'_ス、_ヒトノ'/イ'エデ_ス",
+    "purpose": "悪口3",
+    "references": [
+     "attic"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_93",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 46.63333333333333,
+      "end": 48.86666666666667,
+      "source": "https://www.inaturalist.org/observations/368807918"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_144",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 2.22,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "無断入居",
+        "at": 0.3,
+        "x": 0.78,
+        "y": 0.26,
+        "size": 130
+       }
+      ],
+      "start": 48.86666666666667,
+      "end": 51.1,
+      "source": "https://www.inaturalist.org/observations/69186395"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 51.088,
+    "end": 56.027,
+    "narration": "アメリカでは2025年、休みちゅうの酒屋の天井から、店内に落ちたヤツがいます。",
+    "subtitle": "アメリカでは2025年、休み中の酒屋の天井から店内に落ちたヤツがいます。",
+    "kana": "アメリカデワ'/ニセ'ン/ニ'ジュウ/ゴ'ネン、ヤスミ'チュウノ/サカヤノ'/テンジョオカラ'、テ'ンナイニ/オチ'タ/ヤ'ツガ/イマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "booze"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_56076",
+      "ss": 2,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 51.1,
+      "end": 52.93333333333333,
+      "source": "https://pixabay.com/videos/id-56076/"
+     },
+     {
+      "kind": "gfx",
+      "name": "rcfall",
+      "at": 1.84,
+      "start": 52.93333333333333,
+      "end": 56.2,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 56.207,
+    "end": 57.636,
+    "narration": "酒を飲んでトイレで寝る。",
+    "subtitle": "酒を飲んでトイレで寝る。",
+    "kana": "サケオ'/ノ'ンデ/ト'イレデ/ネル'",
+    "purpose": "特大テロップ2",
+    "references": [
+     "booze"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_72",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "酒を飲んでトイレで寝る",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 150
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 56.2,
+      "end": 58.333333333333336,
+      "source": "https://www.inaturalist.org/observations/119810642"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 58.336,
+    "end": 64.736,
+    "narration": "瓶を割って飲み散らかし、トイレのゆかで伸びていました。酒で失敗したのは、以前のビール泥棒のブタに続いてにひきめです。",
+    "subtitle": "瓶を割って飲み散らかし、トイレの床で伸びていました。酒で失敗したのは、以前のビール泥棒のブタに続いて2匹目です。",
+    "kana": "ビ'ンオ/ワッテ'/ノ'ミチラカシ、ト'イレノ/ユカデ'/ノビ'テ/イマ'_シタ、サケデ'/シッパイ'/_シタ'/ノワ'、イ'ゼンノ/ビイルド'ロボオノ/ブタニ'/ツズイテニ'/_ヒキメデ'_ス",
+    "purpose": "悪口4",
+    "references": [
+     "booze"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rcdrunk",
+      "start": 58.333333333333336,
+      "end": 61.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "gfx",
+      "name": "rcpig",
+      "at": 3.38,
+      "start": 61.7,
+      "end": 65.1,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 65.086,
+    "end": 70.323,
+    "narration": "話は変わってせんきゅうひゃくにじゅうろくねん、アメリカの大統領の元へ食用のアライグマが届きました。",
+    "subtitle": "話は変わって1926年、アメリカの大統領の元へ食用のアライグマが届きました。",
+    "kana": "ハナシ'ワ/カワッテ'/センキュウ'ヒャクニ/ジュ'ウ/ロク'ネン、アメリカノ'/ダイト'オリョオノ/モト'エ/ショクヨオノ'/アライグマガ'/トドキマ'_シタ",
+    "purpose": "たたみかけ1",
+    "references": [
+     "rebecca"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_50",
+      "zoom": [
+       1.2,
+       1.35
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "start": 65.1,
+      "end": 66.7,
+      "source": "https://www.inaturalist.org/observations/119898535"
+     },
+     {
+      "kind": "gfx",
+      "name": "rcdinner",
+      "at": 1.63,
+      "start": 66.7,
+      "end": 70.53333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 70.523,
+    "end": 74.086,
+    "narration": "ところが食べるのはやめて、レベッカと名付けてホワイトハウスで飼う事に。",
+    "subtitle": "ところが食べるのはやめて、レベッカと名付けてホワイトハウスで飼う事に。",
+    "kana": "トコロ'ガ/タベ'ル/ノワ'/ヤメ'テ、レベ'ッカト/ナズケ'テ/ホワイトハ'ウスデ/カ'ウ/コト'ニ",
+    "purpose": "たたみかけ2",
+    "references": [
+     "rebecca"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_132321",
+      "ss": 10,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 70.53333333333333,
+      "end": 72.4,
+      "source": "https://pixabay.com/videos/id-132321/"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_74",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 1.88,
+      "start": 72.4,
+      "end": 74.3,
+      "source": "https://www.inaturalist.org/observations/337618023"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 74.286,
+    "end": 79.161,
+    "narration": "専用のくびわまで作ってもらい、屋敷の中を歩き回りました。顔は怪しいままです。",
+    "subtitle": "専用の首輪まで作ってもらい、屋敷の中を歩き回りました。顔は怪しいままです。",
+    "kana": "センヨオノ'/クビワマ'デ/_ツク'ッテ/モライ'、ヤ_シキ'ノ/ナ'カオ/アルキマワリマ'_シタ、カオワ'/アヤシイ'/ママ'デ_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "rebecca"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rccollar",
+      "start": 74.3,
+      "end": 77.93333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_159",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.65,
+      "start": 77.93333333333334,
+      "end": 79.36666666666666,
+      "source": "https://www.inaturalist.org/observations/53321247"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 79.361,
+    "end": 83.862,
+    "narration": "食べられる予定だったのに、気付けば大統領のひざのうえ。世渡りがうますぎます。",
+    "subtitle": "食べられる予定だったのに、気付けば大統領の膝の上。世渡りが上手すぎます。",
+    "kana": "タベラレ'ル/ヨテエダッタ'ノニ、キズケ'バ/ダイト'オリョオノ/ヒザノ'/ウエ'、ヨワ'タリガ/ウマスギマ'_ス",
+    "purpose": "たたみかけ4",
+    "references": [
+     "rebecca"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rclap",
+      "start": 79.36666666666666,
+      "end": 83.03333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_13",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "at": 3.66,
+      "start": 83.03333333333333,
+      "end": 84.3,
+      "source": "https://www.inaturalist.org/observations/14764500"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 84.312,
+    "end": 90.787,
+    "narration": "それが、畑を荒らし、人の屋根裏で子育てをして、大統領には飼ってもらう、世界一出世したあきす、",
+    "subtitle": "それが、畑を荒らし、人の屋根裏で子育てをして、大統領には飼ってもらう、世界一出世した空き巣、",
+    "kana": "ソレガ'、ハタケオ'/アラシ'、_ヒトノ'/ヤネウラデ'/コソ'ダテオ/_シテ'、ダイト'オリョオニワ/カ'ッテ/モラウ'、セカ'イイ_チ/シュッセ'/_シタ'/ア'_キス",
+    "purpose": "締め",
+    "references": [
+     "melon",
+     "attic",
+     "rebecca"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_92",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.3,
+       0.5
+      ],
+      "start": 84.3,
+      "end": 86.66666666666667,
+      "source": "http://www.inaturalist.org/observations/4551810"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_101",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.34,
+      "start": 86.66666666666667,
+      "end": 88.93333333333334,
+      "source": "https://www.inaturalist.org/observations/91364665"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_41",
+      "zoom": [
+       1.05,
+       1.18
+      ],
+      "focus": [
+       0.6,
+       0.45
+      ],
+      "at": 4.61,
+      "start": 88.93333333333334,
+      "end": 91.2,
+      "source": "https://www.inaturalist.org/observations/255221351"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 91.187,
+    "end": 92.115,
+    "narration": "アライグマです。",
+    "subtitle": "アライグマです。",
+    "kana": "アライグマデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_154",
+      "zoom": [
+       1.15,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "アライグマです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 210
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 91.2,
+      "end": 93.5,
+      "source": "https://www.inaturalist.org/observations/110094589"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 38.31,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.307,
+    "narration": "アライグマのトイレが、迷惑すぎる。",
+    "subtitle": "アライグマのトイレが迷惑すぎる。",
+    "kana": "アライグマノ'/ト'イレガ、メ'エワ_ク/スギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_123",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "アライグマの",
+        "x": 0.5,
+        "y": 0.63,
+        "size": 140,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "トイレが",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "迷惑すぎる",
+        "x": 0.5,
+        "y": 0.82,
+        "size": 160,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.2,
+      "source": "https://www.inaturalist.org/observations/246873670"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.207,
+    "end": 6.908,
+    "narration": "このしましましっぽの生き物はアライグマと言い、手先の器用な動物です。",
+    "subtitle": "このしましましっぽの生き物はアライグマと言い、手先の器用な動物です。",
+    "kana": "コノ'/シマ'シ/マシ'ッポノ/イキ'モノワ/アライグマト'/イイ'、テサキ'ノ/キ'ヨオナ/ドオブツデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "paw"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_100",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 3.2,
+      "end": 5.133333333333334,
+      "source": "http://www.inaturalist.org/observations/2760350"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_138",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.94,
+      "start": 5.133333333333334,
+      "end": 7.1,
+      "source": "https://www.inaturalist.org/observations/295367990"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.088,
+    "end": 11.109,
+    "narration": "実はなかまと同じ場所をトイレに決めるのですが、その選び方が大問題です。",
+    "subtitle": "実は仲間と同じ場所をトイレに決めるのですが、その選び方が大問題です。",
+    "kana": "ジツ'ワ/ナカマト'/オナジ'/バショオ'/ト'イレニ/キメル'/ノデ'_スガ、ソノ'/エラビカタガ'/ダイモ'ンダイデ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "toilet"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rcchoose",
+      "start": 7.1,
+      "end": 10.266666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_31",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.18,
+      "start": 10.266666666666667,
+      "end": 11.5,
+      "source": "https://www.inaturalist.org/observations/8924322"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 11.509,
+    "end": 12.864,
+    "narration": "ひとのいえをトイレにする。",
+    "subtitle": "人の家をトイレにする。",
+    "kana": "_ヒトノ'/イエオ'/ト'イレニ/スル'",
+    "purpose": "特大テロップ",
+    "references": [
+     "toilet"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_144",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "人の家をトイレにする",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 122
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 11.5,
+      "end": 13.566666666666666,
+      "source": "https://www.inaturalist.org/observations/69186395"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 13.564,
+    "end": 18.343,
+    "narration": "木のねもとや岩の上のほか、庭のデッキや屋根裏まで選び、なかまとウンコを積み上げます。",
+    "subtitle": "木の根元や岩の上のほか、庭のデッキや屋根裏まで選び、仲間とウンコを積み上げます。",
+    "kana": "キ'ノ/ネ'モトヤ/イワノ'ウエノ/ホカ'、ニワノ'/デ'ッキヤ/ヤネウラマ'デ/エラ'ビ、ナカマト'/ウ'ンコオ/ツミアゲマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "toilet"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rcroof",
+      "start": 13.566666666666666,
+      "end": 17.133333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_143",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.57,
+      "start": 17.133333333333333,
+      "end": 18.533333333333335,
+      "source": "https://www.inaturalist.org/observations/219019707"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 18.523,
+    "end": 23.024,
+    "narration": "決めた場所でする几帳面さを、よその家で発揮するとは、嫌がらせの天才です。",
+    "subtitle": "決めた場所でする几帳面さを、よその家で発揮するとは、嫌がらせの天才です。",
+    "kana": "キメタ'/バショデ'/スル'/_キチョオメン'サオ、ヨ'ソノ/イエ'デ/ハッ_キ'/スルトワ'、イヤガラセノ'/テンサイデ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "toilet"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_81448",
+      "ss": 5,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 18.533333333333335,
+      "end": 20.933333333333334,
+      "source": "https://pixabay.com/videos/id-81448/"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_156",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.4,
+      "overlay": [
+       {
+        "type": "stamp",
+        "text": "迷惑",
+        "at": 0.4,
+        "x": 0.5,
+        "y": 0.3,
+        "size": 170
+       }
+      ],
+      "start": 20.933333333333334,
+      "end": 23.333333333333332,
+      "source": "https://www.inaturalist.org/observations/348405662"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 23.324,
+    "end": 28.369,
+    "narration": "しかもアメリカでは、フンに寄生虫の卵が混ざる事があり、触らないよう注意されています。",
+    "subtitle": "しかもアメリカでは、フンに寄生虫の卵が混ざる事があり、触らないよう注意されています。",
+    "kana": "_シカ'モ/アメリカデワ'、フ'ンニ/_キセエチュウノ'/タマ'ゴガ/マザ'ル/コト'ガ/ア'リ、サワラナイ'/ヨオチュ'ウイ/サレテ'/イマ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "toilet"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "rcegg",
+      "start": 23.333333333333332,
+      "end": 27.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_74",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 4.06,
+      "start": 27.4,
+      "end": 28.666666666666668,
+      "source": "https://www.inaturalist.org/observations/337618023"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 28.669,
+    "end": 33.16,
+    "narration": "それが、なかまと同じ場所になんどでも用を足していく、しま模様の便所荒らし、",
+    "subtitle": "それが、仲間と同じ場所に何度でも用を足していく、しま模様の便所荒らし、",
+    "kana": "ソレガ'、ナカマト'/オナジ'/バショニ'/ナンドデモ'/ヨ'オオ/タ_シテ'/イク'、シマモ'ヨオノ/ベンジョ'/アラシ'",
+    "purpose": "締め",
+    "references": [
+     "toilet"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_101",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 28.666666666666668,
+      "end": 30.3,
+      "source": "https://www.inaturalist.org/observations/91364665"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_93",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.65,
+       0.5
+      ],
+      "at": 1.63,
+      "start": 30.3,
+      "end": 31.866666666666667,
+      "source": "https://www.inaturalist.org/observations/368807918"
+     },
+     {
+      "kind": "photo",
+      "asset": "aw_118",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.21,
+      "start": 31.866666666666667,
+      "end": 33.46666666666667,
+      "source": "http://www.inaturalist.org/observations/1745431"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 33.46,
+    "end": 34.388,
+    "narration": "アライグマです。",
+    "subtitle": "アライグマです。",
+    "kana": "アライグマデ'_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_123",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "アライグマです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 145
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 33.46666666666667,
+      "end": 35.0,
+      "source": "https://www.inaturalist.org/observations/246873670"
+     }
+    ]
+   },
+   {
+    "id": "s10",
+    "start": 34.988,
+    "end": 37.505,
+    "narration": "こいつのよざいをもっとしりたいかたは、こちら。",
+    "subtitle": "こいつの余罪をもっと知りたい方は、こちら。",
+    "kana": "コイツノヨ'/ザ'イオ/モ'ット/シリタ'イ/カタ'ワ、コチラ'",
+    "purpose": "誘導",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "aw_154",
+      "zoom": [
+       1.15,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "dark": 0.45,
+      "overlay": [
+       {
+        "type": "card",
+        "w": 800,
+        "y": 0.37,
+        "at": 0,
+        "src": "/home/user/rirekisyo/ikimono/output/050_raccoon/work/card.png",
+        "sha": "4db8e3714a"
+       },
+       {
+        "type": "impact",
+        "text": "もっと知りたい方は",
+        "x": 0.5,
+        "y": 0.165,
+        "size": 150,
+        "at": 0.1
+       },
+       {
+        "type": "impact",
+        "text": "こちら",
+        "x": 0.5,
+        "y": 0.59,
+        "size": 170,
+        "at": 0.4
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 0.5,
+        "until": 0.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 1.0,
+        "until": 1.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 1.5,
+        "until": 1.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 2.0,
+        "until": 2.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 2.5,
+        "until": 2.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 3.0,
+        "until": 3.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 3.5,
+        "until": 3.84
+       }
+      ],
+      "start": 35.0,
+      "end": 38.3,
+      "source": "https://www.inaturalist.org/observations/110094589"
+     }
+    ]
+   }
+  ]
+ }
+}

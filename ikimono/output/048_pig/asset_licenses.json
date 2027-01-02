@@ -1,0 +1,314 @@
+{
+ "footage": {
+  "bu_123": {
+   "file": "bu_123.jpg",
+   "kind": "photo",
+   "author": "Wendy McCrady",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/57958994",
+   "title": "Sus scrofa domesticus obs 57958994",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92493063/original.jpg",
+   "sha1": "d4998095d5703483d2e0d722879cdef184d2bc62"
+  },
+  "bu_161": {
+   "file": "bu_161.jpg",
+   "kind": "photo",
+   "author": "nbasargin",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/366125126",
+   "title": "Sus scrofa domesticus obs 366125126",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/668494378/original.jpg",
+   "sha1": "b8591fe0abe6f31fdb6a6c68472adecf3bcbe3a8"
+  },
+  "bu_169": {
+   "file": "bu_169.jpg",
+   "kind": "photo",
+   "author": "Ezequiel Racker",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/201751281",
+   "title": "Sus scrofa domesticus obs 201751281",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356191409/original.jpg",
+   "sha1": "5db66354819f9101e7e26b03de94b448e005fab3"
+  },
+  "bu_194": {
+   "file": "bu_194.jpg",
+   "kind": "photo",
+   "author": "pimelea",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/213617354",
+   "title": "Sus scrofa domesticus obs 213617354",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377533628/original.jpg",
+   "sha1": "2ef2bb4e81016ce4e0b15d66d298616902828877"
+  },
+  "bu_195": {
+   "file": "bu_195.jpg",
+   "kind": "photo",
+   "author": "pimelea",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/213617354",
+   "title": "Sus scrofa domesticus obs 213617354",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377533672/original.jpg",
+   "sha1": "85056306442861725878fe265b1baa816ef98b5d"
+  },
+  "bu_200": {
+   "file": "bu_200.jpg",
+   "kind": "photo",
+   "author": "Christina",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/180134349",
+   "title": "Sus scrofa domesticus obs 180134349",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313724425/original.jpg",
+   "sha1": "8074aae4cb0b9df433b91536354409ab595a2375"
+  },
+  "bu_207": {
+   "file": "bu_207.jpg",
+   "kind": "photo",
+   "author": "Mike Bowie",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/294889265",
+   "title": "Sus scrofa domesticus obs 294889265",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530821156/original.jpg",
+   "sha1": "c115797cdb64564809a3e7099ffeed94825c6f3b"
+  },
+  "bu_209": {
+   "file": "bu_209.jpg",
+   "kind": "photo",
+   "author": "Jay Pruett",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/191325410",
+   "title": "Sus scrofa domesticus obs 191325410",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335613141/original.jpg",
+   "sha1": "b61799ddc7461b534c35d5ca478e59e14c8cb96c"
+  },
+  "bu_236": {
+   "file": "bu_236.jpg",
+   "kind": "photo",
+   "author": "Bill Levine",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/11423645",
+   "title": "Sus scrofa domesticus obs 11423645",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16290922/original.jpg",
+   "sha1": "613f1a2d1389dd6b777774a2a49c45375793fb38"
+  },
+  "bu_43": {
+   "file": "bu_43.jpeg",
+   "kind": "photo",
+   "author": "Diego Carús",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/20364869",
+   "title": "Sus scrofa domesticus obs 20364869",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31446125/original.jpeg",
+   "sha1": "29848e4a3c7c772c026e756560af120bbc2aa716"
+  },
+  "bu_45": {
+   "file": "bu_45.jpg",
+   "kind": "photo",
+   "author": "Sol Quipildor",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/136574110",
+   "title": "Sus scrofa domesticus obs 136574110",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233112660/original.jpg",
+   "sha1": "ecbaf3b2de19ef76d8f21956c6dcf0e0dfa75922"
+  },
+  "bu_91": {
+   "file": "bu_91.jpeg",
+   "kind": "photo",
+   "author": "Alessandro Franchini",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/185213650",
+   "title": "Sus scrofa domesticus obs 185213650",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323433850/original.jpeg",
+   "sha1": "d75cd93ed9b456dd778ec299698c05819582e364"
+  },
+  "bu_92": {
+   "file": "bu_92.jpeg",
+   "kind": "photo",
+   "author": "Alessandro Franchini",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/185213650",
+   "title": "Sus scrofa domesticus obs 185213650",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323433898/original.jpeg",
+   "sha1": "5ff47d9f7cdf3321ae72b2e1df090f0d9e7f16c8"
+  },
+  "bu_94": {
+   "file": "bu_94.jpg",
+   "kind": "photo",
+   "author": "Lauren McLaurin",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/345188274",
+   "title": "Sus scrofa domesticus obs 345188274",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629037406/original.jpg",
+   "sha1": "52563bb30c540c04d455f49b69685889f915b281"
+  },
+  "bu_96": {
+   "file": "bu_96.jpg",
+   "kind": "photo",
+   "author": "Lauren McLaurin",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/345188274",
+   "title": "Sus scrofa domesticus obs 345188274",
+   "species": "Sus scrofa domesticus",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629037428/original.jpg",
+   "sha1": "cd2ee3595295d05a007018a177b35a40e384b120"
+  },
+  "gv_104679": {
+   "file": "gv_104679.mp4",
+   "kind": "video",
+   "author": "D-GM",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-104679/",
+   "title": "forest, woodland, conifer",
+   "species": "Sus domesticus",
+   "download_url": "https://cdn.pixabay.com/video/2022/01/16/104679-667563167_medium.mp4",
+   "sha1": "c8a74e742913a2aed433688faeb07198dd55be64"
+  },
+  "gv_124396": {
+   "file": "gv_124396.mp4",
+   "kind": "video",
+   "author": "MabelAmber",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-124396/",
+   "title": "pig, domestic-animal, mammal",
+   "species": "Sus domesticus",
+   "download_url": "https://cdn.pixabay.com/video/2022/07/16/124396-730756820_large.mp4",
+   "sha1": "20d7bcb3541a38161d31d3317efa1244c862d478"
+  },
+  "gv_170233": {
+   "file": "gv_170233.mp4",
+   "kind": "video",
+   "author": "Mikewildadventure",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-170233/",
+   "title": "wild boar, pig, mammal",
+   "species": "Sus domesticus",
+   "download_url": "https://cdn.pixabay.com/video/2023/07/05/170233-843069623_large.mp4",
+   "sha1": "72d5cae51f320a0125a43ffa58b2ff3ba52e88dc"
+  },
+  "gv_172614": {
+   "file": "gv_172614.mp4",
+   "kind": "video",
+   "author": "Engin_Akyurt",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-172614/",
+   "title": "pig, sow, mammal",
+   "species": "Sus domesticus",
+   "download_url": "https://cdn.pixabay.com/video/2023/07/21/172614-847835453_medium.mp4",
+   "sha1": "2d58c0fcff5725675260896a7360f1732d5f29d3"
+  },
+  "gv_203473": {
+   "file": "gv_203473.mp4",
+   "kind": "video",
+   "author": "19168820",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-203473/",
+   "title": "piglet, pig, farm animal",
+   "species": "Sus domesticus",
+   "download_url": "https://cdn.pixabay.com/video/2024/03/08/203473-921381955_medium.mp4",
+   "sha1": "c98a5952f34719590067803b87d8ead7c5c4841d"
+  },
+  "gv_276546": {
+   "file": "gv_276546.mp4",
+   "kind": "video",
+   "author": "19168820",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-276546/",
+   "title": "piglet, wild boar piglet, wild boar",
+   "species": "Sus domesticus",
+   "download_url": "https://cdn.pixabay.com/video/2025/05/03/276546_medium.mp4",
+   "sha1": "3f519ef0a571b08ad7796aad14ff304815f09f46"
+  },
+  "gv_360310": {
+   "file": "gv_360310.mp4",
+   "kind": "video",
+   "author": "19168820",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-360310/",
+   "title": "wildboar, mud, bathing",
+   "species": "Sus domesticus",
+   "download_url": "https://cdn.pixabay.com/video/2026/06/23/360310_medium.mp4",
+   "sha1": "d501624c9ba20d8ace3b4de4fa7162e4a7a99c37"
+  },
+  "gv_72323": {
+   "file": "gv_72323.mp4",
+   "kind": "video",
+   "author": "RoyBuri",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-72323/",
+   "title": "wool, pig, piglet",
+   "species": "Sus domesticus",
+   "download_url": "https://cdn.pixabay.com/video/2021/04/26/72323-541904817_medium.mp4",
+   "sha1": "15e1d998633fe648e62bf4c366c539344844df7a"
+  }
+ },
+ "audio": {
+  "narration": {
+   "credit": "VOICEVOX:青山龍星",
+   "terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+   "note": "個人利用はクレジット表記で商用可。企業が関わる場合は「ななはぴ」への事前確認が必要"
+  },
+  "bgm": {
+   "file": "Shake.mp3",
+   "title": "Shake",
+   "author": "Anno Domini Beats",
+   "start": 18.93,
+   "source_url": "https://www.youtube.com/watch?v=y-kREhscl-I",
+   "terms_url": "https://studio.youtube.com/",
+   "license": "YouTube オーディオ ライブラリのライセンス(帰属表示不要・収益化動画を含むあらゆる動画で使用可。曲ファイル単体の配布は禁止)",
+   "checked": "ライセンス画面のスクリーンショットをユーザーが確認"
+  },
+  "sfx": {
+   "synth": "factory/audio.py による自作合成音",
+   "provided": {
+    "impact": {
+     "file": "impact.mp3",
+     "gain": 2.2,
+     "title": "衝撃音",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)"
+    }
+   }
+  }
+ },
+ "graphics": "factory/graphics.html による自作図解。国境線は Natural Earth(パブリックドメイン)",
+ "fonts": "Noto Sans JP / Dela Gothic One (SIL OFL 1.1)"
+}

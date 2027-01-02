@@ -1,0 +1,101 @@
+{
+ "pid": "050_raccoon",
+ "ready": false,
+ "blockers": [
+  "チャンネル主の承認がまだ"
+ ],
+ "approved_at": null,
+ "rules": "ready が true のときだけ投稿する。手順は ikimono/MUSE.md",
+ "videos": [
+  {
+   "id": "050_raccoon-main",
+   "type": "regularVideo",
+   "title": "アライグマの手癖が悪すぎる",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/050_raccoon/main.mp4",
+    "bytes": 41030944,
+    "sha256": "6290a9ea87a73d0edd96a8007899ffc11cacdb57d1d39217775159162e1debdf"
+   },
+   "thumbnail": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/050_raccoon/thumbnail_01.png",
+    "bytes": 1416268,
+    "sha256": "9a437bbc84873b0e8bbcd929ca40d58f54a0228b2913765b79b71ad23a1d1bf0"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/050_raccoon/description.txt",
+   "description": "触った感じを受け持つ脳の場所の半分以上が前足用、鍵の付いた箱も開け続ける器用なアライグマ。\nところが畑ではスイカに穴を開けて中身だけくり抜き、家の屋根裏に住み着き、アメリカでは酒屋で酔いつぶれて見つかりました。\n\n※酒屋のアライグマにけがはなく、酔いがさめてから野に返されました。鍵の箱の実験は飼育下の個体です。日本では特定外来生物で、飼う事や運ぶ事、許可のない捕獲は禁止されています。困った時はお住まいの自治体に相談してください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#アライグマ #外来生物 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "platform": "youtube",
+   "tags": [
+    "アライグマ",
+    "外来生物",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "050_raccoon-shorts",
+   "type": "short",
+   "title": "アライグマのトイレが迷惑すぎる #Shorts",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/050_raccoon/shorts.mp4",
+    "bytes": 14779849,
+    "sha256": "47f8faab23658b1745de2cfcd51be17b535749986404d8a8e1a039b458f22ed9"
+   },
+   "description_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/050_raccoon/description_shorts.txt",
+   "description": "アライグマは仲間と同じ場所をトイレにする習性があり、家のデッキや屋根裏が選ばれる事もあります。フンには回虫の卵が混ざる事があり危険です。素手で触らず、お住まいの自治体に相談してください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#アライグマ #外来生物 #動物 #生き物 #雑学 #進化ミスってる\n",
+   "related_video_id": "050_raccoon-main",
+   "platform": "youtube",
+   "tags": [
+    "アライグマ",
+    "外来生物",
+    "動物",
+    "生き物",
+    "雑学",
+    "進化ミスってる"
+   ],
+   "category_id": "15",
+   "made_for_kids": false,
+   "language": "ja",
+   "privacy": "private"
+  },
+  {
+   "id": "050_raccoon-instagram",
+   "platform": "instagram",
+   "type": "reel",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/050_raccoon/shorts_sns.mp4",
+    "bytes": 14295914,
+    "sha256": "74fee1d5d9f982fcd5240624ef70d453fdf95e5524534b61a0b1dcd7070f98fe"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/050_raccoon/cover_shorts.png",
+    "bytes": 3191148,
+    "sha256": "148d3427f6b4cbb286674aafaf1185fc849013e892adc5e1bb24be77618cf609"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/050_raccoon/caption_sns.txt",
+   "caption": "アライグマのトイレが迷惑すぎる\n\nアライグマは仲間と同じ場所をトイレにする習性があり、家のデッキや屋根裏が選ばれる事もあります。フンには回虫の卵が混ざる事があり危険です。素手で触らず、お住まいの自治体に相談してください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#アライグマ #外来生物 #動物 #生き物 #雑学 #進化ミスってる\n"
+  },
+  {
+   "id": "050_raccoon-tiktok",
+   "platform": "tiktok",
+   "type": "vertical",
+   "video": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/050_raccoon/shorts_sns.mp4",
+    "bytes": 14295914,
+    "sha256": "74fee1d5d9f982fcd5240624ef70d453fdf95e5524534b61a0b1dcd7070f98fe"
+   },
+   "cover": {
+    "url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/050_raccoon/cover_shorts.png",
+    "bytes": 3191148,
+    "sha256": "148d3427f6b4cbb286674aafaf1185fc849013e892adc5e1bb24be77618cf609"
+   },
+   "caption_url": "https://raw.githubusercontent.com/jhori1001/rirekisyo/claude/elegant-pascal-mqnyvw/ikimono/output/050_raccoon/caption_sns.txt",
+   "caption": "アライグマのトイレが迷惑すぎる\n\nアライグマは仲間と同じ場所をトイレにする習性があり、家のデッキや屋根裏が選ばれる事もあります。フンには回虫の卵が混ざる事があり危険です。素手で触らず、お住まいの自治体に相談してください。\n\nVOICEVOX:青山龍星\nBGM:Shake / Anno Domini Beats\n写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)\n\n#アライグマ #外来生物 #動物 #生き物 #雑学 #進化ミスってる\n"
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "footage": {
+  "bv_101": {
+   "file": "bv_101.jpg",
+   "kind": "photo",
+   "author": "Alex Stach",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/188730750",
+   "title": "Castor canadensis obs 188730750",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330406415/original.jpg",
+   "sha1": "480bfc7136f017ba34f1aa37ed7714f41d5dc647"
+  },
+  "bv_104": {
+   "file": "bv_104.jpg",
+   "kind": "photo",
+   "author": "Alex Stach",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/188730750",
+   "title": "Castor canadensis obs 188730750",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330407368/original.jpg",
+   "sha1": "b9be71df2f5fa0b6e734463f6cec3cbccfb9cf81"
+  },
+  "bv_125": {
+   "file": "bv_125.jpeg",
+   "kind": "photo",
+   "author": "Reuven Martin",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/9295110",
+   "title": "Castor canadensis obs 9295110",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12601926/original.jpeg",
+   "sha1": "84c42317d52994a24d98d70e7b859079d438b746"
+  },
+  "bv_13": {
+   "file": "bv_13.jpg",
+   "kind": "photo",
+   "author": "Jackie Riley",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/202801506",
+   "title": "Castor canadensis obs 202801506",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358220562/original.jpg",
+   "sha1": "b8fde3ac60ef50df5ff30e0328826e892ac39200"
+  },
+  "bv_133": {
+   "file": "bv_133.jpeg",
+   "kind": "photo",
+   "author": "Cody Stricker",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/39096876",
+   "title": "Castor canadensis obs 39096876",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62041544/original.jpeg",
+   "sha1": "97fa7c9675a609853de6ac64e8ca40c7fab1bcef"
+  },
+  "bv_137": {
+   "file": "bv_137.jpg",
+   "kind": "photo",
+   "author": "Tom Pollard",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/117021395",
+   "title": "Castor canadensis obs 117021395",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197581924/original.jpg",
+   "sha1": "2e28040b5713733d88d49c179be349602cad66be"
+  },
+  "bv_15": {
+   "file": "bv_15.jpg",
+   "kind": "photo",
+   "author": "Jackie Riley",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/202801506",
+   "title": "Castor canadensis obs 202801506",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358220586/original.jpg",
+   "sha1": "e5363fcc4482764bb5549f8da5eac624ecf73cef"
+  },
+  "bv_159": {
+   "file": "bv_159.jpg",
+   "kind": "photo",
+   "author": "Pam Hardy",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/369203528",
+   "title": "Castor canadensis obs 369203528",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674375546/original.jpg",
+   "sha1": "e84fa34d39de594f1f62a4f91370f31cbe8fd5b3"
+  },
+  "bv_169": {
+   "file": "bv_169.jpg",
+   "kind": "photo",
+   "author": "Tom Field",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/233097600",
+   "title": "Castor canadensis obs 233097600",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414213601/original.jpg",
+   "sha1": "d8702d53c915bd6e119b0ab70e9e9c67d49ef015"
+  },
+  "bv_184": {
+   "file": "bv_184.jpg",
+   "kind": "photo",
+   "author": "Joshua Zupan",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/313479638",
+   "title": "Castor canadensis obs 313479638",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/566108658/original.jpg",
+   "sha1": "3ce27698fdecfdd255818eae25913a438404905f"
+  },
+  "bv_185": {
+   "file": "bv_185.jpg",
+   "kind": "photo",
+   "author": "Julie",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/345019108",
+   "title": "Castor canadensis obs 345019108",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628707486/original.jpg",
+   "sha1": "a650f7e6217e0e3b66e2232054cd320cdace06d9"
+  },
+  "bv_190": {
+   "file": "bv_190.jpeg",
+   "kind": "photo",
+   "author": "Millie Basden",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/113298362",
+   "title": "Castor canadensis obs 113298362",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191437271/original.jpeg",
+   "sha1": "c4b692b09a6d3532aa29366e6f917af5f1865b50"
+  },
+  "bv_195": {
+   "file": "bv_195.jpg",
+   "kind": "photo",
+   "author": "Andrew Murray",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/229795560",
+   "title": "Castor canadensis obs 229795560",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/407943414/original.jpg",
+   "sha1": "a5ff99ad74251f3151aa04a0d9d08641b7538aa6"
+  },
+  "bv_200": {
+   "file": "bv_200.jpeg",
+   "kind": "photo",
+   "author": "Shirley Zundell",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/5538125",
+   "title": "Castor canadensis obs 5538125",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6835526/original.jpeg",
+   "sha1": "59efb24f3ed1ba01bf5e4b131e8370d2453fbcda"
+  },
+  "bv_218": {
+   "file": "bv_218.jpg",
+   "kind": "photo",
+   "author": "Blake Ross",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/170054414",
+   "title": "Castor canadensis obs 170054414",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294889258/original.jpg",
+   "sha1": "9810f9e2c0b5c854c8ea2e456160ab68c69512d8"
+  },
+  "bv_227": {
+   "file": "bv_227.jpg",
+   "kind": "photo",
+   "author": "Jacob Moyer",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/337048031",
+   "title": "Castor canadensis obs 337048031",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612620631/original.jpg",
+   "sha1": "04ddf71a721da27b0f68a82b02aa0224a1576d5a"
+  },
+  "bv_242": {
+   "file": "bv_242.png",
+   "kind": "photo",
+   "author": "Mark Hiner",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/197279197",
+   "title": "Castor canadensis obs 197279197",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347420424/original.png",
+   "sha1": "5ce613d70276a2c3106840e08f46ae3e4f544ecf"
+  },
+  "bv_62": {
+   "file": "bv_62.jpg",
+   "kind": "photo",
+   "author": "Michael",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/340431332",
+   "title": "Castor canadensis obs 340431332",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619514153/original.jpg",
+   "sha1": "e58bda02cc6a715011701847011a250c76a324d8"
+  },
+  "bv_63": {
+   "file": "bv_63.jpg",
+   "kind": "photo",
+   "author": "Michael",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/340431332",
+   "title": "Castor canadensis obs 340431332",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619514151/original.jpg",
+   "sha1": "5a83b4f0dbaf72e83c9c09b3bec4207a7108e931"
+  },
+  "bv_76": {
+   "file": "bv_76.jpg",
+   "kind": "photo",
+   "author": "Cathy Perkins",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://www.inaturalist.org/observations/21293468",
+   "title": "Castor canadensis obs 21293468",
+   "species": "Castor canadensis",
+   "download_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32925399/original.jpg",
+   "sha1": "3014a243539d18f9deb2de7ccc1b676ffcfefcc7"
+  },
+  "gv_172575": {
+   "file": "gv_172575.mp4",
+   "kind": "video",
+   "author": "AHAHase",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-172575/",
+   "title": "dam, reservoir, lake",
+   "species": "Castor canadensis",
+   "download_url": "https://cdn.pixabay.com/video/2023/07/21/172575-847860504_large.mp4",
+   "sha1": "325ff5d92a4371622286adac1c91e211f1082c95"
+  },
+  "gv_224044": {
+   "file": "gv_224044.mp4",
+   "kind": "video",
+   "author": "McPix22",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-224044/",
+   "title": "river, stream, creek",
+   "species": "Castor canadensis",
+   "download_url": "https://cdn.pixabay.com/video/2024/07/31/224044_medium.mp4",
+   "sha1": "92ac5cf78acf160ae55f9c11035f6182ed3a4f3c"
+  },
+  "gv_271161": {
+   "file": "gv_271161.mp4",
+   "kind": "video",
+   "author": "McPix22",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-271161/",
+   "title": "river, rocks, moss",
+   "species": "Castor canadensis",
+   "download_url": "https://cdn.pixabay.com/video/2025/04/10/271161_medium.mp4",
+   "sha1": "2e82444a117b1391322ec9aab0843e3a5f4f6ad4"
+  },
+  "gv_280056": {
+   "file": "gv_280056.mp4",
+   "kind": "video",
+   "author": "Moviemacker",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-280056/",
+   "title": "beaver, nature, rodent",
+   "species": "Castor canadensis",
+   "download_url": "https://cdn.pixabay.com/video/2025/05/19/280056_medium.mp4",
+   "sha1": "617faa3682d2a18ffcba341dd9e4e872af3c2f0f"
+  },
+  "gv_57400": {
+   "file": "gv_57400.mp4",
+   "kind": "video",
+   "author": "JoshuaWoroniecki",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-57400/",
+   "title": "river, creek, waterfall",
+   "species": "Castor canadensis",
+   "download_url": "https://cdn.pixabay.com/video/2020/11/26/57400-484690203_large.mp4",
+   "sha1": "6d25f11965cd01d3dcda1dca8b14d35cd3fdf521"
+  },
+  "gv_60529": {
+   "file": "gv_60529.mp4",
+   "kind": "video",
+   "author": "NickyPe",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-60529/",
+   "title": "waterfall, weir, river",
+   "species": "Castor canadensis",
+   "download_url": "https://cdn.pixabay.com/video/2020/12/28/60529-495628898_medium.mp4",
+   "sha1": "857caa086707b4e7ac1c84330e50b21ef489d346"
+  },
+  "gv_65595": {
+   "file": "gv_65595.mp4",
+   "kind": "video",
+   "author": "PolishSights",
+   "license": "Pixabay",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "source_url": "https://pixabay.com/videos/id-65595/",
+   "title": "beaver, swimming, branch",
+   "species": "Castor canadensis",
+   "download_url": "https://cdn.pixabay.com/video/2021/02/18/65595-515085078_large.mp4",
+   "sha1": "e8a03222cfe15e5f6581b328a99bc8a4a81efb4a"
+  }
+ },
+ "audio": {
+  "narration": {
+   "credit": "VOICEVOX:青山龍星",
+   "terms": "https://www.virvoxproject.com/voicevoxの利用規約",
+   "note": "個人利用はクレジット表記で商用可。企業が関わる場合は「ななはぴ」への事前確認が必要"
+  },
+  "bgm": {
+   "file": "Shake.mp3",
+   "title": "Shake",
+   "author": "Anno Domini Beats",
+   "start": 18.93,
+   "source_url": "https://www.youtube.com/watch?v=y-kREhscl-I",
+   "terms_url": "https://studio.youtube.com/",
+   "license": "YouTube オーディオ ライブラリのライセンス(帰属表示不要・収益化動画を含むあらゆる動画で使用可。曲ファイル単体の配布は禁止)",
+   "checked": "ライセンス画面のスクリーンショットをユーザーが確認"
+  },
+  "sfx": {
+   "synth": "factory/audio.py による自作合成音",
+   "provided": {
+    "impact": {
+     "file": "impact.mp3",
+     "gain": 2.2,
+     "title": "衝撃音",
+     "author": "効果音ラボ",
+     "source_url": "https://soundeffect-lab.info/",
+     "license": "効果音ラボ利用規約(商用・収益化動画で無料利用可、報告・クレジット不要。音源の再配布、Content IDへの登録、AI学習への利用は禁止)",
+     "terms_url": "https://soundeffect-lab.info/agreement/",
+     "checked": "入手元はユーザーの申告。利用規約本文を2026-12-29に確認(YouTube収益化可・報告不要・再配布/AI学習/Content ID登録は禁止)"
+    }
+   }
+  }
+ },
+ "graphics": "factory/graphics.html による自作図解。国境線は Natural Earth(パブリックドメイン)",
+ "fonts": "Noto Sans JP / Dela Gothic One (SIL OFL 1.1)"
+}

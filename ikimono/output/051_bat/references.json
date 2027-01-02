@@ -1,0 +1,98 @@
+{
+ "run": {
+  "title": "Independent evolution of running in vampire bats",
+  "url": "https://www.nature.com/doifinder/10.1038/434292a",
+  "publisher": "Riskin & Hermanson (2005) Nature",
+  "facts": [
+   "チスイコウモリは走る機械の上で最大秒速1.14mで走った",
+   "後ろ足ではなく、翼の付いた前足の力で走る"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "fly": {
+  "title": "Bat Facts",
+  "url": "https://www.si.edu/spotlight/bats/batfacts",
+  "publisher": "Smithsonian Institution",
+  "facts": [
+   "コウモリは本当の意味で空を飛べる唯一の哺乳類"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "blood": {
+  "title": "7 things you didn't know about vampire bats",
+  "url": "https://www.pbs.org/newshour/science/7-things-you-didnt-know-about-vampire-bats",
+  "publisher": "PBS NewsHour",
+  "facts": [
+   "チスイコウモリは血だけを飲んで生きる哺乳類"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "bite": {
+  "title": "7 things you didn't know about vampire bats",
+  "url": "https://www.pbs.org/newshour/science/7-things-you-didnt-know-about-vampire-bats",
+  "publisher": "PBS NewsHour",
+  "facts": [
+   "鋭い前歯で小さな傷を作り、血は吸わずに舌でなめ取る",
+   "傷はほとんど痛みがなく、眠ったままの動物も多い"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "heat": {
+  "title": "Ganglion-specific splicing of TRPV1 underlies infrared sensation in vampire bats",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21814281/",
+  "publisher": "Gracheva ほか (2011) Nature",
+  "facts": [
+   "鼻の周りのくぼみで熱を感じ、約20cm先の温かい場所を見つけられる"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "share": {
+  "title": "Food sharing in vampire bats: reciprocal help predicts donations more than relatedness or harassment",
+  "url": "https://repository.si.edu/items/92b8ecb5-2a0f-4687-8bfd-9bef1398bcde",
+  "publisher": "Carter & Wilkinson (2013) Proc. R. Soc. B",
+  "facts": [
+   "飢えた仲間に、飲んだ血を吐き戻して口から分ける",
+   "2〜3晩続けて飲めないと命に関わる",
+   "過去に分け与えた量が多いメスほど、仲間から多くもらえる傾向があった"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "pee": {
+  "title": "Five things everyone should know about vampire bats",
+  "url": "https://news.cals.wisc.edu/2018/10/24/five-things-everyone-should-know-about-vampire-bats/",
+  "publisher": "University of Wisconsin-Madison",
+  "facts": [
+   "一度に体重の半分以上の血を飲む事があり、飲み始めて2分以内に尿を出して体を軽くする"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "colony": {
+  "title": "Rousettus aegyptiacus",
+  "url": "https://animaldiversity.org/accounts/Rousettus_aegyptiacus",
+  "publisher": "Animal Diversity Web",
+  "facts": [
+   "エジプトルーセットオオコウモリは20〜40頭の小さな群れから約9000頭の大群まで集団で暮らす"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ },
+ "argue": {
+  "title": "Everyday bat vocalizations contain information about emitter, addressee, context, and behavior",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5178335",
+  "publisher": "Prat ほか (2016) Scientific Reports",
+  "facts": [
+   "エジプトルーセットオオコウモリの鳴き声約1万5千回を分析した",
+   "ねぐらでの鳴き声のほとんどは、2頭のケンカ(餌や寝場所の取り合い、求愛への抗議)で出ていた",
+   "餌、寝る場所、望まない求愛、近すぎる相手への抗議の4つの場面を、機械が約6割の正しさで見分けた"
+  ],
+  "confidence": "high",
+  "checked": "2027-01-02 検索結果の抜粋で確認(ページ本文の直接閲覧は未実施)"
+ }
+}

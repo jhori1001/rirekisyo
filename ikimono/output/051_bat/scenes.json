@@ -1,0 +1,1631 @@
+{
+ "main": {
+  "duration": 97.13,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.296,
+    "narration": "コウモリの友情が、なまぐさすぎる。",
+    "subtitle": "コウモリの友情が生臭すぎる。",
+    "kana": "コ'オモリノ/ユウジョオガ'、ナマグサスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_13",
+      "zoom": [
+       1.15,
+       1.22
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "コウモリの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "友情が生臭すぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 190,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.2,
+      "source": "https://www.inaturalist.org/observations/278432573"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.196,
+    "end": 7.793,
+    "narration": "この逆さまで寝る生き物はコウモリと言い、自分の翼で羽ばたける唯一の哺乳類です。",
+    "subtitle": "この逆さまで寝る生き物はコウモリと言い、自分の翼で羽ばたける唯一の哺乳類です。",
+    "kana": "コノ'/サカサマ'デ/ネル'/イキ'モノワ/コ'オモリト/イイ'、ジブンノ'/ツバサデ'/ハバタケ'ル/ユ'イイツノ/ホニュ'ウルイデ_ス",
+    "purpose": "特徴",
+    "references": [
+     "fly"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_1308",
+      "ss": 2,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：オオコウモリ",
+        "size": 40,
+        "x": 0.135,
+        "y": 0.075
+       }
+      ],
+      "start": 3.2,
+      "end": 4.9,
+      "source": "https://pixabay.com/videos/id-1308/"
+     },
+     {
+      "kind": "gfx",
+      "name": "btfly",
+      "at": 1.72,
+      "start": 4.9,
+      "end": 7.966666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 7.973,
+    "end": 12.475,
+    "narration": "中でもチスイコウモリは、血だけを飲んで生きています。献立を考える気がゼロです。",
+    "subtitle": "中でもチスイコウモリは、血だけを飲んで生きています。献立を考える気がゼロです。",
+    "kana": "ナ'カデモ/_チスイコ'オモリワ、チダケオ'/ノ'ンデ/イキ'テ/イマ'_ス、コンダテオ'/カンガ'エル/キガ'/ゼ'ロデ_ス",
+    "purpose": "長所",
+    "references": [
+     "blood"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_20",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 7.966666666666667,
+      "end": 9.833333333333334,
+      "source": "https://www.inaturalist.org/observations/276463547"
+     },
+     {
+      "kind": "gfx",
+      "name": "btblood",
+      "at": 1.87,
+      "start": 9.833333333333334,
+      "end": 12.666666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 12.655,
+    "end": 16.879,
+    "narration": "鼻には熱を感じる場所があり、やくにじゅっセンチさきの温かい獲物に気付けます。",
+    "subtitle": "鼻には熱を感じる場所があり、約20センチ先の温かい獲物に気付けます。",
+    "kana": "ハナニワ'/ネツ'オ/カンジル'/バショガ'/ア'リ、ヤ'/クニ'/ジュッセ'ン_チ/サキノ'/アタタカ'イ/エモノニ'/キズケマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "heat"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "btheat",
+      "start": 12.666666666666666,
+      "end": 15.833333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_74",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "at": 3.17,
+      "start": 15.833333333333334,
+      "end": 17.066666666666666,
+      "source": "https://www.inaturalist.org/observations/323588787"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 17.059,
+    "end": 21.101,
+    "narration": "前歯はカミソリのようにするどく、噛まれた動物が眠ったままの事も多いほどです。",
+    "subtitle": "前歯はカミソリのように鋭く、噛まれた動物が眠ったままの事も多いほどです。",
+    "kana": "マ'エバワ/カミソ'リノ/ヨ'オニ/スルド'ク、カ'マレタ/ドオブツガ'/ネムッタ'/ママ'ノ/コト'モ/オ'オイホドデ_ス",
+    "purpose": "長所",
+    "references": [
+     "bite"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "btrazor",
+      "start": 17.066666666666666,
+      "end": 20.1,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_9",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.04,
+      "start": 20.1,
+      "end": 21.266666666666666,
+      "source": "https://www.inaturalist.org/observations/143303735"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 21.281,
+    "end": 25.708,
+    "narration": "そんな闇夜の狩人ですが、なかまへの差し入れが、絶対に受け取りたくない物です。",
+    "subtitle": "そんな闇夜の狩人ですが、仲間への差し入れが、絶対に受け取りたくない物です。",
+    "kana": "ソンナ'/アン'ヤノ/カリュ'ウドデ_スガ、ナカマエノ'/サシイレガ'、ゼッタイニ'/ウケトリタク'ナイ/モノ'デ_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "share"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_39",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 21.266666666666666,
+      "end": 23.7,
+      "source": "https://www.inaturalist.org/observations/320783448"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_59",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.41,
+      "start": 23.7,
+      "end": 26.1,
+      "source": "https://www.inaturalist.org/observations/72906803"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 26.108,
+    "end": 27.495,
+    "narration": "血を吐いてなかまに配る。",
+    "subtitle": "血を吐いて仲間に配る。",
+    "kana": "チオ'/ハ'イテ/ナカマニ'/クバ'ル",
+    "purpose": "特大テロップ1",
+    "references": [
+     "share"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_71",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "血を吐いて仲間に配る",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 165
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 26.1,
+      "end": 28.2,
+      "source": "https://www.inaturalist.org/observations/23985108"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 28.195,
+    "end": 32.483,
+    "narration": "に、さんばん続けてめしを逃すと命が危ないので、はらを空かせたなかまに分けます。",
+    "subtitle": "2、3晩続けて飯を逃すと命が危ないので、腹を空かせた仲間に分けます。",
+    "kana": "ニ'、サ'ンバン/ツズケテ'/メシ'オ/ノガ'_スト/イ'ノチガ/アブナ'イノデ、ハラオ'/_スカセタ'/ナカマニ'/ワケマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "share"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "bthungry",
+      "start": 28.2,
+      "end": 31.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_30",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.7,
+       0.55
+      ],
+      "at": 3.22,
+      "start": 31.4,
+      "end": 32.666666666666664,
+      "source": "https://www.inaturalist.org/observations/416201707"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 32.663,
+    "end": 37.847,
+    "narration": "渡し方はくちうつしです。一度飲んだ血を戻して、そのまま相手の口へ。顔が近いです。",
+    "subtitle": "渡し方は口移しです。一度飲んだ血を戻して、そのまま相手の口へ。顔が近いです。",
+    "kana": "ワタシ'カタワ/_クチウ'_ツシデ_ス、イチド'/ノ'ンダ/チオ'/モド'_シテ、ソノ'/ママア'イテノ/_クチエ'、カオガ'/_チカ'イデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "share"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_94",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "start": 32.666666666666664,
+      "end": 34.2,
+      "source": "https://www.inaturalist.org/observations/328242427"
+     },
+     {
+      "kind": "gfx",
+      "name": "btshare",
+      "at": 1.55,
+      "start": 34.2,
+      "end": 36.96666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_73",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.32,
+      "start": 36.96666666666667,
+      "end": 38.2,
+      "source": "https://www.inaturalist.org/observations/323588787"
+     }
+    ]
+   },
+   {
+    "id": "m09a",
+    "start": 38.197,
+    "end": 43.199,
+    "narration": "しかも実験では、なかまにたくさん分けてきたメスほど、困った時に多くもらえる傾向がありました。",
+    "subtitle": "しかも実験では、仲間にたくさん分けてきたメスほど、困った時に多くもらえる傾向がありました。",
+    "kana": "_シカ'モ/ジッケンデワ'、ナカマニ'/タ_クサン'/ワケ'テ/キ'タ/メ_スホド'、コマ'ッタ/トキ'ニ/オ'オク/モラエル'/ケエコオガ'/アリマ'_シタ",
+    "purpose": "短所5",
+    "references": [
+     "share"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "btbook",
+      "start": 38.2,
+      "end": 42.03333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_9",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.83,
+      "start": 42.03333333333333,
+      "end": 43.36666666666667,
+      "source": "https://www.inaturalist.org/observations/143303735"
+     }
+    ]
+   },
+   {
+    "id": "m09b",
+    "start": 43.379,
+    "end": 46.558,
+    "narration": "つまり友情というより血のかしかりです。りしまで付きそうです。",
+    "subtitle": "つまり友情というより血の貸し借りです。利子まで付きそうです。",
+    "kana": "ツ'マリ/ユウジョオト'/イウヨリ'/チノカ'/_シカリデ_ス'、リシ'マデ/_ツキ'ソオデ_ス",
+    "purpose": "悪口5",
+    "references": [
+     "share"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_104",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 43.36666666666667,
+      "end": 45.13333333333333,
+      "source": "https://www.inaturalist.org/observations/128169764"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_117",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 1.76,
+      "start": 45.13333333333333,
+      "end": 46.9,
+      "source": "https://www.inaturalist.org/observations/324888448"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 46.908,
+    "end": 52.124,
+    "narration": "一度の食事では、多いと自分の体重の半分以上を飲みます。加減を知らない顔をしています。",
+    "subtitle": "一度の食事では、多いと自分の体重の半分以上を飲みます。加減を知らない顔をしています。",
+    "kana": "イチ'ドノ/ショクジデワ'、オ'オイト/ジブンノ'/タイジュウノ'/ハンブ'ン/イ'ジョオオ/ノミマ'_ス、カゲンオ'/シラナイ'/カオオ'/_シテ'/イマ'_ス",
+    "purpose": "短所3",
+    "references": [
+     "pee"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_49297",
+      "ss": 2,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ウシ",
+        "size": 40,
+        "x": 0.094,
+        "y": 0.075
+       }
+      ],
+      "start": 46.9,
+      "end": 48.733333333333334,
+      "source": "https://pixabay.com/videos/id-49297/"
+     },
+     {
+      "kind": "gfx",
+      "name": "bthalf",
+      "at": 1.83,
+      "start": 48.733333333333334,
+      "end": 52.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 52.304,
+    "end": 56.123,
+    "narration": "飛んで帰るからだなのにはらをパンパンにするとは、頭に血が回っていません。",
+    "subtitle": "飛んで帰る体なのに腹をパンパンにするとは、頭に血が回っていません。",
+    "kana": "トンデ'/カ'エルカラダナ/ノニワ'/ラ'オ/パンパンニ'/スルトワ'、アタマ'ニ/チガ'/マワッテ'/イマセ'ン",
+    "purpose": "悪口3",
+    "references": [
+     "pee"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_61",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "start": 52.3,
+      "end": 54.2,
+      "source": "https://www.inaturalist.org/observations/105714322"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_1308",
+      "ss": 9,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.88,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：オオコウモリ",
+        "size": 40,
+        "x": 0.135,
+        "y": 0.075
+       }
+      ],
+      "start": 54.2,
+      "end": 56.46666666666667,
+      "source": "https://pixabay.com/videos/id-1308/"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 56.473,
+    "end": 60.718,
+    "narration": "当然からだが重くなるので、飲み始めてにふんもしないうちにある対策を始めます。",
+    "subtitle": "当然体が重くなるので、飲み始めて2分もしないうちにある対策を始めます。",
+    "kana": "トオゼンカラダガ'/オモクナル'ノデ、ノ'ミハジメテニ/フ'ンモ/シナイ'/ウチニ'/ア'ル/タイサクオ'/ハジメマ'_ス",
+    "purpose": "短所4",
+    "references": [
+     "pee"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_90301",
+      "ss": 8,
+      "zoom": [
+       1.05,
+       1.092
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：ウシ",
+        "size": 40,
+        "x": 0.094,
+        "y": 0.075
+       }
+      ],
+      "start": 56.46666666666667,
+      "end": 58.666666666666664,
+      "source": "https://pixabay.com/videos/id-90301/"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_19",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.4
+      ],
+      "at": 2.21,
+      "start": 58.666666666666664,
+      "end": 60.9,
+      "source": "https://www.inaturalist.org/observations/347715180"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 60.898,
+    "end": 62.061,
+    "narration": "飲みながらオシッコ。",
+    "subtitle": "飲みながらオシッコ。",
+    "kana": "ノミナ'ガラ/オシ'ッコ",
+    "purpose": "特大テロップ2",
+    "references": [
+     "pee"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_74",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "飲みながらオシッコ",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 180
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 60.9,
+      "end": 62.766666666666666,
+      "source": "https://www.inaturalist.org/observations/323588787"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 62.761,
+    "end": 67.337,
+    "narration": "余分な水分を先に出してからだを軽くする作戦です。食卓でやるなという話です。",
+    "subtitle": "余分な水分を先に出して体を軽くする作戦です。食卓でやるなという話です。",
+    "kana": "ヨブンナ'/ス'イブンオ/サキニ'/ダ_シテカラダオ'/カルク'スル/サ_クセンデ'_ス、ショ_クタクデ'/ヤル'ナト/イウ'/ハナシ'デ_ス",
+    "purpose": "悪口4",
+    "references": [
+     "pee"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "btpee",
+      "start": 62.766666666666666,
+      "end": 66.0,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_125",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "at": 3.25,
+      "start": 66.0,
+      "end": 67.7,
+      "source": "https://www.inaturalist.org/observations/278513204"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 67.687,
+    "end": 73.489,
+    "narration": "チスイコウモリという名前なのに、噛んだあとは、吸わずにペロペロなめているだけです。名前から直してください。",
+    "subtitle": "チスイコウモリという名前なのに、噛んだ後は、吸わずにペロペロなめているだけです。名前から直してください。",
+    "kana": "_チスイコ'オモリト/イウ'/ナマエナ'ノニ、カ'ンダ/ア'トワ、スワズニ'/ペ'ロペロ/ナ'メテ/イルダケデ_ス'、ナマエカラ'/ナオシ'テ/クダサ'イ",
+    "purpose": "たたみかけ2",
+    "references": [
+     "bite"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "btlick",
+      "start": 67.7,
+      "end": 72.13333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_121",
+      "zoom": [
+       1.25,
+       1.4
+      ],
+      "focus": [
+       0.65,
+       0.55
+      ],
+      "at": 4.44,
+      "start": 72.13333333333334,
+      "end": 73.7,
+      "source": "https://www.inaturalist.org/observations/273627828"
+     }
+    ]
+   },
+   {
+    "id": "m18",
+    "start": 73.689,
+    "end": 78.415,
+    "narration": "しかもこのコウモリ、地面を走ります。せっかくのつばさをつえみたいに突いて走ります。",
+    "subtitle": "しかもこのコウモリ、地面を走ります。せっかくの翼を杖みたいに突いて走ります。",
+    "kana": "_シカ'モ/コノ'/コ'オモリ、ジ'メンオ/ハシリマ'_ス、セッカク'ノ/ツバサオ'/ツ'エミタイニ/ツイテ'/ハシリマ'_ス",
+    "purpose": "たたみかけ3",
+    "references": [
+     "run"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_15",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 73.7,
+      "end": 75.06666666666666,
+      "source": "https://www.inaturalist.org/observations/278432573"
+     },
+     {
+      "kind": "gfx",
+      "name": "btrun",
+      "at": 1.38,
+      "start": 75.06666666666666,
+      "end": 78.6,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 78.615,
+    "end": 82.359,
+    "narration": "もしこれが、暗闇の中をはしってきたらと思うと、怖すぎます。",
+    "subtitle": "もしこれが、暗闇の中を走って来たらと思うと、怖すぎます。",
+    "kana": "モ'_シ/コレガ'、クラヤミノ'/ナ'カオ/ハシ'ッテ/キ'タラト/オモ'ウト、コワスギマ'_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "run"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "btscare",
+      "start": 78.6,
+      "end": 82.56666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m19",
+    "start": 82.559,
+    "end": 87.199,
+    "narration": "走る機械に乗せた実験では、秒速1メートル以上を出しました。飛んでください。",
+    "subtitle": "走る機械に乗せた実験では、秒速1メートル以上を出しました。飛んでください。",
+    "kana": "ハシ'ル/キ'カイニ/ノセタ'/ジッケンデワ'、ビョオソク'/イチメ'エトル/イ'ジョオオ/ダシマ'_シタ、トンデ'/クダサ'イ",
+    "purpose": "たたみかけ4",
+    "references": [
+     "run"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "bttread",
+      "start": 82.56666666666666,
+      "end": 86.33333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_104",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.77,
+      "start": 86.33333333333333,
+      "end": 87.63333333333334,
+      "source": "https://www.inaturalist.org/observations/128169764"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 87.649,
+    "end": 94.518,
+    "narration": "それが、地面を走って、なめて、漏らして、帰ったらなかまに吐いて渡す、世界一生臭い飲み友達、",
+    "subtitle": "それが、地面を走って、なめて、漏らして、帰ったら仲間に吐いて渡す、世界一生臭い飲み友達、",
+    "kana": "ソレガ'、ジ'メンオ/ハシ'ッテ、ナ'メテ、モラ'_シテ、カ'エッタラ/ナカマニ'/ハ'イテ/ワタス'、セカ'イイチ/ナマグサ'イノミ/トモダチ'",
+    "purpose": "締め",
+    "references": [
+     "run",
+     "bite",
+     "pee",
+     "share"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "btall",
+      "start": 87.63333333333334,
+      "end": 91.26666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_39",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 3.63,
+      "start": 91.26666666666667,
+      "end": 92.53333333333333,
+      "source": "https://www.inaturalist.org/observations/320783448"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_15",
+      "zoom": [
+       1.25,
+       1.4
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 4.87,
+      "start": 92.53333333333333,
+      "end": 94.93333333333334,
+      "source": "https://www.inaturalist.org/observations/278432573"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 94.918,
+    "end": 95.729,
+    "narration": "コウモリです。",
+    "subtitle": "コウモリです。",
+    "kana": "コ'オモリデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_13",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "コウモリです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 230
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 94.93333333333334,
+      "end": 97.13333333333334,
+      "source": "https://www.inaturalist.org/observations/278432573"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 39.93,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.232,
+    "narration": "コウモリの口ゲンカが、多すぎる。",
+    "subtitle": "コウモリの口ゲンカが多すぎる。",
+    "kana": "コ'オモリノ/_クチゲン'カガ、オオスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_811",
+      "zoom": [
+       1.2,
+       1.27
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "コウモリの",
+        "x": 0.5,
+        "y": 0.63,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "口ゲンカが",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "多すぎる",
+        "x": 0.5,
+        "y": 0.82,
+        "size": 190,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.1333333333333333,
+      "source": "https://www.inaturalist.org/observations/37040502"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.132,
+    "end": 7.335,
+    "narration": "このぎゅうぎゅう詰めの生き物はコウモリと言い、やくきゅうせんとうで集まる種類もいます。",
+    "subtitle": "このぎゅうぎゅう詰めの生き物はコウモリと言い、約9000頭で集まる種類もいます。",
+    "kana": "コノ'/ギュ'ウギュウ/ツメ'ノ/イキ'モノワ/コ'オモリト/イイ'、ヤ_ク'/キュウセント'/ウデ'アツマル/シュ'ルイモ/イマ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "colony"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_737",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 3.1333333333333333,
+      "end": 5.333333333333333,
+      "source": "https://www.inaturalist.org/observations/35333748"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_811",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.19,
+      "start": 5.333333333333333,
+      "end": 7.5,
+      "source": "https://www.inaturalist.org/observations/37040502"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.515,
+    "end": 12.496,
+    "narration": "果物を食べるコウモリの鳴き声約1万5千回を、研究者が調べるととんでもない中身でした。",
+    "subtitle": "果物を食べるコウモリの鳴き声約1万5千回を、研究者が調べるととんでもない中身でした。",
+    "kana": "クダ'モノオ/タベ'ル/コ'オモリノ/ナキゴ'エ/ヤ'ク/イチマ'ン/ゴセン'カイオ、ケンキュウシャガ'/シラベ'ルト/トンデモナイ'/ナカ'ミデ_シタ",
+    "purpose": "長所から短所へ",
+    "references": [
+     "argue"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_726",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "start": 7.5,
+      "end": 9.233333333333333,
+      "source": "https://www.inaturalist.org/observations/138552630"
+     },
+     {
+      "kind": "gfx",
+      "name": "btrec",
+      "at": 1.72,
+      "start": 9.233333333333333,
+      "end": 12.9,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 12.896,
+    "end": 14.293,
+    "narration": "おしゃべりの中身は文句。",
+    "subtitle": "おしゃべりの中身は文句。",
+    "kana": "オシャ'ベリノ/ナカ'ミワ/モ'ンク",
+    "purpose": "特大テロップ",
+    "references": [
+     "argue"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_811",
+      "zoom": [
+       1.1,
+       1.18
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "おしゃべりの中身は文句",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 94
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 12.9,
+      "end": 15.0,
+      "source": "https://www.inaturalist.org/observations/37040502"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 14.993,
+    "end": 20.807,
+    "narration": "言い争いの種は、めしの取り合い、寝る場所、嫌な相手からの求愛、隣が近すぎる事です。",
+    "subtitle": "言い争いの種は、飯の取り合い、寝る場所、嫌な相手からの求愛、隣が近すぎる事です。",
+    "kana": "イイアラソイ'ノ/タ'ネワ、メシ'ノ/トリア'イ、ネル'/バショ'、イヤ'ナ/アイテ'カラノ/キュウアイ'、トナリガ'/_チカスギ'ル/コト'デ_ス",
+    "purpose": "短所1",
+    "references": [
+     "argue"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "btfour",
+      "start": 15.0,
+      "end": 19.433333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_1308",
+      "ss": 4,
+      "zoom": [
+       1.02,
+       1.061
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 4.44,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "映像：オオコウモリ",
+        "size": 40,
+        "x": 0.247,
+        "y": 0.185
+       }
+      ],
+      "start": 19.433333333333334,
+      "end": 21.0,
+      "source": "https://pixabay.com/videos/id-1308/"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 20.987,
+    "end": 24.571,
+    "narration": "集まって暮らしておいて近いと怒ります。じゃあ離れろという話です。",
+    "subtitle": "集まって暮らしておいて近いと怒ります。じゃあ離れろという話です。",
+    "kana": "アツマ'ッテ/クラ_シテ'/オ'イテ/_チカ'イト/オコリマ'_ス、ジャ'ア/ハナレ'ロト/イウ'/ハナシ'デ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "argue",
+     "colony"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_738",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 21.0,
+      "end": 22.933333333333334,
+      "source": "https://www.inaturalist.org/observations/35333748"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_730",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 1.94,
+      "start": 22.933333333333334,
+      "end": 24.866666666666667,
+      "source": "https://www.inaturalist.org/observations/111067312"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 24.871,
+    "end": 29.468,
+    "narration": "機械に聞き分けさせると、約6割は理由まで当たりました。もめ方が単純です。",
+    "subtitle": "機械に聞き分けさせると、約6割は理由まで当たりました。もめ方が単純です。",
+    "kana": "キ'カイニ/_キキワケサセ'ルト、ヤ'ク/ロク'ワリワ/リユウマ'デ/アタリマ'_シタ、モメ'カタガ/タンジュンデ'_ス",
+    "purpose": "短所2",
+    "references": [
+     "argue"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "btai",
+      "start": 24.866666666666667,
+      "end": 28.4,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_733",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "at": 3.53,
+      "start": 28.4,
+      "end": 29.766666666666666,
+      "source": "https://www.inaturalist.org/observations/332574413"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 29.768,
+    "end": 34.269,
+    "narration": "それが、なかまと集まっては文句を言い続ける、逆さまのクレーマー集団、",
+    "subtitle": "それが、仲間と集まっては文句を言い続ける、逆さまのクレーマー集団、",
+    "kana": "ソレガ'、ナカマト'/アツマ'ッテワ/モ'ンクオ/イイツズケ'ル、サカサマノ'/クレエマアシュ'ウダン",
+    "purpose": "締め",
+    "references": [
+     "argue"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_733",
+      "zoom": [
+       1.2,
+       1.3
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "start": 29.766666666666666,
+      "end": 31.4,
+      "source": "https://www.inaturalist.org/observations/332574413"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_738",
+      "zoom": [
+       1.1,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 1.63,
+      "start": 31.4,
+      "end": 33.0,
+      "source": "https://www.inaturalist.org/observations/35333748"
+     },
+     {
+      "kind": "photo",
+      "asset": "bo_737",
+      "zoom": [
+       1.15,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.22,
+      "start": 33.0,
+      "end": 34.56666666666667,
+      "source": "https://www.inaturalist.org/observations/35333748"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 34.569,
+    "end": 35.38,
+    "narration": "コウモリです。",
+    "subtitle": "コウモリです。",
+    "kana": "コ'オモリデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_733",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "コウモリです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 170
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 34.56666666666667,
+      "end": 35.96666666666667,
+      "source": "https://www.inaturalist.org/observations/332574413"
+     }
+    ]
+   },
+   {
+    "id": "s10",
+    "start": 35.98,
+    "end": 39.127,
+    "narration": "チスイコウモリの生臭い友情もしりたいかたは、こちら。",
+    "subtitle": "チスイコウモリの生臭い友情も知りたい方は、こちら。",
+    "kana": "_チスイコ'オモリノ/ナマグサ'イ/ユウジョオモ'/シリタ'イ/カタ'ワ、コチラ'",
+    "purpose": "誘導",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bo_13",
+      "zoom": [
+       1.15,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "dark": 0.45,
+      "overlay": [
+       {
+        "type": "card",
+        "w": 800,
+        "y": 0.37,
+        "at": 0,
+        "src": "/home/user/rirekisyo/ikimono/output/051_bat/work/card.png",
+        "sha": "8716f8bbda"
+       },
+       {
+        "type": "impact",
+        "text": "もっと知りたい方は",
+        "x": 0.5,
+        "y": 0.165,
+        "size": 150,
+        "at": 0.1
+       },
+       {
+        "type": "impact",
+        "text": "こちら",
+        "x": 0.5,
+        "y": 0.59,
+        "size": 170,
+        "at": 0.4
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 0.5,
+        "until": 0.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 1.0,
+        "until": 1.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 1.5,
+        "until": 1.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 2.0,
+        "until": 2.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 2.5,
+        "until": 2.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 3.0,
+        "until": 3.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 3.5,
+        "until": 3.84
+       }
+      ],
+      "start": 35.96666666666667,
+      "end": 39.93333333333333,
+      "source": "https://www.inaturalist.org/observations/278432573"
+     }
+    ]
+   }
+  ]
+ }
+}

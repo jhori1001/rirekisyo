@@ -1,0 +1,1509 @@
+{
+ "main": {
+  "duration": 92.81,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "m01",
+    "start": 0.12,
+    "end": 2.232,
+    "narration": "ビーバーの工事グセが、ひどすぎる。",
+    "subtitle": "ビーバーの工事グセがひどすぎる。",
+    "kana": "ビ'イバアノ/コオジグセガ'、ヒドスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_62",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "focus": [
+       0.45,
+       0.32
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ビーバーの",
+        "x": 0.5,
+        "y": 0.72,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "工事グセがひどすぎる",
+        "x": 0.5,
+        "y": 0.89,
+        "size": 165,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.1333333333333333,
+      "source": "https://www.inaturalist.org/observations/340431332"
+     }
+    ]
+   },
+   {
+    "id": "m02",
+    "start": 3.132,
+    "end": 6.716,
+    "narration": "この出っ歯でずんぐりした生き物はビーバーと言い、でかくて濡れたネズミです。",
+    "subtitle": "この出っ歯でずんぐりした生き物はビーバーと言い、でかくて濡れたネズミです。",
+    "kana": "コノ'/デ'ッパデ/ズング'リ/_シタ'/イキ'モノワ/ビ'イバアト/イイ'、デカ'_クテ/ヌレタ'/ネズミデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "teeth"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_242",
+      "zoom": [
+       1.05,
+       1.18
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 3.1333333333333333,
+      "end": 5.0,
+      "source": "https://www.inaturalist.org/observations/197279197"
+     },
+     {
+      "kind": "photo",
+      "asset": "bv_63",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 1.88,
+      "start": 5.0,
+      "end": 6.9,
+      "source": "https://www.inaturalist.org/observations/340431332"
+     }
+    ]
+   },
+   {
+    "id": "m03",
+    "start": 6.896,
+    "end": 12.069,
+    "narration": "前歯は鉄分でオレンジ色。この頑丈な歯で木を倒します。歯みがきをサボった訳ではありません。",
+    "subtitle": "前歯は鉄分でオレンジ色。この頑丈な歯で木を倒します。歯みがきをサボった訳ではありません。",
+    "kana": "マ'エバワ/テツ'ブンデ/オレンジショク'、コノ'/ガンジョオナ'/ハ'デ/キ'オ/タオシマ'_ス、ハミ'ガキオ/サボ'ッタ/ワケデワアリマセ'ン",
+    "purpose": "長所",
+    "references": [
+     "teeth"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "bvteeth",
+      "start": 6.9,
+      "end": 10.533333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bv_200",
+      "zoom": [
+       1.35,
+       1.5
+      ],
+      "focus": [
+       0.7,
+       0.35
+      ],
+      "at": 3.64,
+      "start": 10.533333333333333,
+      "end": 12.233333333333333,
+      "source": "https://www.inaturalist.org/observations/5538125"
+     }
+    ]
+   },
+   {
+    "id": "m04",
+    "start": 12.249,
+    "end": 16.74,
+    "narration": "枝と泥でダムまで作り、カナダには長さ約はっぴゃくごじゅうメートルの巨大な物もあります。",
+    "subtitle": "枝と泥でダムまで作り、カナダには長さ約850mの巨大な物もあります。",
+    "kana": "エダト'/ドロ'デ/ダ'ムマデ/_ツクリ'、カ'ナダニワ/ナガ'サ/ヤ_クハッピャクゴジュウメ'エトルノ/キョダイナ'/モノ'モ/アリマ'_ス",
+    "purpose": "長所",
+    "references": [
+     "dam"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "bvdam",
+      "start": 12.233333333333333,
+      "end": 15.6,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bv_184",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.6
+      ],
+      "at": 3.36,
+      "start": 15.6,
+      "end": 16.933333333333334,
+      "source": "https://www.inaturalist.org/observations/313479638"
+     }
+    ]
+   },
+   {
+    "id": "m05",
+    "start": 16.92,
+    "end": 22.467,
+    "narration": "水中では透明なまぶたがゴーグルの代わりになり、6分から8分ほど潜れます。魚をやればいいのに。",
+    "subtitle": "水中では透明なまぶたがゴーグルの代わりになり、6分から8分ほど潜れます。魚をやればいいのに。",
+    "kana": "スイチュウデワ'/トオメエナ'/マ'ブタガ/ゴ'オグルノ/カワリニ'/ナ'リ、ロッ'プンカラ/ハップンホド'/モグレマ'_ス、サカナオ'/ヤ'レバ/イ'イ/ノニ'",
+    "purpose": "長所",
+    "references": [
+     "zoo"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_280056",
+      "ss": 0,
+      "zoom": [
+       1.5,
+       1.56
+      ],
+      "focus": [
+       0.4,
+       0.55
+      ],
+      "start": 16.933333333333334,
+      "end": 19.2,
+      "source": "https://pixabay.com/videos/id-280056/"
+     },
+     {
+      "kind": "gfx",
+      "name": "bvdive",
+      "at": 2.29,
+      "start": 19.2,
+      "end": 22.633333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m06",
+    "start": 22.647,
+    "end": 26.529,
+    "narration": "そんな天才建築家ですが、工事を始める理由がちょっと信じられません。",
+    "subtitle": "そんな天才建築家ですが、工事を始める理由がちょっと信じられません。",
+    "kana": "ソンナ'/テンサイケン_チク'カデ_スガ、コ'オジオ/ハジメル'/リユウガ'/チョ'ット/シンジラレマセ'ン",
+    "purpose": "長所から短所へ",
+    "references": [
+     "sound"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_218",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.45,
+       0.45
+      ],
+      "start": 22.633333333333333,
+      "end": 24.8,
+      "source": "https://www.inaturalist.org/observations/170054414"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_57400",
+      "ss": 2,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.14,
+      "start": 24.8,
+      "end": 26.933333333333334,
+      "source": "https://pixabay.com/videos/id-57400/"
+     }
+    ]
+   },
+   {
+    "id": "m07",
+    "start": 26.929,
+    "end": 28.327,
+    "narration": "水の音がしたら工事。",
+    "subtitle": "水の音がしたら工事。",
+    "kana": "ミズノ'/オト'ガ/_シタ'ラ/コ'オジ",
+    "purpose": "特大テロップ1",
+    "references": [
+     "sound"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_271161",
+      "ss": 3,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "水の音がしたら工事",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 180
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 26.933333333333334,
+      "end": 29.033333333333335,
+      "source": "https://pixabay.com/videos/id-271161/"
+     }
+    ]
+   },
+   {
+    "id": "m08",
+    "start": 29.027,
+    "end": 32.771,
+    "narration": "スウェーデンの研究者が、流れる水の音だけをスピーカーで聞かせました。",
+    "subtitle": "スウェーデンの研究者が、流れる水の音だけをスピーカーで聞かせました。",
+    "kana": "スウェ'エデンノ/ケンキュウシャガ'、ナガレ'ル/ミズノ'/オトダケオ'/_スピ'イカアデ/_キカセマ'_シタ",
+    "purpose": "短所1",
+    "references": [
+     "sound"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_60529",
+      "ss": 3,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 29.033333333333335,
+      "end": 30.366666666666667,
+      "source": "https://pixabay.com/videos/id-60529/"
+     },
+     {
+      "kind": "gfx",
+      "name": "bvspk",
+      "at": 1.33,
+      "start": 30.366666666666667,
+      "end": 32.96666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m09",
+    "start": 32.951,
+    "end": 37.559,
+    "narration": "するとビーバーは、スピーカーの上にせっせと枝と泥を積みました。スピーカーが気の毒です。",
+    "subtitle": "するとビーバーは、スピーカーの上にせっせと枝と泥を積みました。スピーカーが気の毒です。",
+    "kana": "スルト'/ビ'イバアワ、_スピ'イカアノ/ウエニ'/セ'ッセト/エダト'/ドロ'オ/ツミマ'_シタ、_スピ'イカアガ/キノド'クデ_ス",
+    "purpose": "悪口1",
+    "references": [
+     "sound"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "bvpile",
+      "start": 32.96666666666667,
+      "end": 36.53333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bv_195",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.45
+      ],
+      "at": 3.57,
+      "start": 36.53333333333333,
+      "end": 37.9,
+      "source": "https://www.inaturalist.org/observations/229795560"
+     }
+    ]
+   },
+   {
+    "id": "m09a",
+    "start": 37.909,
+    "end": 42.186,
+    "narration": "静かに水が漏れる管と音が鳴るスピーカーを並べると、選んだのはスピーカーでした。",
+    "subtitle": "静かに水が漏れる管と音が鳴るスピーカーを並べると、選んだのはスピーカーでした。",
+    "kana": "シ'ズカニ/ミズガ'/モレ'ル/カ'ント/オト'ガ/ナル'/_スピ'イカアオ/ナラベルト'、エラ'ンダ/ノワ'/_スピ'イカアデ_シタ",
+    "purpose": "短所5",
+    "references": [
+     "sound"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "bvpick",
+      "start": 37.9,
+      "end": 41.233333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_65595",
+      "ss": 9,
+      "zoom": [
+       1.5,
+       1.56
+      ],
+      "focus": [
+       0.5,
+       0.6
+      ],
+      "at": 3.34,
+      "start": 41.233333333333334,
+      "end": 42.36666666666667,
+      "source": "https://pixabay.com/videos/id-65595/"
+     }
+    ]
+   },
+   {
+    "id": "m09b",
+    "start": 42.366,
+    "end": 46.878,
+    "narration": "ほんものの水漏れは選ばれませんでした。仕事をなめています。すいどうやならそくクビです。",
+    "subtitle": "本物の水漏れは選ばれませんでした。仕事をなめています。水道屋なら即クビです。",
+    "kana": "ホンモノノ'/ミズモレワ'/エラバレマセ'ンデ_シタ、シゴトオ'/ナ'メテ/イマ'_ス、スイドオヤナラ'/ソ'_ク/クビデ'_ス",
+    "purpose": "悪口5",
+    "references": [
+     "sound"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_101",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "focus": [
+       0.5,
+       0.45
+      ],
+      "start": 42.36666666666667,
+      "end": 44.8,
+      "source": "https://www.inaturalist.org/observations/188730750"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_172575",
+      "ss": 2,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.43,
+      "overlay": [
+       {
+        "type": "tag",
+        "text": "人間のダム",
+        "x": 0.13,
+        "y": 0.075
+       }
+      ],
+      "start": 44.8,
+      "end": 47.233333333333334,
+      "source": "https://pixabay.com/videos/id-172575/"
+     }
+    ]
+   },
+   {
+    "id": "m12",
+    "start": 47.228,
+    "end": 51.132,
+    "narration": "2021年にはカナダで通信ケーブルをかじりました。木ですらありません。",
+    "subtitle": "2021年にはカナダで通信ケーブルをかじりました。木ですらありません。",
+    "kana": "ニセ'ン/ニ'ジュウ/イチ'ネンニワ/カ'ナダデ/ツウシン'ケエブルオ/カジリマ'_シタ、キデスラアリマセ'ン",
+    "purpose": "短所3",
+    "references": [
+     "net"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_169",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "start": 47.233333333333334,
+      "end": 48.766666666666666,
+      "source": "https://www.inaturalist.org/observations/233097600"
+     },
+     {
+      "kind": "gfx",
+      "name": "bvcable",
+      "at": 1.55,
+      "start": 48.766666666666666,
+      "end": 51.3,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m13",
+    "start": 51.312,
+    "end": 56.645,
+    "narration": "約きゅうひゃっけんのネットが止まり、工事用の目印テープまでダムから見つかりました。普通に窃盗です。",
+    "subtitle": "約900件のネットが止まり、工事用の目印テープまでダムから見つかりました。普通に窃盗です。",
+    "kana": "ヤ_クキュウ'ヒャッ/ケ'ンノ/ネットガ'/トマリ'、コオジ'ヨオノ/メジル_シテ'エプマデ/ダ'ムカラ/ミ_ツカリマ'_シタ、_フツウニ'/セットオデ'_ス",
+    "purpose": "悪口3",
+    "references": [
+     "net"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "bvtape",
+      "start": 51.3,
+      "end": 55.166666666666664,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bv_137",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 3.86,
+      "start": 55.166666666666664,
+      "end": 57.0,
+      "source": "https://www.inaturalist.org/observations/117021395"
+     }
+    ]
+   },
+   {
+    "id": "m14",
+    "start": 56.995,
+    "end": 62.51,
+    "narration": "1948年、アメリカでは町でめいわくがられていたビーバーを、山奥へ引っ越しさせる事に。",
+    "subtitle": "1948年、アメリカでは町で迷惑がられていたビーバーを、山奥へ引っ越しさせる事に。",
+    "kana": "セ'ン/キュ'ウヒャク/ヨ'ンジュウ/ハチ'ネン、アメリカデワ'/マチ'デ/メ'イワクガラレテ/イタ'/ビ'イバアオ、ヤマオ'クエ/ヒッコ_シ'/サセル'/コト'ニ",
+    "purpose": "短所4",
+    "references": [
+     "sky"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_227",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 57.0,
+      "end": 58.93333333333333,
+      "source": "https://www.inaturalist.org/observations/337048031"
+     },
+     {
+      "kind": "gfx",
+      "name": "bvbox",
+      "at": 1.94,
+      "start": 58.93333333333333,
+      "end": 62.7,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15",
+    "start": 62.69,
+    "end": 63.959,
+    "narration": "飛行機から落とされる。",
+    "subtitle": "飛行機から落とされる。",
+    "kana": "_ヒコ'オ_キカラ/オト'サレル",
+    "purpose": "特大テロップ2",
+    "references": [
+     "sky"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "bvpara",
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "飛行機から落とされる",
+        "x": 0.5,
+        "y": 0.84,
+        "size": 165
+       }
+      ],
+      "start": 62.7,
+      "end": 64.66666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m15b",
+    "start": 64.659,
+    "end": 71.785,
+    "narration": "ななじゅうろっぴきをパラシュートで落とすと、1匹は助かりませんでしたが、残りは着いた先でまたダムを作りました。何も反省していません。",
+    "subtitle": "76匹をパラシュートで落とすと、1匹は助かりませんでしたが、残りは着いた先でまたダムを作りました。何も反省していません。",
+    "kana": "ナナ'ジュウ/ロッ'_ピキオ/パラシュ'ウトデ/オト'_スト、イッ'_ピキワ/タ_スカリマセ'ンデ_シタガ、ノコリ'ワ/ツ'イタ/サキデ'/マタ'/ダ'ムオ/_ツクリマ'_シタ、ナ'ニモ/ハンセエ'/_シテ'/イマセ'ン",
+    "purpose": "悪口4",
+    "references": [
+     "sky"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_15",
+      "zoom": [
+       1.1,
+       1.25
+      ],
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "start": 64.66666666666667,
+      "end": 67.63333333333334,
+      "source": "https://www.inaturalist.org/observations/202801506"
+     },
+     {
+      "kind": "gfx",
+      "name": "bvland",
+      "at": 2.99,
+      "start": 67.63333333333334,
+      "end": 70.63333333333334,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bv_190",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 5.98,
+      "start": 70.63333333333334,
+      "end": 72.13333333333334,
+      "source": "https://www.inaturalist.org/observations/113298362"
+     }
+    ]
+   },
+   {
+    "id": "m17",
+    "start": 72.135,
+    "end": 77.18,
+    "narration": "試しに何度も落とされた1匹は、しまいには自分から箱に戻ったそうです。もう趣味です。",
+    "subtitle": "試しに何度も落とされた1匹は、しまいには自分から箱に戻ったそうです。もう趣味です。",
+    "kana": "タメシ'ニ/ナン'ドモ/オト'サレタ/イッ'_ピキワ、シマイニワ'/ジブンカラ'/ハコニ'/モド'ッタ/ソオデ'_ス、モ'オ/シュ'ミデ_ス",
+    "purpose": "たたみかけ2",
+    "references": [
+     "sky"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_224044",
+      "ss": 5,
+      "zoom": [
+       1.03,
+       1.071
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 72.13333333333334,
+      "end": 73.7,
+      "source": "https://pixabay.com/videos/id-224044/"
+     },
+     {
+      "kind": "gfx",
+      "name": "bvself",
+      "at": 1.57,
+      "start": 73.7,
+      "end": 77.36666666666666,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "m16",
+    "start": 77.38,
+    "end": 83.044,
+    "narration": "まれな例ですが、ノルウェーには自分で倒した木にしっぽを挟まれたヤツもいました。どこにいても騒がしいです。",
+    "subtitle": "まれな例ですが、ノルウェーには自分で倒した木にしっぽを挟まれたヤツもいました。どこにいても騒がしいです。",
+    "kana": "マレナ'/レ'エデ_スガ、ノルウェ'エニワ/ジブンデ'/タオ'_シタ/キ'ニ/シッポ'オ/ハサ'マレタ/ヤ'ツモ/イマ'_シタ、ド'コニ/イテモ'/サワガシ'イデ_ス",
+    "purpose": "たたみかけ1",
+    "references": [
+     "trap"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "bvtail",
+      "start": 77.36666666666666,
+      "end": 81.26666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bv_133",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.45,
+       0.5
+      ],
+      "at": 3.87,
+      "start": 81.26666666666667,
+      "end": 83.23333333333333,
+      "source": "https://www.inaturalist.org/observations/39096876"
+     }
+    ]
+   },
+   {
+    "id": "m20",
+    "start": 83.244,
+    "end": 90.135,
+    "narration": "それが、水の音で勝手に働き、ネットを止め、そらから落としてもまた始める、誰も頼んでいない工事業者、",
+    "subtitle": "それが、水の音で勝手に働き、ネットを止め、空から落としてもまた始める、誰も頼んでいない工事業者、",
+    "kana": "ソレガ'、ミズノ'/オト'デ/カッテニ'/ハタラキ'、ネットオ'/トメ'、ソ'ラカラ/オトシ'テモ/マタ'/ハジメル'、ダ'レモ/タノ'ンデ/イナイ'/コオジギョ'オシャ",
+    "purpose": "締め",
+    "references": [
+     "sound",
+     "net",
+     "sky"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "video",
+      "asset": "gv_280056",
+      "ss": 11.5,
+      "zoom": [
+       1.35,
+       1.404
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "start": 83.23333333333333,
+      "end": 85.73333333333333,
+      "source": "https://pixabay.com/videos/id-280056/"
+     },
+     {
+      "kind": "photo",
+      "asset": "bv_227",
+      "zoom": [
+       1.05,
+       1.2
+      ],
+      "focus": [
+       0.4,
+       0.5
+      ],
+      "at": 2.48,
+      "start": 85.73333333333333,
+      "end": 88.13333333333334,
+      "source": "https://www.inaturalist.org/observations/337048031"
+     },
+     {
+      "kind": "photo",
+      "asset": "bv_63",
+      "zoom": [
+       1.15,
+       1.3
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "at": 4.88,
+      "start": 88.13333333333334,
+      "end": 90.53333333333333,
+      "source": "https://www.inaturalist.org/observations/340431332"
+     }
+    ]
+   },
+   {
+    "id": "m21",
+    "start": 90.535,
+    "end": 91.409,
+    "narration": "ビーバーです。",
+    "subtitle": "ビーバーです。",
+    "kana": "ビ'イバアデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_62",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.45,
+       0.32
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ビーバーです",
+        "x": 0.5,
+        "y": 0.78,
+        "size": 230
+       }
+      ],
+      "vignette": 1.4,
+      "shake": 1,
+      "start": 90.53333333333333,
+      "end": 92.8,
+      "source": "https://www.inaturalist.org/observations/340431332"
+     }
+    ]
+   }
+  ]
+ },
+ "shorts": {
+  "duration": 38.52,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+   {
+    "id": "s01",
+    "start": 0.12,
+    "end": 2.232,
+    "narration": "ビーバーのケツが、いい匂いすぎる。",
+    "subtitle": "ビーバーのケツがいい匂いすぎる。",
+    "kana": "ビ'イバアノ/ケツ'ガ、イイニオイスギ'ル",
+    "purpose": "タイトルコール",
+    "references": [],
+    "bgm": "none",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_242",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ビーバーのケツが",
+        "x": 0.5,
+        "y": 0.74,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       },
+       {
+        "type": "impact",
+        "text": "いい匂いすぎる",
+        "x": 0.5,
+        "y": 0.83,
+        "size": 150,
+        "grad": [
+         "#FF3A2E",
+         "#B00010",
+         "#3A0004"
+        ],
+        "glow": "#000000"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.1333333333333333,
+      "source": "https://www.inaturalist.org/observations/197279197"
+     }
+    ]
+   },
+   {
+    "id": "s02",
+    "start": 3.132,
+    "end": 7.121,
+    "narration": "このしっぽの平たい生き物はビーバーと言い、川にダムを作る働き者です。",
+    "subtitle": "このしっぽの平たい生き物はビーバーと言い、川にダムを作る働き者です。",
+    "kana": "コノ'/シッポ'ノ/ヒラタイ'/イキ'モノワ/ビ'イバアト/イイ'、カワ'ニ/ダ'ムオ/_ツク'ル/ハタラキモノデ'_ス",
+    "purpose": "特徴",
+    "references": [
+     "dam"
+    ],
+    "bgm": "A",
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_13",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 3.1333333333333333,
+      "end": 5.2,
+      "source": "https://www.inaturalist.org/observations/202801506"
+     },
+     {
+      "kind": "photo",
+      "asset": "bv_137",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.08,
+      "start": 5.2,
+      "end": 7.3,
+      "source": "https://www.inaturalist.org/observations/117021395"
+     }
+    ]
+   },
+   {
+    "id": "s03",
+    "start": 7.301,
+    "end": 11.451,
+    "narration": "そんな働き者のビーバーですが、しっぽの付け根にとんでもないにおいの袋があります。",
+    "subtitle": "そんな働き者のビーバーですが、しっぽの付け根にとんでもない匂いの袋があります。",
+    "kana": "ソンナ'/ハタラキモノノ'/ビ'イバアデ_スガ、シッポ'ノ/_ツケネニ'/トンデモナイ'/ニオ'イノ/_フクロ'ガ/アリマ'_ス",
+    "purpose": "長所から短所へ",
+    "references": [
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_159",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 7.3,
+      "end": 9.566666666666666,
+      "source": "https://www.inaturalist.org/observations/369203528"
+     },
+     {
+      "kind": "photo",
+      "asset": "bv_185",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 2.28,
+      "start": 9.566666666666666,
+      "end": 11.866666666666667,
+      "source": "https://www.inaturalist.org/observations/345019108"
+     }
+    ]
+   },
+   {
+    "id": "s04",
+    "start": 11.851,
+    "end": 13.152,
+    "narration": "ケツからバニラの香り。",
+    "subtitle": "ケツからバニラの香り。",
+    "kana": "ケツ'カラ/バ'ニラノ/カオリ'",
+    "purpose": "特大テロップ",
+    "references": [
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_76",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "focus": [
+       0.47,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ケツからバニラの香り",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 104
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 11.866666666666667,
+      "end": 13.866666666666667,
+      "source": "https://www.inaturalist.org/observations/21293468"
+     }
+    ]
+   },
+   {
+    "id": "s05",
+    "start": 13.852,
+    "end": 17.148,
+    "narration": "袋から出るしるは、バニラのような甘いにおいがすると言われます。",
+    "subtitle": "袋から出る汁は、バニラのような甘い匂いがすると言われます。",
+    "kana": "_フクロ'カラ/デ'ルシルワ、バ'ニラノ/ヨ'オナ/アマイ'/ニオ'イガ/スルト'/イワレマ'_ス",
+    "purpose": "短所1",
+    "references": [
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "bvbag",
+      "start": 13.866666666666667,
+      "end": 16.366666666666667,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "photo",
+      "asset": "bv_125",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.35,
+       0.5
+      ],
+      "at": 2.5,
+      "start": 16.366666666666667,
+      "end": 17.333333333333332,
+      "source": "https://www.inaturalist.org/observations/9295110"
+     }
+    ]
+   },
+   {
+    "id": "s06",
+    "start": 17.328,
+    "end": 22.032,
+    "narration": "本人はそれをオシッコと混ぜ、縄張りの印に使います。いいにおいが台無しです。",
+    "subtitle": "本人はそれをオシッコと混ぜ、縄張りの印に使います。いい匂いが台無しです。",
+    "kana": "ホ'ンニンワ/ソレオ'/オシ'ッコト/マゼ'、ナワバリノ'/シルシニ'/_ツカイマ'_ス、イ'イ/ニオ'イガ/ダイナシデ'_ス",
+    "purpose": "悪口1",
+    "references": [
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "gfx",
+      "name": "bvmark",
+      "start": 17.333333333333332,
+      "end": 20.633333333333333,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_65595",
+      "ss": 9,
+      "zoom": [
+       1.3,
+       1.352
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "at": 3.3,
+      "start": 20.633333333333333,
+      "end": 22.333333333333332,
+      "source": "https://pixabay.com/videos/id-65595/"
+     }
+    ]
+   },
+   {
+    "id": "s07",
+    "start": 22.332,
+    "end": 27.228,
+    "narration": "昔は食べ物の香り付けにも使われましたが、今のバニラ味はほぼ無関係なのでご安心を。",
+    "subtitle": "昔は食べ物の香り付けにも使われましたが、今のバニラ味はほぼ無関係なのでご安心を。",
+    "kana": "ムカシワ'/タベモ'ノノ/カオリズケニモ'/_ツカワレマ'_シタガ、イ'マノ/バニラ'アジワ/ホ'ボ/ムカ'ンケエナノデ/ゴア'ンシンオ",
+    "purpose": "短所2",
+    "references": [
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_218",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "start": 22.333333333333332,
+      "end": 24.1,
+      "source": "https://www.inaturalist.org/observations/170054414"
+     },
+     {
+      "kind": "gfx",
+      "name": "bvice",
+      "at": 1.77,
+      "start": 24.1,
+      "end": 27.533333333333335,
+      "opt": {
+       "head": "ミス報告書"
+      },
+      "source": "オリジナル図解(factory/graphics.html)"
+     }
+    ]
+   },
+   {
+    "id": "s08",
+    "start": 27.528,
+    "end": 33.192,
+    "narration": "それが、ケツから甘いにおいを出し、オシッコに混ぜて置いていく、配り方を間違えた芳香剤、",
+    "subtitle": "それが、ケツから甘い匂いを出し、オシッコに混ぜて置いていく、配り方を間違えた芳香剤、",
+    "kana": "ソレガ'、ケツ'カラ/アマイ'/ニオ'イオ/ダ'シ、オシ'ッコニ/マゼ'テ/オイテ'/イク'、クバリ'カタオ/マチガエ'タ/ホオコオ'ザイ",
+    "purpose": "締め",
+    "references": [
+     "cast"
+    ],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_63",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.6,
+       0.5
+      ],
+      "start": 27.533333333333335,
+      "end": 29.5,
+      "source": "https://www.inaturalist.org/observations/340431332"
+     },
+     {
+      "kind": "video",
+      "asset": "gv_280056",
+      "ss": 2,
+      "zoom": [
+       1.5,
+       1.56
+      ],
+      "focus": [
+       0.45,
+       0.55
+      ],
+      "at": 1.97,
+      "start": 29.5,
+      "end": 31.533333333333335,
+      "source": "https://pixabay.com/videos/id-280056/"
+     },
+     {
+      "kind": "photo",
+      "asset": "bv_104",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "at": 4.0,
+      "start": 31.533333333333335,
+      "end": 33.5,
+      "source": "https://www.inaturalist.org/observations/188730750"
+     }
+    ]
+   },
+   {
+    "id": "s09",
+    "start": 33.492,
+    "end": 34.367,
+    "narration": "ビーバーです。",
+    "subtitle": "ビーバーです。",
+    "kana": "ビ'イバアデ_ス",
+    "purpose": "締め(特大テロップ)",
+    "references": [],
+    "bgm": null,
+    "sfx": [
+     [
+      "impact",
+      -0.1
+     ]
+    ],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_242",
+      "zoom": [
+       1.05,
+       1.15
+      ],
+      "focus": [
+       0.55,
+       0.5
+      ],
+      "overlay": [
+       {
+        "type": "impact",
+        "text": "ビーバーです",
+        "x": 0.5,
+        "y": 0.76,
+        "size": 170
+       }
+      ],
+      "vignette": 1.2,
+      "shake": 1,
+      "start": 33.5,
+      "end": 34.96666666666667,
+      "source": "https://www.inaturalist.org/observations/197279197"
+     }
+    ]
+   },
+   {
+    "id": "s10",
+    "start": 34.967,
+    "end": 37.719,
+    "narration": "こいつの迷惑工事をもっとみたいかたは、こちら。",
+    "subtitle": "こいつの迷惑工事をもっと見たい方は、こちら。",
+    "kana": "コイツノ'/メ'エワ_ク/コ'オジオ/モ'ット/ミタイ'カタワ、コチラ'",
+    "purpose": "誘導",
+    "references": [],
+    "bgm": null,
+    "sfx": [],
+    "shots": [
+     {
+      "kind": "photo",
+      "asset": "bv_62",
+      "zoom": [
+       1.15,
+       1.25
+      ],
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "dark": 0.45,
+      "overlay": [
+       {
+        "type": "card",
+        "w": 800,
+        "y": 0.37,
+        "at": 0,
+        "src": "/home/user/rirekisyo/ikimono/output/049_beaver/work/card.png",
+        "sha": "df90c8e342"
+       },
+       {
+        "type": "impact",
+        "text": "もっと知りたい方は",
+        "x": 0.5,
+        "y": 0.165,
+        "size": 150,
+        "at": 0.1
+       },
+       {
+        "type": "impact",
+        "text": "こちら",
+        "x": 0.5,
+        "y": 0.59,
+        "size": 170,
+        "at": 0.4
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 0.5,
+        "until": 0.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 1.0,
+        "until": 1.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 1.5,
+        "until": 1.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 2.0,
+        "until": 2.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 2.5,
+        "until": 2.84
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 3.0,
+        "until": 3.34
+       },
+       {
+        "type": "impact",
+        "text": "▼",
+        "x": 0.3,
+        "y": 0.785,
+        "size": 130,
+        "color": "#FFD91A",
+        "at": 3.5,
+        "until": 3.84
+       }
+      ],
+      "start": 34.96666666666667,
+      "end": 38.53333333333333,
+      "source": "https://www.inaturalist.org/observations/340431332"
+     }
+    ]
+   }
+  ]
+ }
+}
