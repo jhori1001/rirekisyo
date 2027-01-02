@@ -7,5 +7,6 @@
 VOICEVOX:青山龍星
 BGM:Shake / Anno Domini Beats
 写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)
+画面で文字化けしている作者名:ꦥꦤ꧀ꦗꦶꦒꦸꦱ꧀ꦠꦶꦄꦏ꧀ꦧꦂ / CC BY 4.0 / https://www.inaturalist.org/observations/50964363
 
 #カラス #動物 #生き物 #雑学 #進化ミスってる

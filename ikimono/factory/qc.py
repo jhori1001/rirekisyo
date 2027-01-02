@@ -32,6 +32,8 @@ def run(pid):
             tt=re.sub(r"[*!/|]","","".join(l["text"] for l in sc[k])); rp={w:tt.count(w) for w in CFG.get("insults_once",[]) if tt.count(w)>1}; rp.update({"くせに":tt.count("くせに")} if tt.count("くせに")>2 else {}); ck(f"{k}: 悪口の使い回しなし",not rp,rp)
     kn=[s["id"] for k in("main","shorts") for s in scenes[k]["scenes"] if any(w in re.sub(r"['/_、]","",s["kana"]) for w in CFG.get("ng_kana",[]))]; ck("既知の誤読なし",not kn,kn)
     A=[library.get(a) for a in meta.used(pid)]; ck("素材の許諾(商用可・改変可・出典あり)",all(library.ok(a["license"]) and a["source_url"] and a["author"] for a in A),f"{len(A)}点")
+    from fontTools.ttLib import TTFont
+    cm=TTFont(str(FONTS/"IkimonoGothic-Black.ttf")).getBestCmap(); tofu=[c for c in {library.short_credit(x) for x in A} if c and any(ord(ch) not in cm for ch in c)]; ck("作者名が文字化けしない",not tofu,tofu)
     de=(o/"description.txt").read_text(); ck("概要欄に音声・BGM・写真のクレジット",CFG["voice"]["credit"] in de and (not library.bgm_info(pid) or library.bgm_info(pid)["title"] in de) and (not any(library.short_credit(x) for x in A) or "作者名は画面右上に表示" in de))
     ck("YouTubeタイトル100字・概要欄5000バイト以内",len(mt["title"])<=100 and len(de.encode())<=5000 and "<" not in de and ">" not in de,len(de.encode())); ds=(o/"description_shorts.txt").read_text()
     ck("ショートの概要欄にもクレジット",ds.split("\n\n")[-2:]==de.split("\n\n")[-2:] and len(ds.encode())<=5000,len(ds.encode()))

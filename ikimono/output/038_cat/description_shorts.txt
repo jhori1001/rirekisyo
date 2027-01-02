@@ -3,5 +3,6 @@
 VOICEVOX:青山龍星
 BGM:Shake / Anno Domini Beats
 写真:iNaturalist(CC BY 4.0、加工あり。作者名は画面右上に表示)
+画面で一部の文字が欠けている作者名:Atalay Karakuş / CC BY 4.0 / https://www.inaturalist.org/observations/241432787
 
 #ネコ #猫 #動物 #生き物 #雑学 #進化ミスってる
