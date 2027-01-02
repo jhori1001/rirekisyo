@@ -10,7 +10,9 @@ def get(a):
     d=idx()
     if a not in d: raise KeyError(f"素材 {a} が library/assets.json にない")
     return d[a]
-def short_credit(a): return None if re.match(r"(cc0|public|original)",a["license"].lower()) else f'{a["author"][:34]} / {a["license"].upper()}'
+def short_credit(a):
+    if a["license"].lower()=="pixabay" and re.search(r"[\uac00-\ud7a3]",a["author"]): return "PIXABAY"  # 書体にハングルが無く文字化けするため(Pixabayは作者名の表示が任意。出典は asset_licenses.json に残る)
+    return None if re.match(r"(cc0|public|original)",a["license"].lower()) else f'{a["author"][:34]} / {a["license"].upper()}'
 def bgm(pid):
     """meta.json の bgm、なければ config.json の bgm。出典と規約の記録がない音源は使わせない。"""
     m=proj(pid)/"meta.json"; b=(load(m).get("bgm") if m.exists() else None) or CFG.get("bgm")
